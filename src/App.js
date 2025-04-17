@@ -10,6 +10,7 @@ import Testimonial from "./Pages/Home/Testimonial";
 import HeroSection from "./Pages/Home/HeroSection";
 import WhyChooseUs from "./Pages/Home/WhyChooseUs";
 import AboutUs from "./Pages/AboutUs/AboutUs";
+import ContactUs from "./Pages/ContactUs/ContactUs";
 
 const theme = createTheme({
   palette: {
@@ -146,8 +147,7 @@ function App() {
       <HoverRotateIcons />
       <WhyChooseUs />
       <Testimonial />
-      <Footer />
-      {/* <AboutUs /> */}
+
     </ThemeProvider>
   )
 }
