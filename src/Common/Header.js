@@ -1,0 +1,29 @@
+import { Box, Typography } from '@mui/material'
+import React from 'react'
+
+const Header = ({ backgroundColor, backgroundImage, title, description }) => {
+    return (
+        <Box
+            sx={{
+                background: `${backgroundColor}, url(${backgroundImage})`,
+                backgroundSize: 'cover',
+                backgroundPosition: 'center',
+                height: '300px',
+                display: 'flex',
+                flexDirection: 'column',
+                justifyContent: 'center',
+                alignItems: 'start',
+                paddingLeft: '40px',
+            }}
+        >
+            <Typography variant='h3' fontWeight={700} color='#ffffff'>
+                {title}
+            </Typography>
+            <Typography variant='subtitle1' fontWeight={500} color='#ffffff' mt={1}>
+                {description}
+            </Typography>
+        </Box>
+    )
+}
+
+export default Header

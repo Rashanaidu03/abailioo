@@ -1,0 +1,216 @@
+import { Box, Container, Grid, Typography, Button } from '@mui/material';
+import React from 'react';
+import certifiedImge from '../../Assets/Images/certified.png';
+import springImage from '../../Assets/Images/spring1.png';
+import herologo from '../../Assets/Images/herologo.png';
+import heroImage from '../../Assets/Images/mainImage.png';
+import peopleImage from '../../Assets/Images/peoples.png';
+import ratings from '../../Assets/Images/heroratting.png';
+import springImage2 from '../../Assets/Images/spring2.png';
+import startupImage from '../../Assets/Images/startup.png';
+import msmeImage from '../../Assets/Images/msme.png';
+
+import homeAppDevImg from "../../Assets/Images/homeAppDev.png"
+import ArrowForwardIcon from '@mui/icons-material/ArrowForward';
+
+import frame from "../../Assets/Images/Frame.png"
+import useResponsive from '../../Hooks/useResponsive';
+const HeroSection = () => {
+    const { isSmallScreen, isMediumScreen } = useResponsive();
+    return (
+        <>
+            <Box sx={{ backgroundColor: "#EBF0FF" }}>
+                <Box sx={{
+                    backgroundColor: "#FFFFFF", borderRadius: "0px 0px 50px 50px", boxShadow: "0px 4px 4px 0px #00000040"
+                }}>
+                    <Container sx={{ mt: 4, }} >
+                        <Box >
+
+                            {/* responce secreen */}
+                            <Box sx={{ display: isSmallScreen ? "flex" : "none", gap: "10px" }}>
+                                <img src={msmeImage} alt="MSME Certified" style={{ width: '50px', height: "50px" }} />
+                                <img src={certifiedImge} alt="Certified" style={{ width: '50px', height: "50px" }} />
+                                <img src={herologo} alt="Hero Logo" style={{ width: '50px', height: "50px" }} />
+                                <img src={startupImage} alt="Startup" style={{ width: '50px', height: "50px" }} />
+
+                            </Box>
+                            {/* Top Section with Positioned Images */}
+                            <Grid container spacing={4} alignItems="center" justifyContent="space-between">
+                                <Grid item xs={12} md={4} sx={{ display: isSmallScreen ? "none" : "flex" }}>
+                                    <Box sx={{ textAlign: 'center', position: 'relative' }}>
+                                        <img src={msmeImage} alt="MSME Certified" style={{ width: '100px' }} />
+                                        <Box sx={{ position: 'absolute', top: '80px', right: '-126px' }}>
+                                            <img src={springImage} alt="Spring" style={{ maxWidth: '100px' }} />
+                                        </Box>
+                                    </Box>
+                                </Grid>
+
+
+
+                                <Grid item xs={12} size={isSmallScreen ? 12 : 8} sx={{ textAlign: isSmallScreen ? 'left' : 'center', mt: isSmallScreen ? "10px" : "0px" }}>
+                                    <Typography variant="h2" fontWeight="bold" sx={{ fontSize: isSmallScreen ? '28px' : '48px' }}>
+                                        Unlock Your Potential
+                                    </Typography>
+                                    <Typography variant="h2" fontWeight="bold" sx={{ mt: 1, fontSize: isSmallScreen ? '28px' : '48px' }}>
+                                        Discover{' '}
+                                        <Box component="span" sx={{ color: '#2979ff', textDecoration: 'none' }}>
+                                            Success Strategies!
+                                        </Box>
+                                    </Typography>
+                                </Grid>
+
+                                <Grid item xs={12} md={4} sx={{ display: isSmallScreen ? 'none' : 'block', }}>
+                                    <Box sx={{ textAlign: 'center', position: 'relative' }}>
+                                        <img src={certifiedImge} alt="Certified" style={{ width: '100px' }} />
+                                        <Box sx={{ position: 'absolute', top: '50px', left: '-114px' }}>
+                                            <img src={springImage2} alt="Spring 2" style={{ maxWidth: '70px' }} />
+                                        </Box>
+                                    </Box>
+                                </Grid>
+                            </Grid>
+
+                            {/* Bottom Section with Relative Parent for Positioned Logos */}
+                            <Box sx={{ position: 'relative', display: isSmallScreen ? 'none' : 'block', }}>
+                                <Grid container spacing={4} alignItems="center" sx={{ display: 'flex', justifyContent: 'space-between', }}>
+
+                                    <Grid item xs={12} size={4}>
+                                        <Typography variant="body1">
+                                            Our approach combines personal growth, effective planning, and focused action.
+                                            Our strategies can help you harness your capabilities and provide you with a roadmap for success.
+                                        </Typography>
+                                    </Grid>
+
+                                    <Grid item xs={12} size={4}>
+                                        <Box sx={{ display: 'flex', justifyContent: 'center', marginBottom: "-50px" }}>
+                                            <img src={heroImage} alt="Hero" style={{ width: '100%' }} />
+                                        </Box>
+                                    </Grid>
+
+                                    <Grid item xs={12} size={4} sx={{ textAlign: 'center' }}>
+                                        <img src={peopleImage} alt="People" style={{ maxWidth: '150px' }} />
+                                        <Typography variant="body2" sx={{ mt: 1 }}>
+                                            Trusted by 50+ companies around the world
+                                        </Typography>
+                                        <img src={ratings} alt="Ratings" style={{ width: '150px', marginTop: '10px' }} />
+                                        <Box sx={{ mt: 2, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: "10px" }}>
+                                            <Typography variant="h4" fontWeight="bold">
+                                                7 Years
+                                            </Typography>
+                                            <Typography variant="body2">Of Experience</Typography>
+                                        </Box>
+                                    </Grid>
+                                </Grid>
+
+                                {/* Positioned Logos */}
+                                <Box sx={{ position: 'absolute', top: 13, left: 350, transform: 'translateX(-50%)', display: isSmallScreen ? 'none' : 'block', }}>
+                                    <img src={herologo} alt="Hero Logo" style={{ width: '100px' }} />
+                                </Box>
+
+                                <Box sx={{ position: 'absolute', top: 6, right: 300, display: isSmallScreen ? 'none' : 'block', }}>
+                                    <img src={startupImage} alt="Startup" style={{ width: '100px', height: '100px' }} />
+                                </Box>
+                                <Box sx={{ position: 'absolute', bottom: 0, right: "270px", top: "165px", display: isSmallScreen ? 'none' : 'block', }}>
+                                    <img src={frame} alt="Startup" style={{ width: '250px', background: 'transparent', opacity: 0.1 }} />
+                                </Box>
+                                <Box sx={{ position: 'absolute', top: -71, right: 146, display: isSmallScreen ? 'none' : 'block', }}>
+                                    <img src={frame} alt="Startup" style={{ width: '250px', background: 'transparent', opacity: 0.1, }} />
+                                </Box>
+
+
+                            </Box>
+
+                            {/* responsive  */}
+                            <Box sx={{ position: '', display: isSmallScreen ? 'flex' : 'none', flexDirection: "column", mt: 2, mb: 2 }}>
+                                <Grid container spacing={4} alignItems="center" sx={{ display: 'flex', }}>
+                                    <Grid item xs={12} size={12} >
+                                        <Box sx={{ display: 'flex', justifyContent: 'center', }}>
+                                            <img src={heroImage} alt="Hero" style={{ width: '100%' }} />
+                                        </Box>
+                                        <Box sx={{ display: 'flex', justifyContent: 'center', mt: 2 }}>
+                                            <Button variant="contained" color="primary" sx={{ backgroundColor: '#2979ff', color: '#fff', padding: '5px 10px', borderRadius: '50px', boxShadow: "0px 4px 4px 0px #00000040" }}>
+                                                <Typography variant='body1' color='#FFF'>Get In Touch</Typography></Button>
+                                        </Box>
+                                    </Grid>
+                                    <Grid item xs={12} size={12}>
+                                        <Typography variant="body1">
+                                            Our approach combines personal growth, effective planning, and focused action.
+                                            Our strategies can help you harness your capabilities and provide you with a roadmap for success.
+                                        </Typography>
+                                    </Grid>
+                                    <Grid item xs={12} size={12} sx={{ textAlign: 'center' }}>
+                                        <img src={peopleImage} alt="People" style={{ maxWidth: '150px' }} />
+                                        <Typography variant="body2" sx={{ mt: 1 }}>
+                                            Trusted by 50+ companies around the world
+                                        </Typography>
+                                        <img src={ratings} alt="Ratings" style={{ width: '150px', marginTop: '10px' }} />
+                                        <Box sx={{ mt: 2, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: "10px" }}>
+                                            <Typography variant="h4" fontWeight="bold">
+                                                7 Years
+                                            </Typography>
+                                            <Typography variant="body2" sx={{ mb: 2 }}>Of Experience</Typography>
+                                        </Box>
+                                    </Grid>
+                                </Grid>
+                            </Box>
+
+                        </Box>
+                        <Box sx={{ alignItems: 'center', justifyContent: 'center', gap: "10px", display: isSmallScreen ? 'none' : 'flex', }}>
+                            <Box sx={{ display: 'flex', alignItems: 'center', justifyContent: "center", width: "300px", backgroundColor: "#FFF", padding: '10px 20px', borderRadius: "10px", border: "1px solid #E8E8E8", marginBottom: "-30px" }}>
+
+                                <Button variant="contained" color="primary" sx={{ backgroundColor: '#2979ff', color: '#fff', padding: '10px 20px', borderRadius: '5px', width: "200px", borderRadius: "50px" }}>
+                                    <Typography variant='body1' color='#FFF'>Get In Touch</Typography></Button>
+                            </Box>
+                        </Box>
+                    </Container>
+                </Box>
+                <Box sx={{ backgroundColor: '', pt: 17, pb: "50px", marginTop: "-50px", zIndex: "1000px" }}>
+                    <Container>
+                        <Typography variant="h2" sx={{ fontWeight: 'bold', mb: 1, textAlign: 'center', fontSize: '40px' }}>
+                            App Development Company in Hyderabad
+                        </Typography>
+                        <Typography variant="h6" sx={{ mb: 4, textAlign: 'center' }}>
+                            For the last 7+ years now, we’ve sky-rocketed the growth of our partners and customers through our innovation in strategy and technology.
+                        </Typography>
+
+                        <Box sx={{ display: 'flex', flexDirection: { xs: 'column', md: 'row' }, alignItems: 'center', justifyContent: 'space-between' }}>
+                            {/* Left Text Column */}
+                            <Box sx={{ flex: 1 }}>
+                                <Typography variant="h5" sx={{ fontWeight: 'bold', mb: 2 }}>
+                                    Our Endless Curiosity In:
+                                </Typography>
+
+                                {[
+                                    'UI / UX Design',
+                                    'Web/Mobile Application Development',
+                                    'Digital Marketing Services',
+                                    'Enterprise Solutions',
+                                    'Machine Learning & Artificial Intelligence',
+                                    'Internet of Things (IoT)',
+                                    'IT Consulting',
+                                    'Tech Support'
+                                ].map((item, index) => (
+                                    <Box key={index} sx={{ display: 'flex', alignItems: 'center', mb: 1 }}>
+                                        <ArrowForwardIcon sx={{ color: '#26D287', mr: 1 }} />
+                                        <Typography variant="body1">{item}</Typography>
+                                    </Box>
+                                ))}
+
+                                <Typography variant="body1" sx={{ mt: 3, maxWidth: 500 }}>
+                                    We speak the language of customer needs and satisfaction. Our goal is to deliver precise solutions that create lasting value, empowering our clients to drive transformational change in their industry.
+                                </Typography>    </Box>
+
+                            {/* Right Image */}
+                            <Box sx={{ flex: 1, textAlign: 'center', mt: { xs: 4, md: 0 } }}>
+                                <img src={homeAppDevImg} alt="App Development" style={{ maxWidth: '100%', height: 'auto' }} />
+                            </Box>
+                        </Box>
+                    </Container>
+                </Box>
+            </Box>
+        </>
+
+    );
+};
+
+export default HeroSection;
+

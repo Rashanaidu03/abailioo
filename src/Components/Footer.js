@@ -1,0 +1,200 @@
+import React from "react";
+import { Box, Grid, Typography, IconButton } from "@mui/material";
+import { styled } from '@mui/system';
+
+import FacebookIcon from '@mui/icons-material/Facebook';
+import InstagramIcon from '@mui/icons-material/Instagram';
+import XIcon from '@mui/icons-material/X';
+import LinkedInIcon from '@mui/icons-material/LinkedIn';
+import PinterestIcon from '@mui/icons-material/Pinterest';
+
+import Footerlogoone from '../Assets/Images/Footerlogoone.png';
+import Footerlogotwo from '../Assets/Images/footerlogotwo.png';
+import Footerlogothree from '../Assets/Images/footerlogothree.png';
+import Footerlogofour from '../Assets/Images/footerlogofour.png';
+import Footerlogofive from '../Assets/Images/footerlogofive.png';
+import playstore from '../Assets/Images/playstore.png';
+import appstore from '../Assets/Images/appstore.png';
+import email from '../Assets/Images/mail.png';
+import location from '../Assets/Images/location_on.png';
+import call from '../Assets/Images/call.png';
+import useResponsive from "../Hooks/useResponsive";
+
+const FooterContainer = styled(Box)(({ theme }) => ({
+    backgroundColor: '#25292C',
+    color: 'white',
+    padding: theme.spacing(4),
+    [theme.breakpoints.up('md')]: {
+        padding: theme.spacing(7),
+    },
+}));
+
+const digitStyle = {
+    fontFamily: "'Orbitron', monospace",
+    color: "limegreen",
+    backgroundColor: "#000",
+    padding: "0.3rem 0.6rem",
+    borderRadius: "4px",
+    margin: "0 2px",
+    boxShadow: "0 0 8px #0f0",
+    width: '25px',
+    height: '16px',
+};
+
+const viewCount = 0;
+const paddedCount = viewCount.toString().padStart(3, "0");
+
+const Footer = () => {
+    const { isSmallScreen } = useResponsive()
+    return (
+        <FooterContainer>
+            <Grid container spacing={5}>
+                {/* Certifications */}
+                <Grid item xs={12} sm={6} md={2} sx={{ width: { xs: '100%', md: '20%' } }}>
+                    <Typography variant="h6" sx={{ fontWeight: 'bold' }} gutterBottom>
+                        OUR CERTIFICATION
+                    </Typography>
+                    <Box
+                        sx={{
+                            display: 'flex',
+                            justifyContent: "space-between",
+                            alignItems: 'center',
+                            gap: 2,
+                            mt: 4,
+                        }}
+                    >
+                        <img src={Footerlogoone} alt="ISO" width="70" height='70' />
+                        <img src={Footerlogotwo} alt="Otabu" width="70" height='70' />
+                        <img src={Footerlogothree} alt="EGAC" width="70" height='70' />
+                    </Box>
+                    <Box
+                        sx={{
+                            display: 'flex',
+                            justifyContent: "space-evenly",
+                            alignItems: 'center',
+                            gap: 2,
+                            mt: 3
+                        }}
+                    >
+                        <img src={Footerlogofour} alt="Otabu" width="70" height='70' />
+                        <img src={Footerlogofive} alt="EGAC" width="70" height='70' />
+                    </Box>
+                </Grid>
+
+                {/* Site Links */}
+                <Grid item xs={12} sm={6} md={2} sx={{ width: { xs: '100%', md: '20%' } }}>
+                    <Typography variant="h6" sx={{ fontWeight: 'bold' }} gutterBottom>
+                        SITE
+                    </Typography>
+                    {[
+                        "Home",
+                        "About Us",
+                        "Careers",
+                        "Portfolio",
+                        "Contact",
+                        "Privacy Policy",
+                        "Terms And Conditions",
+                        "Download Brochure",
+                    ].map((text) => (
+                        <Typography variant="body1" sx={{ color: '#f5f5f5' }} key={text} mt={1}>
+                            {text}
+                        </Typography>
+                    ))}
+                </Grid>
+
+                {/* Contact Info */}
+                <Grid item xs={12} sm={12} md={4} sx={{ width: { xs: '100%', md: '31%' } }}>
+                    <Typography variant="h6" sx={{ fontWeight: 'bold' }} gutterBottom>
+                        CONTACT INFO
+                    </Typography>
+
+                    {/* Hyderabad */}
+                    <Typography variant="subtitle1" fontWeight="bold">Head Office - Hyderabad</Typography>
+                    <Box display="flex" alignItems="start" mt={1}>
+                        <img src={location} />
+                        <Typography ml={1} variant="body1" sx={{ color: '#f5f5f5', width: '100%' }}>
+                            #303B Images Capital Park, Silicon Valley, Madhapur Hyderabad – 500081
+                        </Typography>
+                    </Box>
+                    <Box display="flex" alignItems="center" flexWrap="wrap">
+                        <img src={email} />
+                        <Typography ml={1} variant="body1" sx={{ color: '#f5f5f5' }}>info@abilioit.com</Typography>
+                        <img src={call} style={{ marginLeft: 8 }} />
+                        <Typography ml={1} variant="body1" sx={{ color: '#f5f5f5' }}>040-40261333</Typography>
+                    </Box>
+
+                    {/* Bangalore */}
+                    <Typography variant="subtitle1" fontWeight="bold" mt={2}>Bangalore</Typography>
+                    <Box display="flex" alignItems="start" mt={1}>
+                        <img src={location} />
+                        <Typography ml={1} variant="body1" sx={{ color: '#f5f5f5', width: '100%' }}>
+                            Abilio IT Solutions Pvt Ltd #C113, Ramagondanahalli, Whitefield-560037
+                        </Typography>
+                    </Box>
+                    <Box display="flex" alignItems="center" flexWrap="wrap">
+                        <img src={email} />
+                        <Typography ml={1} variant="body1" sx={{ color: '#f5f5f5' }}>info.bangalore@abilioit.com</Typography>
+                        <img src={call} style={{ marginLeft: 8 }} />
+                        <Typography ml={1} variant="body1" sx={{ color: '#f5f5f5' }}>080-40261333</Typography>
+                    </Box>
+
+                    {/* UK */}
+                    <Typography variant="subtitle1" fontWeight="bold" mt={2}>United Kingdom</Typography>
+                    <Box display="flex" alignItems="start" mt={1}>
+                        <img src={location} />
+                        <Typography ml={1} variant="body1" sx={{ color: '#f5f5f5', width: '100%' }}>
+                            Abilio, 6-8 London Rd, Brighton and Hove, Brighton BN1 4JA.
+                        </Typography>
+                    </Box>
+                    <Box display="flex" alignItems="center" flexWrap="wrap">
+                        <img src={email} />
+                        <Typography ml={1} variant="body1" sx={{ color: '#f5f5f5' }}>info@abilioit.com</Typography>
+                        <img src={call} style={{ marginLeft: 8 }} />
+                        <Typography ml={1} variant="body1" sx={{ color: '#f5f5f5' }}>+44-77362092</Typography>
+                    </Box>
+                </Grid>
+
+                {/* Social & Apps */}
+                <Grid item xs={12} sm={6} md={2}>
+                    <Typography variant="h6" gutterBottom sx={{ color: '#f5f5f5', fontWeight: 'bold' }}>
+                        FOLLOW US ON
+                    </Typography>
+                    <Box sx={{
+                        display: 'flex', flexWrap: 'wrap',
+                        justifyContent: { xs: 'center', md: 'flex-start' },
+                    }}
+                    >
+                        <IconButton><FacebookIcon sx={{ color: 'white' }} /></IconButton>
+                        <IconButton><InstagramIcon sx={{ color: 'white' }} /></IconButton>
+                        <IconButton><XIcon sx={{ color: 'white' }} /></IconButton>
+                        <IconButton><LinkedInIcon sx={{ color: 'white' }} /></IconButton>
+                        <IconButton><PinterestIcon sx={{ color: 'white' }} /></IconButton>
+                         </Box>
+
+
+                    <Typography variant="h6" gutterBottom sx={{ color: '#f5f5f5', mb: 2 }}>OUR APPS</Typography>
+                    <Box sx={{ display: 'flex', gap: 1, mb: 3, justifyContent: { xs: 'flex-start', md: 'flex-start' } }}>
+                        <img src={playstore} alt="Play Store" width="30" />
+                        <img src={appstore} alt="App Store" width="30" />
+                    </Box>
+
+                    <Typography variant="body1" sx={{ color: '#f5f5f5', mb: 2 }} gutterBottom>VIEWS</Typography>
+                    <Box
+                        display="flex"
+                        justifyContent={{ xs: 'flex-start', md: 'flex-start' }}
+                        alignItems="center"
+                        sx={{ mt: 2 }}
+                    >
+                        {paddedCount.split("").map((digit, index) => (
+                            <Typography key={index} sx={digitStyle}>
+                                {digit}
+                            </Typography>
+                        ))}
+                    </Box>
+                </Grid>
+            </Grid>
+        </FooterContainer>
+    );
+};
+
+export default Footer;
