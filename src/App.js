@@ -3,6 +3,7 @@ import "./App.css";
 import React from "react";
 import PageRoute from "./Routes/PageRoute";
 
+
 const theme = createTheme({
   palette: {
     success: {
@@ -134,6 +135,7 @@ function App() {
   return (
     <ThemeProvider theme={theme}>
       <PageRoute />
+
     </ThemeProvider>
   )
 }

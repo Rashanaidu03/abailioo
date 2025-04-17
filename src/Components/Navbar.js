@@ -76,7 +76,7 @@ const Navbar = () => {
             />
             <Container>
                 <AppBar position="static" color="transparent" elevation={0}>
-                    <Toolbar sx={{ justifyContent: 'space-between' }}>
+                    <Toolbar sx={{ justifyContent: 'space-between', px:'0px !important' }}>
                         <Box display="flex" alignItems="center">
                             <img src={logo} alt="abilio Logo" style={{ height: 40, marginRight: 10 }} />
                         </Box>

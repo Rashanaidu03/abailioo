@@ -1,4 +1,4 @@
-import { Box, Typography } from '@mui/material'
+import { Box, Container, Typography } from '@mui/material'
 import React from 'react'
 
 
@@ -20,15 +20,17 @@ const Header = ({ backgroundColor, backgroundImage, title, description }) => {
                 flexDirection: 'column',
                 justifyContent: 'center',
                 alignItems: 'start',
-                paddingLeft: '40px',
+                // paddingLeft: '40px',
             }}
         >
+            <Container>
             <Typography variant='h3' fontWeight={700} color='#ffffff'>
                 {title}
             </Typography>
             <Typography variant='subtitle1' fontWeight={500} color='#ffffff' mt={1}>
                 {description}
             </Typography>
+            </Container>
         </Box>
     );
 };
