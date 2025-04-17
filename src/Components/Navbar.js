@@ -75,6 +75,7 @@ const Navbar = () => {
                             <img src={logo} alt="abilio Logo" style={{ height: 40, marginRight: 10 }} />
                         </Box>
 
+                        {/* Mobile: Show Menu Icon */}
                         {isMobile ? (
                             <IconButton edge="end" color="inherit" onClick={toggleDrawer(true)}>
                                 <MenuIcon />
@@ -174,30 +175,6 @@ const Navbar = () => {
                             <MenuItem onClick={handleCloseMenus}>MongoDB Development</MenuItem>
                             <MenuItem onClick={handleCloseMenus}>PHP Development</MenuItem>
                         </Box>
-                        <Box>
-                            <Typography variant="subtitle2" fontWeight="bold" gutterBottom>
-                                Mobile Application Development
-                            </Typography>
-                            <MenuItem onClick={handleCloseMenus}>Android Apps Development</MenuItem>
-                            <MenuItem onClick={handleCloseMenus}>IOS Apps Development</MenuItem>
-                            <MenuItem onClick={handleCloseMenus}>Ionic Apps Development</MenuItem>
-                        </Box>
-                        <Box>
-                            <Typography variant="subtitle2" fontWeight="bold" gutterBottom>
-                                Digital Marketing
-                            </Typography>
-                            <MenuItem onClick={handleCloseMenus}>Search Engine Optimization</MenuItem>
-                            <MenuItem onClick={handleCloseMenus}>Social Media Marketing</MenuItem>
-                            <MenuItem onClick={handleCloseMenus}>Social Media Optimization</MenuItem>
-                        </Box>
-                        <Box>
-                            <Typography variant="subtitle2" fontWeight="bold" gutterBottom>
-                                SAP Consulting
-                            </Typography>
-                            <MenuItem onClick={handleCloseMenus}>ABAP Cloud</MenuItem>
-                            <MenuItem onClick={handleCloseMenus}>ABAP Development Tools (ADT)</MenuItem>
-                            <MenuItem onClick={handleCloseMenus}>ABAP Managed Database Procedures (AMDP)</MenuItem>
-                        </Box>
                     </Box>
                 </Menu>
 
@@ -262,21 +239,6 @@ const Navbar = () => {
                                                 </ListItemButton>
                                                 <ListItemButton sx={{ pl: 2 }}>
                                                     <ListItemText primary="Predictive Analytics" />
-                                                </ListItemButton>
-                                                <ListItemButton sx={{ pl: 2 }}>
-                                                    <ListItemText primary="Natural Language Processing (NLP)" />
-                                                </ListItemButton>
-                                                <ListItemButton sx={{ pl: 2 }}>
-                                                    <ListItemText primary="Computer Vision Solutions" />
-                                                </ListItemButton>
-                                                <ListItemButton sx={{ pl: 2 }}>
-                                                    <ListItemText primary="Business Intelligence (BI) & Analytics" />
-                                                </ListItemButton>
-                                                <ListItemButton sx={{ pl: 2 }}>
-                                                    <ListItemText primary="Web Design" />
-                                                </ListItemButton>
-                                                <ListItemButton sx={{ pl: 2 }}>
-                                                    <ListItemText primary="React JS Development" />
                                                 </ListItemButton>
                                             </List>
                                         </Collapse>

@@ -107,7 +107,7 @@ const HoverRotateIcons = () => {
                         fontWeight: 'bold',
                         textAlign: 'start',
                         fontSize: isSmallScreen ? '24px' : '36px',
-                        paddingTop:"10px"
+                        paddingTop: "10px"
                     }}
                 >
                     <span style={{
