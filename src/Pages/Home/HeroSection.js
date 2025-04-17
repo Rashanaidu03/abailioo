@@ -62,7 +62,7 @@ const HeroSection = () => {
                                 <Grid item xs={12} md={4} sx={{ display: isSmallScreen ? 'none' : 'block', }}>
                                     <Box sx={{ textAlign: 'center', position: 'relative' }}>
                                         <img src={certifiedImge} alt="Certified" style={{ width: '100px' }} />
-                                        <Box sx={{ position: 'absolute', top: '50px', left: '-114px' }}>
+                                        <Box sx={{ position: 'absolute', top: '65px', left: '-114px' }}>
                                             <img src={springImage2} alt="Spring 2" style={{ maxWidth: '70px' }} />
                                         </Box>
                                     </Box>
@@ -81,7 +81,7 @@ const HeroSection = () => {
                                     </Grid>
 
                                     <Grid item xs={12} size={4}>
-                                        <Box sx={{ display: 'flex', justifyContent: 'center', marginBottom: "-50px" }}>
+                                        <Box sx={{ display: 'flex', justifyContent: 'center', }}>
                                             <img src={heroImage} alt="Hero" style={{ width: '100%' }} />
                                         </Box>
                                     </Grid>
@@ -154,13 +154,13 @@ const HeroSection = () => {
                             </Box>
 
                         </Box>
-                        <Box sx={{ alignItems: 'center', justifyContent: 'center', gap: "10px", display: isSmallScreen ? 'none' : 'flex', }}>
+                        {/* <Box sx={{ alignItems: 'center', justifyContent: 'center', gap: "10px", display: isSmallScreen ? 'none' : 'flex', }}>
                             <Box sx={{ display: 'flex', alignItems: 'center', justifyContent: "center", width: "300px", backgroundColor: "#FFF", padding: '10px 20px', borderRadius: "10px", border: "1px solid #E8E8E8", marginBottom: "-30px" }}>
 
                                 <Button variant="contained" color="primary" sx={{ backgroundColor: '#2979ff', color: '#fff', padding: '10px 20px', borderRadius: '5px', width: "200px", borderRadius: "50px" }}>
                                     <Typography variant='body1' color='#FFF'>Get In Touch</Typography></Button>
                             </Box>
-                        </Box>
+                        </Box> */}
                     </Container>
                 </Box>
                 <Box sx={{ backgroundColor: '', pt: 17, pb: "50px", marginTop: "-50px", zIndex: "1000px" }}>
@@ -169,8 +169,7 @@ const HeroSection = () => {
                             App Development Company in Hyderabad
                         </Typography>
                         <Typography variant="h6" sx={{ mb: 4, textAlign: 'center' }}>
-                            For the last 7+ years now, we’ve sky-rocketed the growth of our partners and customers through our innovation in strategy and technology.
-                        </Typography>
+                        For over 7 years, we've fueled the growth of our clients and partners by combining strategic insight with cutting-edge technology.                        </Typography>
 
                         <Box sx={{ display: 'flex', flexDirection: { xs: 'column', md: 'row' }, alignItems: 'center', justifyContent: 'space-between' }}>
                             {/* Left Text Column */}

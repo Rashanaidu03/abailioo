@@ -135,7 +135,7 @@ const HoverRotateIcons = () => {
                                 <Typography variant="h5" sx={{ marginBottom: "20px", fontSize: "30px" }}>
                                     {activeIcon.label}
                                 </Typography>
-                                <Typography variant="body2" sx={{ width: { xs: "100%", md: "350px" }, mx: { xs: "auto", md: 0 } }}>
+                                <Typography variant="body1" sx={{ width: { xs: "100%", md: "350px" }, mx: { xs: "auto", md: 0 } }}>
                                     {activeIcon.content}
                                 </Typography>
                             </>

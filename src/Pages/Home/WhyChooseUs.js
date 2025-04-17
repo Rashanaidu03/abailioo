@@ -45,8 +45,9 @@ const WhyChooseUs = () => {
                                 <span style={{ textDecoration: 'underline', textDecorationColor: '#FF8900' }}>Why</span> Choosing Us?
                             </Typography>
                             <Typography variant="h5" sx={{ fontWeight: 'bold', mb: 2 }}>
-                                Looking to build your business?
+                                Looking To Build Your Business?
                             </Typography>
+                            <Typography variant='body1' sx={{marginBottom:"20px"}}>You’re in the right hands! With 7+ years of experience across diverse industries, we offer comprehensive, end-to-end solutions. Our team of seasoned experts and industry leaders is ready to bring your project to life.</Typography>
 
                             {points.map((point, index) => (
                                 <Box
