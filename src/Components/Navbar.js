@@ -19,8 +19,10 @@ import {
 import MenuIcon from '@mui/icons-material/Menu';
 import KeyboardArrowDownIcon from '@mui/icons-material/KeyboardArrowDown';
 import logo from '../Assets/Images/brand-logo.svg';
+import { useNavigate } from 'react-router-dom';
 
 const Navbar = () => {
+    const navigate = useNavigate();
     const [drawerOpen, setDrawerOpen] = useState(false);
     const [anchorElCompany, setAnchorElCompany] = useState(null);
     const [anchorElServices, setAnchorElServices] = useState(null);
@@ -36,7 +38,12 @@ const Navbar = () => {
 
     const handleOpenCompany = (event) => setAnchorElCompany(event.currentTarget);
     const handleOpenServices = (event) => setAnchorElServices(event.currentTarget);
-    const handleCloseMenus = () => {
+
+    // Handle menu close and navigation
+    const handleCloseMenus = (link) => {
+        if (link) {
+            navigate(link); // Ensure link is always a valid string
+        }
         setAnchorElCompany(null);
         setAnchorElServices(null);
     };
@@ -48,17 +55,17 @@ const Navbar = () => {
         {
             label: 'OUR COMPANY',
             subItems: companySubItems,
-            onClick: handleOpenCompany
+            onClick: handleOpenCompany,
         },
         {
             label: 'SERVICES',
             subItems: ['ML & AI Services'],
-            onClick: handleOpenServices
+            onClick: handleOpenServices,
         },
         { label: 'CLIENTS' },
         { label: 'PORTFOLIO' },
         { label: 'BLOG' },
-        { label: 'CONTACT US' }
+        { label: 'CONTACT US' },
     ];
 
     return (
@@ -67,7 +74,6 @@ const Navbar = () => {
                 href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap"
                 rel="stylesheet"
             />
-
             <Container>
                 <AppBar position="static" color="transparent" elevation={0}>
                     <Toolbar sx={{ justifyContent: 'space-between', px:'0px !important' }}>
@@ -75,7 +81,6 @@ const Navbar = () => {
                             <img src={logo} alt="abilio Logo" style={{ height: 40, marginRight: 10 }} />
                         </Box>
 
-                        {/* Mobile: Show Menu Icon */}
                         {isMobile ? (
                             <IconButton edge="end" color="inherit" onClick={toggleDrawer(true)}>
                                 <MenuIcon />
@@ -92,12 +97,12 @@ const Navbar = () => {
                                             } else if (item.label === 'SERVICES') {
                                                 handleOpenServices(e);
                                             } else {
-                                                handleCloseMenus();
+                                                handleCloseMenus(); // Ensure to call handleCloseMenus with a default action
                                             }
                                         }}
                                         onMouseLeave={() => {
                                             if (item.label === 'OUR COMPANY' || item.label === 'SERVICES') {
-                                                setTimeout(handleCloseMenus, 30000);
+                                                setTimeout(() => handleCloseMenus(), 30000); // Ensuring proper menu close
                                             }
                                         }}
                                         sx={{
@@ -109,7 +114,7 @@ const Navbar = () => {
                                             color: selectedMenu === item.label ? '#00baff' : 'black',
                                             display: 'flex',
                                             alignItems: 'center',
-                                            gap: 0.5
+                                            gap: 0.5,
                                         }}
                                     >
                                         {item.label}
@@ -122,9 +127,9 @@ const Navbar = () => {
                 </AppBar>
 
                 {/* Desktop: OUR COMPANY submenu */}
-                <Menu anchorEl={anchorElCompany} open={Boolean(anchorElCompany)} onClose={handleCloseMenus}>
+                <Menu anchorEl={anchorElCompany} open={Boolean(anchorElCompany)} onClose={() => handleCloseMenus()}>
                     {companySubItems.map((label, index) => (
-                        <MenuItem key={index} onClick={handleCloseMenus}>
+                        <MenuItem key={index} onClick={() => handleCloseMenus(`/company/${label.toLowerCase().replace(/\s+/g, '-')}`)}>
                             {label}
                         </MenuItem>
                     ))}
@@ -134,58 +139,84 @@ const Navbar = () => {
                 <Menu
                     anchorEl={anchorElServices}
                     open={Boolean(anchorElServices)}
-                    onClose={handleCloseMenus}
+                    onClose={() => handleCloseMenus()}
                     MenuListProps={{ onMouseLeave: handleCloseMenus }}
                     PaperProps={{
                         sx: {
                             width: 'auto',
                             minWidth: 900,
                             padding: 3,
-                            mt: 3
-                        }
+                            mt: 3,
+                        },
                     }}
                 >
                     <Box sx={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: 4 }}>
                         <Box>
-                            <Typography variant="subtitle2" fontWeight="bold" gutterBottom>
+                            <Typography variant="subtitle2" fontWeight="bold" gutterBottom onClick={() => handleCloseMenus("/services/ml-ai-services")}>
                                 ML & AI Services
                             </Typography>
-                            <MenuItem onClick={handleCloseMenus}>Machine Learning Development</MenuItem>
-                            <MenuItem onClick={handleCloseMenus}>Predictive Analytics</MenuItem>
-                            <MenuItem onClick={handleCloseMenus}>Natural Language Processing (NLP)</MenuItem>
-                            <MenuItem onClick={handleCloseMenus}>Computer Vision Solutions</MenuItem>
-                            <MenuItem onClick={handleCloseMenus}>Business Intelligence (BI) & Analytics</MenuItem>
+                            {['Machine Learning Development', 'Predictive Analytics', 'Natural Language Processing (NLP)', 'Computer Vision Solutions', 'Business Intelligence (BI) & Analytics'].map((service, idx) => (
+                                <MenuItem key={idx} onClick={() => handleCloseMenus("/services/ml-ai-services")}>
+                                    {service}
+                                </MenuItem>
+                            ))}
                         </Box>
                         <Box>
-                            <Typography variant="subtitle2" fontWeight="bold" gutterBottom>
+                            <Typography variant="subtitle2" fontWeight="bold" gutterBottom onClick={() => handleCloseMenus("/services/ux-ui-design")}>
                                 UX & UI Design
                             </Typography>
-                            <MenuItem onClick={handleCloseMenus}>Prototypes</MenuItem>
-                            <MenuItem onClick={handleCloseMenus}>Wireframe Design</MenuItem>
-                            <MenuItem onClick={handleCloseMenus}>Application Design</MenuItem>
-                            <MenuItem onClick={handleCloseMenus}>Web Design</MenuItem>
+                            {['Prototypes', 'Wireframe Design', 'Application Design', 'Web Design'].map((service, idx) => (
+                                <MenuItem key={idx} onClick={() => handleCloseMenus("/services/ux-ui-design")}>
+                                    {service}
+                                </MenuItem>
+                            ))}
                         </Box>
                         <Box>
-                            <Typography variant="subtitle2" fontWeight="bold" gutterBottom>
+                            <Typography variant="subtitle2" fontWeight="bold" gutterBottom onClick={() => handleCloseMenus("/services/web-development")}>
                                 Web Design & Development
                             </Typography>
-                            <MenuItem onClick={handleCloseMenus}>Angular Development</MenuItem>
-                            <MenuItem onClick={handleCloseMenus}>React JS Development</MenuItem>
-                            <MenuItem onClick={handleCloseMenus}>Node JS Development</MenuItem>
-                            <MenuItem onClick={handleCloseMenus}>MongoDB Development</MenuItem>
-                            <MenuItem onClick={handleCloseMenus}>PHP Development</MenuItem>
+                            {['Angular Development', 'React JS Development', 'Node JS Development', 'MongoDB Development', 'PHP Development'].map((service, idx) => (
+                                <MenuItem key={idx} onClick={() => handleCloseMenus("/services/web-development")}>
+                                    {service}
+                                </MenuItem>
+                            ))}
+                        </Box>
+                        <Box>
+                            <Typography variant="subtitle2" fontWeight="bold" gutterBottom onClick={() => handleCloseMenus("/services/mobile-app-development")}>
+                                Mobile Application Development
+                            </Typography>
+                            {['Android Apps Development', 'IOS Apps Development', 'Ionic Apps Development'].map((service, idx) => (
+                                <MenuItem key={idx} onClick={() => handleCloseMenus("/services/mobile-app-development")}>
+                                    {service}
+                                </MenuItem>
+                            ))}
+                        </Box>
+                        <Box>
+                            <Typography variant="subtitle2" fontWeight="bold" gutterBottom onClick={() => handleCloseMenus("/services/digital-marketing-and-seo")}>
+                                Digital Marketing
+                            </Typography>
+                            {['Search Engine Optimization', 'Social Media Marketing', 'Social Media Optimization'].map((service, idx) => (
+                                <MenuItem key={idx} onClick={() => handleCloseMenus("/services/digital-marketing-and-seo")}>
+                                    {service}
+                                </MenuItem>
+                            ))}
+                        </Box>
+                        <Box>
+                            <Typography variant="subtitle2" fontWeight="bold" gutterBottom onClick={() => handleCloseMenus("/services/sap-consulting")}>
+                                SAP Consulting
+                            </Typography>
+                            {['ABAP Cloud', 'ABAP Development Tools (ADT)', 'ABAP Managed Database Procedures (AMDP)'].map((service, idx) => (
+                                <MenuItem key={idx} onClick={() => handleCloseMenus("/services/sap-consulting")}>
+                                    {service}
+                                </MenuItem>
+                            ))}
                         </Box>
                     </Box>
                 </Menu>
 
                 {/* Mobile Drawer */}
                 <Drawer anchor="left" open={drawerOpen} onClose={toggleDrawer(false)}>
-                    <Box
-                        sx={{ width: 250 }}
-                        role="presentation"
-                        onClick={toggleDrawer(false)}
-                        onKeyDown={toggleDrawer(false)}
-                    >
+                    <Box sx={{ width: 250 }} role="presentation" onClick={toggleDrawer(false)} onKeyDown={toggleDrawer(false)}>
                         <List>
                             {menuItems.map((item, index) => (
                                 <React.Fragment key={index}>
@@ -210,8 +241,8 @@ const Navbar = () => {
                                             textTransform: 'uppercase',
                                             color: selectedMenu === item.label ? '#00baff' : 'black',
                                             '&:hover': {
-                                                color: '#00baff'
-                                            }
+                                                color: '#00baff',
+                                            },
                                         }}
                                     >
                                         <ListItemText primary={item.label} />
@@ -234,12 +265,11 @@ const Navbar = () => {
                                     {item.label === 'SERVICES' && (
                                         <Collapse in={servicesDrawerOpen} timeout="auto" unmountOnExit>
                                             <List component="div" disablePadding sx={{ pl: 2 }}>
-                                                <ListItemButton sx={{ pl: 2 }}>
-                                                    <ListItemText primary="Machine Learning Development" />
-                                                </ListItemButton>
-                                                <ListItemButton sx={{ pl: 2 }}>
-                                                    <ListItemText primary="Predictive Analytics" />
-                                                </ListItemButton>
+                                                {['Machine Learning Development', 'Predictive Analytics', 'Natural Language Processing (NLP)', 'Computer Vision Solutions', 'Business Intelligence (BI) & Analytics', 'Web Design', 'React JS Development'].map((service, idx) => (
+                                                    <ListItemButton key={idx} sx={{ pl: 2 }}>
+                                                        <ListItemText primary={service} />
+                                                    </ListItemButton>
+                                                ))}
                                             </List>
                                         </Collapse>
                                     )}

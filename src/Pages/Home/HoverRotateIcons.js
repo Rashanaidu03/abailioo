@@ -2,22 +2,22 @@ import React, { useState, useRef, useEffect } from "react";
 import { Box, Typography, Container } from "@mui/material";
 import { motion, useMotionValue } from "framer-motion";
 
-import webicon from './Assets/Images/web-icon.png';
-import appicon from './Assets/Images/app-icon.png';
-import mlicon from './Assets/Images/ml-icon.png';
-import uiuxicon from './Assets/Images/uiux-icon.png';
-import digitalicon from './Assets/Images/digital-icon.png';
-import sassicon from './Assets/Images/saas-icon.png';
-import staffingicon from './Assets/Images/staffing-icon.png';
+import webicon from '../../Assets/Images/web-icon.png';
+import appicon from '../../Assets/Images/app-icon.png';
+import mlicon from '../../Assets/Images/ml-icon.png';
+import uiuxicon from '../../Assets/Images/uiux-icon.png';
+import digitalicon from '../../Assets/Images/digital-icon.png';
+import sassicon from '../../Assets/Images/saas-icon.png';
+import staffingicon from '../../Assets/Images/staffing-icon.png';
 
-import webimage from './Assets/Images/web-image.png';
-import appimage from './Assets/Images/app-image.png';
-import mlimage from './Assets/Images/ml-image.png';
-import uiuximage from './Assets/Images/uiux-image.png';
-import digitalimage from './Assets/Images/digital-image.png';
-import sassimage from './Assets/Images/saas-image.png';
-import staffingimage from './Assets/Images/staffing-image.png';
-import useResponsive from "./Hooks/useResponsive";
+import webimage from '../../Assets/Images/web-image.png';
+import appimage from '../../Assets/Images/app-image.png';
+import mlimage from '../../Assets/Images/ml-image.png';
+import uiuximage from '../../Assets/Images/uiux-image.png';
+import digitalimage from '../../Assets/Images/digital-image.png';
+import sassimage from '../../Assets/Images/saas-image.png';
+import staffingimage from '../../Assets/Images/staffing-image.png';
+import useResponsive from "../../Hooks/useResponsive";
 
 const iconData = [
     { id: 1, label: "Web App Development", icon: webicon, image: webimage, content: "We lead the way in web development, creating cutting-edge digital solutions that empower businesses to grow. Our path in the digital world has been defined by innovation, deep expertise, and a relentless commitment to excellence." },

@@ -1,10 +1,10 @@
 
-export default data = [
+const data = [
 
     {
         "title": "Prototypes",
-        "slugName": "services/ux-ui-design",
-        "image": prototypeImg,
+        "slugName": "/services/ux-ui-design",
+        // image: prototypeImg,
         "paragraphs": [
             "Once the page layouts are finalized, the next critical step is to evaluate the user experience (UX) to ensure that the design concepts and user flows align with our intended goals and expectations. At this stage, we develop medium-fidelity prototypes that include interactions, animations, and flow simulations, allowing us to conduct real usability testing to validate design decisions.",
             "This proactive process helps identify potential usability challenges and weak areas well before the product reaches launch. During prototyping, scenario-based testing plays a key role, as we map out every possible customer journey and step into the user’s shoes to understand their behaviors and interactions with the interface.",
@@ -14,9 +14,9 @@ export default data = [
         ]
     },
     {
-        "slugName": "services/ux-ui-design",
+        "slugName": "/services/ux-ui-design",
         "title": "Award Winning UI/UX Design Company",
-        "image": prototypeImg,
+        // image: prototypeImg,
         "paragraphs": [
             "Abilio is a recognized leader in the design and development industry, known for our sharp focus on customer experience and satisfaction. Every website we create is thoughtfully designed and meticulously developed to meet the highest standards. Backed by a team of over 70 skilled professionals with a combined experience of more than 10 years, we have successfully delivered some of India’s most prominent websites.",
             "As a dedicated mobile app development company, we take the time to thoroughly understand our clients' needs and collaborate closely to transform their ideas into reality. Our processes are both rigorous and agile, ensuring that we meet deadlines without compromising on quality.",
@@ -25,9 +25,9 @@ export default data = [
         ]
     },
     {
-        "slugName": "services/ux-ui-design",
+        "slugName": "/services/ux-ui-design",
         "title": "Wireframes",
-        "image": wirePhase_img,
+        // "image": wirePhase_img,
         "paragraphs": [
             "At Abilio, our mission is to deliver high-quality solutions focused on addressing user pain points and providing a seamless user experience throughout the entire process.",
             "A wireframe is a basic, black-and-white layout that outlines the placement and size of elements. It serves as the first step in the design process, free from color, fonts, or branding. Essentially, it's a plan that guides us toward the final product.",
@@ -38,9 +38,9 @@ export default data = [
         ]
     },
     {
-        "slugName": "services/ux-ui-design",
+        "slugName": "/services/ux-ui-design",
         "title": "Mobile Application Design",
-        "image": Application_Design_img,
+        // "image": Application_Design_img,
         "paragraphs": [
             "In today’s world, nearly everyone has a cellphone, highlighting the growing demand for mobile applications.",
             "At Abilio, we've successfully delivered over 150 mobile app projects across diverse industries, including health tech, food tech, and e-commerce. Whether building native or cross-platform apps, we tailor our solutions to meet your specific requirements.",
@@ -51,9 +51,9 @@ export default data = [
         ]
     },
     {
-        "slugName": "services/ux-ui-design",
+        "slugName": "/services/ux-ui-design",
         "title": "Web Application Design",
-        "image": Application_Design_img,
+        // "image": Application_Design_img,
         "paragraphs": [
             "Website design is a crucial element of your business strategy and serves as a powerful tool to attract, educate, and inform consumers about your products and services. Every visitor to your website presents an opportunity to convert them into a lead and, ultimately, a customer — which is why we believe it forms both the first and lasting impression for any visitor.",
             "When designing for the web, we understand the importance of key elements such as landing pages, contact forms, and calls to action (CTAs). Our design team, with experience working with over 100 clients both locally and internationally, is well-equipped to meet your specific needs. As web design continues to evolve, so too do our development methods.",
@@ -62,55 +62,55 @@ export default data = [
         ]
     },
     {
-        "slugName": "services/ml-ai-services",
+        "slugName": "/services/ml-ai-services",
         "title": "Artificial Intelligence & Machine Learning",
-        "image": prototypeImg,
+        // image: prototypeImg,
         "paragraphs": [
             "At Abilio IT Solutions, we lead the way in AI and Machine Learning innovation, delivering transformative solutions that reshape business processes and open new doors for growth. Our AI/ML services empower organizations to convert data into actionable insights, automate intricate tasks, and build intelligent systems that evolve alongside your goals. Whether you're focused on elevating customer experiences, optimizing operations, or making smarter, data-driven decisions — our expertise is designed to meet your unique challenges."
         ]
     },
     {
-        "slugName": "services/ml-ai-services",
+        "slugName": "/services/ml-ai-services",
         "title": "Machine Learning Development",
-        "image": prototypeImg,
+        // image: prototypeImg,
         "paragraphs": [
             "At Abilio IT Solutions, we are pioneers in AI and Machine Learning, offering cutting-edge solutions that redefine business workflows and unlock new growth opportunities. Our AI/ML services help businesses transform data into meaningful insights, automate complex processes, and develop intelligent systems that grow and adapt with your evolving needs. Whether your goal is to enhance customer engagement, streamline operations, or make more informed, data-driven decisions — our expertise is crafted to address your specific challenges."
         ]
     },
     {
-        "slugName": "services/ml-ai-services",
+        "slugName": "/services/ml-ai-services",
         "title": "Predictive Analytics",
-        "image": prototypeImg,
+        // image: prototypeImg,
         "paragraphs": [
             "In today’s data-centric landscape, the ability to predict future trends is a powerful competitive advantage. Our Predictive Analytics services harness historical data and advanced machine learning algorithms to forecast outcomes, enabling businesses to make proactive, well-informed decisions. We develop predictive models that analyze diverse variables, helping organizations optimize inventory, reduce customer churn, and refine marketing strategies based on behavioral insights. From finance and healthcare to retail, industries rely on our solutions for precise forecasting in areas like risk management, customer acquisition, and supply chain optimization. With our expertise, businesses can transform raw data into actionable strategies, boosting their agility and readiness for emerging opportunities."
         ]
     },
     {
-        "slugName": "services/ml-ai-services",
+        "slugName": "/services/ml-ai-services",
         "title": "Natural Language Processing",
-        "image": prototypeImg,
+        // image: prototypeImg,
         "paragraphs": [
             "At Abilio IT Solutions, our Natural Language Processing (NLP) services help businesses unlock meaningful insights from text, voice, and language data. NLP equips systems to understand, interpret, and respond to human language, turning unstructured data into strategic value. We design NLP-driven solutions for tasks like sentiment analysis, entity recognition, machine translation, and document classification — enabling businesses to automate customer support, gauge brand sentiment, and enhance content recommendations. Our NLP expertise improves human-computer interaction, creating more intuitive and personalized customer experiences. Whether you're building a virtual assistant or developing advanced text analysis tools, our NLP solutions empower your business to understand and connect with your audience more effectively."
         ]
     },
     {
-        "slugName": "services/ml-ai-services",
+        "slugName": "/services/ml-ai-services",
         "title": "Computer Vision Solutions",
-        "image": prototypeImg,
+        // image: prototypeImg,
         "paragraphs": [
             "At Abilio IT Solutions, we specialize in Computer Vision — a powerful branch of AI that enables machines to interpret and process visual information from their surroundings. Our Computer Vision solutions harness deep learning techniques to drive applications such as facial recognition, object detection, and image classification, revolutionizing the way businesses capture and utilize visual data. From supporting early disease detection through medical image diagnostics in healthcare to enhancing retail experiences with visual search and automated checkout, our solutions deliver real-world impact across industries. With tailored Computer Vision services, we help businesses automate visual workflows, minimize errors, and unlock new opportunities through intelligent image and video analysis."
         ]
     },
     {
-        "slugName": "services/ml-ai-services",
+        "slugName": "/services/ml-ai-services",
         "title": "Business Intelligence (BI) & Analytics",
-        "image": prototypeImg,
+        // image: prototypeImg,
         "paragraphs": [
             "Business Intelligence (BI) plays a vital role in transforming raw data into actionable insights that support strategic decision-making. At Abilio IT Solutions, our BI & Analytics services equip organizations with advanced tools to visualize data, track key performance indicators, and gain a comprehensive understanding of their operations. We design customized dashboards and reports that deliver real-time insights, helping businesses monitor performance, uncover new opportunities, and address challenges proactively. Our BI solutions are built to be scalable, secure, and adaptable to industry-specific needs, ensuring that decision-makers at every level have access to accurate and relevant data. From finance to retail, our BI services enable organizations to turn data into a competitive edge — driving growth, enhancing efficiency, and maximizing profitability."
         ]
     },
     {
-        "slugName": "services/web-development",
+        "slugName": "/services/web-development",
         "title": "Best Leading Web Development Company",
         // image: prototypeImg,
         "paragraphs": [
@@ -123,7 +123,7 @@ export default data = [
         ]
     },
     {
-        "slugName": "services/web-development",
+        "slugName": "/services/web-development",
         "title": "Angular",
         // image: prototypeImg,
         "paragraphs": [
@@ -138,7 +138,7 @@ export default data = [
         ]
     },
     {
-        "slugName": "services/web-development",
+        "slugName": "/services/web-development",
         "title": "React JS",
         // image: prototypeImg,
         "paragraphs": [
@@ -151,7 +151,7 @@ export default data = [
         ]
     },
     {
-        "slugName": "services/web-development",
+        "slugName": "/services/web-development",
         "title": "Node JS",
         // image: prototypeImg,
         "paragraphs": [
@@ -167,7 +167,7 @@ export default data = [
         ]
     },
     {
-        "slugName": "services/web-development",
+        "slugName": "/services/web-development",
         "title": "Mongo DB",
         // image: prototypeImg,
         "paragraphs": [
@@ -181,47 +181,47 @@ export default data = [
         ]
     },
     {
-        "slugName": "services/mobile-app-development",
+        "slugName": "/services/mobile-app-development",
         "title": "Leading Mobile App Development Company",
-        "image": prototypeImg,
+        // image: prototypeImg,
         "paragraphs": [
             "With smartphones becoming an essential part of everyday life, the demand for mobile applications has skyrocketed. Mobile apps offer users the flexibility to access services anytime, anywhere — delivering unparalleled convenience.\n\nIn today’s digital age, establishing a mobile presence is crucial as customers expect seamless access on the go. Our approach to mobile app development begins with understanding your business goals and target audience, followed by conceptualization, design, development, deployment, and ongoing support.\n\nArmed with years of industry experience, we employ agile methodologies and a DevOps-based deployment strategy to eliminate uncertainties and ensure secure, reliable applications.\n\nGiven the wide variety of mobile device sizes, we prioritize dynamic and responsive designs. Our team is well-versed in multiple languages, frameworks, and optimization techniques, ensuring smooth performance across platforms.\n\nWe stay updated with industry trends and technological advancements to deliver future-proof, scalable solutions — whether for 1,000 users or 10,000+. We also offer flexibility in your tech stack, whether you prefer Native development for iOS and Android or cross-platform frameworks like Cordova, Xamarin, or React Native."
         ]
     },
     {
-        "slugName": "services/mobile-app-development",
+        "slugName": "/services/mobile-app-development",
         "title": "Android Application Development",
-        "image": prototypeImg,
+        // image: prototypeImg,
         "paragraphs": [
             "Abilio is a trusted Android app development company dedicated to helping businesses stay competitive with tailor-made native Android applications. To date, we’ve successfully built and maintained over 50 apps.\n\nOur Android developers specialize in languages like Java, Kotlin, C++, C, HTML, and CSS. Backed by an experienced and efficient team, we consistently meet — and often exceed — delivery timelines.\n\nOur technical expertise covers Android OS (versions 1.x to 6.x), JSON, SDK, mobile payments, NFC integration, geo-fencing, Android security, and APIs.\n\nWe also leverage popular tools including PhoneGap, Appcelerator Titanium, Xamarin, MonoCross, and more.\n\nOur projects include:\n\n- **Custom Apps**: Fully personalized solutions that address your unique business requirements and help you stand out in the market.\n- **Enterprise Apps**: Scalable and user-friendly apps tailored to improve your organization’s internal workflows.\n- **Game Development**: We’ve built engaging and performance-optimized games for diverse age groups, focusing on both back-end and front-end excellence."
         ]
     },
     {
-        "slugName": "services/mobile-app-development",
+        "slugName": "/services/mobile-app-development",
         "title": "iOS Application Development",
-        "image": prototypeImg,
+        // image: prototypeImg,
         "paragraphs": [
             "From iPhones to iPads, we design sophisticated applications tailored to fit Apple’s ecosystem.\n\nOur team specializes in developing iOS apps that meet Apple’s rigorous guidelines, ensuring smooth deployment and App Store approval. We continually stay updated with the latest Apple requirements to guarantee compliance.\n\nOur apps are optimized for all Apple mobile devices, leveraging advanced features such as Touch ID, Apple Pay, and more.\n\nWe’ve successfully supported both startups and large enterprises in bringing their iOS app ideas to life. Our services go beyond development — we assist with App Store management and marketing, helping you boost visibility and user engagement.\n\nUsing programming languages like Objective-C and Swift, and frameworks such as Cocoa Touch, Xcode, Cocos2D, and Apple’s native SDK, we ensure that your app meets the highest standards of quality and performance."
         ]
     },
     {
-        "slugName": "services/mobile-app-development",
+        "slugName": "/services/mobile-app-development",
         "title": "Ionic Application Development",
-        "image": prototypeImg,
+        // image: prototypeImg,
         "paragraphs": [
             "Ionic offers a flexible and efficient path for developing cross-platform apps compatible with both Android and iOS from a single codebase. Since its introduction in 2013, Ionic has empowered developers to accelerate delivery timelines while keeping costs low — especially ideal for startups and individual developers.\n\nIonic leverages HTML5, AngularJS, and JavaScript, making it easy to build apps that are reliable and long-lasting. Its open-source nature reduces development overhead, and with the support of PhoneGap, Cordova, or Capacitor, you can deploy your app across platforms without rewriting the code.\n\nPacked with ready-to-use CSS and JavaScript components, Ionic simplifies the development of responsive layouts, sliding panels, and micro-interactions. Developers can further customize these components to create polished, distinctive user experiences.\n\nThe result is a hybrid app that’s fast, user-friendly, and reliable — ensuring a smooth performance and reduced time-to-market through streamlined code and agile processes."
         ]
     },
     {
-        "slugName": "services/mobile-app-development",
+        "slugName": "/services/mobile-app-development",
         "title": "Wearable Application Development",
-        "image": prototypeImg,
+        // image: prototypeImg,
         "paragraphs": [
             "Wearable apps deliver technology directly to your wrist, providing a compact yet highly functional experience. Our team has extensive expertise in crafting custom applications for smartwatches and fitness bands tailored for both individual users and enterprises.\n\nThe success of a wearable app lies in its balance between an intuitive User Interface (UI) and a powerful, feature-rich User Experience (UX). Our development process ensures both design and functionality are optimized for the limited screen space of wearable devices.\n\nWe’ve successfully developed wearable apps for platforms such as Apple Watch, Android Wear, and other smart devices.\n\n- **iPhone & Android Compatibility**: Our wearable apps adopt an “essentials-only” philosophy — focusing on core features while prioritizing accessibility and usability for small screens. Built on similar principles as mobile apps, wearable solutions push boundaries by adapting to an even more compact environment.\n\n- **Fitness Tracking**: From monitoring steps and active hours to tracking sleep patterns, our fitness apps present vital health data in an easy-to-access interface.\n\n- **Utility Apps**: We also develop efficient utility apps for messaging, calling, text-to-speech, and calculations — all optimized for quick access and seamless user interaction.\n\nAt Abilio, our team is passionate about crafting smart, customized wearable solutions that empower businesses worldwide. We thrive on challenges and take pride in delivering intuitive, visually appealing apps that meet your goals."
         ]
     },
     {
-        "slugName": "services/digital-marketing-and-seo",
+        "slugName": "/services/digital-marketing-and-seo",
         "title": "Boost Your Online Presence with Our Digital Marketing and SEO Services",
         "image": "path-to-your-image",
         "paragraphs": [
@@ -233,9 +233,9 @@ export default data = [
         ]
     },
     {
-        "slugName": "services/digital-marketing-and-seo",
+        "slugName": "/services/digital-marketing-and-seo",
         "title": "Search Engine Optimization",
-        "image": prototypeImg,
+        // image: prototypeImg,
         "paragraphs": [
             "Search Engine Optimization (SEO) is one of the most powerful digital marketing channels, but getting Google to recognize and rank your website is a continuous effort.",
             "SEO can be a challenging field to master as it involves a mix of on-site improvements and content strategy. At Abilio, we’re here to support you through both aspects.",
@@ -248,9 +248,9 @@ export default data = [
         ]
     },
     {
-        "slugName": "services/digital-marketing-and-seo",
+        "slugName": "/services/digital-marketing-and-seo",
         "title": "Search Engine Marketing",
-        "image": prototypeImg,
+        // image: prototypeImg,
         "paragraphs": [
             "Search Engine Marketing (SEM) is a strategy designed to enhance your website's visibility among your target audience. SEM is a paid approach that boosts website traffic by targeting specific keywords, helping you gain instant exposure.",
             "With SEM, the results are immediate due to its highly targeted nature, working alongside algorithms to display relevant results to users.You’ll commonly encounter SEM activities on platforms like Google Ads, Facebook ads, Instagram ads, and more.",
@@ -265,9 +265,9 @@ export default data = [
         ]
     },
     {
-        "slugName": "services/digital-marketing-and-seo",
+        "slugName": "/services/digital-marketing-and-seo",
         "title": "Social Media Optimization",
-        "image": prototypeImg,
+        // image: prototypeImg,
         "paragraphs": [
             "Social Media Optimization (SMO) is a strategy aimed at integrating social media channels into your website, helping Google recognize your social media presence and understand the strength of your social feeds.",
             "SMO plays a critical role in your internet search rankings, yet it is often overlooked by many companies.Despite this, it can significantly improve your position in search results.",
@@ -284,9 +284,9 @@ export default data = [
     },
 
     {
-        "slugName": "services/digital-marketing-and-seo",
+        "slugName": "/services/digital-marketing-and-seo",
         "title": "Social Media Marketing",
-        "image": prototypeImg,
+        // image: prototypeImg,
         "paragraphs": [
             "Social Media Marketing (SMM) has become an essential part of modern marketing, involving activities such as posting, engaging, sharing, and responding to content to drive customer interaction and visibility. Over the years, we’ve honed our expertise and gained insights into platforms like Facebook, Twitter, Instagram, and Pinterest.",
             "At Abilio, we specialize in social media marketing, assisting you with everything from eye-catching graphics to compelling content and the perfect hashtags.Content is key in this medium, so we work closely with our clients to define their niche and brand voice to effectively connect with their audience.",
@@ -300,9 +300,9 @@ export default data = [
         ]
     },
     {
-        "slugName": "services/digital-marketing-and-seo",
+        "slugName": "/services/digital-marketing-and-seo",
         "title": "Pay per click",
-        "image": prototypeImg,
+        // image: prototypeImg,
         "paragraphs": [
             "Pay-Per-Click (PPC) is a modern marketing strategy where businesses attract customers through paid ads and sponsored content on search engines. PPC requires careful planning, including optimizing landing pages, creating content, conducting A/B testing, and targeting the right audience. This process calls for expertise to effectively conceptualize, manage, and execute campaigns.",
             "PPC advertising is a powerful way to secure prime positions in search results on platforms like Google and Bing, as well as across various websites and digital platforms.",
@@ -321,17 +321,17 @@ export default data = [
         ]
     },
     {
-        "slugName": "services/sap-consulting",
+        "slugName": "/services/sap-consulting",
         "title": "Top-Tier SAP Consulting Services",
-        "image": prototypeImg,
+        // image: prototypeImg,
         "paragraphs": [
             "At Abilio IT Solutions, we understand that businesses need strong, efficient, and flexible solutions to stay competitive. That's why we offer expert SAP consulting services to fuel growth, optimize operations, and ensure you get the most value from your SAP technology investment."
         ]
     },
     {
-        "slugName": "services/sap-consulting",
+        "slugName": "/services/sap-consulting",
         "title": "Why Choose Abilio IT Solutions for SAP Consulting?",
-        "image": prototypeImg,
+        // image: prototypeImg,
         "paragraphs": [
             "Expertise That Matters: With vast hands-on experience, our SAP consultants are skilled at navigating SAP’s intricate ecosystem. We have the expertise to ensure your SAP projects are completed successfully from start to finish.",
             "Tailored Solutions: We know that every business has unique needs. Our SAP consulting services are designed to meet those specific needs, helping you derive the maximum benefit from your SAP investment.",
@@ -340,9 +340,9 @@ export default data = [
         ]
     },
     {
-        "slugName": "services/sap-consulting",
+        "slugName": "/services/sap-consulting",
         "title": "Our SAP Consulting Services:",
-        "image": prototypeImg,
+        // image: prototypeImg,
         "paragraphs": [
             "SAP Implementation: We specialize in guiding businesses through the complex SAP implementation process, ensuring a smooth transition from initial planning to go-live and beyond.",
             "SAP Upgrades: Stay ahead by upgrading to the latest SAP versions. Our experts handle the entire process, minimizing disruptions to your operations.",
@@ -351,9 +351,9 @@ export default data = [
         ]
     },
     {
-        "slugName": "services/sap-consulting",
+        "slugName": "/services/sap-consulting",
         "title": "Our Commitment to Your Success:",
-        "image": prototypeImg,
+        // image: prototypeImg,
         "paragraphs": [
             "At Abilio IT Solutions, your success is our primary focus. We are dedicated to delivering solutions that improve your competitiveness, enhance productivity, and streamline your business processes. Our consultants work closely with you to understand your goals and challenges, then create and implement SAP solutions tailored to your unique needs."
         ]
@@ -362,60 +362,63 @@ export default data = [
 
 
     {
-        "slugName": "services/sap-consulting",
+        "slugName": "/services/sap-consulting",
         "title": "Top Staff Augmentation Services Providing Company",
-        "image": prototypeImg,
+        // image: prototypeImg,
         "paragraphs": [
             "At Abilio IT Solutions, we recognize that thriving businesses need robust, flexible, and forward-thinking technology to keep pace with change. That’s why we deliver premier SAP consulting services designed to fuel growth, optimize operations, and help you get the most out of your SAP investment"
         ]
     },
 
     {
-        "slugName": "services/sap-consulting",
+        "slugName": "/services/sap-consulting",
         "title": "Tailored Solutions for Your Unique Needs",
-        "image": prototypeImg,
+        // image: prototypeImg,
         "paragraphs": [
             "Whether you're launching a new initiative or looking to enhance your team for sustained growth, Abilio IT Solutions is your reliable partner. Our Staff Augmentation services are thoughtfully crafted to be adaptable and customizable, ensuring a seamless fit with your organization's unique needs. From skilled IT professionals and developers to seasoned project managers and more, we connect you with top-tier talent across a wide range of industries and expertise areas."
         ]
     },
     {
-        "slugName": "services/sap-consulting",
+        "slugName": "/services/sap-consulting",
         "title": "Quality Assurance Guaranteed",
-        "image": prototypeImg,
+        // image: prototypeImg,
         "paragraphs": [
             "At Abilio IT Solutions, quality is at the heart of everything we do. Every professional we place goes through a meticulous screening process to ensure they meet our highest standards. Through in-depth assessments, structured interviews, and thorough reference checks, we guarantee that you receive only the most qualified and capable experts—ready to deliver immediate value and drive your team’s success."
         ]
     },
     {
-        "slugName": "services/sap-consulting",
+        "slugName": "/services/sap-consulting",
         "title": "Seamless Integration with Your Team",
-        "image": prototypeImg,
+        // image: prototypeImg,
         "paragraphs": [
             "At Abilio IT Solutions, we understand that successful team augmentation hinges on smooth integration. Whether our professionals join you on-site or remotely, they adapt effortlessly to your team’s structure and culture—collaborating closely to drive your project forward. You can count on us for streamlined workflows, clear communication, and a cohesive working relationship from day one."
         ]
     },
     {
-        "slugName": "services/sap-consulting",
+        "slugName": "/services/sap-consulting",
         "title": "Scalability to Meet Your Evolving Needs",
-        "image": prototypeImg,
+        // image: prototypeImg,
         "paragraphs": [
             "In today’s rapidly changing business world, agility is essential. Abilio IT Solutions offers Staff Augmentation services that deliver unmatched flexibility—empowering you to scale your team up or down in response to shifting demands. Whether you're managing a sudden spike in workload or adapting to evolving project needs, our scalable solutions ensure you stay responsive and ahead of the curve."
         ]
     },
     {
-        "slugName": "services/sap-consulting",
+        "slugName": "/services/sap-consulting",
         "title": "Continuous Support for Sustainable Success",
-        "image": prototypeImg,
+        // image: prototypeImg,
         "paragraphs": [
             "At Abilio IT Solutions, our commitment goes beyond placing top-tier professionals—we’re invested in your long-term success. We offer continuous support and oversight to ensure our augmented staff consistently meet your expectations and deliver outstanding results. With us as your partner, you can trust that your team will always have the guidance and backing needed to perform at their best."
         ]
     },
     {
-        "slugName": "services/sap-consulting",
+        "slugName": "/services/sap-consulting",
         "title": "Partner with Abilio IT Solutions",
-        "image": prototypeImg,
+        // image: prototypeImg,
         "paragraphs": [
             "Unlock your team’s full potential and position your organization for long-term growth with Abilio IT Solutions. Our expert Staff Augmentation services are designed to help you build a high-performing workforce that drives results and gives you a competitive edge. Ready to take your business to the next level? Contact us today to learn how we can support your growth journey with tailored, top-quality talent solutions."
         ]
     }
 ]
+
+
+export default data
