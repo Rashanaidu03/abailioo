@@ -9,6 +9,7 @@ import Footer from "./Components/Footer";
 import Testimonial from "./Pages/Home/Testimonial";
 import HeroSection from "./Pages/Home/HeroSection";
 import WhyChooseUs from "./Pages/Home/WhyChooseUs";
+import AboutUs from "./Pages/AboutUs/AboutUs";
 
 const theme = createTheme({
   palette: {
@@ -141,13 +142,14 @@ function App() {
   return (
     <ThemeProvider theme={theme}>
       <Navbar />
-      <HeroSection />
+      {/* <HeroSection />
       <HoverRotateIcons />
       <WhyChooseUs />
       <Testimonial />
-      <Footer />
+      <Footer /> */}
+      <AboutUs />
     </ThemeProvider>
-  );
+  )
 }
 
 export default App;

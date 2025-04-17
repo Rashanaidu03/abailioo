@@ -1,11 +1,18 @@
 import { Box, Typography } from '@mui/material'
 import React from 'react'
 
+
 const Header = ({ backgroundColor, backgroundImage, title, description }) => {
+    const isGradient = backgroundColor.startsWith('linear') || backgroundColor.startsWith('radial');
+
+    const backgroundStyle = isGradient
+        ? `${backgroundColor}, url(${backgroundImage})`
+        : `linear-gradient(${backgroundColor}, ${backgroundColor}), url(${backgroundImage})`;
+
     return (
         <Box
             sx={{
-                background: `${backgroundColor}, url(${backgroundImage})`,
+                backgroundImage: backgroundStyle,
                 backgroundSize: 'cover',
                 backgroundPosition: 'center',
                 height: '300px',
@@ -23,7 +30,8 @@ const Header = ({ backgroundColor, backgroundImage, title, description }) => {
                 {description}
             </Typography>
         </Box>
-    )
-}
+    );
+};
+
 
 export default Header
