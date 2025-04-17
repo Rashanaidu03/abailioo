@@ -143,13 +143,11 @@ function App() {
   return (
     <ThemeProvider theme={theme}>
       <Navbar />
-      {/* <HeroSection />
+      <HeroSection />
       <HoverRotateIcons />
       <WhyChooseUs />
       <Testimonial />
-      <Footer /> */}
-      {/* <AboutUs /> */}
-      <ContactUs/>
+
     </ThemeProvider>
   )
 }
