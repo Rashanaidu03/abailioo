@@ -1,15 +1,7 @@
 import { createTheme, ThemeProvider } from "@mui/material";
 import "./App.css";
 import React from "react";
-// import Service from "./Pages/Services/Service";
-// import AboutUs from "./Pages/AboutUs/AboutUs";
-import HoverRotateIcons from "./HoverRotateIcons";
-import Navbar from "./Components/Navbar";
-import Footer from "./Components/Footer";
-import Testimonial from "./Pages/Home/Testimonial";
-import HeroSection from "./Pages/Home/HeroSection";
-import WhyChooseUs from "./Pages/Home/WhyChooseUs";
-import AboutUs from "./Pages/AboutUs/AboutUs";
+import PageRoute from "./Routes/PageRoute";
 
 const theme = createTheme({
   palette: {
@@ -141,13 +133,7 @@ const theme = createTheme({
 function App() {
   return (
     <ThemeProvider theme={theme}>
-      <Navbar />
-      <HeroSection />
-      <HoverRotateIcons />
-      <WhyChooseUs />
-      <Testimonial />
-      <Footer />
-      {/* <AboutUs /> */}
+      <PageRoute />
     </ThemeProvider>
   )
 }
