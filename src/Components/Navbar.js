@@ -1,11 +1,7 @@
 import React, { useState, useMemo } from 'react';
 import {
-    AppBar,
-    Toolbar,
-    IconButton,
-    Drawer,
-    List,
-    ListItemText,
+    AppBar, Toolbar, IconButton, Drawer,
+    List, ListItemText,
     ListItemButton,
     Box,
     Menu,
@@ -29,6 +25,8 @@ const Navbar = () => {
     const [selectedMenu, setSelectedMenu] = useState('HOME');
     const [selectedCategory, setSelectedCategory] = useState(null);
     const [showServices, setShowServices] = useState(false);
+    const [showCompany, setShowCompany] = useState(false);
+
     const [loading, setLoading] = useState(false);
 
     const theme = useTheme();
@@ -138,15 +136,13 @@ const Navbar = () => {
                         ) : (
                             <Box display="flex" gap={4} alignItems="center">
                                 {deskMenuItems.map((item, index) => (
-                                    <Box
-                                        key={index}
-                                        onClick={() => {
-                                            if (item.link) {
-                                                handleCloseMenus(item.link); // Handle navigation on click
-                                            } else if (item.onClick) {
-                                                item.onClick(); // Open the sub-menu on click (for COMPANY or SERVICES)
-                                            }
-                                        }}
+                                    <Box key={index} onClick={() => {
+                                        if (item.link) {
+                                            handleCloseMenus(item.link); // Handle navigation on click
+                                        } else if (item.onClick) {
+                                            item.onClick(); // Open the sub-menu on click (for COMPANY or SERVICES)
+                                        }
+                                    }}
                                         onMouseEnter={(e) => {
                                             setSelectedMenu(item.label); // Highlight the active item
                                             if (item.label === 'OUR COMPANY') {
@@ -157,27 +153,18 @@ const Navbar = () => {
                                         }}
                                         onMouseLeave={() => {
                                             if (item.label === 'OUR COMPANY' || item.label === 'SERVICES') {
-                                                setTimeout(() => handleCloseMenus(), 30000); // Close the sub-menu after a delay
+                                                setTimeout(() => handleCloseMenus(), 3000); // Close the sub-menu after a delay
                                             }
                                         }}
                                         sx={{
-                                            cursor: 'pointer',
-                                            fontWeight: 600,
-                                            fontSize: '0.875rem',
-                                            fontFamily: 'Poppins, sans-serif',
-                                            textTransform: 'uppercase',
+                                            cursor: 'pointer', fontWeight: 600, fontSize: '0.875rem',
+                                            fontFamily: 'Poppins, sans-serif', textTransform: 'uppercase',
                                             color: selectedMenu === item.label ? '#2B58D6E5' : 'black',
-                                            display: 'flex',
-                                            alignItems: 'center',
-                                            gap: 0.5,
-                                        }}
-                                        role="button"
-                                        aria-haspopup="true"
+                                            display: 'flex', alignItems: 'center', gap: 0.5,
+                                        }} role="button" aria-haspopup="true"
                                         aria-expanded={selectedMenu === item.label ? 'true' : 'false'}
                                         aria-controls={`menu-${item.label}`}
-                                    >
-                                        {item.label}
-                                        {item.subItems && <KeyboardArrowDownIcon fontSize="small" />}
+                                    >{item.label}  {item.subItems && <KeyboardArrowDownIcon fontSize="small" />}
                                     </Box>
                                 ))}
                             </Box>
@@ -199,12 +186,7 @@ const Navbar = () => {
                     onClose={() => handleCloseMenus()}
                     MenuListProps={{ onMouseLeave: handleCloseMenus }}
                     PaperProps={{
-                        sx: {
-                            width: 'auto',
-                            minWidth: 900,
-                            padding: 3,
-                            mt: 3,
-                        },
+                        sx: { width: 'auto', minWidth: 900, padding: 3, mt: 3, },
                     }}
                 >
                     <Box sx={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: 4 }}>
@@ -223,16 +205,139 @@ const Navbar = () => {
                     </Box>
                 </Menu>
 
-                <Drawer anchor="top" open={drawerOpen} onClose={toggleDrawer(false)} onKeyDown={(e) => e.key === 'Escape' && setDrawerOpen(false)}>
-                    <Box sx={{ width: '100%' }} role="presentation" onClick={toggleDrawer(false)} onKeyDown={toggleDrawer(false)}>
-                        <List>
+                {/* <Drawer
+    anchor="top"
+    open={drawerOpen}
+    onClose={toggleDrawer(false)}
+    onKeyDown={(e) => e.key === 'Escape' && setDrawerOpen(false)}
+>
+    <Box
+        sx={{ width: '100%' }}
+        role="presentation"
+        onClick={toggleDrawer(false)}
+        onKeyDown={toggleDrawer(false)}
+    >
+        <List disablePadding>
+            {deskMenuItems.map((item, index) => (
+                <React.Fragment key={index}>
+                    <ListItemButton
+                        onClick={(e) => {
+                            e.stopPropagation();
+                            if (item.label === 'OUR COMPANY') {
+                                setShowCompany((prev) => !prev);
+                            } else if (item.label === 'SERVICES') {
+                                setShowServices((prev) => !prev);
+                                setSelectedCategory(null);
+                            } else {
+                                handleCloseMenus(item.link);
+                            }
+                        }}
+                        sx={{
+                            fontWeight: 600,
+                            fontSize: '0.875rem',
+                            fontFamily: 'Poppins, sans-serif',
+                            textTransform: 'uppercase',
+                            color: 'black',
+                            py: 1, // less vertical padding
+                            '&:hover': {
+                                color: '#2B58D6E5',
+                            },
+                        }}
+                    >
+                        <ListItemText primary={item.label} />
+                    </ListItemButton>
+
+                    {item.label === 'OUR COMPANY' && (
+                        <Collapse in={showCompany} timeout="auto" unmountOnExit>
+                            <List component="div" disablePadding sx={{ pl: 2 }}>
+                                {companySubItems.map((subItem, idx) => (
+                                    <ListItemButton
+                                        key={idx}
+                                        sx={{
+                                            pl: 4,
+                                            py: 0.5, // tighter padding for subitems
+                                        }}
+                                        onClick={() => handleCloseMenus(subItem.link)}
+                                    >
+                                        <ListItemText primary={subItem.name} />
+                                    </ListItemButton>
+                                ))}
+                            </List>
+                        </Collapse>
+                    )}
+
+                    {item.label === 'SERVICES' && (
+                        <Collapse in={showServices} timeout="auto" unmountOnExit>
+                            <List component="div" disablePadding sx={{ pl: 2 }}>
+                                {Object.keys(services).map((serviceCategory, idx) => (
+                                    <React.Fragment key={idx}>
+                                        <ListItemButton
+                                            sx={{
+                                                pl: 2,
+                                                py: 0.5,
+                                            }}
+                                            onClick={(e) => {
+                                                e.stopPropagation();
+                                                handleServiceCategoryClick(serviceCategory);
+                                            }}
+                                        >
+                                            <ListItemText primary={serviceCategory} />
+                                        </ListItemButton>
+
+                                        <Collapse
+                                            in={selectedCategory === serviceCategory}
+                                            timeout="auto"
+                                            unmountOnExit
+                                        >
+                                            <List component="div" disablePadding sx={{ pl: 4 }}>
+                                                {services[serviceCategory].map((service, idx2) => (
+                                                    <ListItemButton
+                                                        key={idx2}
+                                                        sx={{
+                                                            pl: 4,
+                                                            py: 0.5,
+                                                        }}
+                                                        onClick={() =>
+                                                            handleCloseMenus(service.link)
+                                                        }
+                                                    >
+                                                        <ListItemText primary={service.name} />
+                                                    </ListItemButton>
+                                                ))}
+                                            </List>
+                                        </Collapse>
+                                    </React.Fragment>
+                                ))}
+                            </List>
+                        </Collapse>
+                    )}
+                </React.Fragment>
+            ))}
+        </List>
+    </Box>
+</Drawer> */}
+                <Drawer
+                    anchor="top"
+                    open={drawerOpen}
+                    onClose={toggleDrawer(false)}
+                    onKeyDown={(e) => e.key === 'Escape' && setDrawerOpen(false)}
+                >
+                    <Box
+                        sx={{ width: '100%' }}
+                        role="presentation"
+                        onClick={toggleDrawer(false)}
+                        onKeyDown={toggleDrawer(false)}
+                    >
+                        <List disablePadding>
                             {deskMenuItems.map((item, index) => (
                                 <React.Fragment key={index}>
                                     <ListItemButton
                                         onClick={(e) => {
                                             e.stopPropagation();
-                                            if (item.label === 'SERVICES') {
-                                                setShowServices(prev => !prev);
+                                            if (item.label === 'OUR COMPANY') {
+                                                setShowCompany((prev) => !prev);
+                                            } else if (item.label === 'SERVICES') {
+                                                setShowServices((prev) => !prev);
                                                 setSelectedCategory(null);
                                             } else {
                                                 handleCloseMenus(item.link);
@@ -244,6 +349,7 @@ const Navbar = () => {
                                             fontFamily: 'Poppins, sans-serif',
                                             textTransform: 'uppercase',
                                             color: 'black',
+                                            py: 1, // less vertical padding
                                             '&:hover': {
                                                 color: '#2B58D6E5',
                                             },
@@ -252,13 +358,35 @@ const Navbar = () => {
                                         <ListItemText primary={item.label} />
                                     </ListItemButton>
 
+                                    {item.label === 'OUR COMPANY' && (
+                                        <Collapse in={showCompany} timeout="auto" unmountOnExit>
+                                            <List component="div" disablePadding sx={{ pl: 2 }}>
+                                                {companySubItems.map((subItem, idx) => (
+                                                    <ListItemButton
+                                                        key={idx}
+                                                        sx={{
+                                                            pl: 4,
+                                                            py: 0.5, // tighter padding for subitems
+                                                        }}
+                                                        onClick={() => handleCloseMenus(subItem.link)}
+                                                    >
+                                                        <ListItemText primary={subItem.name} />
+                                                    </ListItemButton>
+                                                ))}
+                                            </List>
+                                        </Collapse>
+                                    )}
+
                                     {item.label === 'SERVICES' && (
                                         <Collapse in={showServices} timeout="auto" unmountOnExit>
                                             <List component="div" disablePadding sx={{ pl: 2 }}>
                                                 {Object.keys(services).map((serviceCategory, idx) => (
                                                     <React.Fragment key={idx}>
                                                         <ListItemButton
-                                                            sx={{ pl: 2 }}
+                                                            sx={{
+                                                                pl: 2,
+                                                                py: 0.5,
+                                                            }}
                                                             onClick={(e) => {
                                                                 e.stopPropagation();
                                                                 handleServiceCategoryClick(serviceCategory);
@@ -267,12 +395,19 @@ const Navbar = () => {
                                                             <ListItemText primary={serviceCategory} />
                                                         </ListItemButton>
 
-                                                        <Collapse in={selectedCategory === serviceCategory} timeout="auto" unmountOnExit>
+                                                        <Collapse
+                                                            in={selectedCategory === serviceCategory}
+                                                            timeout="auto"
+                                                            unmountOnExit
+                                                        >
                                                             <List component="div" disablePadding sx={{ pl: 4 }}>
                                                                 {services[serviceCategory].map((service, idx2) => (
                                                                     <ListItemButton
                                                                         key={idx2}
-                                                                        sx={{ pl: 4 }}
+                                                                        sx={{
+                                                                            pl: 4,
+                                                                            py: 0.5,
+                                                                        }}
                                                                         onClick={() =>
                                                                             handleCloseMenus(service.link)
                                                                         }
@@ -292,6 +427,8 @@ const Navbar = () => {
                         </List>
                     </Box>
                 </Drawer>
+
+
             </Container>
         </>
     );

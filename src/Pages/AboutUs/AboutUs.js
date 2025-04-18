@@ -20,24 +20,25 @@ const AboutUs = () => {
 
     const historydata = [
         {
-            year: '2021–2022',
+            year: '2018–2021',
             description:
-                'Starting out is always an adventure and a walk on the wild side! Started in 2012, by 2013, Versatile IT Solutions mission was to be the one-stop shop for businesses, startup till large enterprise. We began with the basics, so as to soak our feet in the industry, and month over month, year over year, kept adding to the list of services offered.',
+                'Every beginning is an exciting journey into the unknown! Abilio IT Solutions was founded in 2012 with the goal of becoming a complete technology partner for businesses—ranging from startups to large enterprises. By 2013, we laid a strong foundation by focusing on essential services. With each passing month and year, we continued to expand our offerings and grow with the industry.',
             align: 'right',
         },
         {
-            year: '2023–2024',
+            year: '2021–2024',
             description:
-                "Phase two began like a rocket! We were versed with the market and its requirements. By 2014 we had 40+ stable clients who trusted us with all their tech and marketing needs. For most, we worked end-to-end, solving challenges and boosting their business. As of 2017, we are proud to claim we were a team of 50+ people. That's over a 100% growth!",
+                "The second phase of our journey took off like a rocket! By 2014, Abilio IT Solutions had built a solid reputation, serving over 40 loyal clients who relied on us for end-to-end tech and marketing solutions. Our ability to address challenges and drive growth made us a trusted partner. By 2017, we had grown into a 50+ member team, marking a remarkable 100% growth!",
             align: 'left',
         },
         {
-            year: '2025–Present',
+            year: '2024–Present',
             description:
-                "Since the beginning of 2018, we've had many exciting developments at Versatile – from 2012 to 2017 till now. The team is now more proficient and efficient than ever! We are looking to continue building relationships and technical strengths with you, our esteemed customers. From a 5 people team with a vision, we are now a team of 70+ working to change the technology space!",
+                "Since early 2018, Abilio IT Solutions has seen exciting transformations. From our humble beginnings in 2012 to a dynamic, evolving present—we’ve strengthened our team’s skills and capabilities. Today, we’re more efficient and forward-thinking than ever, continuing to build strong client relationships and pushing innovation. From a passionate 5-member team, we’ve grown to 70+ experts working to reshape the tech landscape!",
             align: 'right',
         },
     ];
+
 
 
     const handleScroll = () => {
