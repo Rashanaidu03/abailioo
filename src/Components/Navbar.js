@@ -138,22 +138,22 @@ const Navbar = () => {
                                 {deskMenuItems.map((item, index) => (
                                     <Box key={index} onClick={() => {
                                         if (item.link) {
-                                            handleCloseMenus(item.link); // Handle navigation on click
+                                            handleCloseMenus(item.link); 
                                         } else if (item.onClick) {
-                                            item.onClick(); // Open the sub-menu on click (for COMPANY or SERVICES)
+                                            item.onClick(); 
                                         }
                                     }}
                                         onMouseEnter={(e) => {
-                                            setSelectedMenu(item.label); // Highlight the active item
+                                            setSelectedMenu(item.label); 
                                             if (item.label === 'OUR COMPANY') {
-                                                handleOpenCompany(e); // Show sub-items for COMPANY
+                                                handleOpenCompany(e);
                                             } else if (item.label === 'SERVICES') {
-                                                handleOpenServices(e); // Show sub-items for SERVICES
+                                                handleOpenServices(e);
                                             }
                                         }}
                                         onMouseLeave={() => {
                                             if (item.label === 'OUR COMPANY' || item.label === 'SERVICES') {
-                                                setTimeout(() => handleCloseMenus(), 3000); // Close the sub-menu after a delay
+                                                setTimeout(() => handleCloseMenus(), 3000); 
                                             }
                                         }}
                                         sx={{

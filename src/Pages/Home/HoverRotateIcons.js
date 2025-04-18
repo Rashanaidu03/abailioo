@@ -148,7 +148,7 @@ const HoverRotateIcons = () => {
                     <Box sx={{ width: { xs: "100%", md: "50%" }, textAlign: { xs: 'center', md: 'left' } }}>
                         {activeIcon && (
                             <>
-                                <Typography variant="h5" sx={{ marginBottom: "20px", fontSize: "30px" }}>
+                                <Typography variant="h5" sx={{ marginBottom: "20px", fontSize: "30px", py: isSmallScreen ? '45px' : 'auto' }}>
                                     {activeIcon.label}
                                 </Typography>
                                 <Typography variant="body1" sx={{ width: { xs: "100%", md: "350px" }, mx: { xs: "auto", md: 0 } }}>
@@ -245,7 +245,7 @@ const HoverRotateIcons = () => {
                                                 transform: `translate(-50%, -50%) scale(${isActive ? 1.5 : 1})`,
                                                 transition: "transform 0.3s ease, font-size 0.3s ease",
                                                 padding: "10px",
-                                                overflow: "visible", // Add this property to ensure the image is fully visible
+                                                overflow: "visible",
                                             }}
                                         >
                                             <img
