@@ -135,8 +135,8 @@ const theme = createTheme({
 function App() {
   return (
     <ThemeProvider theme={theme}>
-      {/* <PageRoute /> */}
-      <AboutUs/>
+      <PageRoute />
+
 
     </ThemeProvider>
   )
