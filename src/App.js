@@ -1,8 +1,8 @@
 import { createTheme, ThemeProvider } from "@mui/material";
 import "./App.css";
-import React from "react";
+import React, { useEffect } from "react";
 import PageRoute from "./Routes/PageRoute";
-import TestimonialsPage from "./Pages/Testimonials/TestimonialsPage";
+import { useLocation } from "react-router-dom";
 
 
 const theme = createTheme({
@@ -133,10 +133,14 @@ const theme = createTheme({
 });
 
 function App() {
+  const location = useLocation();
+
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, [location]);
   return (
     <ThemeProvider theme={theme}>
       <PageRoute />
-      {/* <TestimonialsPage/> */}
     </ThemeProvider>
   )
 }
