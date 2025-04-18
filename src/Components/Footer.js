@@ -29,6 +29,29 @@ const FooterContainer = styled(Box)(({ theme }) => ({
     },
 }));
 
+// const sites = [
+//     "Home",
+//     "About Us",
+//     "Careers",
+//     "Portfolio",
+//     "Contact",
+//     "Privacy Policy",
+//     "Terms And Conditions",
+//     "Download Brochure",
+// ]
+
+const sites=[
+    { label: 'Home', link: "/", log: "Navigated to home" },
+    { label: 'About Us', link: ["About Us"], log: "Navigated to About Us" },
+    { label: 'Careers', log: "Navigated to Careers" },
+    { label: 'Clients', link: '/our-clients', log: "Navigated to Clients" },
+    { label: 'Portfolio', link: '/portfolio', log: "Navigated to Portfolio" },
+    { label: 'Contact Us', link: '/contact-us', log: "Navigated to Contact Us" },
+    { label:  "Privacy Policy", link: '/', log: "Navigated to Contact Us" },
+    { label: "Terms And Conditions", link: '/', log: "Navigated to Contact Us" },
+    { label:   "Download Brochure", link: '/', log: "Navigated to Contact Us" },
+];
+
 const digitStyle = {
     fontFamily: "'Orbitron', monospace",
     color: "limegreen",
@@ -86,20 +109,12 @@ const Footer = () => {
                     <Typography variant="h6" sx={{ fontWeight: 'bold' }} gutterBottom>
                         SITE
                     </Typography>
-                    {[
-                        "Home",
-                        "About Us",
-                        "Careers",
-                        "Portfolio",
-                        "Contact",
-                        "Privacy Policy",
-                        "Terms And Conditions",
-                        "Download Brochure",
-                    ].map((text) => (
-                        <Typography variant="body1" sx={{ color: '#f5f5f5' }} key={text} mt={1}>
-                            {text}
-                        </Typography>
-                    ))}
+                    {sites.map((item, index) => (
+    <Typography variant="body1" sx={{ color: '#f5f5f5' }} key={index} mt={1}>
+        {item.label}
+    </Typography>
+))}
+ 
                 </Grid>
 
                 {/* Contact Info */}
@@ -113,7 +128,7 @@ const Footer = () => {
                     <Box display="flex" alignItems="start" mt={1}>
                         <img src={location} />
                         <Typography ml={1} variant="body1" sx={{ color: '#f5f5f5', width: '100%' }}>
-                            #303B Images Capital Park, Silicon Valley, Madhapur Hyderabad – 500081
+                            #102A Images Capital Park, Silicon Valley, Madhapur Hyderabad – 500081
                         </Typography>
                     </Box>
                     <Box display="flex" alignItems="center" flexWrap="wrap">
@@ -169,7 +184,7 @@ const Footer = () => {
                         <IconButton><XIcon sx={{ color: 'white' }} /></IconButton>
                         <IconButton><LinkedInIcon sx={{ color: 'white' }} /></IconButton>
                         <IconButton><PinterestIcon sx={{ color: 'white' }} /></IconButton>
-                         </Box>
+                    </Box>
 
 
                     <Typography variant="h6" gutterBottom sx={{ color: '#f5f5f5', mb: 2 }}>OUR APPS</Typography>
