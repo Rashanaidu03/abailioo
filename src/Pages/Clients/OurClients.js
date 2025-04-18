@@ -34,7 +34,7 @@ const logos = [
     { name: 'PrimeSoft', file: logo3 },
     { name: 'Persistent', file: logo4 },
     { name: 'Intelliswift', file: logo5 },
-    { name: 'Infusion', file: logo6 },
+    { name: 'Procorp Systems', file: logo6 },
     { name: 'Sevaki', file: logo7 },
     { name: 'Techniverse Software', file: logo8 },
     { name: 'CVR News', file: logo9 },
@@ -75,9 +75,9 @@ const OurClients = () => {
                         }}>Clients</span>
                     </Typography>
 
-                    <Grid container spacing={isSmallScreen ? 0 : 6}>
+                    <Grid container spacing={isSmallScreen ? 2 : 6}>
                         {logos.map((logo, index) => (
-                            <Grid item xs={12} sm={6} md={3} key={index}>
+                            <Grid item xs={12} sm={6} md={3} key={index} >
                                 <Box
                                     sx={{
                                         position: 'relative',
@@ -91,10 +91,11 @@ const OurClients = () => {
                                             transform: 'translateY(0)',
                                         },
                                         display: 'flex',
+                                       
                                         justifyContent: 'space-around !important'
                                     }}
                                 >
-                                    <Card
+                                    <Box
                                         elevation={0}
                                         sx={{
                                             height: 120,
@@ -105,17 +106,17 @@ const OurClients = () => {
                                             p: 2,
                                         }}
                                     >
-                                        <CardMedia
-                                            component="img"
-                                            image={logo.file}
+                                        <img
+                                       
+                                            src={logo.file}
                                             alt={logo.name}
-                                            sx={{
+                                            style={{
                                                 maxHeight: 80,
                                                 maxWidth: '100%',
                                                 objectFit: 'contain',
                                             }}
                                         />
-                                    </Card>
+                                    </Box>
                                     <Box
                                         className="overlay"
                                         sx={{

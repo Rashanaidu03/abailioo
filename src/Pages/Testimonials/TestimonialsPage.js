@@ -6,10 +6,11 @@ import {
   Card,
   CardContent,
   Avatar,
-  Button
+  Grid
 } from '@mui/material';
 import Header from '../../Common/Header';
 import services from '../../Assets/Images/Service-background.png';
+import useResponsive from '../../Hooks/useResponsive';
 
 // Testimonials data
 const testimonials = [
@@ -44,6 +45,7 @@ const testimonials = [
 ];
 
 const TestimonialsPage = () => {
+  const {isSmallScreen}=useResponsive()
   return (
     <>
       <Box>
@@ -56,10 +58,9 @@ const TestimonialsPage = () => {
       </Box>
 
       <Container sx={{ py: 6 }}>
-        {/* First Row */}
-        <Box sx={{ display: 'flex', gap: 4, mb: 4, flexWrap: 'wrap' }}>
-          {testimonials.slice(0, 2).map((testimonial) => (
-            <Box key={testimonial.id} sx={{ flex: '1 1 45%' }}>
+        <Grid container spacing={4}>
+          {testimonials.map((testimonial) => (
+            <Grid item xs={12} size={isSmallScreen?12:6} md={6} lg={4} key={testimonial.id}>
               <Card
                 sx={{
                   height: '100%',
@@ -83,42 +84,9 @@ const TestimonialsPage = () => {
                   </Typography>
                 </CardContent>
               </Card>
-            </Box>
+            </Grid>
           ))}
-        </Box>
-
-        {/* Second Row */}
-        <Box sx={{ display: 'flex', gap: 4, flexWrap: 'wrap' }}>
-          {testimonials.slice(2, 4).map((testimonial) => (
-            <Box key={testimonial.id} sx={{ flex: '1 1 45%' }}>
-              <Card
-                sx={{
-                  height: '100%',
-                  borderLeft: `6px solid ${testimonial.borderColor}`,
-                  borderRadius: 2,
-                  boxShadow: 3,
-                  backgroundColor: '#f1f5f9',
-                }}
-              >
-                <CardContent sx={{ display: 'flex', flexDirection: 'column', gap: 2 }}>
-                  <Avatar
-                    src={testimonial.image}
-                    alt="customer"
-                    sx={{ width: 60, height: 60 }}
-                  />
-                  <Typography variant="h6" fontWeight="bold">
-                    {testimonial.title}
-                  </Typography>
-                  <Typography variant="body2" sx={{ color: '#333' }}>
-                    {testimonial.text}
-                  </Typography>
-                </CardContent>
-              </Card>
-            </Box>
-          ))}
-        </Box>
-
-       
+        </Grid>
       </Container>
     </>
   );

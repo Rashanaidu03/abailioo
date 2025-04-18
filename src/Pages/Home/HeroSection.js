@@ -12,6 +12,7 @@ import msmeImage from '../../Assets/Images/msme.png';
 import DoneIcon from '@mui/icons-material/Done';
 import homeAppDevImg from "../../Assets/Images/homeAppDev.png"
 import ArrowForwardIcon from '@mui/icons-material/ArrowForward';
+import headerImage from "../../Assets/Images/headerImage.png"
 
 import frame from "../../Assets/Images/Frame.png"
 import useResponsive from '../../Hooks/useResponsive';
@@ -26,20 +27,14 @@ const HeroSection = () => {
                     <Container sx={{ mt: 4, }} >
                         <Box >
 
-                            {/* responce secreen */}
-                            <Box sx={{ display: isSmallScreen ? "flex" : "none", gap: "10px" }}>
-                                <img src={msmeImage} alt="MSME Certified" style={{ width: '50px', height: "50px" }} />
-                                <img src={certifiedImge} alt="Certified" style={{ width: '50px', height: "50px" }} />
-                                <img src={herologo} alt="Hero Logo" style={{ width: '50px', height: "50px" }} />
-                                <img src={startupImage} alt="Startup" style={{ width: '50px', height: "50px" }} />
-
-                            </Box>
+      
+                          
                             {/* Top Section with Positioned Images */}
                             <Grid container spacing={4} alignItems="center" justifyContent="space-between">
                                 <Grid item xs={12} md={4} sx={{ display: isSmallScreen ? "none" : "flex" }}>
                                     <Box sx={{ textAlign: 'center', position: 'relative' }}>
-                                        <img src={msmeImage} alt="MSME Certified" style={{ width: '100px' }} />
-                                        <Box sx={{ position: 'absolute', top: '80px', right: '-126px' }}>
+                                        {/* <img src={msmeImage} alt="MSME Certified" style={{ width: '100px' }} /> */}
+                                        <Box sx={{ position: 'absolute', top: '30px', right: '-220px' }}>
                                             <img src={springImage} alt="Spring" style={{ maxWidth: '100px' }} />
                                         </Box>
                                     </Box>
@@ -61,8 +56,8 @@ const HeroSection = () => {
 
                                 <Grid item xs={12} md={4} sx={{ display: isSmallScreen ? 'none' : 'block', }}>
                                     <Box sx={{ textAlign: 'center', position: 'relative' }}>
-                                        <img src={certifiedImge} alt="Certified" style={{ width: '100px' }} />
-                                        <Box sx={{ position: 'absolute', top: '65px', left: '-114px' }}>
+                                        {/* <img src={certifiedImge} alt="Certified" style={{ width: '100px' }} /> */}
+                                        <Box sx={{ position: 'absolute', top: '0px', left: '-200px' }}>
                                             <img src={springImage2} alt="Spring 2" style={{ maxWidth: '70px' }} />
                                         </Box>
                                     </Box>
@@ -82,7 +77,7 @@ const HeroSection = () => {
 
                                     <Grid item xs={12} size={4}>
                                         <Box sx={{ display: 'flex', justifyContent: 'center', }}>
-                                            <img src={heroImage} alt="Hero" style={{ width: '100%' }} />
+                                            <img src={headerImage} alt="Hero" style={{ width: '550px',height:"350px" }} />
                                         </Box>
                                     </Grid>
 
@@ -102,19 +97,19 @@ const HeroSection = () => {
                                 </Grid>
 
                                 {/* Positioned Logos */}
-                                <Box sx={{ position: 'absolute', top: 13, left: 350, transform: 'translateX(-50%)', display: isSmallScreen ? 'none' : 'block', }}>
+                                {/* <Box sx={{ position: 'absolute', top: 13, left: 350, transform: 'translateX(-50%)', display: isSmallScreen ? 'none' : 'block', }}>
                                     <img src={herologo} alt="Hero Logo" style={{ width: '100px' }} />
-                                </Box>
+                                </Box> */}
 
-                                <Box sx={{ position: 'absolute', top: 6, right: 300, display: isSmallScreen ? 'none' : 'block', }}>
+                                {/* <Box sx={{ position: 'absolute', top: 6, right: 300, display: isSmallScreen ? 'none' : 'block', }}>
                                     <img src={startupImage} alt="Startup" style={{ width: '100px', height: '100px' }} />
-                                </Box>
-                                <Box sx={{ position: 'absolute', bottom: 0, right: "270px", top: "165px", display: isSmallScreen ? 'none' : 'block', }}>
+                                </Box> */}
+                                {/* <Box sx={{ position: 'absolute', bottom: 0, right: "270px", top: "165px", display: isSmallScreen ? 'none' : 'block', }}>
                                     <img src={frame} alt="Startup" style={{ width: '250px', background: 'transparent', opacity: 0.1 }} />
                                 </Box>
                                 <Box sx={{ position: 'absolute', top: -71, right: 146, display: isSmallScreen ? 'none' : 'block', }}>
                                     <img src={frame} alt="Startup" style={{ width: '250px', background: 'transparent', opacity: 0.1, }} />
-                                </Box>
+                                </Box> */}
 
 
                             </Box>
@@ -124,12 +119,12 @@ const HeroSection = () => {
                                 <Grid container spacing={4} alignItems="center" sx={{ display: 'flex', }}>
                                     <Grid item xs={12} size={12} >
                                         <Box sx={{ display: 'flex', justifyContent: 'center', }}>
-                                            <img src={heroImage} alt="Hero" style={{ width: '100%' }} />
+                                            <img src={headerImage} alt="Hero" style={{ width: '100%' }} />
                                         </Box>
-                                        <Box sx={{ display: 'flex', justifyContent: 'center', mt: 2 }}>
+                                        {/* <Box sx={{ display: 'flex', justifyContent: 'center', mt: 2 }}>
                                             <Button variant="contained" color="primary" sx={{ backgroundColor: '#2979ff', color: '#fff', padding: '5px 10px', borderRadius: '50px', boxShadow: "0px 4px 4px 0px #00000040" }}>
                                                 <Typography variant='body1' color='#FFF'>Get In Touch</Typography></Button>
-                                        </Box>
+                                        </Box> */}
                                     </Grid>
                                     <Grid item xs={12} size={12}>
                                         <Typography variant="body1">
