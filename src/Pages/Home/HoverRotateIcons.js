@@ -248,7 +248,7 @@ const HoverRotateIcons = () => {
                                                 transform: `translate(-50%, -50%) scale(${isActive ? 1.5 : 1})`,
                                                 transition: "transform 0.3s ease, font-size 0.3s ease",
                                                 padding: "10px",
-                                                overflow: "visible", // Add this property to ensure the image is fully visible
+                                                overflow: "visible",
                                             }}
                                         >
                                             <img
