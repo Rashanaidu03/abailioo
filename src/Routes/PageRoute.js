@@ -15,7 +15,10 @@ import ContactUs from '../Pages/ContactUs/ContactUs'
 const PageRoute = () => {
     return (
         <Box>
+            <Box sx={{position:"sticky",top:0,zIndex:1,backgroundColor:"#FFFFFF"}}>
             <Navbar />
+            </Box>
+           
             <Routes>
                 <Route path="/" element={<Home />} />
                 <Route path='/services/ml-ai-services' element={<Service />} />
