@@ -27,19 +27,21 @@ const Service = () => {
                                 marginBottom: 3,
                                 display: 'flex',
                                 flexDirection: isOdd ? 'row-reverse' : 'row',
+                                justifyContent:'space-between',
+                                alignItems:'center'
                             }}
                         >
-                            <Box sx={{ flex: 1 }}>
-                                <img src={image} width="100%" alt="Service" />
+                            <Box sx={{ flex: 1,display:'flex', justifyContent:'center' }}>
+                                <img src={item.image} width="80%" alt="Service" />
                             </Box>
-                            <Box sx={{ flex: 2, paddingLeft: 2 }}>
-                                <Typography variant="h4" sx={{ fontWeight: 'bold' }}>
+                            <Box sx={{ flex: 1.1, paddingLeft: 2 }}>
+                                <Typography variant="h4" sx={{ fontWeight: 'bold',mb:1, textDecoration:'underline', textDecorationColor:'#FF8900',textDecorationThickness:'3px', textUnderlineOffset:'8px' }}>
                                     {item.title}
                                 </Typography>
                                 {item.paragraphs.map((para, idx) => (
-                                    <Typography key={idx} variant='body1'>
+                                    <ul key={idx} variant='body1' style={{paddingLeft:'0px'}}>
                                         {para}
-                                    </Typography>
+                                    </ul>
                                 ))}
                             </Box>
                         </Paper>

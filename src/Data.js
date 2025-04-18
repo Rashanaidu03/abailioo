@@ -1,3 +1,15 @@
+import angular from './Assets/Images/Angular.png'
+import webmain from './Assets/Images/webmain.png'
+import js from './Assets/Images/js.png'
+import mongo from './Assets/Images/mongo.png'
+import react from './Assets/Images/react.png'
+import php from './Assets/Images/php.png'
+import appdev1 from './Assets/Images/appdev1.png'
+import appdev2 from './Assets/Images/appdev2.png'
+import appdev3 from './Assets/Images/appdev3.png'
+import appdev4 from './Assets/Images/appdev4.png'
+import appdev5 from './Assets/Images/appdev5.png'
+
 
 const data = [
 
@@ -112,7 +124,7 @@ const data = [
     {
         "slugName": "/services/web-development",
         "title": "Best Leading Web Development Company",
-        // image: prototypeImg,
+        image: webmain,
         "paragraphs": [
             "Google is the key platform where businesses can be discovered, making it essential to establish a strong presence there. We specialize in developing web apps that provide operational efficiency and the independence to showcase your product in the best possible way.",
             "Since our inception, we have partnered with businesses of all sizes to ensure their web apps stand out in the market. Our approach focuses on understanding your unique business needs and tailoring solutions accordingly.",
@@ -125,7 +137,7 @@ const data = [
     {
         "slugName": "/services/web-development",
         "title": "Angular",
-        // image: prototypeImg,
+        image: angular,
         "paragraphs": [
             "AngularJS is a framework developed and maintained by Google, enabling the creation of interactive and dynamic UIs for websites and mobile apps. Primarily used for Single Page Applications (SPA), AngularJS allows us to build using only HTML, CSS, and JavaScript.",
             "We deliver high-quality designs that are easy to maintain and test across multiple devices.",
@@ -140,7 +152,7 @@ const data = [
     {
         "slugName": "/services/web-development",
         "title": "React JS",
-        // image: prototypeImg,
+        image: react,
         "paragraphs": [
             "React JS, a framework originally developed by Facebook and now managed by the community, is one of the most flexible and powerful tools for building user interfaces. It is designed for high-performance UI development, where speed, scalability, and simplicity are essential. React uses JSX, a syntax that resembles HTML but works seamlessly within JavaScript.",
             "React JS is a component-based architecture, where UI components are combined to build pages. This modular approach allows designers and developers the flexibility to explore, create, and experiment with various elements. Each component represents a distinct part of a page, making the development process more manageable and organized.",
@@ -153,7 +165,7 @@ const data = [
     {
         "slugName": "/services/web-development",
         "title": "Node JS",
-        // image: prototypeImg,
+        image: js,
         "paragraphs": [
             "Node.js is an open-source, cross-platform runtime environment that allows JavaScript code to be executed on the server-side. It enables businesses to develop real-time, cross-platform web and mobile applications with efficient backends and user-friendly frontends.",
             "Common use cases for Node.js include chat applications, image processing tools, workforce management systems, content management platforms, and more.",
@@ -169,7 +181,7 @@ const data = [
     {
         "slugName": "/services/web-development",
         "title": "Mongo DB",
-        // image: prototypeImg,
+        image: mongo,
         "paragraphs": [
             "MongoDB is an agile solution created for high performance. It is the leading NoSQL database solution for enterprises that want powerful, scalable web apps. It is also the go-to solution for large or small enterprises who have heavy data requirements – write, read, and location-based data. We’ve used MongoDB as the language of choice for scaling single-server deployment to multiple architectures.",
             "The MongoDB architecture gives developers and you the complete functionalities of RDBMS, namely secondary indexes, strict consistency, and full query language. It provides extreme ease in sorting, searching, and sectionalizing data.",
@@ -183,41 +195,58 @@ const data = [
     {
         "slugName": "/services/mobile-app-development",
         "title": "Leading Mobile App Development Company",
-        // image: prototypeImg,
+        image: appdev1,
         "paragraphs": [
-            "With smartphones becoming an essential part of everyday life, the demand for mobile applications has skyrocketed. Mobile apps offer users the flexibility to access services anytime, anywhere — delivering unparalleled convenience.\n\nIn today’s digital age, establishing a mobile presence is crucial as customers expect seamless access on the go. Our approach to mobile app development begins with understanding your business goals and target audience, followed by conceptualization, design, development, deployment, and ongoing support.\n\nArmed with years of industry experience, we employ agile methodologies and a DevOps-based deployment strategy to eliminate uncertainties and ensure secure, reliable applications.\n\nGiven the wide variety of mobile device sizes, we prioritize dynamic and responsive designs. Our team is well-versed in multiple languages, frameworks, and optimization techniques, ensuring smooth performance across platforms.\n\nWe stay updated with industry trends and technological advancements to deliver future-proof, scalable solutions — whether for 1,000 users or 10,000+. We also offer flexibility in your tech stack, whether you prefer Native development for iOS and Android or cross-platform frameworks like Cordova, Xamarin, or React Native."
+            "With smartphones becoming an essential part of everyday life, the demand for mobile applications has skyrocketed. Mobile apps offer users the flexibility to access services anytime, anywhere — delivering unparalleled convenience.\n\nIn today’s digital age, establishing a mobile presence is crucial as customers expect seamless access on the go.",
+             "Our approach to mobile app development begins with understanding your business goals and target audience, followed by conceptualization, design, development, deployment, and ongoing support",
+             ".\n\nArmed with years of industry experience, we employ agile methodologies and a DevOps-based deployment strategy to eliminate uncertainties and ensure secure, reliable applications."
+             ,"\n\nGiven the wide variety of mobile device sizes, we prioritize dynamic and responsive designs. Our team is well-versed in multiple languages, frameworks, and optimization techniques, ensuring smooth performance across platforms.",
+             "\n\nWe stay updated with industry trends and technological advancements to deliver future-proof, scalable solutions — whether for 1,000 users or 10,000+. We also offer flexibility in your tech stack, whether you prefer Native development for iOS and Android or cross-platform frameworks like Cordova, Xamarin, or React Native."
         ]
     },
     {
         "slugName": "/services/mobile-app-development",
         "title": "Android Application Development",
-        // image: prototypeImg,
+        image: appdev2,
         "paragraphs": [
-            "Abilio is a trusted Android app development company dedicated to helping businesses stay competitive with tailor-made native Android applications. To date, we’ve successfully built and maintained over 50 apps.\n\nOur Android developers specialize in languages like Java, Kotlin, C++, C, HTML, and CSS. Backed by an experienced and efficient team, we consistently meet — and often exceed — delivery timelines.\n\nOur technical expertise covers Android OS (versions 1.x to 6.x), JSON, SDK, mobile payments, NFC integration, geo-fencing, Android security, and APIs.\n\nWe also leverage popular tools including PhoneGap, Appcelerator Titanium, Xamarin, MonoCross, and more.\n\nOur projects include:\n\n- **Custom Apps**: Fully personalized solutions that address your unique business requirements and help you stand out in the market.\n- **Enterprise Apps**: Scalable and user-friendly apps tailored to improve your organization’s internal workflows.\n- **Game Development**: We’ve built engaging and performance-optimized games for diverse age groups, focusing on both back-end and front-end excellence."
+            "Abilio is a trusted Android app development company dedicated to helping businesses stay competitive with tailor-made native Android applications.",
+            " To date, we’ve successfully built and maintained over 50 apps.",
+            "\n\nOur Android developers specialize in languages like Java, Kotlin, C++, C, HTML, and CSS.",
+            " Backed by an experienced and efficient team, we consistently meet — and often exceed — delivery timelines.",
+            "\n\nOur technical expertise covers Android OS (versions 1.x to 6.x), JSON, SDK, mobile payments, NFC integration, geo-fencing, Android security, and APIs.\n\nWe also leverage popular tools including PhoneGap, Appcelerator Titanium, Xamarin, MonoCross, and more.",
+            "\n\nOur projects include:\n\n- **Custom Apps**: Fully personalized solutions that address your unique business requirements and help you stand out in the market.\n- **Enterprise Apps**: Scalable and user-friendly apps tailored to improve your organization’s internal workflows.\n- **Game Development**: We’ve built engaging and performance-optimized games for diverse age groups, focusing on both back-end and front-end excellence."
         ]
     },
     {
         "slugName": "/services/mobile-app-development",
         "title": "iOS Application Development",
-        // image: prototypeImg,
+        image: appdev3,
         "paragraphs": [
-            "From iPhones to iPads, we design sophisticated applications tailored to fit Apple’s ecosystem.\n\nOur team specializes in developing iOS apps that meet Apple’s rigorous guidelines, ensuring smooth deployment and App Store approval. We continually stay updated with the latest Apple requirements to guarantee compliance.\n\nOur apps are optimized for all Apple mobile devices, leveraging advanced features such as Touch ID, Apple Pay, and more.\n\nWe’ve successfully supported both startups and large enterprises in bringing their iOS app ideas to life. Our services go beyond development — we assist with App Store management and marketing, helping you boost visibility and user engagement.\n\nUsing programming languages like Objective-C and Swift, and frameworks such as Cocoa Touch, Xcode, Cocos2D, and Apple’s native SDK, we ensure that your app meets the highest standards of quality and performance."
+            "From iPhones to iPads, we design sophisticated applications tailored to fit Apple’s ecosystem.",
+            "\n\nOur team specializes in developing iOS apps that meet Apple’s rigorous guidelines, ensuring smooth deployment and App Store approval.",
+            " We continually stay updated with the latest Apple requirements to guarantee compliance.\n\nOur apps are optimized for all Apple mobile devices, leveraging advanced features such as Touch ID, Apple Pay, and more.",
+            "\n\nWe’ve successfully supported both startups and large enterprises in bringing their iOS app ideas to life. Our services go beyond development — we assist with App Store management and marketing, helping you boost visibility and user engagement.\n\nUsing programming languages like Objective-C and Swift, and frameworks such as Cocoa Touch, Xcode, Cocos2D, and Apple’s native SDK, we ensure that your app meets the highest standards of quality and performance."
         ]
     },
     {
         "slugName": "/services/mobile-app-development",
         "title": "Ionic Application Development",
-        // image: prototypeImg,
+        image: appdev4,
         "paragraphs": [
-            "Ionic offers a flexible and efficient path for developing cross-platform apps compatible with both Android and iOS from a single codebase. Since its introduction in 2013, Ionic has empowered developers to accelerate delivery timelines while keeping costs low — especially ideal for startups and individual developers.\n\nIonic leverages HTML5, AngularJS, and JavaScript, making it easy to build apps that are reliable and long-lasting. Its open-source nature reduces development overhead, and with the support of PhoneGap, Cordova, or Capacitor, you can deploy your app across platforms without rewriting the code.\n\nPacked with ready-to-use CSS and JavaScript components, Ionic simplifies the development of responsive layouts, sliding panels, and micro-interactions. Developers can further customize these components to create polished, distinctive user experiences.\n\nThe result is a hybrid app that’s fast, user-friendly, and reliable — ensuring a smooth performance and reduced time-to-market through streamlined code and agile processes."
+            "Ionic offers a flexible and efficient path for developing cross-platform apps compatible with both Android and iOS from a single codebase. Since its introduction in 2013, Ionic has empowered developers to accelerate delivery timelines while keeping costs low — especially ideal for startups and individual developers.",
+            "\n\nIonic leverages HTML5, AngularJS, and JavaScript, making it easy to build apps that are reliable and long-lasting. Its open-source nature reduces development overhead, and with the support of PhoneGap, Cordova, or Capacitor, you can deploy your app across platforms without rewriting the code.\n\nPacked with ready-to-use CSS and JavaScript components, Ionic simplifies the development of responsive layouts, sliding panels, and micro-interactions.",
+            " Developers can further customize these components to create polished, distinctive user experiences.\n\nThe result is a hybrid app that’s fast, user-friendly, and reliable — ensuring a smooth performance and reduced time-to-market through streamlined code and agile processes."
         ]
     },
     {
         "slugName": "/services/mobile-app-development",
         "title": "Wearable Application Development",
-        // image: prototypeImg,
+        image: appdev5,
         "paragraphs": [
-            "Wearable apps deliver technology directly to your wrist, providing a compact yet highly functional experience. Our team has extensive expertise in crafting custom applications for smartwatches and fitness bands tailored for both individual users and enterprises.\n\nThe success of a wearable app lies in its balance between an intuitive User Interface (UI) and a powerful, feature-rich User Experience (UX). Our development process ensures both design and functionality are optimized for the limited screen space of wearable devices.\n\nWe’ve successfully developed wearable apps for platforms such as Apple Watch, Android Wear, and other smart devices.\n\n- **iPhone & Android Compatibility**: Our wearable apps adopt an “essentials-only” philosophy — focusing on core features while prioritizing accessibility and usability for small screens. Built on similar principles as mobile apps, wearable solutions push boundaries by adapting to an even more compact environment.\n\n- **Fitness Tracking**: From monitoring steps and active hours to tracking sleep patterns, our fitness apps present vital health data in an easy-to-access interface.\n\n- **Utility Apps**: We also develop efficient utility apps for messaging, calling, text-to-speech, and calculations — all optimized for quick access and seamless user interaction.\n\nAt Abilio, our team is passionate about crafting smart, customized wearable solutions that empower businesses worldwide. We thrive on challenges and take pride in delivering intuitive, visually appealing apps that meet your goals."
+            "Wearable apps deliver technology directly to your wrist, providing a compact yet highly functional experience. Our team has extensive expertise in crafting custom applications for smartwatches and fitness bands tailored for both individual users and enterprises.",
+            "\n\nThe success of a wearable app lies in its balance between an intuitive User Interface (UI) and a powerful, feature-rich User Experience (UX). Our development process ensures both design and functionality are optimized for the limited screen space of wearable devices.",
+            "\n\nWe’ve successfully developed wearable apps for platforms such as Apple Watch, Android Wear, and other smart devices.\n\n- **iPhone & Android Compatibility**: Our wearable apps adopt an “essentials-only” philosophy — focusing on core features while prioritizing accessibility and usability for small screens.",
+            " Built on similar principles as mobile apps, wearable solutions push boundaries by adapting to an even more compact environment.\n\n- **Fitness Tracking**: From monitoring steps and active hours to tracking sleep patterns, our fitness apps present vital health data in an easy-to-access interface.\n\n- **Utility Apps**: We also develop efficient utility apps for messaging, calling, text-to-speech, and calculations — all optimized for quick access and seamless user interaction.\n\nAt Abilio, our team is passionate about crafting smart, customized wearable solutions that empower businesses worldwide. We thrive on challenges and take pride in delivering intuitive, visually appealing apps that meet your goals."
         ]
     },
     {
