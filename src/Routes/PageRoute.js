@@ -11,6 +11,7 @@ import DomainExpertise from '../Pages/Domain Expertise/DomainExpertise'
 import Events from '../Pages/Events/Events'
 import OurClients from '../Pages/Clients/OurClients'
 import ContactUs from '../Pages/ContactUs/ContactUs'
+import TestimonialsPage from '../Pages/Testimonials/TestimonialsPage'
 
 const PageRoute = () => {
     return (
@@ -34,6 +35,7 @@ const PageRoute = () => {
                 <Route path='/our-events' element={<Events />} />
                 <Route path='/our-clients' element={<OurClients/>}/>
                 <Route path='/contact-us' element={<ContactUs/>}/>
+                <Route path='/testimonials' element={<TestimonialsPage/>}/>
             </Routes>
             <Footer />
         </Box>
