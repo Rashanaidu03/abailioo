@@ -38,8 +38,12 @@ const locationsData = [
 ];
 
 const ContactUs = () => {
-    const [selectedMapUrl, setSelectedMapUrl] = useState(locationsData[0].mapUrl);
-    const [selectedId, setSelectedId] = useState(locationsData[0].id);
+    // const [selectedMapUrl, setSelectedMapUrl] = useState(locationsData[0].mapUrl);
+    // const [selectedId, setSelectedId] = useState(locationsData[0].id);
+
+    const [selectedMapUrl, setSelectedMapUrl] = useState(null);
+    const [selectedId, setSelectedId] = useState(null);
+
     const { isSmallScreen } = useResponsive();
 
     const [formData, setFormData] = useState({
@@ -67,8 +71,7 @@ const ContactUs = () => {
     return (
         <Box sx={{ py: 5 }}>
             <Header
-                backgroundColor="#26D287E5"
-                backgroundImage={contactImg}
+                backgroundColor="#26D287E5" backgroundImage={contactImg}
                 title="Contact"
                 description="While we're good with our services, there are simpler ways for us to get in touch and answer your questions."
             />
@@ -80,6 +83,17 @@ const ContactUs = () => {
 
                 <Box sx={{ display: 'flex', flexDirection: { xs: 'column', md: 'row' }, gap: 4 }}>
                     {/* Map Section */}
+                    {/* <Box sx={{ flex: 2, minHeight: '450px' }}>
+                        <iframe
+                            src={selectedMapUrl}
+                            width="100%"
+                            height={isSmallScreen ? '450px' : '100%'}
+                            style={{ border: 'none' }}
+                            allowFullScreen=""
+                            loading="lazy"
+                            referrerPolicy="no-referrer-when-downgrade"
+                        ></iframe>
+                    </Box> */}
                     <Box sx={{ flex: 2, minHeight: '450px' }}>
                         <iframe
                             src={selectedMapUrl}
@@ -92,6 +106,7 @@ const ContactUs = () => {
                         ></iframe>
                     </Box>
 
+
                     {/* Contact Cards */}
                     <Box sx={{ flex: 1 }}>
                         {locationsData.map((location) => (
@@ -102,14 +117,10 @@ const ContactUs = () => {
                                     setSelectedId(location.id);
                                 }}
                                 sx={{
-                                    backgroundColor: location.id === selectedId ? '#e0fff5' : location.backgroundColor,
-                                    borderRadius: 2,
-                                    p: 2,
-                                    mb: 1,
-                                    cursor: 'pointer',
-                                    border: '1px solid lightgrey',
-                                    transition: 'background-color 0.3s',
-                                    '&:hover': { backgroundColor: '#f0f0f0' }
+                                    backgroundColor: location.id === selectedId ? '#e0fff5' : '#fff',
+                                    borderRadius: 2, p: 2, mb: 1,
+                                    cursor: 'pointer', border: '1px solid lightgrey', transition: 'background-color 0.3s',
+                                    // '&:hover': { backgroundColor: '#f0f0f0' }
                                 }}
                             >
                                 <Typography variant="h6" fontWeight="bold" gutterBottom>{location.name}</Typography>

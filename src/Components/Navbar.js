@@ -406,7 +406,7 @@ const Navbar = () => {
         { label: 'SERVICES', subItems: ['ML & AI Services'] },
         { label: 'CLIENTS', link: '/our-clients' },
         { label: 'PORTFOLIO', link: '/portfolio' },
-        { label: 'BLOG', link: '/blog' },
+        // { label: 'BLOG', link: '/blog' },
         { label: 'CONTACT US', link: '/contact-us' },
     ];
 
@@ -476,14 +476,15 @@ const Navbar = () => {
     const handleAndClose = (link) => {
         handleCloseMenus(link);
         toggleDrawer(false)();
-        setOpenMain(null); // Optional: reset state when drawer closes
+        setOpenMain(null);
         setSelectedCategory(null);
     };
 
     return (
         <Container>
-            <AppBar position="static" color="transparent" elevation={0} >
-                <Toolbar sx={{ justifyContent: 'space-between' }}>
+            <AppBar position="static" color="transparent" elevation={0}>
+                <Toolbar sx={{ justifyContent: 'space-between' ,padding:'0 !important'}}>
+
                     <Box display="flex" alignItems="center" onClick={() => navigate('/')} sx={{ cursor: "pointer" }}>
                         <img src={logo} alt="Logo" style={{ height: 40, marginRight: 10 }} />
                     </Box>
