@@ -11,7 +11,9 @@ const Home = () => {
     const [open, setOpen] = useState(false);
 
     useEffect(() => {
-        setOpen(true);
+        setTimeout(() => {
+            setOpen(true);
+        }, 1000);
     }, []);
 
     return (
@@ -53,7 +55,7 @@ const Home = () => {
                             },
                         }}
                     >
-                        <CloseIcon sx={{color:'#000'}} />
+                        <CloseIcon sx={{ color: '#ffffff' }} />
                     </IconButton>
 
                     {/* Popup Image */}
