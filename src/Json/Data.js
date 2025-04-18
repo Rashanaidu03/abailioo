@@ -31,6 +31,11 @@ import dgimg4 from '../Assets/Images/dgimg4.png'
 import dgimg5 from '../Assets/Images/dgimg5.png'
 import dgimg6 from '../Assets/Images/dgimg6.png'
 
+import sapimg1 from '../Assets/Images/sapimg1.png'
+import sapimg2 from '../Assets/Images/sapimg2.png'
+import sapimg3 from '../Assets/Images/sapimg3.png'
+import sapimg4 from '../Assets/Images/sapimg4.png'
+
 
 const data = [
     {
@@ -221,7 +226,7 @@ const data = [
         "title": "PHP",
         image: php,
         "paragraphs": [
-            "<p>PHP Development is a versatile yet dynamic programming language used for server-side scripting, primarily designed for website development. As a server-side scripting language, PHP processes on the server before the results are delivered to the user's web browser.</p>",
+            "<p>PHP Development is dynamic programming language used for server-side scripting, primarily designed for website development. As a server-side scripting language, PHP processes on the server before the results are delivered to the user's web browser.</p>",
             "<p>One of the major benefits of PHP is its broad support across various operating systems such as UNIX, Windows, and Linux. Additionally, PHP integrates seamlessly with all major databases like MySQL, dBase, InterBase, FrontBase, ODBC, IBM DB2, PostgreSQL, SQLite, and many others.</p>",
             "<p>Applications built with PHP are scalable and function in a dynamic environment, enabling the development of multifaceted websites. PHP is especially relevant in today’s world of responsive and adaptive websites due to its ease of embedding code directly into HTML.</p>",
             "<p>Two key use cases made with PHP that we find particularly interesting are:</p>",
@@ -368,7 +373,6 @@ const data = [
 
         ]
     },
-
     {
         "slugName": "/services/digital-marketing-and-seo",
         "title": "Social Media Marketing",
@@ -403,99 +407,99 @@ const data = [
     {
         "slugName": "/services/sap-consulting",
         "title": "Top-Tier SAP Consulting Services",
-        // image: prototypeImg,
+        image: sapimg1,
         "paragraphs": [
-            "At Abilio IT Solutions, we understand that businesses need strong, efficient, and flexible solutions to stay competitive. That's why we offer expert SAP consulting services to fuel growth, optimize operations, and ensure you get the most value from your SAP technology investment."
+            "<p>At Abilio IT Solutions, we understand that successful businesses require powerful, efficient, and adaptable solutions to meet their ever-evolving needs. That’s why we’re here to offer you top-tier SAP consulting services that drive growth, streamline operations, and maximize your investment in SAP technology.</p>"
         ]
     },
     {
         "slugName": "/services/sap-consulting",
         "title": "Why Choose Abilio IT Solutions for SAP Consulting?",
-        // image: prototypeImg,
+        image: sapimg2,
         "paragraphs": [
-            "Expertise That Matters: With vast hands-on experience, our SAP consultants are skilled at navigating SAP’s intricate ecosystem. We have the expertise to ensure your SAP projects are completed successfully from start to finish.",
-            "Tailored Solutions: We know that every business has unique needs. Our SAP consulting services are designed to meet those specific needs, helping you derive the maximum benefit from your SAP investment.",
-            "Proven Success: Our success is reflected in the results we deliver. We've partnered with clients across industries to provide smooth SAP implementations, upgrades, and continuous support.",
-            "Comprehensive Offerings: Whether you're planning an SAP implementation, system upgrades, ongoing support, or specialized training, we provide a complete range of services to meet all your SAP requirements."
+            "<p><strong>Expertise That Counts:</strong> With years of hands-on experience, our team of SAP consultants is well-versed in SAP’s intricate ecosystem. We possess the knowledge and skill set to guide you through SAP projects seamlessly.</p>",
+            "<p><strong>Tailored Solutions:</strong> We recognize that no two businesses are the same. Our SAP consulting services are designed to fit your unique requirements, ensuring you get the most value from SAP.</p>",
+            "<p><strong>Proven Success:</strong> Our track record speaks for itself. We’ve partnered with numerous clients across diverse industries, delivering successful SAP implementations, upgrades, and support.</p>",
+            "<p><strong>Full Spectrum of Services:</strong> Whether you’re considering SAP implementation, system upgrades, ongoing support, or tailored training, we offer a comprehensive suite of services to meet your SAP needs.</p>"
         ]
     },
     {
         "slugName": "/services/sap-consulting",
         "title": "Our SAP Consulting Services:",
-        // image: prototypeImg,
+        image: sapimg3,
         "paragraphs": [
-            "SAP Implementation: We specialize in guiding businesses through the complex SAP implementation process, ensuring a smooth transition from initial planning to go-live and beyond.",
-            "SAP Upgrades: Stay ahead by upgrading to the latest SAP versions. Our experts handle the entire process, minimizing disruptions to your operations.",
-            "SAP Support & Maintenance: Rely on us for prompt, reliable support and proactive maintenance, ensuring your SAP environment performs optimally.",
-            "SAP Training: Empower your team with the knowledge and skills necessary to fully leverage your SAP system with our comprehensive training programs."
+            "<p><strong>SAP Implementation:</strong> We specialize in helping businesses navigate the complex process of implementing SAP solutions. From initial planning stages to go-live and beyond, we ensure a seamless transition to SAP systems that align with your business goals.</p>",
+            "<p><strong>SAP Upgrades:</strong> Keep your business at the forefront of technology by upgrading to the latest SAP versions. Our expert consultants will manage the upgrade process, ensuring minimal disruption and maximum benefits for your operations.</p>",
+            "<p><strong>SAP Support & Maintenance:</strong> Count on us for reliable, timely support and proactive maintenance to ensure your SAP environment runs smoothly and efficiently, keeping your business running without interruption.</p>",
+            "<p><strong>SAP Training:</strong> Equip your team with the essential skills and knowledge to optimize your SAP system with our comprehensive, hands-on training programs tailored to meet your specific needs.</p>"
         ]
     },
     {
         "slugName": "/services/sap-consulting",
         "title": "Our Commitment to Your Success:",
-        // image: prototypeImg,
+        image: sapimg4,
         "paragraphs": [
-            "At Abilio IT Solutions, your success is our primary focus. We are dedicated to delivering solutions that improve your competitiveness, enhance productivity, and streamline your business processes. Our consultants work closely with you to understand your goals and challenges, then create and implement SAP solutions tailored to your unique needs."
+            "<p>At Abilio IT Solutions, your success is our top priority. We’re committed to delivering solutions that enhance your competitiveness, drive productivity, and optimize business processes. Our consultants work closely with you to understand your goals and challenges, and then develop and implement SAP solutions tailored to your specific needs.</p>",
+            "<p><strong>Get in Touch:</strong> Ready to take your business to the next level with SAP consulting services? Contact us today to discuss your requirements, receive a personalized quote, or request a consultation. We’re here to answer your questions, provide guidance, and partner with you on your SAP journey.</p>",
+            "<p><strong>Choose Abilio IT Solutions</strong> as your SAP consulting partner and unlock the full potential of your business with SAP. We’re here to help you thrive in the ever-changing world of technology and business.</p>"
         ]
     },
-
-
-
     {
-        "slugName": "/services/sap-consulting",
+        "slugName": "/services/staffing",
         "title": "Top Staff Augmentation Services Providing Company",
         // image: prototypeImg,
         "paragraphs": [
-            "At Abilio IT Solutions, we recognize that thriving businesses need robust, flexible, and forward-thinking technology to keep pace with change. That’s why we deliver premier SAP consulting services designed to fuel growth, optimize operations, and help you get the most out of your SAP investment"
+            "<p>Unlock Your Team’s Full Potential with Abilio IT Solutions</p>",
+            "<p>At Abilio IT Solutions, we understand that successful businesses require powerful, efficient, and adaptable solutions to meet their ever-evolving needs. That’s why we’re here to offer you top-tier SAP consulting services that drive growth, streamline operations, and maximize your investment in SAP technology.</p>"
         ]
     },
 
     {
-        "slugName": "/services/sap-consulting",
+        "slugName": "/services/staffing",
         "title": "Tailored Solutions for Your Unique Needs",
         // image: prototypeImg,
         "paragraphs": [
-            "Whether you're launching a new initiative or looking to enhance your team for sustained growth, Abilio IT Solutions is your reliable partner. Our Staff Augmentation services are thoughtfully crafted to be adaptable and customizable, ensuring a seamless fit with your organization's unique needs. From skilled IT professionals and developers to seasoned project managers and more, we connect you with top-tier talent across a wide range of industries and expertise areas."
+            "<p>Whether you’re embarking on a new project that requires additional support or seeking to bolster your team’s capabilities for long-term growth, Abilio IT Solutions is your trusted partner. Our Staff Augmentation services are meticulously designed to be flexible and customizable, ensuring they align perfectly with your organization’s distinct requirements. From IT specialists and developers to project managers and beyond, we provide access to top-tier talent spanning diverse domains and industries.</p>"
         ]
     },
     {
-        "slugName": "/services/sap-consulting",
+        "slugName": "/services/staffing",
         "title": "Quality Assurance Guaranteed",
         // image: prototypeImg,
         "paragraphs": [
-            "At Abilio IT Solutions, quality is at the heart of everything we do. Every professional we place goes through a meticulous screening process to ensure they meet our highest standards. Through in-depth assessments, structured interviews, and thorough reference checks, we guarantee that you receive only the most qualified and capable experts—ready to deliver immediate value and drive your team’s success."
+            "<p>At Abilio IT Solutions, quality is at the heart of everything we do. Every professional we place goes through a meticulous screening process to ensure they meet our highest standards. Through in-depth assessments, structured interviews, and thorough reference checks, we guarantee that you receive only the most qualified and capable experts—ready to deliver immediate value and drive your team’s success.</p>"
         ]
     },
     {
-        "slugName": "/services/sap-consulting",
+        "slugName": "/services/staffing",
         "title": "Seamless Integration with Your Team",
         // image: prototypeImg,
         "paragraphs": [
-            "At Abilio IT Solutions, we understand that successful team augmentation hinges on smooth integration. Whether our professionals join you on-site or remotely, they adapt effortlessly to your team’s structure and culture—collaborating closely to drive your project forward. You can count on us for streamlined workflows, clear communication, and a cohesive working relationship from day one."
+            "<p>We recognize the importance of seamless integration when augmenting your team. Whether our professionals work on-site or remotely, they seamlessly integrate into your existing team structure, collaborating closely to achieve your project objectives. With Abilio IT Solutions, you can expect nothing less than smooth workflows, effective communication, and a harmonious working relationship every step of the way.</p>"
         ]
     },
     {
-        "slugName": "/services/sap-consulting",
+        "slugName": "/services/staffing",
         "title": "Scalability to Meet Your Evolving Needs",
         // image: prototypeImg,
         "paragraphs": [
-            "In today’s rapidly changing business world, agility is essential. Abilio IT Solutions offers Staff Augmentation services that deliver unmatched flexibility—empowering you to scale your team up or down in response to shifting demands. Whether you're managing a sudden spike in workload or adapting to evolving project needs, our scalable solutions ensure you stay responsive and ahead of the curve."
+            "<p>In today’s fast-paced business environment, agility is key. Our Staff Augmentation services offer unparalleled flexibility, allowing you to scale your team up or down as needed to meet shifting demands. Whether you’re facing a sudden surge in workload or need to adjust staffing levels based on project requirements, Abilio IT Solutions provides the scalability and responsiveness required to keep pace with your organization’s evolving needs.</p>"
         ]
     },
     {
-        "slugName": "/services/sap-consulting",
+        "slugName": "/services/staffing",
         "title": "Continuous Support for Sustainable Success",
         // image: prototypeImg,
         "paragraphs": [
-            "At Abilio IT Solutions, our commitment goes beyond placing top-tier professionals—we’re invested in your long-term success. We offer continuous support and oversight to ensure our augmented staff consistently meet your expectations and deliver outstanding results. With us as your partner, you can trust that your team will always have the guidance and backing needed to perform at their best."
+            "<p>Our commitment to your success doesn’t end with the placement of professionals. We provide ongoing support and supervision to ensure that our augmented staff continues to meet your expectations and deliver exceptional results over the long term. With Abilio IT Solutions by your side, you can rest assured that your team will always receive the support and guidance they need to excel.</p>"
         ]
     },
     {
-        "slugName": "/services/sap-consulting",
+        "slugName": "/services/staffing",
         "title": "Partner with Abilio IT Solutions",
         // image: prototypeImg,
         "paragraphs": [
-            "Unlock your team’s full potential and position your organization for long-term growth with Abilio IT Solutions. Our expert Staff Augmentation services are designed to help you build a high-performing workforce that drives results and gives you a competitive edge. Ready to take your business to the next level? Contact us today to learn how we can support your growth journey with tailored, top-quality talent solutions."
+            "<p>Partner with Abilio IT Solutions to unlock the full potential of your team and drive sustainable success for your organization. Let us help you build a high-performing workforce that propels your business forward and sets you apart from the competition. Contact us today to learn more about our comprehensive Staff Augmentation services and discover how we can support your organization’s growth journey.</p>"
         ]
     }
 ]
