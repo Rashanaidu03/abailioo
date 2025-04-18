@@ -5,7 +5,7 @@ import Testimonial from './Testimonial'
 import HoverRotateIcons from './HoverRotateIcons'
 import { Box, IconButton, Modal } from '@mui/material'
 import CloseIcon from '@mui/icons-material/Close';
-import popupImg from '../../Assets/Images/popupimg.png'
+import popupImg from '../../Assets/Images/popupbackground.png'
 import Clients from './Clients'
 
 const Home = () => {

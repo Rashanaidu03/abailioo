@@ -9,7 +9,7 @@ import ratings from '../../Assets/Images/heroratting.png';
 import springImage2 from '../../Assets/Images/spring2.png';
 import startupImage from '../../Assets/Images/startup.png';
 import msmeImage from '../../Assets/Images/msme.png';
-
+import DoneIcon from '@mui/icons-material/Done';
 import homeAppDevImg from "../../Assets/Images/homeAppDev.png"
 import ArrowForwardIcon from '@mui/icons-material/ArrowForward';
 
@@ -189,7 +189,7 @@ const HeroSection = () => {
                                     'Tech Support'
                                 ].map((item, index) => (
                                     <Box key={index} sx={{ display: 'flex', alignItems: 'center', mb: 1 }}>
-                                        <ArrowForwardIcon sx={{ color: '#26D287', mr: 1 }} />
+                                        <DoneIcon sx={{ color: '#26D287', mr: 1 }} />
                                         <Typography variant="body1">{item}</Typography>
                                     </Box>
                                 ))}

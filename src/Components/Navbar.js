@@ -603,8 +603,6 @@ const Navbar = () => {
                                                 variant="subtitle1"
                                                 fontWeight="bold"
                                                 gutterBottom
-
-
                                                 onClick={() => handleCloseMenus(services[category][0].link)}
                                                 sx={{ cursor: 'pointer', backgroundColor: "#rgba(231, 238, 245, 0.01)", px: 2 }}
                                             >
