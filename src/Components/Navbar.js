@@ -105,9 +105,9 @@ const Navbar = () => {
             { name: 'Ionic Apps Development', link: '/services/mobile-app-development' },
         ],
         'Digital Marketing': [
-            { name: 'Search Engine Optimization', link: '/services/digital-marketing' },
-            { name: 'Social Media Marketing', link: '/services/digital-marketing' },
-            { name: 'Social Media Optimization', link: '/services/digital-marketing' },
+            { name: 'Search Engine Optimization', link: '/services/digital-marketing-and-seo' },
+            { name: 'Social Media Marketing', link: '/services/digital-marketing-and-seo' },
+            { name: 'Social Media Optimization', link: '/services/digital-marketing-and-seo' },
         ],
         'SAP Consulting': [
             { name: 'ABAP Cloud', link: '/services/sap-consulting' },

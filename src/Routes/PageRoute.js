@@ -9,6 +9,8 @@ import AboutUs from '../Pages/AboutUs/AboutUs'
 import BoardofExecutives from '../Pages/BoardofExecutives/BoardofExecutives'
 import DomainExpertise from '../Pages/Domain Expertise/DomainExpertise'
 import Events from '../Pages/Events/Events'
+import OurClients from '../Pages/Clients/OurClients'
+import ContactUs from '../Pages/ContactUs/ContactUs'
 
 const PageRoute = () => {
     return (
@@ -22,10 +24,13 @@ const PageRoute = () => {
                 <Route path='/services/digital-marketing-and-seo' element={<Service />} />
                 <Route path='/services/sap-consulting' element={<Service />} />
                 <Route path='/services/web-development' element={<Service />} />
+                <Route path='/services/staffing' element={<Service />} />
                 <Route path='/about-us' element={<AboutUs />} />
                 <Route path='/board-of-executives' element={<BoardofExecutives />} />
                 <Route path='/domain-expertise' element={<DomainExpertise />} />
                 <Route path='/our-events' element={<Events />} />
+                <Route path='/our-clients' element={<OurClients/>}/>
+                <Route path='/contact-us' element={<ContactUs/>}/>
             </Routes>
             <Footer />
         </Box>

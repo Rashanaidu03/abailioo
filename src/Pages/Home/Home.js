@@ -6,6 +6,7 @@ import HoverRotateIcons from './HoverRotateIcons'
 import { Box, IconButton, Modal } from '@mui/material'
 import CloseIcon from '@mui/icons-material/Close';
 import popupImg from '../../Assets/Images/popupimg.png'
+import Clients from './Clients'
 
 const Home = () => {
     const [open, setOpen] = useState(false);
@@ -23,6 +24,7 @@ const Home = () => {
             <HoverRotateIcons />
             <WhyChooseUs />
             <Testimonial />
+            <Clients/>
 
             {/* Modal Popup */}
             <Modal
