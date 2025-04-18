@@ -404,7 +404,7 @@ const Navbar = () => {
         { label: 'HOME', link: "/" },
         { label: 'OUR COMPANY', subItems: ["About Us"] },
         { label: 'SERVICES', subItems: ['ML & AI Services'] },
-        { label: 'CLIENTS', link: '/clients' },
+        { label: 'CLIENTS', link: '/our-clients' },
         { label: 'PORTFOLIO', link: '/portfolio' },
         { label: 'BLOG', link: '/blog' },
         { label: 'CONTACT US', link: '/contact-us' },

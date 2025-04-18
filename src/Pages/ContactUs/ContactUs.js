@@ -11,7 +11,7 @@ const locationsData = [
     {
         id: 1,
         name: "Head Office",
-        address: "#303B Images Capital Park, Silicon Valley, Madhapur Hyderabad – 500081",
+        address: "#102A Images Capital Park, Silicon Valley, Madhapur Hyderabad – 500081",
         email: "info@abilioit.com",
         phone: "040-40261333",
         backgroundColor: "#e0fff5",
