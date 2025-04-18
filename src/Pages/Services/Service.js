@@ -41,63 +41,90 @@ const Service = () => {
 
     return (
         <Container>
-            <Box sx={{ paddingY: 3 }}>
-                {filterData.length > 0 ? (
-                    filterData.map((item, index) => {
-                        const isOdd = (index + 1) % 2 !== 0;
+            <Box sx={{ paddingY: isSmallScreen ? 0 : 3 }}>
+  {filterData.length > 0 ? (
+    filterData.map((item, index) => {
+      const isOdd = (index + 1) % 2 !== 0;
 
-                        return (
-                            <Paper
-                                key={index}
-                                sx={{
-                                    padding: 2,
-                                    marginBottom: 3,
-                                    display: 'flex',
-                                    flexDirection: isOdd ? 'row-reverse' : 'row',
-                                    justifyContent: 'space-between',
-                                    alignItems: 'center'
-                                }}
-                            >
-                                {item.image && <Box sx={{ flex: 1, display: 'flex', justifyContent: 'center' }}>
-                                    <img src={item.image} width="80%" alt="Service" draggable={false} />
-                                </Box>}
-                                <Box sx={{ flex: 1.1, paddingLeft: 2 }}>
-                                    <Typography
-                                        variant="h5"
-                                        sx={{
-                                            fontWeight: 'bold',
-                                            lineHeight: 1.5,
-                                            fontSize: '27px',
-                                            mb: 1,
-                                            '&::after': {
-                                                content: '""',
-                                                display: 'block',
-                                                width: '100px',
-                                                borderBottom: '3px solid #FF8900',
-                                                marginBottom: '-3px'
-                                            },
-                                            textDecoration: 'none'
-                                        }}
-                                    >
-                                        {item.title}
-                                    </Typography>
-                                    {item.paragraphs.map((para, idx) => (
-                                        <div
-                                            key={idx}
-                                            style={{ paddingLeft: '0px' }}
-                                            dangerouslySetInnerHTML={{ __html: para }}
-                                        />
-                                    ))}
-                                </Box>
-                            </Paper>
-                        );
-                    })
-                ) : (
-                    <Typography variant="h6" color="textSecondary">
-                        No content found for this service.
-                    </Typography>
-                )}
+      return (
+        <Paper
+          key={index}
+          sx={{
+            padding: isSmallScreen ? 2 : 2,
+            marginBottom: 3,
+            display: 'flex',
+            flexDirection: {
+              xs: 'column', // Mobile: column layout
+              md: isOdd ? 'row-reverse' : 'row' // Desktop: alternating row/row-reverse
+            },
+            justifyContent: 'space-between',
+            alignItems: 'center'
+          }}
+        >
+          {item.image && (
+            <Box
+              sx={{
+                flex: 1,
+                display: 'flex',
+                justifyContent: 'center',
+                width: { xs: '100%', md: 'auto' }, // Full width on mobile
+                mb: { xs: 2, md: 0 } // Add spacing below image in mobile
+              }}
+            >
+              <img
+                src={item.image}
+                width="80%"
+                alt="Service"
+                draggable={false}
+              />
             </Box>
+          )}
+
+          <Box
+            sx={{
+              flex: 1.1,
+              paddingLeft: isSmallScreen ? 0 : 2,
+              width: { xs: '100%', md: 'auto' } // Full width on mobile
+            }}
+          >
+            <Typography
+              variant="h5"
+              sx={{
+                fontWeight: 'bold',
+                lineHeight: 1.5,
+                fontSize: '27px',
+                mb: 1,
+                '&::after': {
+                  content: '""',
+                  display: 'block',
+                  width: '100px',
+                  borderBottom: '3px solid #FF8900',
+                  marginBottom: '-3px'
+                },
+                textDecoration: 'none'
+              }}
+            >
+              {item.title}
+            </Typography>
+
+            {item.paragraphs.map((para, idx) => (
+              <div
+                key={idx}
+                style={{ paddingLeft: '0px' }}
+                dangerouslySetInnerHTML={{ __html: para }}
+              />
+            ))}
+          </Box>
+        </Paper>
+      );
+    })
+  ) : (
+    <Typography variant="h6" color="textSecondary">
+      No content found for this service.
+    </Typography>
+  )}
+</Box>
+
 
             {filteredProcess.length > 0 && (
                 <Box>
