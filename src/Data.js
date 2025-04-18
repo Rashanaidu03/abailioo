@@ -4,121 +4,143 @@ import js from './Assets/Images/js.png'
 import mongo from './Assets/Images/mongo.png'
 import react from './Assets/Images/react.png'
 import php from './Assets/Images/php.png'
+
 import appdev1 from './Assets/Images/appdev1.png'
 import appdev2 from './Assets/Images/appdev2.png'
 import appdev3 from './Assets/Images/appdev3.png'
 import appdev4 from './Assets/Images/appdev4.png'
 import appdev5 from './Assets/Images/appdev5.png'
 
+import mlimg1 from './Assets/Images/mlimg1.png'
+import mlimg2 from './Assets/Images/mlimg2.png'
+import mlimg3 from './Assets/Images/mlimg3.png'
+import mlimg4 from './Assets/Images/mlimg4.png'
+import mlimg5 from './Assets/Images/mlimg5.png'
+import mlimg6 from './Assets/Images/mlimg6.png'
+
+import uiimg from './Assets/Images/uiimg1.png'
+import uiimg2 from './Assets/Images/uiimg2.png'
+import uiimg3 from './Assets/Images/uiimg3.png'
+import uiimg4 from './Assets/Images/uiimg4.png'
+import uiimg5 from './Assets/Images/uiimg5.png'
+
+import dgimg1 from './Assets/Images/dgimg1.png'
+import dgimg2 from './Assets/Images/dgimg2.png'
+import dgimg3 from './Assets/Images/dgimg3.png'
+import dgimg4 from './Assets/Images/dgimg4.png'
+import dgimg5 from './Assets/Images/dgimg5.png'
+import dgimg6 from './Assets/Images/dgimg6.png'
+
 
 const data = [
-
-    {
-        "title": "Prototypes",
-        "slugName": "/services/ux-ui-design",
-        // image: prototypeImg,
-        "paragraphs": [
-            "Once the page layouts are finalized, the next critical step is to evaluate the user experience (UX) to ensure that the design concepts and user flows align with our intended goals and expectations. At this stage, we develop medium-fidelity prototypes that include interactions, animations, and flow simulations, allowing us to conduct real usability testing to validate design decisions.",
-            "This proactive process helps identify potential usability challenges and weak areas well before the product reaches launch. During prototyping, scenario-based testing plays a key role, as we map out every possible customer journey and step into the user’s shoes to understand their behaviors and interactions with the interface.",
-            "This allows us to identify and resolve issues early, ensuring that each path a user might take is intuitive and seamless. At Abilio, we strongly believe in the value of prototyping because it significantly enhances the quality of a website. By testing the user flow and experience in advance, we can address design flaws before development begins.",
-            "Additionally, prototyping allows for cost-effective iterations, enabling continuous refinement based on user insights and behavior without the high expense of post-development changes. It also creates space for constructive feedback, as exposing a working prototype to real users often reveals expectations, preferences, and potential gaps.",
-            "Ultimately, this approach offers clients a clear and collaborative view of the design’s progress, acting as a transparent bridge between wireframes and the final product, rather than leaving the entire transformation hidden behind the scenes."
-        ]
-    },
     {
         "slugName": "/services/ux-ui-design",
         "title": "Award Winning UI/UX Design Company",
-        // image: prototypeImg,
+        image: uiimg,
         "paragraphs": [
-            "Abilio is a recognized leader in the design and development industry, known for our sharp focus on customer experience and satisfaction. Every website we create is thoughtfully designed and meticulously developed to meet the highest standards. Backed by a team of over 70 skilled professionals with a combined experience of more than 10 years, we have successfully delivered some of India’s most prominent websites.",
-            "As a dedicated mobile app development company, we take the time to thoroughly understand our clients' needs and collaborate closely to transform their ideas into reality. Our processes are both rigorous and agile, ensuring that we meet deadlines without compromising on quality.",
-            "With over a decade of expertise in UI/UX design, we recognize that every design should serve the end user. Our approach is centered around understanding your users — their goals, preferences, and behaviors — allowing us to craft solutions that are intuitive, engaging, and easy to adopt. Our mission is to simplify complexity, creating products that feel natural and effortless to navigate.",
-            "At Abilio, every project undergoes multiple rounds of internal reviews before reaching our clients. This ensures that the final product meets our quality benchmarks and offers a seamless, user-friendly experience."
+            "<p>At Abilio IT Solutions, we are a market leader within the design and development space. Known for our keen eye towards customer experience and satisfaction, every website we craft has been carefully designed and developed. With a team of over 70 individuals, with experience spanning over 10 years, we have produced some of the leading websites in India.</p>",
+            "<p>As a mobile app development company, we understand client needs in detail and then work together to produce the desired results. Our processes are stringent and yet rapid, to ensure that we meet deadlines.</p>",
+            "<p>With 10 years of experience in UI/UX design, we understand that design is created for and meant to cater to the user. We are here to make what’s best for them. We take our time to understand the user, their personality, their needs, and their requirements. Whatever product we create has been well-thought-out and designed for easy adoption by your user. Our goal is to make the product so simple that it is intuitive, clean, and easy to navigate.</p>",
+            "<p>Within Abilio IT Solutions, before we submit the deliverable to a client, we follow multiple rounds of internal checks to ensure quality across individuals, making sure it is as user-friendly as possible before the final product is submitted.</p>"
+        ]
+
+    },
+    {
+        "title": "Prototypes",
+        "slugName": "/services/ux-ui-design",
+        image: uiimg2,
+        "paragraphs": [
+            "<p>Once we’ve finalised on the page layouts, it’s now time to check the UX aspect of it. Within this section, we test design concepts and flows ensuring they are in line with our thoughts and goals.</p>",
+            "<p>Here we undertake medium-level prototypes where we incorporate interactions, animations, and flows to conduct actual usability testing for validation. This process helps foresee usability issues before launch and highlights weak spots in the design. When prototyping, scenario testing is a rigorous process wherein we map out every possible customer journey flow.</p>",
+            "<p>We put ourselves in the user’s shoes, understanding how they react and interact with the interface. Any potential issues are addressed and corrected at this stage. We ensure we go through every possible route to preempt the user’s steps and actions.</p>",
+            "<p>Here are some of the reasons why we at Abilio prefer prototyping. For starters, prototyping helps enhance the quality of any website. By conducting usability tests and seeing how the user flows function, we can check all aspects of user behaviour before development.</p>",
+            "<p>Secondly, iteration occurs at a lower cost with prototypes. It is advisable to create prototypes before jumping into development because the more you iterate, the more you can see what your users see/want since it’s a simulation. Prototyping allows the developer to quickly demonstrate (or walkthrough) a system or part of it.</p>",
+            "<p>Thirdly, feedback is an important part of the prototyping process. By exposing the working prototype to the users, you can discover their expectations and identify any gaps in the design.</p>",
+            "<p>This entire prototyping exercise is conducted so clients can see a middle step in the design process, rather than us working behind the scenes from wireframe to final design.</p>"
         ]
     },
     {
         "slugName": "/services/ux-ui-design",
         "title": "Wireframes",
-        // "image": wirePhase_img,
+        "image": uiimg3,
         "paragraphs": [
-            "At Abilio, our mission is to deliver high-quality solutions focused on addressing user pain points and providing a seamless user experience throughout the entire process.",
-            "A wireframe is a basic, black-and-white layout that outlines the placement and size of elements. It serves as the first step in the design process, free from color, fonts, or branding. Essentially, it's a plan that guides us toward the final product.",
-            "The first deliverable a client receives after these initial activities is a wireframe. Using tools like Photoshop, InDesign, or Illustrator, we provide low-fidelity wireframes that serve as a foundation for conveying layouts and user flows.",
-            "Our design process begins with extensive internal brainstorming sessions to deeply understand customer pain points, needs, and priorities. From card sorting to mind mapping, every aspect—buttons, flows, processes—is carefully planned and executed with intent.",
-            "Wireframing is a mandatory first step for us at Abilio, as we’ve seen the significant benefits it brings. It’s an essential part of getting closer to the final product.",
-            "Visualization of Ideas: Wireframes help us translate abstract ideas into something tangible, giving us a clear visual representation of what the website or app will look like."
+            "<p>At Abilio IT Solutions, we aim to be a high-quality agency that solves for the user, addressing every pain point and providing a smooth user experience throughout the entire process.</p>",
+            "<p>A wireframe is a simple black and white layout that outlines the size and placement of elements. It is the first step in the design process and therefore lacks color, fonts, or branding. It’s a plan of action that’s going to lead us to the final deliverable.</p>",
+            "<p>Our first deliverable that a client receives after these activities are conducted is a wireframe. Using tools like Photoshop, InDesign, and Illustrator, we provide low-fidelity wireframes as a starting point to convey layouts and flows.</p>",
+            "<p>As we begin the design process, we go through rigorous in-house brainstorming sessions. This ensures we are drilling down into customer pain points, needs, and necessities. From card sorting to mind maps, each process, button, flow, and more are decided with intention.</p>",
+            "<p>Wireframing is a mandatory first step for us at Abilio because we’ve seen the benefits it brings. Wireframes are an essential step in getting closer to producing and delivering the final product.</p>",
+            "<ul><li>It helps us translate thoughts and ideas onto paper, visualizing what the website or app will look like. This is an important step in turning something intangible into something tangible.</li><li>It helps clients and us focus on usability. Our wireframes start with low fidelity and then move into high fidelity. This allows us to objectively assess the website’s ease of use, user flow, navigation, and item placement. It also speeds up the design-to-development process when it’s low fidelity.</li><li>When creating wireframes, we aim to spend the most time on this stage. This helps design and development teams understand exactly what needs to be done in detail and with extreme clarity. The more we iterate, the closer we get to the final product with the client.</li></ul>"
         ]
     },
     {
         "slugName": "/services/ux-ui-design",
         "title": "Mobile Application Design",
-        // "image": Application_Design_img,
+        "image": uiimg4,
         "paragraphs": [
-            "In today’s world, nearly everyone has a cellphone, highlighting the growing demand for mobile applications.",
-            "At Abilio, we've successfully delivered over 150 mobile app projects across diverse industries, including health tech, food tech, and e-commerce. Whether building native or cross-platform apps, we tailor our solutions to meet your specific requirements.",
-            "Our cross-industry experience, combined with an understanding of how people interact with technology, enables us to design apps that cater to both niche and mass markets. We’re committed to ensuring that your app stands out in today’s competitive landscape.",
-            "Whether for Android or iOS, we ensure a seamless user experience and consistent functionality across devices. While some apps may vary in features depending on the platform, we give you full control over what functionality is displayed and how it’s showcased to your users.",
-            "In terms of testing, we conduct thorough in-house testing using the latest phones and gadgets. Understanding the importance of a mobile-first approach, we’re quick to invest in new tech to ensure your app performs as expected on all devices.",
-            "Once testing is complete, we focus on debugging — a meticulous process that requires precision and expertise. Given our experience in development and bug-fixing, this has become a streamlined process, ensuring your app is flawless before it’s released. By the time it reaches your users, it’s been rigorously tested and refined for the highest quality performance."
+            "<p>Every single person we interact with nowadays has a cellphone, which demonstrates the demand for mobile applications.</p>",
+            "<p>At Abilio IT Solutions, we’ve worked on over 150+ mobile application projects spanning industries – from health tech to food tech and e-commerce. For these projects, we have built native and cross-platform apps to meet your specific requirements.</p>",
+            "<p>Working across industries and with varying levels of development needs, we have a deep understanding of how humans interact with technology. Whether it's an app for a niche market or one that serves a mass-market audience, we provide the competitiveness your app needs.</p>",
+            "<p>Whether on an Android or iPhone device, we ensure that the functionality and usability follow the same flow. Some mobile apps, depending on the device, can have more or less functionality, meaning that the design process and showcase to the customer are entirely in the company’s hands. You can decide what and where to show specific functionality.</p>",
+            "<p>When it comes to testing, we have the capability to test in-house with the latest phones and gadgets. We understand that mobile-first requires much more responsiveness and adaptability, which is why we are often the first purchasers of new tech, ensuring that your app renders correctly.</p>",
+            "<p>Once testing is complete, the next step is debugging. This is a tedious process that requires critical thinking and an eye for bugs. Sometimes, bugs can span a couple of lines to half a page. Given our expertise in development and bug-fixing, it has become a simple and straightforward process. It is one that we mandate before the app is shipped. This ensures that by the time it reaches your users, it has been thoroughly tested, fixed, and meets the highest quality standards possible.</p>"
         ]
     },
     {
         "slugName": "/services/ux-ui-design",
         "title": "Web Application Design",
-        // "image": Application_Design_img,
+        "image": uiimg5,
         "paragraphs": [
-            "Website design is a crucial element of your business strategy and serves as a powerful tool to attract, educate, and inform consumers about your products and services. Every visitor to your website presents an opportunity to convert them into a lead and, ultimately, a customer — which is why we believe it forms both the first and lasting impression for any visitor.",
-            "When designing for the web, we understand the importance of key elements such as landing pages, contact forms, and calls to action (CTAs). Our design team, with experience working with over 100 clients both locally and internationally, is well-equipped to meet your specific needs. As web design continues to evolve, so too do our development methods.",
-            "A critical aspect of web design is typography and content structuring. These elements have a significant impact on readability and the flow of information. Even a page with substantial content can remain user-friendly if it’s organized effectively. We focus carefully on how content is structured on each page to ensure users can easily engage with and absorb the information presented.",
-            "Our goal throughout the design process is to create a user experience that adds value at every step. At Abilio, we continually strive to stay ahead of industry trends, from platforms like Drupal and WordPress to core technologies such as JavaScript, HTML, CSS, jQuery, and XML."
+            "<p>Website design is a fundamental part of business and a strategic tool you can use to attract, educate, and inform consumers of your offerings. Any traffic on your website can convert into a lead and into a customer – that’s why we believe it is the first and last impression a visitor has.</p>",
+            "<p>When designing for the web, we understand the requirements of landing pages, contact forms, CTAs, and much more! Our design team, which has worked with over 100+ customers internationally and locally, understands your exact requirements. As web design has evolved, so have the ways of development.</p>",
+            "<p>One major aspect that needs to be taken care of when designing for the web is typography and content templatization. These two factors play a significant role when the design is being created. Typography and content on a page greatly impact readability as well as reading flow. A page with too much content, if laid out correctly, will not overwhelm the user. We pay extra attention to the content and structuring on each page – ensuring our users are able to engage with and read the content provided to them.</p>",
+            "<p>Our goal through the design process is to develop a User Experience that delivers value at every step. We at Abilio IT Solutions take constant efforts to educate ourselves with the latest in the market – from Drupal/WordPress to Java, HTML, and CSS (including JQuery and XML).</p>"
         ]
     },
     {
         "slugName": "/services/ml-ai-services",
         "title": "Artificial Intelligence & Machine Learning",
-        // image: prototypeImg,
+        image: mlimg1,
         "paragraphs": [
-            "At Abilio IT Solutions, we lead the way in AI and Machine Learning innovation, delivering transformative solutions that reshape business processes and open new doors for growth. Our AI/ML services empower organizations to convert data into actionable insights, automate intricate tasks, and build intelligent systems that evolve alongside your goals. Whether you're focused on elevating customer experiences, optimizing operations, or making smarter, data-driven decisions — our expertise is designed to meet your unique challenges."
+            "<p>At Abilio IT Solutions, we lead the way in AI and Machine Learning innovation, delivering advanced solutions that transform business processes and open doors to new opportunities. Our AI/ML services are crafted to help businesses harness the power of data, automate intricate workflows, and build intelligent systems that learn and evolve over time.</p>",
+            "<p>Whether your goal is to elevate customer experiences, optimize operational efficiency, or enable more informed, data-driven decisions, our AI/ML solutions are customized to meet your unique needs and drive measurable results.</p>"
         ]
+
     },
     {
         "slugName": "/services/ml-ai-services",
         "title": "Machine Learning Development",
-        // image: prototypeImg,
+        image: mlimg2,
         "paragraphs": [
-            "At Abilio IT Solutions, we are pioneers in AI and Machine Learning, offering cutting-edge solutions that redefine business workflows and unlock new growth opportunities. Our AI/ML services help businesses transform data into meaningful insights, automate complex processes, and develop intelligent systems that grow and adapt with your evolving needs. Whether your goal is to enhance customer engagement, streamline operations, or make more informed, data-driven decisions — our expertise is crafted to address your specific challenges."
+            "<p>At Abilio IT Solutions, our Machine Learning Development services empower businesses to transform raw data into actionable insights that drive growth and innovation. Our expert team of data scientists and engineers builds tailored machine learning models that uncover patterns, trends, and predictive intelligence to enhance strategic decision-making. We utilize a wide array of machine learning methodologies—including supervised, unsupervised, and reinforcement learning, as well as neural networks—to deliver solutions that anticipate outcomes, personalize user experiences, and streamline operations. From predictive maintenance in manufacturing to intelligent recommendation systems in e-commerce, our machine learning capabilities help businesses increase efficiency, reduce operational costs, and maintain a competitive edge in their industries.</p>"
         ]
     },
     {
         "slugName": "/services/ml-ai-services",
         "title": "Predictive Analytics",
-        // image: prototypeImg,
+        image: mlimg3,
         "paragraphs": [
-            "In today’s data-centric landscape, the ability to predict future trends is a powerful competitive advantage. Our Predictive Analytics services harness historical data and advanced machine learning algorithms to forecast outcomes, enabling businesses to make proactive, well-informed decisions. We develop predictive models that analyze diverse variables, helping organizations optimize inventory, reduce customer churn, and refine marketing strategies based on behavioral insights. From finance and healthcare to retail, industries rely on our solutions for precise forecasting in areas like risk management, customer acquisition, and supply chain optimization. With our expertise, businesses can transform raw data into actionable strategies, boosting their agility and readiness for emerging opportunities."
-        ]
+            "<p>At Abilio IT Solutions, we understand the power of foresight in today’s data-driven landscape. Our Predictive Analytics services harness historical data and advanced machine learning algorithms to deliver accurate forecasts that drive smarter business decisions. By building robust predictive models, we help companies optimize inventory, reduce customer churn, and personalize marketing strategies based on real-time behavior and trends. From finance and healthcare to retail, our solutions empower industries with actionable insights for risk management, customer engagement, and supply chain optimization. With our expertise, raw data becomes a strategic asset—enabling businesses to stay agile, proactive, and ahead of the curve.</p>"]
     },
     {
         "slugName": "/services/ml-ai-services",
         "title": "Natural Language Processing",
-        // image: prototypeImg,
+        image: mlimg4,
         "paragraphs": [
-            "At Abilio IT Solutions, our Natural Language Processing (NLP) services help businesses unlock meaningful insights from text, voice, and language data. NLP equips systems to understand, interpret, and respond to human language, turning unstructured data into strategic value. We design NLP-driven solutions for tasks like sentiment analysis, entity recognition, machine translation, and document classification — enabling businesses to automate customer support, gauge brand sentiment, and enhance content recommendations. Our NLP expertise improves human-computer interaction, creating more intuitive and personalized customer experiences. Whether you're building a virtual assistant or developing advanced text analysis tools, our NLP solutions empower your business to understand and connect with your audience more effectively."
-        ]
+            "<p>At Abilio IT Solutions, our Natural Language Processing (NLP) solutions empower businesses to extract actionable insights from text, voice, and language data. NLP enables systems to understand, interpret, and respond to human language, converting unstructured information into meaningful intelligence. We develop advanced NLP applications for sentiment analysis, entity recognition, machine translation, and document classification—helping organizations automate customer service, gauge brand sentiment, and deliver smarter content recommendations. Our goal is to enhance human-computer interaction by making digital experiences more intuitive and personalized. Whether you're looking to build a virtual assistant or deploy a powerful text analysis tool, our NLP services are designed to help businesses better understand and engage with their customers.</p>"]
     },
     {
         "slugName": "/services/ml-ai-services",
         "title": "Computer Vision Solutions",
-        // image: prototypeImg,
+        image: mlimg5,
         "paragraphs": [
-            "At Abilio IT Solutions, we specialize in Computer Vision — a powerful branch of AI that enables machines to interpret and process visual information from their surroundings. Our Computer Vision solutions harness deep learning techniques to drive applications such as facial recognition, object detection, and image classification, revolutionizing the way businesses capture and utilize visual data. From supporting early disease detection through medical image diagnostics in healthcare to enhancing retail experiences with visual search and automated checkout, our solutions deliver real-world impact across industries. With tailored Computer Vision services, we help businesses automate visual workflows, minimize errors, and unlock new opportunities through intelligent image and video analysis."
-        ]
+            "<p>Abilio IT Solutions specializes in Computer Vision, a branch of AI that empowers machines to interpret and process visual data from the surrounding environment. Our Computer Vision solutions utilize deep learning techniques to power applications such as facial recognition, object detection, and image classification—revolutionizing how businesses extract value from visual inputs. In healthcare, we support medical image diagnostics for early disease detection, while in retail, our solutions enhance customer experiences through visual search and automated checkout systems. With our deep expertise, we develop tailored computer vision solutions that automate operations, reduce human error, and unlock new potential from visual data across industries.</p>"]
     },
     {
         "slugName": "/services/ml-ai-services",
         "title": "Business Intelligence (BI) & Analytics",
-        // image: prototypeImg,
+        image: mlimg6,
         "paragraphs": [
-            "Business Intelligence (BI) plays a vital role in transforming raw data into actionable insights that support strategic decision-making. At Abilio IT Solutions, our BI & Analytics services equip organizations with advanced tools to visualize data, track key performance indicators, and gain a comprehensive understanding of their operations. We design customized dashboards and reports that deliver real-time insights, helping businesses monitor performance, uncover new opportunities, and address challenges proactively. Our BI solutions are built to be scalable, secure, and adaptable to industry-specific needs, ensuring that decision-makers at every level have access to accurate and relevant data. From finance to retail, our BI services enable organizations to turn data into a competitive edge — driving growth, enhancing efficiency, and maximizing profitability."
+            "<p>Business Intelligence (BI) plays a vital role in transforming data into actionable insights that support strategic decision-making. At Abilio IT Solutions, our BI & Analytics services equip organizations with advanced tools to visualize data, monitor key performance indicators, and gain comprehensive operational visibility. We develop custom dashboards and reports that deliver real-time insights, enabling businesses to track progress, uncover opportunities, and respond to challenges promptly. Designed to be scalable and secure, our BI solutions are tailored to meet the unique needs of various industries, ensuring informed decision-making at every organizational level. From finance to retail, our BI services empower companies to convert data into strategic assets that drive growth, efficiency, and profitability.</p>"
         ]
     },
     {
@@ -126,12 +148,12 @@ const data = [
         "title": "Best Leading Web Development Company",
         image: webmain,
         "paragraphs": [
-            "Google is the key platform where businesses can be discovered, making it essential to establish a strong presence there. We specialize in developing web apps that provide operational efficiency and the independence to showcase your product in the best possible way.",
-            "Since our inception, we have partnered with businesses of all sizes to ensure their web apps stand out in the market. Our approach focuses on understanding your unique business needs and tailoring solutions accordingly.",
-            "We have experience building everything from simple content management systems to complex e-commerce websites, always ensuring the highest quality and efficiency in our web app development.",
-            "We handle both Frontend and Backend Development, delivering visually engaging front-end experiences and robust back-end solutions capable of managing high volumes. Our agile development and DevOps practices are designed to minimize risk and ensure the delivery of reliable applications that satisfy both clients and users.",
-            "Our technology stack includes Python, MongoDB, Angular, React, and Node.js. On the back end, we work with platforms like WordPress, Joomla, Drupal, Magento2, and WooCommerce.",
-            "For database management, we utilize SQL and NoSQL databases (MongoDB, Redis, CloudDB), WebSockets, Phantom.js, Cassandra, and Postgres."
+            "<p>Google is the key platform where businesses can be discovered, making it essential to establish a strong presence there. We specialize in developing web apps that provide operational efficiency and the independence to showcase your product in the best possible way.</p>",
+            "<p>Since our inception, we have partnered with businesses of all sizes to ensure their web apps stand out in the market. Our approach focuses on understanding your unique business needs and tailoring solutions accordingly.</p>",
+            "<p>We have experience building everything from simple content management systems to complex e-commerce websites, always ensuring the highest quality and efficiency in our web app development.</p>",
+            "<p>We handle both Frontend and Backend Development, delivering visually engaging front-end experiences and robust back-end solutions capable of managing high volumes. Our agile development and DevOps practices are designed to minimize risk and ensure the delivery of reliable applications that satisfy both clients and users.</p>",
+            "<p>Our technology stack includes Python, MongoDB, Angular, React, and Node.js. On the back end, we work with platforms like WordPress, Joomla, Drupal, Magento2, and WooCommerce.</p>",
+            "<p>For database management, we utilize SQL and NoSQL databases (MongoDB, Redis, CloudDB), WebSockets, Phantom.js, Cassandra, and Postgres.</p>"
         ]
     },
     {
@@ -139,214 +161,243 @@ const data = [
         "title": "Angular",
         image: angular,
         "paragraphs": [
-            "AngularJS is a framework developed and maintained by Google, enabling the creation of interactive and dynamic UIs for websites and mobile apps. Primarily used for Single Page Applications (SPA), AngularJS allows us to build using only HTML, CSS, and JavaScript.",
-            "We deliver high-quality designs that are easy to maintain and test across multiple devices.",
-            "By combining AngularJS with other popular JavaScript frameworks such as Ember.js, Backbone.js, and Node.js, we are capable of developing cross-platform web and mobile apps.",
-            "When building applications with RESTful APIs, AngularJS is our framework of choice for several reasons. It excels in real-time web applications that require interaction, making it ideal for marketing and sales use cases. Additionally, AngularJS handles a high volume of I/O requests (e.g., database calls) efficiently, scaling well for large applications.",
-            "AngularJS offers powerful two-way data binding, which is particularly beneficial when managing large amounts of code. It effectively handles the linkage between the DOM and the model on both ends, ensuring smooth performance.",
-            "Our team of domain experts has successfully built scalable, interactive, and dynamic Angular-based web apps. Using this framework, we enable our programmers, designers, and developers to easily customize requirements and deliver exactly what you need.",
-            "We are also familiar with tools like Karma, Djangular, Mocha.js, and WebStorm to enhance our development process.",
-            "At Abilio, we are committed to providing an exceptional experience and ensuring the highest quality output."
+            "<p>AngularJS is a framework developed and maintained by Google, allowing us to build interactive and dynamic user interfaces for websites and mobile apps. It is primarily used for Single Page Application (SPA) projects, enabling us to build applications using only HTML, CSS, and JavaScript.</p>",
+            "<p>We deliver superior quality designs that are easy to maintain and test across multiple devices.</p>",
+            "<p>Using AngularJS in conjunction with other popular JavaScript frameworks such as Ember.js, Backbone.js, and Node.js, we create cross-platform apps for both web and mobile.</p>",
+            "<p>When building applications with RESTful APIs, AngularJS is the language of choice for various reasons. First, it is ideal for real-time web apps that enable interaction and are useful in marketing and sales. Second, if you're developing an application with numerous I/O requests (e.g., database interactions), Angular scales efficiently.</p>",
+            "<p>AngularJS supports two-way data binding, which is particularly advantageous when working with large amounts of code. It efficiently handles the linkages between the DOM and the model on both ends.</p>",
+            "<p>Our team of domain experts has built high-quality Angular-based web apps that are scalable, interactive, and dynamic. Using this framework, we ensure our team of programmers, designers, and developers can easily customize requirements and build exactly what you're looking for.</p>",
+            "<p>We are familiar with a variety of tools, including Karma, Djangular, Mocha.js, and WebStorm, to streamline our development process.</p>",
+            "<p>At Abilio, we provide a great experience and assurance of high-quality output in all our Angular projects.</p>"
         ]
+
     },
     {
         "slugName": "/services/web-development",
         "title": "React JS",
         image: react,
         "paragraphs": [
-            "React JS, a framework originally developed by Facebook and now managed by the community, is one of the most flexible and powerful tools for building user interfaces. It is designed for high-performance UI development, where speed, scalability, and simplicity are essential. React uses JSX, a syntax that resembles HTML but works seamlessly within JavaScript.",
-            "React JS is a component-based architecture, where UI components are combined to build pages. This modular approach allows designers and developers the flexibility to explore, create, and experiment with various elements. Each component represents a distinct part of a page, making the development process more manageable and organized.",
-            "This structured approach offers numerous benefits for both design and development teams. Each element or object is named, which makes it easier to distinguish between different use cases and functionalities.",
-            "React JS is particularly well-suited for iterative development and brainstorming. Its componentized nature makes it easy to modify individual parts of a page without affecting the entire structure. Whether you’re adding, modifying, or deleting components, React simplifies the process.",
-            "For testing, React JS is highly efficient because each component is self-contained and functions as an independent unit. This makes it easier to test individual components for usability and bugs, rather than testing the entire page at once. React’s design and implementation make it straightforward for testers to identify and resolve issues quickly.",
-            "In React JS development, we frequently use tools and modules like Browserify, Require JS, EcmaScript 6, and Babel to streamline the process."
+            "<p>React JS, a framework initially created by Facebook and now maintained by a vibrant community, stands out as one of the most flexible and powerful technologies for web development. It is specifically designed for developing premier user interfaces that require fast updates, scalability, and simplicity. React uses JSX, a syntax that resembles HTML but operates inside JavaScript, making it unique in its approach.</p>",
+            "<p>React JS follows a structure-based design methodology, where user interface components work together to form pages. This modular approach allows designers and developers the freedom to break down and rebuild parts of the interface, encouraging creativity and experimentation. Each component represents a specific piece of the page, making it easy to manage and reuse.</p>",
+            "<p>This structured approach brings several benefits to design and development teams. Each element or object is uniquely named, making it easier to manage different use cases and understand the purpose of each component.</p>",
+            "<p>During the development process, React JS is ideal for iterative design and idea building. Thanks to its componentized structure, developers can easily modify, add, or remove individual parts of the application without affecting the entire page, streamlining the development process.</p>",
+            "<p>When it comes to testing, React JS offers a linear approach. Since each component is treated as an individual function, it’s easier to test their usability and identify issues without testing the whole system at once. This granular approach makes it simpler to address bugs and resolve them efficiently.</p>",
+            "<p>In our React JS development process, we rely on several tools and modules such as Browserify, Require JS, EcmaScript 6, and Babel to enhance functionality and streamline development.</p>"
         ]
+
     },
     {
         "slugName": "/services/web-development",
         "title": "Node JS",
         image: js,
         "paragraphs": [
-            "Node.js is an open-source, cross-platform runtime environment that allows JavaScript code to be executed on the server-side. It enables businesses to develop real-time, cross-platform web and mobile applications with efficient backends and user-friendly frontends.",
-            "Common use cases for Node.js include chat applications, image processing tools, workforce management systems, content management platforms, and more.",
-            "Node.js is an advanced solution, making it a preferred choice for companies handling sensitive data, particularly in the e-commerce sector.",
-            "For startups and scaling businesses, Node.js offers several key benefits. First, its speed and the variety of publicly available modules make development highly productive and efficient.",
-            "Since Node.js is built on JavaScript, it is fully functional on both the frontend and backend. This reduces the barriers between the two, allowing teams to work seamlessly across both areas.",
-            "Second, Node.js applications are cost-efficient due to its scalable architecture, which requires fewer resources. From development to deployment, Node.js reduces development costs while handling large workloads effectively.",
-            "Third, Node.js is a sustainable framework, known for its ability to support numerous client applications without failures. Our experience shows that applications built on Node.js are reliable and long-lasting.",
-            "On the server side, we offer technologies like ASP.NET and PHP. For database management, we work with SQL and NoSQL databases (MongoDB, Redis, CloudDB), WebSockets, Phantom.js, Cassandra, and Postgres.",
-            "At Abilio, we are committed to being your trusted partner, providing innovative, cutting-edge apps and websites with our agile development process from build to deployment!"
+            "<p>Node JS is an open-source, cross-platform technology widely used for executing JavaScript code on the server-side. It empowers businesses to create cross-platform, real-time applications for both web and mobile platforms, ensuring efficient back-ends and user-friendly front-ends.</p>",
+            "<p>Some of the common use cases for Node JS include chat applications, image processing applications, workforce management solutions, content management systems, and more.</p>",
+            "<p>Node JS stands out as one of the most advanced technologies, making it the preferred choice for companies dealing with sensitive data, especially in e-commerce.</p>",
+            "<p>For startups and scaling businesses, Node JS offers several advantages. First, its speed — thanks to the variety of publicly available modules, Node JS enables highly productive and efficient development processes.</p>",
+            "<p>Node JS, built using JavaScript, is highly functional on both the front-end and back-end, minimizing barriers between the two. This allows teams to seamlessly work across the entire stack, improving collaboration and efficiency.</p>",
+            "<p>Another key benefit of Node JS is its cost-effectiveness. The scalable model requires fewer resources, which significantly reduces the cost of development and deployment, making it ideal for projects of all sizes, particularly those that handle large loads.</p>",
+            "<p>On the server side, we offer technologies like ASP.NET and PHP. For database management, we use SQL and NoSQL databases such as MongoDB, Redis, CloudDB, along with WebSockets, Phantom.js, Cassandra, and Postgres.</p>",
+            "<p>With Abilio and our agile build-to-deploy methodology, we are your trusted partners, delivering innovative and future-ready apps and websites.</p>"
         ]
+
     },
     {
         "slugName": "/services/web-development",
         "title": "Mongo DB",
         image: mongo,
         "paragraphs": [
-            "MongoDB is an agile solution created for high performance. It is the leading NoSQL database solution for enterprises that want powerful, scalable web apps. It is also the go-to solution for large or small enterprises who have heavy data requirements – write, read, and location-based data. We’ve used MongoDB as the language of choice for scaling single-server deployment to multiple architectures.",
-            "The MongoDB architecture gives developers and you the complete functionalities of RDBMS, namely secondary indexes, strict consistency, and full query language. It provides extreme ease in sorting, searching, and sectionalizing data.",
-            "When we deliver solutions for enterprise database projects, we offer a range of services. These are just two to give you insight:",
-            "Performance Optimization: Using Visual Studio and C#, we understand and gather performance data. From there, we use our expertise to improve performance metrics.",
-            "RESTful API Development: When developing API frameworks, servers, and interfaces, we use a range of languages – from Ruby, Node.js, Angular, Python, to read and write data from MongoDB. These integrations allow for detailed data validation, authentication, JSON rendering, and cache control.",
-            "As you can see, MongoDB stores data similar to JSON-like files, with dynamic and changeable structures. Additionally, MongoDB integrates effectively with almost all Back-end Development Systems such as Node.js, CodeIgniter, AngularJS, Drupal, and Django, making it a strong choice for everyone involved in database creation.",
-            "Its simple and dynamic essence allows for the development process to be smooth and quick, including all necessary features."
+            "<p>MongoDB, an agile solution created for high performance, is the leading NoSQL database choice for enterprises seeking powerful, scalable web applications. It is the go-to solution for both large and small enterprises with heavy data requirements, including write, read, and location-based data. We’ve used MongoDB as the language of choice for scaling from single server deployments to multiple architectures.</p>",
+            "<p>The MongoDB architecture provides developers with the full functionalities of RDBMS, such as secondary indexes, strict consistency, and a full query language. It allows for easy sorting, searching, and sectionalizing of data.</p>",
+            "<p>When delivering solutions for enterprise database projects, we offer a range of services. Here are two examples:</p>",
+            "<ul><li>Performance Optimization: Using Visual Studio and C#, we collect performance data, analyze it, and leverage our expertise to exceed performance metrics.</li><li>RESTful API Development: For developing API frameworks, servers, and interfaces, we utilize languages like Ruby, Node.JS, Angular, Python, etc., to read and write data from MongoDB. These integrations support detailed data validation, authentication, JSON rendering, and cache control.</li></ul>",
+            "<p>As you can see, MongoDB stores data in JSON-like files. The data structures are dynamic and can be changed at any time. Additionally, MongoDB integrates seamlessly with a variety of backend systems like NodeJS, CodeIgniter, AngularJS, Drupal, and Django, making it a strong and flexible choice for database creation and management.</p>",
+            "<p>Its simple and dynamic nature allows for a smooth and fast development process, while including all essential features.</p>"
         ]
+
+    },
+    {
+        "slugName": "/services/web-development",
+        "title": "PHP",
+        image: php,
+        "paragraphs": [
+            "<p>PHP Development is a versatile yet dynamic programming language used for server-side scripting, primarily designed for website development. As a server-side scripting language, PHP processes on the server before the results are delivered to the user's web browser.</p>",
+            "<p>One of the major benefits of PHP is its broad support across various operating systems such as UNIX, Windows, and Linux. Additionally, PHP integrates seamlessly with all major databases like MySQL, dBase, InterBase, FrontBase, ODBC, IBM DB2, PostgreSQL, SQLite, and many others.</p>",
+            "<p>Applications built with PHP are scalable and function in a dynamic environment, enabling the development of multifaceted websites. PHP is especially relevant in today’s world of responsive and adaptive websites due to its ease of embedding code directly into HTML.</p>",
+            "<p>Two key use cases made with PHP that we find particularly interesting are:</p>",
+            "<ul><li>E-commerce application development: Our team of industry experts excels in creating custom layouts and building secure payment gateways—critical components for maintaining a successful 24/7 e-commerce website. We specialize in developing e-commerce solutions and shopping cart integrations using PHP platforms like Joomla, OS Commerce, Magento, X-Cart, Zen Cart, and more.</li><li>API development and integration: Developing REST APIs—vital for modern web development—is a focus of our team. REST APIs enable seamless communication between different software applications by defining rules for CRUD (Create, Read, Update, Delete) operations. For instance, a Facebook Login API allows users to log into applications using their Facebook credentials. These APIs can output data in formats like CSV, JSON, and RSS.</li></ul>",
+            "<p>At Abilio, we have established ourselves as industry leaders in creating and deploying top-notch e-commerce and API solutions.</p>"
+        ]
+
     },
     {
         "slugName": "/services/mobile-app-development",
         "title": "Leading Mobile App Development Company",
         image: appdev1,
         "paragraphs": [
-            "With smartphones becoming an essential part of everyday life, the demand for mobile applications has skyrocketed. Mobile apps offer users the flexibility to access services anytime, anywhere — delivering unparalleled convenience.\n\nIn today’s digital age, establishing a mobile presence is crucial as customers expect seamless access on the go.",
-             "Our approach to mobile app development begins with understanding your business goals and target audience, followed by conceptualization, design, development, deployment, and ongoing support",
-             ".\n\nArmed with years of industry experience, we employ agile methodologies and a DevOps-based deployment strategy to eliminate uncertainties and ensure secure, reliable applications."
-             ,"\n\nGiven the wide variety of mobile device sizes, we prioritize dynamic and responsive designs. Our team is well-versed in multiple languages, frameworks, and optimization techniques, ensuring smooth performance across platforms.",
-             "\n\nWe stay updated with industry trends and technological advancements to deliver future-proof, scalable solutions — whether for 1,000 users or 10,000+. We also offer flexibility in your tech stack, whether you prefer Native development for iOS and Android or cross-platform frameworks like Cordova, Xamarin, or React Native."
+            "<p>With the widespread use of mobile phones, the demand for mobile applications has surged. Mobile apps offer users the convenience of accessing services anytime, anywhere — providing an unmatched level of flexibility.</p>",
+            "<p>In today’s fast-paced world, having a mobile app presence is no longer optional — it's essential. Customers are always on the move, and a mobile app ensures you’re always within reach.</p>",
+            "<p>Our mobile app development journey begins with a thorough understanding of your business goals and target audience. From there, we move into conceptualization, followed by design, development, deployment, and ongoing post-launch support.</p>",
+            "<p>Over the years, we've adopted industry-proven agile methodologies and a strategic DevOps deployment process. This allows us to minimize risks and deliver secure, stable, and high-performing applications consistently.</p>",
+            "<p>Considering the wide variety of mobile device sizes, we prioritize creating dynamic and responsive apps — a strength we’re proud of. Our team is skilled in a wide range of programming languages, frameworks, and performance optimization strategies.</p>",
+            "<p>We stay updated with the latest industry trends and technological advancements to ensure your app not only meets today’s requirements but is also future-ready. Scalability is a core focus — we build apps that can seamlessly grow from 100 to 10,000+ users.</p>",
+            "<p>Whether you prefer native mobile development for iOS or Android, or you’re looking for cross-platform solutions, we’ve got you covered. Our expertise includes platforms such as Cordova/PhoneGap, Xamarin, and React Native, ensuring flexibility and performance tailored to your needs.</p>"
         ]
+
     },
     {
         "slugName": "/services/mobile-app-development",
         "title": "Android Application Development",
         image: appdev2,
         "paragraphs": [
-            "Abilio is a trusted Android app development company dedicated to helping businesses stay competitive with tailor-made native Android applications.",
-            " To date, we’ve successfully built and maintained over 50 apps.",
-            "\n\nOur Android developers specialize in languages like Java, Kotlin, C++, C, HTML, and CSS.",
-            " Backed by an experienced and efficient team, we consistently meet — and often exceed — delivery timelines.",
-            "\n\nOur technical expertise covers Android OS (versions 1.x to 6.x), JSON, SDK, mobile payments, NFC integration, geo-fencing, Android security, and APIs.\n\nWe also leverage popular tools including PhoneGap, Appcelerator Titanium, Xamarin, MonoCross, and more.",
-            "\n\nOur projects include:\n\n- **Custom Apps**: Fully personalized solutions that address your unique business requirements and help you stand out in the market.\n- **Enterprise Apps**: Scalable and user-friendly apps tailored to improve your organization’s internal workflows.\n- **Game Development**: We’ve built engaging and performance-optimized games for diverse age groups, focusing on both back-end and front-end excellence."
+            "<p>Abilio is a top-tier Android app development company that empowers businesses to build native mobile applications, helping them stay ahead of the competition. We have successfully developed, supported, and maintained close to 50 apps to date.</p>",
+            "<p>Our Android developers are proficient in native programming languages like C, HTML, C++, Kotlin, Java, and CSS. With the use of cutting-edge frameworks and an efficient team, we consistently deliver projects on time — often ahead of schedule. We've assisted both innovative startups and large enterprises in bringing their app ideas to life.</p>",
+            "<p>Our expertise covers Android OS versions from 1.x to 6.x, JSON, Android SDK, mobile payments, NFC integration, geo-fencing, Android security architecture, and API integration.</p>",
+            "<p>We utilize a wide range of tools, including PhoneGap, Appcelerator Titanium, Xamarin, MonoCross, and many more — offering flexibility and versatility in every project.</p>",
+            "<p>Here are some of the types of projects we specialize in:</p>",
+            "<ul>",
+            "<li><strong>Custom apps:</strong> Tailored specifically to your needs, these applications are built from the ground up. This personalized approach helps establish a unique presence in the marketplace.</li>",
+            "<li><strong>Enterprise apps:</strong> Designed for scalability and ease of use, these applications are ideal for growing organizations. Whether it’s attendance tracking or internal communication tools, we develop apps that align with your business operations.</li>",
+            "<li><strong>Game development:</strong> From casual to advanced games for all age groups, our developers craft high-performance gaming apps with optimized front-end and back-end architecture for an engaging experience.</li>",
+            "</ul>",
+
+            "<p>Thanks to Android’s flexibility, we can push creative boundaries to develop an app that aligns perfectly with your vision and goals.</p>"
         ]
+
     },
     {
         "slugName": "/services/mobile-app-development",
         "title": "iOS Application Development",
         image: appdev3,
         "paragraphs": [
-            "From iPhones to iPads, we design sophisticated applications tailored to fit Apple’s ecosystem.",
-            "\n\nOur team specializes in developing iOS apps that meet Apple’s rigorous guidelines, ensuring smooth deployment and App Store approval.",
-            " We continually stay updated with the latest Apple requirements to guarantee compliance.\n\nOur apps are optimized for all Apple mobile devices, leveraging advanced features such as Touch ID, Apple Pay, and more.",
-            "\n\nWe’ve successfully supported both startups and large enterprises in bringing their iOS app ideas to life. Our services go beyond development — we assist with App Store management and marketing, helping you boost visibility and user engagement.\n\nUsing programming languages like Objective-C and Swift, and frameworks such as Cocoa Touch, Xcode, Cocos2D, and Apple’s native SDK, we ensure that your app meets the highest standards of quality and performance."
+            "<p>With Apple’s ecosystem ranging from iPhones to iPads, the spectrum of apps we develop is just as diverse and adaptable.</p>",
+            "<p>Abilio is a company dedicated to building seamless iOS applications that are optimized for availability on the App Store. Given Apple’s strict app submission guidelines, we stay consistently up-to-date with every change and requirement.</p>",
+            "<p>Our applications are crafted to work flawlessly across all Apple mobile devices, incorporating key features such as Touch ID, Apple Pay, and more to enhance the user experience.</p>",
+            "<p>Our specialized iOS development team has empowered both groundbreaking startups and large enterprises with iPhone and iPad applications tailored to their specific needs.</p>",
+            "<p>We follow Apple’s iPhone SDK guidelines meticulously during development, and also manage App Store optimization and marketing strategies — ensuring your app gains visibility, engagement, and user loyalty.</p>",
+            "<p>Publishing an app on the App Store requires rigorous approvals. That’s why, during the development process, we constantly review the latest Apple guidelines to ensure compliance in both design and functionality. This approach helps us deliver a launch-ready app within a week of final handover.</p>",
+            "<p>We primarily use Objective-C and Swift, along with powerful frameworks such as Cocoa Touch, Xcode IDE, and Cocos2D. We’ve successfully developed applications compatible with platforms like macOS Mavericks and Yosemite.</p>"
         ]
+
     },
     {
         "slugName": "/services/mobile-app-development",
         "title": "Ionic Application Development",
         image: appdev4,
         "paragraphs": [
-            "Ionic offers a flexible and efficient path for developing cross-platform apps compatible with both Android and iOS from a single codebase. Since its introduction in 2013, Ionic has empowered developers to accelerate delivery timelines while keeping costs low — especially ideal for startups and individual developers.",
-            "\n\nIonic leverages HTML5, AngularJS, and JavaScript, making it easy to build apps that are reliable and long-lasting. Its open-source nature reduces development overhead, and with the support of PhoneGap, Cordova, or Capacitor, you can deploy your app across platforms without rewriting the code.\n\nPacked with ready-to-use CSS and JavaScript components, Ionic simplifies the development of responsive layouts, sliding panels, and micro-interactions.",
-            " Developers can further customize these components to create polished, distinctive user experiences.\n\nThe result is a hybrid app that’s fast, user-friendly, and reliable — ensuring a smooth performance and reduced time-to-market through streamlined code and agile processes."
+            "<p>An Ionic app is designed to run seamlessly across multiple mobile operating systems. Since its creation in 2013, Ionic has empowered developers to accelerate development cycles and deliver faster builds. It’s also a cost-effective solution for solo developers, thanks to its cross-platform capabilities.</p>",
+            "<p>Traditionally, Android apps were developed using Java or Kotlin, while iOS apps were created with Swift or Objective-C. With the introduction of Ionic, technologies like HTML5 and AngularJS have become dominant. Ionic enables single codebase development with seamless cross-platform integration, ensuring longevity and robust functionality regardless of whether the app is written in HTML5, JavaScript, or AngularJS.</p>",
+            "<p>This open-source framework significantly reduces the initial workload for developers. It utilizes a compiled-code solution with tools like PhoneGap and Cordova/Capacitor, allowing code to be written once and deployed on both iOS and Android platforms.</p>",
+            "<p>Ionic comes with a wide range of built-in CSS and JavaScript components that support various interactions — from shapes and sliding panels to highlights and micro-interactions. Leveraging CSS as a base, Abilio can craft unique, tailored solutions for your app requirements.</p>",
+            "<p>One of the key benefits of Ionic apps is their reduced time-to-market. Thanks to improved productivity, minimal revisions, and agile methodologies, the transition from design to deployment is remarkably swift.</p>",
+            "<p>At Abilio, the hybrid apps we create are high quality, user-friendly, fast, and reliable — built to perform with minimal glitches and maximum efficiency.</p>"
         ]
+
     },
     {
         "slugName": "/services/mobile-app-development",
         "title": "Wearable Application Development",
         image: appdev5,
         "paragraphs": [
-            "Wearable apps deliver technology directly to your wrist, providing a compact yet highly functional experience. Our team has extensive expertise in crafting custom applications for smartwatches and fitness bands tailored for both individual users and enterprises.",
-            "\n\nThe success of a wearable app lies in its balance between an intuitive User Interface (UI) and a powerful, feature-rich User Experience (UX). Our development process ensures both design and functionality are optimized for the limited screen space of wearable devices.",
-            "\n\nWe’ve successfully developed wearable apps for platforms such as Apple Watch, Android Wear, and other smart devices.\n\n- **iPhone & Android Compatibility**: Our wearable apps adopt an “essentials-only” philosophy — focusing on core features while prioritizing accessibility and usability for small screens.",
-            " Built on similar principles as mobile apps, wearable solutions push boundaries by adapting to an even more compact environment.\n\n- **Fitness Tracking**: From monitoring steps and active hours to tracking sleep patterns, our fitness apps present vital health data in an easy-to-access interface.\n\n- **Utility Apps**: We also develop efficient utility apps for messaging, calling, text-to-speech, and calculations — all optimized for quick access and seamless user interaction.\n\nAt Abilio, our team is passionate about crafting smart, customized wearable solutions that empower businesses worldwide. We thrive on challenges and take pride in delivering intuitive, visually appealing apps that meet your goals."
+            "<p>Wearable apps represent the most compact form of applications, sitting right on your wrist. We have extensive experience developing apps for smartwatches and fitness bands, providing customized solutions that cater to both enterprise needs and individual use cases.</p>",
+            "<p>Achieving the perfect balance between a simple user interface (UI) and a powerful set of features results in a seamless wearable device user experience (UX).</p>",
+            "<p>Our apps have been successfully delivered on Apple Watch, Android Wear, and other smart devices, ensuring your wearable experience is as efficient as it is innovative.</p>",
+            "<p>iPhone & Android: Just like on your phone, we’ve developed apps that fit comfortably on your wrist for both operating systems. These apps are designed with simplicity in mind, featuring only the most essential and prominent functions. The apps are optimized for accessibility and usability, considering the limited space. Using similar development techniques as mobile apps, wearable apps take the experience a step further.</p>",
+            "<p>One of the main use cases we’ve developed wearable apps for is fitness. These apps are used to track an individual’s health by monitoring metrics such as steps, active hours, and sleep, among others. These apps are designed with a minimalist approach to suit the devices they are built for.</p>",
+            "<p>Another common use case is utility-based apps, including messaging, calling, texting, text-to-speech, and calculators. These apps are designed for speed and accuracy, enabling users to access and process information efficiently.</p>",
+            "<p>Abilio’s team of experts is ready to develop wearable apps for clients worldwide. We thrive on the challenge of customization and are excited to contribute to your business’s growth. With a strong focus on attractive visuals and seamless user interfaces, we aim to deliver exceptional wearable app experiences.</p>"
         ]
+
     },
     {
         "slugName": "/services/digital-marketing-and-seo",
         "title": "Boost Your Online Presence with Our Digital Marketing and SEO Services",
-        "image": "path-to-your-image",
+        "image": dgimg1,
         "paragraphs": [
-            "In today’s digital age, every business — big or small — relies on a solid digital marketing strategy to enhance visibility, build consumer trust, and ultimately attract and retain customers. While digital marketing is a long-term commitment, it delivers measurable results that fuel business growth.",
-            "At Abilio, we guide you through every stage — from defining the right strategy and identifying your target audience to creating a seamless omni-channel experience that connects with them wherever they are.",
-            "When businesses begin their digital marketing journey, having the right support is crucial to avoid missteps in targeting and budgeting. Our expertise ensures that your marketing efforts stay on track and within budget.",
-            "We offer customized digital marketing solutions tailored to your business size and budget. Using data-driven insights and advanced tools, our focus is on maximizing the return on every rupee you invest.",
-            "As we grow to understand your audience and their behavior, we make informed decisions regarding platforms, creative assets, and content — allowing you to concentrate on running your business while we handle your online presence."
+            "<p>Every single company in 2019 has a digital marketing strategy – to gain visibility, to gain consumer trust, and finally, to attract customers. Digital marketing strategies and tactics are a long haul game, but they do provide results that will help your business run.</p>",
+            "<p>At Abilio IT Solutions, we help you strategize, find your audience and niche, and finally, implement an omni-channel experience wherever your audience is.</p>",
+            "<p>When companies start Digital Marketing, they need guidance and support to ensure that the targeting and budgeting are right. Two main factors to ensure that you aren’t blowing a hole through your roof!</p>",
+            "<p>When it comes to price points, we offer custom solutions that fit the size of your business and the budget you have. Using a set of insights and tools, our goal is to maximize your ROI per rupee spent on digital marketing.</p>",
+            "<p>With time and by understanding your clientele, we make strategic decisions on platform, creative, and content for you, so you can handle the business.</p>",
+            "<p>Let us handle your online presence!</p>",
         ]
     },
     {
         "slugName": "/services/digital-marketing-and-seo",
         "title": "Search Engine Optimization",
-        // image: prototypeImg,
+        image: dgimg2,
         "paragraphs": [
-            "Search Engine Optimization (SEO) is one of the most powerful digital marketing channels, but getting Google to recognize and rank your website is a continuous effort.",
-            "SEO can be a challenging field to master as it involves a mix of on-site improvements and content strategy. At Abilio, we’re here to support you through both aspects.",
-            "We start with a thorough site audit that examines your website's structure, key elements, interlinking, and overall performance. This audit helps us identify necessary actions and improvements for your website.",
-            "For instance, SEO-optimized websites use headers such as H1, H2, and so on. At Abilio, we pay close attention to these details and implement the necessary changes promptly.",
-            "With years of experience and the right tools at our disposal, we conduct in-depth keyword research, analysis, and optimization to ensure your keywords generate high ROI and help improve your Google rankings.",
-            "An essential part of SEO is acquiring high-quality, high-domain authority (DA) backlinks. These links signal Google that your website is credible, boosting its authority and rankings.",
-            "Over time, we’ve seen our clients’ SEO efforts yield impressive results—driving more profits, increasing customer satisfaction, and building a loyal base of supporters.",
-            "As part of our commitment, we provide you with a comprehensive monthly report that tracks your site’s ranking, performance, and our ongoing optimization efforts."
+            "<p>One of the most widely spread digital marketing channels is SEO – Search Engine Optimisation. Getting Google to recognize and rank your website is a task that is ongoing and continuous.</p>",
+            "<p>SEO is indeed one of the hardest channels to crack since it involves a range of on-site developments as well as content. At Abilio IT Solutions, we can help you with both.</p>",
+            "<p>We begin with a site audit that analyses structure, key elements, interlinking, and overall website performance – this helps us identify action items that are needed on your website.</p>",
+            "<p>For example, SEO optimized websites have headers in H1, H2, and so forth. At Abilio IT Solutions, with our attention to detail, we are quick to spot and implement changes.</p>",
+            "<p>Then, using the tools and expertise we’ve gathered over years, we research, scan, understand, and optimize your keywords that give you a high ROI and a favorable Google ranking.</p>",
+            "<p>The most important part of SEO is to provide high quality, high DA, and contextual links to your website via backlinks – these bring authority and importance to your website via Google’s algorithm.</p>",
+            "<p>Over time, we have noticed that our clients’ SEO efforts have shown massive impacts to their business – leading them to make more profits, keep more customers happy, and finally, building a loyal list of supporters.</p>",
+            "<p>As part of our ongoing efforts, we provide a monthly, detailed analysis of your site ranking, performance, and optimization efforts from our side.</p>"
         ]
     },
     {
         "slugName": "/services/digital-marketing-and-seo",
         "title": "Search Engine Marketing",
-        // image: prototypeImg,
+        image: dgimg3,
         "paragraphs": [
-            "Search Engine Marketing (SEM) is a strategy designed to enhance your website's visibility among your target audience. SEM is a paid approach that boosts website traffic by targeting specific keywords, helping you gain instant exposure.",
-            "With SEM, the results are immediate due to its highly targeted nature, working alongside algorithms to display relevant results to users.You’ll commonly encounter SEM activities on platforms like Google Ads, Facebook ads, Instagram ads, and more.",
-            "One of the key advantages of SEM is its ability to engage your audience with visual ads across various platforms.These visuals tend to be more effective than written content in driving engagement.",
-            "Through Google Ads, you can achieve broad reach, and the platform offers complete transparency via a user-friendly dashboard.The ads are highly customizable and typically guarantee visits to your site, delivering a quicker, higher ROI compared to SEO.",
-            "Here are some of the key SEM features we provide as part of our service:",
-            "Keyword Discovery: We analyze your business and curate a list of relevant keywords.This allows us to understand what your customers are searching for, enabling us to implement effective strategies based on these insights.",
-            "Market Analysis: We examine the current market trends and competition, focusing on how others are bidding for keywords.We then craft a strategy that is both cost-effective and provides a high return on investment.",
-            "Campaign Analysis: Every business uses different campaign tactics to outperform competitors.We gather data on keyword searches, user history, geographical location, and device usage to optimize your campaigns.",
-            "Campaign Structure Design: We design and manage ads across multiple social media networks like Facebook, Twitter, LinkedIn, and Google, ensuring comprehensive coverage.",
-            "Reporting: We provide regular, detailed insights to clients, including progress updates, benchmarks, and month-over-month performance reports."
+            "<p>Search Engine Marketing is a strategy to increase the visibility of your website to the target audience. SEM is a paid activity and does encourage more views and traffic to your website on the keywords you’re targeting.</p>",
+            "<p>With SEM, the results are instant as it is very targeted and works with the algorithm to show relevant results to consumers. The most common places you’d see SEM activities are on Google Ads, Facebook ads, Instagram ads, and more.</p>",
+            "<p>SEM effectively engages your target audience by visual ads as well across various platforms. And visuals help sell more than written words.</p>",
+            "<p>With Google, you get maximum reach, and via the dashboard, there is complete transparency. The ads you put are highly customizable and almost always guarantee a visitor on your site – therefore it has a higher, quicker ROI than SEO.</p>",
+            "<p>As part of our offering within the SEM bouquet, here are some features we wanted to highlight:</p>",
+            "<ul><li><strong>Keyword discovery:</strong> We analyze your business and curate a list of keywords that would match. This helps us get into the customer’s mindset and gain insight into what they’re looking for – then we work backwards to implement that on our end.</li><li><strong>Market analysis:</strong> The market is already bidding on words to gain popularity and search results. Our role here is to analyze what they’re looking for and then help you with a strategy that is cost-effective and high ROI.</li><li><strong>Campaign analysis:</strong> Every business uses a variety of campaign ideas and strategic methods to get ahead of competitors. As part of campaign analysis, we gather keyword searches, user search history, geographical locations, and hardware used.</li><li><strong>Campaign Structure Design:</strong> We design and run ads on all social media networks such as Facebook, Twitter, LinkedIn, Google, and more.</li><li><strong>Reporting:</strong> As part of a regular routine, we offer in-depth insights to our clients on where we stand, benchmarks we’ve set, and progress month over month (MoM).</li></ul>",
+            "<p>Since we are a multi-functional agency, we understand your SEM requirements and integrate those when we develop a new website.</p>"
         ]
     },
     {
         "slugName": "/services/digital-marketing-and-seo",
         "title": "Social Media Optimization",
-        // image: prototypeImg,
+        image: dgimg4,
         "paragraphs": [
-            "Social Media Optimization (SMO) is a strategy aimed at integrating social media channels into your website, helping Google recognize your social media presence and understand the strength of your social feeds.",
-            "SMO plays a critical role in your internet search rankings, yet it is often overlooked by many companies.Despite this, it can significantly improve your position in search results.",
-            "In today’s digital world, consumers are active and engaged on social media, which brings both direct and indirect benefits to businesses with an established presence.For instance, shareable blogs are among the most widely spread, helping you reach a broader audience.This is achieved by linking social media to your website.",
-            "Some key benefits of social media marketing include promotion, communication, and brand awareness.",
-            "Promotion: We analyze market trends and your competitors' strategies, aiming to outperform them on social media platforms.",
-            "Communication: We recognize that customers are constantly looking for ideas, products, or services on social media.We take this into account and build a strategy that resonates with their needs, helping to convert active leads and build trust and credibility for your brand.",
-            "Brand Awareness: Our goal is to expand your reach far and wide.We create strategies focused on impressions and reach, regularly monitoring and assessing your brand’s performance.",
-            "Here’s how we implement SMO:",
-            "We design unique, eye-catching graphics tailored to your target audience.",
-            "We develop and execute targeted advertising campaigns.",
-            "We leverage competitions to draw attention to your brand and engage your audience."
+            "<p>SMO is a strategy to integrate social channels on your website. This is so that Google understands your social feeds standing and your presence.</p>",
+            "<p>SMO (Social Media Optimization) is an important factor in your internet search rankings. This strategy is often overlooked by many companies, even though it can help increase your position within the search rankings.</p>",
+            "<p>Within social media, consumers these days are active and aware, leading you to get direct and indirect benefits from having a presence. For example, blogs that are shareable are indeed those that garner the most spread and reach. This is done by linking social to the website.</p>",
+            "<p>Some of the benefits of social media marketing are promotion, communication, and brand awareness.</p>",
+            "<p>Within promotion, we look at market trends and your competitors – and basically, try to outdo their performance and strategy on social media.</p>",
+            "<p>With communication, we understand that customers are looking on social all the time for ideas, products, or services – so we take that into account and build up a strategy that appeals to them and their needs. This is done to improve the conversion of active leads, which builds credibility and trust towards the product or service.</p>",
+            "<p>With brand awareness, we want to stretch your word far and wide – therefore we build a strategy around impressions and reach where we monitor and check how your brand is doing.</p>",
+            "<p>Here’s how we carry out SMO:</p>",
+            "<ul><li><p>We create unique graphic designs that appeal to your target audience.</p></li><li><p>We strategize and build advertising campaigns.</p></li><li><p>We utilize competitions as a way to garner attention towards our brand.</p></li></ul>",
+
         ]
     },
 
     {
         "slugName": "/services/digital-marketing-and-seo",
         "title": "Social Media Marketing",
-        // image: prototypeImg,
+        image: dgimg5,
         "paragraphs": [
-            "Social Media Marketing (SMM) has become an essential part of modern marketing, involving activities such as posting, engaging, sharing, and responding to content to drive customer interaction and visibility. Over the years, we’ve honed our expertise and gained insights into platforms like Facebook, Twitter, Instagram, and Pinterest.",
-            "At Abilio, we specialize in social media marketing, assisting you with everything from eye-catching graphics to compelling content and the perfect hashtags.Content is key in this medium, so we work closely with our clients to define their niche and brand voice to effectively connect with their audience.",
-            "With years of experience, we have a comprehensive understanding of every major social media platform.Here’s how we can help your business on different channels:",
-            "Facebook Marketing: We’ve optimized and built effective click funnels through both paid and organic strategies.",
-            "Twitter Marketing: We keep brands on-trend, ensuring they stay updated with current news and relevant posts on Twitter.",
-            "Google + Marketing: Although less prominent now, Google + is still valuable for brand awareness.Maintaining a presence here can be beneficial for businesses.",
-            "LinkedIn Marketing: A powerful platform for targeting professional audiences, whether you're looking for potential customers or candidates.",
-            "YouTube Marketing: With the growing trend of video content, YouTube offers an excellent platform for educating, informing, and converting your audience.",
-            "Lastly, we also help businesses choose the right social media channels.Contrary to popular belief, it’s not necessary to be on every platform to succeed.Each channel caters to a unique audience and content type, and your brand should stand out without overwhelming people’s social feeds."
+            "<p>Social media marketing or SMM is something we are all familiar with in this day and age! It involves posting, engaging, uploading and reacting to content that drives engagement and customer eyeballs. Over the years we have picked up skills and insights for platforms such as Facebook, Twitter, Instagram and Pinterest.</p>",
+            "<p>At Abilio, we help you with social media marketing – right from graphics to content till the appropriate hashtags. Content definitely drives this segment/medium and therefore we work closely with our clients to figure out the niche and brand voice they wish to portray.</p>",
+            "<p>When it comes to channels of publishing and marketing, our years of experience have given us a birds-eye view on every channel. Here are the channels and how we can help your business.</p>",
+            "<p><strong>Facebook Marketing :</strong><br>We’ve helped build and optimize click funnels via paid and organic.</p>",
+            "<p><strong>Twitter Marketing :</strong><br>We’ve helped brands stay on-trend and updated with the news and posts that are occurring on Twitter.</p>",
+            "<p><strong>Google+ Marketing :</strong><br>This is a platform for brand awareness, therefore being present is prime to every business.</p>",
+            "<p><strong>LinkedIn Marketing :</strong><br>Find your net customer or candidate on this platform which has extensive potential.</p>",
+            "<p><strong>YouTube Marketing :</strong><br>Most individuals are shifting from text to video over time. A YT marketing strategy is great in informing, educating and converting customers.</p>",
+            "<p>As a last step, we do also help with choosing the right channels – contrary to popular belief, you don’t have to be present on every single channel to be successful. Each channel has its vibe, tribe and content category – your brand needs to stick out amongst competitors, but not be over plastering people’s social feeds.</p>",
+
         ]
     },
     {
         "slugName": "/services/digital-marketing-and-seo",
         "title": "Pay per click",
-        // image: prototypeImg,
+        image: dgimg6,
         "paragraphs": [
-            "Pay-Per-Click (PPC) is a modern marketing strategy where businesses attract customers through paid ads and sponsored content on search engines. PPC requires careful planning, including optimizing landing pages, creating content, conducting A/B testing, and targeting the right audience. This process calls for expertise to effectively conceptualize, manage, and execute campaigns.",
-            "PPC advertising is a powerful way to secure prime positions in search results on platforms like Google and Bing, as well as across various websites and digital platforms.",
-            "Types of Pay-Per-Click Advertising:",
-            "Google AdWords: Once we understand your business, we help you achieve rapid visibility within your target market.As potential customers search for relevant keywords, we direct them to specific landing pages and website sections designed to drive clicks.",
-            "Facebook Advertising: With Facebook's sophisticated marketing and ad tools, we use targeted ads, messaging, and compelling graphics to reach your customers where they are, enticing them to click through to your page.",
-            "Display Advertising: For large-scale campaigns aimed at generating brand awareness, display advertising through Google helps you reach a broader audience.",
-            "Remarketing: This strategy targets individuals who have previously visited your website.It allows you to re-engage these users through cross-selling, upselling, reminders, or incentives.",
-            "PPC is an ongoing process, and at Abilio, we assign an Account Manager to each campaign to ensure it runs smoothly and effectively.This approach ensures meticulous attention to campaign performance and guarantees that goals are met or exceeded.",
-            "Why Choose Abilio to Manage Your PPC Campaigns ?",
-            "Save money through efficient campaign management.",
-            "Open to creative ideas and feedback.",
-            "Focused on driving ROI and achieving tangible results.",
-            "Proven industry expertise with certifications in Google AdWords, Google Analytics, DoubleClick for Advertisers(DFA), and Bing Ads.",
-            "In-depth technical knowledge using tools like Google API and Adobe Media Optimizer."
+            "<p>Pay Per Click is a new-age method of marketing wherein we attract customers through paid and sponsored content on search engines. PPC requires a lot of strategic planning in terms of landing pages, content, A/B testing and finally, targeting. All this requires experts to conceptualize, manage and run the campaign.</p>",
+            "<p>PPC advertising is a strategic and yet effective way to earn a spot at the top of Google and Bing search results as well as on websites and digital platforms.</p>",
+            "<p>Types of Pay Per Click Advertising</p>",
+            "<ul><li>Google AdWords : Once we understand your business, we help you gain quick visibility within your target market. As your potential customer types in the keywords, they will be shown landing pages and website pages from your site that will encourage them to click through.</li><li>Facebook Advertising : With Facebook’s advanced marketing and ad tools, it is a great way to drive traffic to your page – here, with targeted ads, messaging and graphics – we reach your customers where they are, not where we are. This entices them to click through.</li><li>Display Advertising : If you’re looking for reach and a large marketing campaign to generate brand awareness- display advertising via Google is for you.</li><li>Remarketing : This is a way to engage people who’ve previously spent time on your site. Here you can cross-sell, upsell, remind or incentivise them.</li></ul>",
+            "<p>PPC is an iterative activity and therefore, at Abilio, we dedicate an Account Manager to each account to run the campaign through and through. This ensures that the project is handled with care and attention to detail. Attention to detail in terms of understanding campaign and results – ensuring they are on track and are exceeding expectations!</p>",
+            "<p>Why Abilio Should Manage Your PPC Campaign :</p>",
+            "<ul><li>Save you money</li><li>Flexible and open to hearing ideas</li><li>ROI and results-driven</li><li>Proven expertise within the industry – Google AdWords, Google Analytics Certified partners, DoubleClick for Advertisers (DFA) Certification, and Bing Ads Accredited Professional</li><li>In-depth technical knowledge – Using Google API, Adobe Media Optimizer</li></ul>",
         ]
     },
     {
