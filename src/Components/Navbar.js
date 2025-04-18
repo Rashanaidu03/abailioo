@@ -15,7 +15,6 @@ import {
     Typography,
     Collapse,
     Container,
-    CircularProgress
 } from '@mui/material';
 import MenuIcon from '@mui/icons-material/Menu';
 import KeyboardArrowDownIcon from '@mui/icons-material/KeyboardArrowDown';
@@ -41,37 +40,44 @@ const Navbar = () => {
     const handleOpenServices = (event) => setAnchorElServices(event.currentTarget);
 
     const handleCloseMenus = (link) => {
-        if (link) {
+        if (typeof link === 'string') {
             setLoading(true);
-            navigate(link);
+            navigate(link); // Navigate to the path
             setTimeout(() => {
                 setLoading(false);
             }, 1000);
         }
+
         setAnchorElServices(null);
         setDrawerOpen(false);
         setShowServices(false);
         setSelectedCategory(null);
     };
 
-    const companySubItems = ['About Us', 'Board of Executives', 'Domain Expertise', 'Our Events', 'Testimonials'];
+    const companySubItems = [
+        { name: 'About Us', link: '/about-us' },
+        { name: 'Board of Executives', link: '/board-of-executives' },
+        { name: 'Domain Expertise', link: '/domain-expertise' },
+        { name: 'Our Events', link: '/our-events' },
+        { name: 'Testimonials', link: '/testimonials' },
+    ];
 
     const deskMenuItems = [
-        { label: 'HOME' },
+        { label: 'HOME', link: "/" },
         {
             label: 'OUR COMPANY',
             subItems: companySubItems,
-            onClick: handleOpenCompany,
+            onClick: handleOpenCompany, // Use onClick here
         },
         {
             label: 'SERVICES',
             subItems: ['ML & AI Services'],
-            onClick: handleOpenServices,
+            onClick: handleOpenServices, // Use onClick here
         },
-        { label: 'CLIENTS' },
-        { label: 'PORTFOLIO' },
-        { label: 'BLOG' },
-        { label: 'CONTACT US' },
+        { label: 'CLIENTS', link: '/clients' },
+        { label: 'PORTFOLIO', link: '/portfolio' },
+        { label: 'BLOG', link: '/blog' },
+        { label: 'CONTACT US', link: '/contact-us' },
     ];
 
     const services = useMemo(() => ({
@@ -134,19 +140,24 @@ const Navbar = () => {
                                 {deskMenuItems.map((item, index) => (
                                     <Box
                                         key={index}
+                                        onClick={() => {
+                                            if (item.link) {
+                                                handleCloseMenus(item.link); // Handle navigation on click
+                                            } else if (item.onClick) {
+                                                item.onClick(); // Open the sub-menu on click (for COMPANY or SERVICES)
+                                            }
+                                        }}
                                         onMouseEnter={(e) => {
-                                            setSelectedMenu(item.label);
+                                            setSelectedMenu(item.label); // Highlight the active item
                                             if (item.label === 'OUR COMPANY') {
-                                                handleOpenCompany(e);
+                                                handleOpenCompany(e); // Show sub-items for COMPANY
                                             } else if (item.label === 'SERVICES') {
-                                                handleOpenServices(e);
-                                            } else {
-                                                handleCloseMenus();
+                                                handleOpenServices(e); // Show sub-items for SERVICES
                                             }
                                         }}
                                         onMouseLeave={() => {
                                             if (item.label === 'OUR COMPANY' || item.label === 'SERVICES') {
-                                                setTimeout(() => handleCloseMenus(), 30000);
+                                                setTimeout(() => handleCloseMenus(), 30000); // Close the sub-menu after a delay
                                             }
                                         }}
                                         sx={{
@@ -175,9 +186,9 @@ const Navbar = () => {
                 </AppBar>
 
                 <Menu anchorEl={anchorElCompany} open={Boolean(anchorElCompany)} onClose={() => handleCloseMenus()}>
-                    {companySubItems.map((label, index) => (
-                        <MenuItem key={index} onClick={() => handleCloseMenus(`/company/${label.toLowerCase().replace(/\s+/g, '-')}`)}>
-                            {label}
+                    {companySubItems.map((item, index) => (
+                        <MenuItem key={index} onClick={() => handleCloseMenus(item.link)}>
+                            {item.name}
                         </MenuItem>
                     ))}
                 </Menu>
@@ -211,6 +222,7 @@ const Navbar = () => {
                         ))}
                     </Box>
                 </Menu>
+
                 <Drawer anchor="top" open={drawerOpen} onClose={toggleDrawer(false)} onKeyDown={(e) => e.key === 'Escape' && setDrawerOpen(false)}>
                     <Box sx={{ width: '100%' }} role="presentation" onClick={toggleDrawer(false)} onKeyDown={toggleDrawer(false)}>
                         <List>
@@ -223,7 +235,7 @@ const Navbar = () => {
                                                 setShowServices(prev => !prev);
                                                 setSelectedCategory(null);
                                             } else {
-                                                handleCloseMenus(`/${item.label.toLowerCase().replace(/\s+/g, '-')}`);
+                                                handleCloseMenus(item.link);
                                             }
                                         }}
                                         sx={{

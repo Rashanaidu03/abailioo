@@ -38,6 +38,8 @@ const HoverRotateIcons = () => {
     const containerRef = useRef(null);
     const prevClientX = useRef(null);
     const prevClientY = useRef(null);
+    const [isHovered, setIsHovered] = useState(false);
+    const rotationSpeed = 0.6;
 
     const getClosestToLeft = (angleOffset = 0) => {
         let closest = null;
@@ -97,10 +99,24 @@ const HoverRotateIcons = () => {
         return () => unsubscribe();
     }, [rotation]);
 
+    useEffect(() => {
+        let animationFrameId;
+
+        const rotateIcons = () => {
+            if (!isHovered) {
+                rotation.set(rotation.get() + rotationSpeed);
+            }
+            animationFrameId = requestAnimationFrame(rotateIcons);
+        };
+
+        rotateIcons();
+
+        return () => cancelAnimationFrame(animationFrameId);
+    }, [rotation, isHovered]);
+
     return (
         <Box py={6} sx={{ backgroundColor: '#ABFFDB' }}>
             <Container sx={{ overflow: "hidden" }}>
-
                 <Typography
                     variant="h4"
                     sx={{
@@ -150,6 +166,8 @@ const HoverRotateIcons = () => {
                             justifyContent: "center",
                             alignItems: "center",
                         }}
+                        onMouseEnter={() => setIsHovered(true)}
+                        onMouseLeave={() => setIsHovered(false)}
                     >
                         <Box
                             position="relative"
@@ -201,7 +219,7 @@ const HoverRotateIcons = () => {
                                     cursor: "grab",
                                     transformOrigin: "center center",
                                     willChange: "transform",
-                                    overflow: "hidden",
+                                    overflow: "visible",
                                 }}
                                 onMouseDown={handleDragStart}
                                 onMouseMove={handleDragMove}
@@ -218,7 +236,6 @@ const HoverRotateIcons = () => {
 
                                     return (
                                         <Box
-                                            key={item.id}
                                             position="absolute"
                                             top={`calc(50% + ${y}px)`}
                                             left={`calc(50% + ${x}px)`}
@@ -227,6 +244,8 @@ const HoverRotateIcons = () => {
                                                 zIndex: isActive ? 2 : 1,
                                                 transform: `translate(-50%, -50%) scale(${isActive ? 1.5 : 1})`,
                                                 transition: "transform 0.3s ease, font-size 0.3s ease",
+                                                padding: "10px",
+                                                overflow: "visible", // Add this property to ensure the image is fully visible
                                             }}
                                         >
                                             <img
@@ -235,7 +254,11 @@ const HoverRotateIcons = () => {
                                                 style={{
                                                     width: isSmallScreen
                                                         ? isActive ? "35px" : "25px"
-                                                        : isActive ? "50px" : "35px"
+                                                        : isActive ? "50px" : "35px",
+                                                    height: isSmallScreen
+                                                        ? isActive ? "35px" : "25px"
+                                                        : isActive ? "50px" : "35px",
+                                                    objectFit: "contain",
                                                 }}
                                             />
                                         </Box>
@@ -249,4 +272,5 @@ const HoverRotateIcons = () => {
         </Box>
     );
 }
+
 export default HoverRotateIcons;
