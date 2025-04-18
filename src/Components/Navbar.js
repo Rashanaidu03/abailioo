@@ -482,7 +482,7 @@ const Navbar = () => {
 
     return (
         <Container>
-            <AppBar position="static" color="transparent" elevation={0}>
+            <AppBar position="static" color="transparent" elevation={0} >
                 <Toolbar sx={{ justifyContent: 'space-between' }}>
                     <Box display="flex" alignItems="center" onClick={() => navigate('/')} sx={{ cursor: "pointer" }}>
                         <img src={logo} alt="Logo" style={{ height: 40, marginRight: 10 }} />
