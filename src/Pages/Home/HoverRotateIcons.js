@@ -117,25 +117,7 @@ const HoverRotateIcons = () => {
     return (
         <Box py={6} sx={{ backgroundColor: '#ABFFDB' }}>
             <Container sx={{ overflow: "hidden" }}>
-                <Typography
-                    variant="h4"
-                    sx={{
-                        fontWeight: 'bold',
-                        textAlign: 'start',
-                        fontSize: isSmallScreen ? '24px' : '36px',
-                        paddingTop: "10px"
-                    }}
-                >
-                    <span style={{
-                        textDecoration: 'underline',
-                        textDecorationColor: '#FF8900',
-                        textDecorationThickness: '3px',
-                        textUnderlineOffset: '5px'
-                    }}>
-                        Our
-                    </span>
-                    {' '}Services
-                </Typography>
+
                 <Box
                     display="flex"
                     justifyContent="space-between"
@@ -148,6 +130,26 @@ const HoverRotateIcons = () => {
                     <Box sx={{ width: { xs: "100%", md: "50%" }, textAlign: { xs: 'center', md: 'left' } }}>
                         {activeIcon && (
                             <>
+                                <Typography
+                                    variant="h4"
+                                    sx={{
+                                        fontWeight: 'bold',
+                                        textAlign: 'start',
+                                        fontSize: isSmallScreen ? '24px' : '36px',
+                                        paddingTop: "10px",
+                                        marginBottom:12
+                                    }}
+                                >
+                                    <span style={{
+                                        textDecoration: 'underline',
+                                        textDecorationColor: '#FF8900',
+                                        textDecorationThickness: '3px',
+                                        textUnderlineOffset: '5px'
+                                    }}>
+                                        Our
+                                    </span>
+                                    {' '}Services
+                                </Typography>
                                 <Typography variant="h5" sx={{ marginBottom: "20px", fontSize: "30px" }}>
                                     {activeIcon.label}
                                 </Typography>

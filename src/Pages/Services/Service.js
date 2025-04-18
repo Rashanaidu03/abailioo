@@ -32,14 +32,14 @@ const Service = () => {
                                     alignItems: 'center'
                                 }}
                             >
-                                <Box sx={{ flex: 1, display: 'flex', justifyContent: 'center' }}>
+                                {item.image && <Box sx={{ flex: 1, display: 'flex', justifyContent: 'center' }}>
                                     <img src={item.image} width="80%" alt="Service" draggable={false} />
-                                </Box>
+                                </Box>}
                                 <Box sx={{ flex: 1.1, paddingLeft: 2 }}>
                                     <Typography variant="h5" sx={{
                                         fontWeight: 'bold',
                                         lineHeight: 1.5,
-                                        fontSize:'27px',
+                                        fontSize: '27px',
                                         mb: 1,
                                         '&::after': {
                                             content: '""',

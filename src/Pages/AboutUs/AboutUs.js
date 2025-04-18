@@ -120,8 +120,9 @@ const AboutUs = () => {
                 />
             </Box>
 
+            <Container>
             <Box sx={{ py: 6 }}>
-                <Container maxWidth="lg">
+                <Box >
                     {/* Intro and Cards */}
                     <Stack direction={{ xs: 'column', md: 'row' }} spacing={4} alignItems="center">
 
@@ -230,7 +231,7 @@ const AboutUs = () => {
 
 
                     {/* Our History */}
-                    <Box ref={containerRef} sx={{ px: isSmallScreen ? 2 : 6, py: 6, position: 'relative', minHeight: '200px', }}>
+                    <Box ref={containerRef} sx={{ px: isSmallScreen ? 2 : 0, py: 6, position: 'relative', minHeight: '200px', }}>
                         <Typography variant="h4" sx={{
                             fontWeight: 'bold', mb: 6, fontSize: isSmallScreen ? '24px' : '36px',
                         }}>
@@ -459,8 +460,9 @@ const AboutUs = () => {
                             ))}
                         </Box>
                     </Stack>
-                </Container>
+                </Box>
             </Box>
+            </Container>
         </>
     );
 };

@@ -11,13 +11,13 @@ import PinterestIcon from '@mui/icons-material/Pinterest';
 import Footerlogoone from '../Assets/Images/Footerlogoone.png';
 import Footerlogotwo from '../Assets/Images/footerlogotwo.png';
 import Footerlogothree from '../Assets/Images/footerlogothree.png';
-import Footerlogofour from '../Assets/Images/footerlogofour.png';
 import Footerlogofive from '../Assets/Images/footerlogofive.png';
 import playstore from '../Assets/Images/playstore.png';
 import appstore from '../Assets/Images/appstore.png';
 import email from '../Assets/Images/mail.png';
 import location from '../Assets/Images/location_on.png';
 import call from '../Assets/Images/call.png';
+import msme from '../Assets/Images/msme.png'
 import useResponsive from "../Hooks/useResponsive";
 
 const FooterContainer = styled(Box)(({ theme }) => ({
@@ -76,7 +76,7 @@ const Footer = () => {
                             mt: 3
                         }}
                     >
-                        <img src={Footerlogofour} alt="Otabu" width="70" height='70' />
+                        <img src={msme} alt="Otabu" width="70" height='70' />
                         <img src={Footerlogofive} alt="EGAC" width="70" height='70' />
                     </Box>
                 </Grid>
