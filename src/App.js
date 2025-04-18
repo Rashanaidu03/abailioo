@@ -2,7 +2,6 @@ import { createTheme, ThemeProvider } from "@mui/material";
 import "./App.css";
 import React from "react";
 import PageRoute from "./Routes/PageRoute";
-import AboutUs from "./Pages/AboutUs/AboutUs";
 
 
 const theme = createTheme({
@@ -136,8 +135,6 @@ function App() {
   return (
     <ThemeProvider theme={theme}>
       <PageRoute />
-
-
     </ThemeProvider>
   )
 }
