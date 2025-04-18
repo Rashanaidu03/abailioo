@@ -247,7 +247,7 @@ const AboutUs = () => {
                         <Box sx={{
                             position: 'absolute', left: isSmallScreen ? '20px' : 'calc(50% - 2px)',
                             top: 120, height: 'calc(81% - 60px)',
-                            width: '6px', backgroundColor: theme.palette.grey[300], zIndex: 1,
+                            width: '6px', backgroundColor: theme.palette.grey[300], zIndex: 0,
                         }}
                         />
 
@@ -255,8 +255,9 @@ const AboutUs = () => {
                         <Box sx={{
                             position: 'absolute', left: isSmallScreen ? '20px' : 'calc(50% - 1px)',
                             top: 120, height: `calc(${fillHeight}% - 40px)`, overflow: 'hidden', width: '6px',
-                            backgroundColor: theme.palette.primary.main, zIndex: 2,
+                            backgroundColor: theme.palette.primary.main, zIndex:0,
                             transition: 'height 0.3s ease-out',
+                            
                         }}
                         />
 
@@ -276,7 +277,7 @@ const AboutUs = () => {
                                 <Box key={index}
                                     sx={{
                                         display: 'flex', flexDirection: isSmallScreen ? 'column' : isLeft ? 'row-reverse' : 'row',
-                                        alignItems: 'flex-start', justifyContent: 'center', mb: 10, position: 'relative', zIndex: 2,
+                                        alignItems: 'flex-start', justifyContent: 'center', mb: 10, position: 'relative', zIndex: 0,
                                     }}
                                 >
                                     {/* DOT */}
@@ -287,7 +288,7 @@ const AboutUs = () => {
                                             backgroundColor: isDotFilled
                                                 ? theme.palette.primary.main
                                                 : theme.palette.grey[500],
-                                            zIndex: 3,
+                                            zIndex: 0,
                                         }}
                                     />
 

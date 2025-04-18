@@ -13,7 +13,7 @@ import useResponsive from '../../Hooks/useResponsive'
 
 const DomainExpertise = () => {
 
-    const OurDirectors = [
+    const domainExpert = [
         {
             image: degitalMerketing,
 
@@ -83,7 +83,7 @@ and implement the latest technology innovations that will keep your business on 
 
             <Container>
                 <Box>
-                    <Box sx={{ marginTop: "30px" }}>
+                    <Box sx={{ marginTop: "30px", }}>
                         <Box sx={{ mb: 3 }}>
                             <Typography variant="h4" fontWeight="bold" sx={{ position: 'relative', display: 'inline-block' }}>
                                 Domain Expertise
@@ -102,9 +102,9 @@ and implement the latest technology innovations that will keep your business on 
                         </Box>
                         <Typography variant='body1'>These are some of the industries we’ve impacted through our specialized work.</Typography>
                     </Box>
-                    <Box sx={{ marginTop: "20px" }}>
+                    <Box sx={{ marginTop: "20px",marginBottom:"20px" }}>
                         <Grid container spacing={3} >
-                            {OurDirectors.map((director, index) => (
+                            {domainExpert.map((director, index) => (
                                 <Grid item xs={12} size={isSmallScreen ? 12 : 4} key={index} sx={{
                                     border: "1px solid #D9D9D9", padding: "10px", borderRadius: "10px", display: "flex", flexDirection: "column", '&:hover': {
                                         backgroundColor: '#8BE7BF',
