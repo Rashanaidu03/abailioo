@@ -6,264 +6,264 @@ import useResponsive from '../../Hooks/useResponsive';
 import process from '../../Json/Process';
 
 const Service = () => {
-    const { isSmallScreen } = useResponsive();
-    const containerRef = useRef(null);
-    const dotRefs = useRef([]);
-    const theme = useTheme();
-    const location = useLocation();
+  const { isSmallScreen } = useResponsive();
+  const containerRef = useRef(null);
+  const dotRefs = useRef([]);
+  const theme = useTheme();
+  const location = useLocation();
 
-    const [fillHeight, setFillHeight] = useState(0);
+  const [fillHeight, setFillHeight] = useState(0);
 
-    const filterData = Data.filter((val) => val.slugName === location.pathname);
-    const filteredProcess = process.filter((val) => val.slugName === location.pathname);
+  const filterData = Data.filter((val) => val.slugName === location.pathname);
+  const filteredProcess = process.filter((val) => val.slugName === location.pathname);
 
-    const handleScroll = () => {
-        const container = containerRef.current;
-        if (container) {
-            const rect = container.getBoundingClientRect();
-            const windowHeight = window.innerHeight;
-            const containerHeight = container.offsetHeight;
+  const handleScroll = () => {
+    const container = containerRef.current;
+    if (container) {
+      const rect = container.getBoundingClientRect();
+      const windowHeight = window.innerHeight;
+      const containerHeight = container.offsetHeight;
 
-            const scrollY = window.scrollY;
-            const containerTop = container.offsetTop;
-            const scrollProgress = (scrollY + windowHeight - containerTop) / (containerHeight + windowHeight);
+      const scrollY = window.scrollY;
+      const containerTop = container.offsetTop;
+      const scrollProgress = (scrollY + windowHeight - containerTop) / (containerHeight + windowHeight);
 
-            const clampedProgress = Math.min(Math.max(scrollProgress, 0), 1);
-            setFillHeight(clampedProgress * 90);
-        }
-    };
+      const clampedProgress = Math.min(Math.max(scrollProgress, 0), 1);
+      setFillHeight(clampedProgress * 90);
+    }
+  };
 
-    useEffect(() => {
-        window.addEventListener('scroll', handleScroll);
-        handleScroll();
-        return () => window.removeEventListener('scroll', handleScroll);
-    }, []);
+  useEffect(() => {
+    window.addEventListener('scroll', handleScroll);
+    handleScroll();
+    return () => window.removeEventListener('scroll', handleScroll);
+  }, []);
 
-    return (
-        <Container>
-            <Box sx={{ paddingY: isSmallScreen ? 0 : 3 }}>
-  {filterData.length > 0 ? (
-    filterData.map((item, index) => {
-      const isOdd = (index + 1) % 2 !== 0;
+  return (
+    <Container>
+      <Box sx={{ paddingY: isSmallScreen ? 0 : 3 }}>
+        {filterData.length > 0 ? (
+          filterData.map((item, index) => {
+            const isOdd = (index + 1) % 2 !== 0;
 
-      return (
-        <Paper
-          key={index}
-          sx={{
-            padding: isSmallScreen ? 2 : 2,
-            marginBottom: 3,
-            display: 'flex',
-            flexDirection: {
-              xs: 'column', // Mobile: column layout
-              md: isOdd ? 'row-reverse' : 'row' // Desktop: alternating row/row-reverse
-            },
-            justifyContent: 'space-between',
-            alignItems: 'center'
-          }}
-        >
-          {item.image && (
-            <Box
-              sx={{
-                flex: 1,
-                display: 'flex',
-                justifyContent: 'center',
-                width: { xs: '100%', md: 'auto' }, // Full width on mobile
-                mb: { xs: 2, md: 0 } // Add spacing below image in mobile
-              }}
-            >
-              <img
-                src={item.image}
-                width="80%"
-                alt="Service"
-                draggable={false}
-              />
-            </Box>
-          )}
+            return (
+              <Paper
+                key={index}
+                sx={{
+                  padding: isSmallScreen ? 2 : 2,
+                  marginBottom: 3,
+                  display: 'flex',
+                  flexDirection: {
+                    xs: 'column', // Mobile: column layout
+                    md: isOdd ? 'row-reverse' : 'row' // Desktop: alternating row/row-reverse
+                  },
+                  justifyContent: 'space-between',
+                  alignItems: 'center'
+                }}
+              >
+                {item.image && (
+                  <Box
+                    sx={{
+                      flex: 1,
+                      display: 'flex',
+                      justifyContent: 'center',
+                      width: { xs: '100%', md: 'auto' }, // Full width on mobile
+                      mb: { xs: 2, md: 0 } // Add spacing below image in mobile
+                    }}
+                  >
+                    <img
+                      src={item.image}
+                      width="80%"
+                      alt="Service"
+                      draggable={false}
+                    />
+                  </Box>
+                )}
 
+                <Box
+                  sx={{
+                    flex: 1.1,
+                    paddingLeft: isSmallScreen ? 0 : 2,
+                    width: { xs: '100%', md: 'auto' } // Full width on mobile
+                  }}
+                >
+                  <Typography
+                    variant="h5"
+                    sx={{
+                      fontWeight: 'bold',
+                      lineHeight: 1.5,
+                      fontSize: '27px',
+                      mb: 1,
+                      '&::after': {
+                        content: '""',
+                        display: 'block',
+                        width: '100px',
+                        borderBottom: '3px solid #FF8900',
+                        marginBottom: '-3px'
+                      },
+                      textDecoration: 'none'
+                    }}
+                  >
+                    {item.title}
+                  </Typography>
+
+                  {item.paragraphs.map((para, idx) => (
+                    <div
+                      key={idx}
+                      style={{ paddingLeft: '0px' }}
+                      dangerouslySetInnerHTML={{ __html: para }}
+                    />
+                  ))}
+                </Box>
+              </Paper>
+            );
+          })
+        ) : (
+          <Typography variant="h6" color="textSecondary">
+            No content found for this service.
+          </Typography>
+        )}
+      </Box>
+
+
+      {filteredProcess.length > 0 && (
+        <Box>
           <Box
+            ref={containerRef}
             sx={{
-              flex: 1.1,
-              paddingLeft: isSmallScreen ? 0 : 2,
-              width: { xs: '100%', md: 'auto' } // Full width on mobile
+              px: isSmallScreen ? 2 : 6,
+              py: 6,
+              position: 'relative',
+              minHeight: '200px',
             }}
           >
             <Typography
-              variant="h5"
+              variant="h4"
               sx={{
                 fontWeight: 'bold',
-                lineHeight: 1.5,
-                fontSize: '27px',
-                mb: 1,
-                '&::after': {
-                  content: '""',
-                  display: 'block',
-                  width: '100px',
-                  borderBottom: '3px solid #FF8900',
-                  marginBottom: '-3px'
-                },
-                textDecoration: 'none'
+                mb: 6,
+                fontSize: isSmallScreen ? '24px' : '36px',
               }}
             >
-              {item.title}
+              <span
+                style={{
+                  textDecoration: 'underline',
+                  textDecorationColor: '#FF8900',
+                  textDecorationThickness: '3px',
+                  textUnderlineOffset: '7px',
+                }}
+              >
+                Our
+              </span>{' '}
+              Process
             </Typography>
 
-            {item.paragraphs.map((para, idx) => (
-              <div
-                key={idx}
-                style={{ paddingLeft: '0px' }}
-                dangerouslySetInnerHTML={{ __html: para }}
-              />
-            ))}
-          </Box>
-        </Paper>
-      );
-    })
-  ) : (
-    <Typography variant="h6" color="textSecondary">
-      No content found for this service.
-    </Typography>
-  )}
-</Box>
+            {/* Gray Base Line */}
+            <Box
+              sx={{
+                position: 'absolute',
+                left: isSmallScreen ? '20px' : 'calc(50% - 2px)',
+                top: 120,
+                height:isSmallScreen?'calc(92% - 60px);': 'calc(88% - 60px)',
+                width: '6px',
+                backgroundColor: theme.palette.grey[300],
+                zIndex: 0,
+              }}
+            />
 
+            {/* Blue Fill Line */}
+            <Box
+              sx={{
+                position: 'absolute',
+                left: isSmallScreen ? '20px' : 'calc(50% - 1px)',
+                top: 120,
+                height: `calc(${fillHeight}% - 40px)`,
+                overflow: 'hidden',
+                width: '6px',
+                backgroundColor: theme.palette.primary.main,
+                zIndex: 0,
+                transition: 'height 0.3s ease-out',
+              }}
+            />
 
-            {filteredProcess.length > 0 && (
-                <Box>
+            {filteredProcess.map((item, index) => {
+              const isLeft = index % 2 === 1;
+
+              const dotTop = dotRefs.current[index]?.getBoundingClientRect().top ?? 0;
+              const containerTop = containerRef.current?.getBoundingClientRect().top ?? 0;
+              const containerHeight = containerRef.current?.offsetHeight ?? 0;
+
+              const relativeDotTop = dotTop - containerTop;
+              const currentFillHeight = (fillHeight / 100) * containerHeight;
+              const isDotFilled = currentFillHeight >= relativeDotTop;
+
+              return (
+                <Box
+                  key={index}
+                  sx={{
+                    display: 'flex',
+                    flexDirection: isSmallScreen ? 'column' : isLeft ? 'row-reverse' : 'row',
+                    alignItems: 'flex-start',
+                    justifyContent: 'center',
+                    mb: 10,
+                    position: 'relative',
+                    zIndex: 0,
+                  }}
+                >
+                  {/* DOT */}
+                  <Box
+                    ref={(el) => (dotRefs.current[index] = el)}
+                    sx={{
+                      position: 'absolute',
+                      zIndex: 0,
+                      top: 0,
+                      left: isSmallScreen ? '-5px' : 'calc(50% - 10px)',
+                      width: 24,
+                      height: 24,
+                      borderRadius: '50%',
+                      backgroundColor: isDotFilled ? theme.palette.primary.main : theme.palette.grey[500],
+                    }}
+                  />
+
+                  {/* Icon */}
+                  <Box
+                    sx={{
+                      textAlign: isLeft ? "left" : 'right',
+                      px: isSmallScreen ? 2 : 6,
+                      pt: 1,
+                      flex: 1,
+                    }}
+                  >
+                    <img src={item.icon} height={100} width={100} alt="icon" />
+                  </Box>
+
+                  {/* Text Content */}
+                  <Box
+                    sx={{
+                      flex: 1,
+                      whiteSpace: 'pre-line',
+                      px: isSmallScreen ? 2 : 6,
+                    }}
+                  >
+                    <Typography variant="h5" sx={{ mb: 1 }}>
+                      {item.title}
+                    </Typography>
                     <Box
-                        ref={containerRef}
-                        sx={{
-                            px: isSmallScreen ? 2 : 6,
-                            py: 6,
-                            position: 'relative',
-                            minHeight: '200px',
-                        }}
-                    >
-                        <Typography
-                            variant="h4"
-                            sx={{
-                                fontWeight: 'bold',
-                                mb: 6,
-                                fontSize: isSmallScreen ? '24px' : '36px',
-                            }}
-                        >
-                            <span
-                                style={{
-                                    textDecoration: 'underline',
-                                    textDecorationColor: '#FF8900',
-                                    textDecorationThickness: '3px',
-                                    textUnderlineOffset: '7px',
-                                }}
-                            >
-                                Our
-                            </span>{' '}
-                            Process
-                        </Typography>
-
-                        {/* Gray Base Line */}
-                        <Box
-                            sx={{
-                                position: 'absolute',
-                                left: isSmallScreen ? '20px' : 'calc(50% - 2px)',
-                                top: 120,
-                                height: 'calc(81% - 60px)',
-                                width: '6px',
-                                backgroundColor: theme.palette.grey[300],
-                                zIndex: 1,
-                            }}
-                        />
-
-                        {/* Blue Fill Line */}
-                        <Box
-                            sx={{
-                                position: 'absolute',
-                                left: isSmallScreen ? '20px' : 'calc(50% - 1px)',
-                                top: 120,
-                                height: `calc(${fillHeight}% - 40px)`,
-                                overflow: 'hidden',
-                                width: '6px',
-                                backgroundColor: theme.palette.primary.main,
-                                zIndex: 2,
-                                transition: 'height 0.3s ease-out',
-                            }}
-                        />
-
-                        {filteredProcess.map((item, index) => {
-                            const isLeft = index % 2 === 1;
-
-                            const dotTop = dotRefs.current[index]?.getBoundingClientRect().top ?? 0;
-                            const containerTop = containerRef.current?.getBoundingClientRect().top ?? 0;
-                            const containerHeight = containerRef.current?.offsetHeight ?? 0;
-
-                            const relativeDotTop = dotTop - containerTop;
-                            const currentFillHeight = (fillHeight / 100) * containerHeight;
-                            const isDotFilled = currentFillHeight >= relativeDotTop;
-
-                            return (
-                                <Box
-                                    key={index}
-                                    sx={{
-                                        display: 'flex',
-                                        flexDirection: isSmallScreen ? 'column' : isLeft ? 'row-reverse' : 'row',
-                                        alignItems: 'flex-start',
-                                        justifyContent: 'center',
-                                        mb: 10,
-                                        position: 'relative',
-                                        zIndex: 2,
-                                    }}
-                                >
-                                    {/* DOT */}
-                                    <Box
-                                        ref={(el) => (dotRefs.current[index] = el)}
-                                        sx={{
-                                            position: 'absolute',
-                                            zIndex: 3,
-                                            top: 0,
-                                            left: isSmallScreen ? '-5px' : 'calc(50% - 10px)',
-                                            width: 24,
-                                            height: 24,
-                                            borderRadius: '50%',
-                                            backgroundColor: isDotFilled ? theme.palette.primary.main : theme.palette.grey[500],
-                                        }}
-                                    />
-
-                                    {/* Icon */}
-                                    <Box
-                                        sx={{
-                                            textAlign: isLeft ? "left" : 'right',
-                                            px: isSmallScreen ? 2 : 6,
-                                            pt: 1,
-                                            flex: 1,
-                                        }}
-                                    >
-                                        <img src={item.icon} height={100} width={100} alt="icon" />
-                                    </Box>
-
-                                    {/* Text Content */}
-                                    <Box
-                                        sx={{
-                                            flex: 1,
-                                            whiteSpace: 'pre-line',
-                                            px: isSmallScreen ? 2 : 6,
-                                        }}
-                                    >
-                                        <Typography variant="h5" sx={{ mb: 1 }}>
-                                            {item.title}
-                                        </Typography>
-                                        <Box
-                                            dangerouslySetInnerHTML={{ __html: item.content }}
-                                            sx={{
-                                                fontSize: '15px',
-                                                color: '#444',
-                                            }}
-                                        />
-                                    </Box>
-                                </Box>
-                            );
-                        })}
-                    </Box>
+                      dangerouslySetInnerHTML={{ __html: item.content }}
+                      sx={{
+                        fontSize: '15px',
+                        color: '#444',
+                      }}
+                    />
+                  </Box>
                 </Box>
-            )}
-        </Container>
-    );
+              );
+            })}
+          </Box>
+        </Box>
+      )}
+    </Container>
+  );
 };
 
 export default Service;

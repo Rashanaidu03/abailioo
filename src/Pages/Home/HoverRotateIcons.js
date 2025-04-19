@@ -26,7 +26,7 @@ const iconData = [
     { id: 4, label: "UX & UI Design", icon: uiuxicon, image: uiuximage, content: "We bring imagination to life by crafting authentic visual identities through thoughtful logo design, cohesive brand strategy, and impactful collateral solutions." },
     { id: 5, label: "Digital Marketing", icon: digitalicon, image: digitalimage, content: "We craft custom digital strategies and deliver tailored services that ensure a seamless brand journey and maximum reach to your target audience." },
     { id: 6, label: "SAP", icon: sassicon, image: sassimage, content: "We provide end-to-end guidance throughout your SAP implementation journey, from initial planning to successful execution, ensuring a smooth and seamless transition." },
-    { id: 7, label: "Staff Augmentation", image: staffingimage, icon: staffingicon, content: "We help you strike a perfect balance between project progress and cost-effectiveness. Build your team up and down with ease based on the current development needs." },
+    { id: 7, label: "IT Resource Expansion", image: staffingimage, icon: staffingicon, content: "We help you strike a perfect balance between project progress and cost-effectiveness. Build your team up and down with ease based on the current development needs." },
 ];
 
 const HoverRotateIcons = () => {

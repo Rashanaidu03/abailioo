@@ -52,7 +52,7 @@ const TestimonialsPage = () => {
         <Header
           backgroundColor={'linear-gradient(90deg, #26D287E6 0%, #FFA200E6 100%)'}
           backgroundImage={services}
-          title="About Us"
+          title="Testimonials"
           description="Testimonials That Inspire and Empower"
         />
       </Box>

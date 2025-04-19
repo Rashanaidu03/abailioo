@@ -450,7 +450,7 @@ const Navbar = () => {
             { name: 'ABAP Managed Database Procedures (AMDP)', link: '/services/sap-consulting' },
             { name: 'Application Programming Interface (API)', link: '/services/sap-consulting' },
         ],
-        'Staff Augmentation': [
+        'IT Resource Expansion': [
             { name: 'Tailored Solutions', link: '/services/staff-augmentation' },
             { name: 'Quality Assurance', link: '/services/staff-augmentation' },
             { name: 'Seamless Integration', link: '/services/staff-augmentation' },

@@ -446,7 +446,7 @@ const data = [
     },
     {
         "slugName": "/services/staffing",
-        "title": "Top Staff Augmentation Services Providing Company",
+        "title": "Top Workforce Enhancement Staffing Services Providing Company",
         // image: prototypeImg,
         "paragraphs": [
             "<p>Unlock Your Team’s Full Potential with Abilio IT Solutions</p>",
@@ -459,7 +459,7 @@ const data = [
         "title": "Tailored Solutions for Your Unique Needs",
         // image: prototypeImg,
         "paragraphs": [
-            "<p>Whether you’re embarking on a new project that requires additional support or seeking to bolster your team’s capabilities for long-term growth, Abilio IT Solutions is your trusted partner. Our Staff Augmentation services are meticulously designed to be flexible and customizable, ensuring they align perfectly with your organization’s distinct requirements. From IT specialists and developers to project managers and beyond, we provide access to top-tier talent spanning diverse domains and industries.</p>"
+            "<p>Whether you’re embarking on a new project that requires additional support or seeking to bolster your team’s capabilities for long-term growth, Abilio IT Solutions is your trusted partner. Our IT Resource Expansion services are meticulously designed to be flexible and customizable, ensuring they align perfectly with your organization’s distinct requirements. From IT specialists and developers to project managers and beyond, we provide access to top-tier talent spanning diverse domains and industries.</p>"
         ]
     },
     {
@@ -499,7 +499,7 @@ const data = [
         "title": "Partner with Abilio IT Solutions",
         // image: prototypeImg,
         "paragraphs": [
-            "<p>Partner with Abilio IT Solutions to unlock the full potential of your team and drive sustainable success for your organization. Let us help you build a high-performing workforce that propels your business forward and sets you apart from the competition. Contact us today to learn more about our comprehensive Staff Augmentation services and discover how we can support your organization’s growth journey.</p>"
+            "<p>Partner with Abilio IT Solutions to unlock the full potential of your team and drive sustainable success for your organization. Let us help you build a high-performing workforce that propels your business forward and sets you apart from the competition. Contact us today to learn more about our comprehensive Personnel Scaling services and discover how we can support your organization’s growth journey.</p>"
         ]
     }
 ]

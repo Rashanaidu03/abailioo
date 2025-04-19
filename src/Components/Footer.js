@@ -109,7 +109,7 @@ const Footer = () => {
                 {/* Site Links */}
                 <Grid item xs={12} sm={6} md={2} sx={{ width: { xs: '100%', md: '20%' } }}>
                     <Typography variant="h6" sx={{ fontWeight: 'bold' }} gutterBottom>
-                        SITE
+                    DISCOVER MORE
                     </Typography>
                     {sites.map((item, index) => (
                         <Typography variant="body1" sx={{ color: '#f5f5f5', cursor: "pointer" }} key={index} mt={1} onClick={() => navigate(item.url)}>

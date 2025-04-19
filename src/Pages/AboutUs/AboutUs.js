@@ -22,19 +22,19 @@ const AboutUs = () => {
         {
             year: '2018–2021',
             description:
-                'Every beginning is an exciting journey into the unknown! Abilio IT Solutions was founded in 2012 with the goal of becoming a complete technology partner for businesses—ranging from startups to large enterprises. By 2013, we laid a strong foundation by focusing on essential services. With each passing month and year, we continued to expand our offerings and grow with the industry.',
+                "Every beginning marks an exciting venture into uncharted territory. Abilio IT Solutions was founded in 2018 with the vision of becoming a comprehensive technology partner for businesses of all sizes, from startups to large enterprises. In the early years, particularly by 2021, we established a strong foundation by concentrating on core services. As time progressed, we steadily expanded our offerings and evolved alongside the industry's needs.",
             align: 'right',
         },
         {
             year: '2021–2024',
             description:
-                "The second phase of our journey took off like a rocket! By 2014, Abilio IT Solutions had built a solid reputation, serving over 40 loyal clients who relied on us for end-to-end tech and marketing solutions. Our ability to address challenges and drive growth made us a trusted partner. By 2017, we had grown into a 50+ member team, marking a remarkable 100% growth!",
+                "In 2021, Abilio IT Solutions had already established a solid reputation, serving over 40 loyal clients with comprehensive tech and marketing solutions. Our expertise in addressing challenges and driving growth earned us the trust of our partners. By the start of 2022, we achieved a significant milestone, expanding our team to over 50 members, marking an impressive 100% growth.",
             align: 'left',
         },
         {
             year: '2024–Present',
             description:
-                "Since early 2018, Abilio IT Solutions has seen exciting transformations. From our humble beginnings in 2012 to a dynamic, evolving present—we’ve strengthened our team’s skills and capabilities. Today, we’re more efficient and forward-thinking than ever, continuing to build strong client relationships and pushing innovation. From a passionate 5-member team, we’ve grown to 70+ experts working to reshape the tech landscape!",
+                "Since the commencement of 2024, Abilio IT Solutions has experienced profound transformations. Incepted in 2018, the company has continuously advanced its capabilities and augmented the expertise of its team. Presently, we operate with exceptional efficiency and a strategic focus on fostering long-term innovation, while prioritizing the development of enduring client relationships. Beginning as a dedicated 5-member team, we have since evolved into a distinguished organization, now comprising over 70 highly skilled professionals, each devoted to reshaping and advancing the technological landscape.",
             align: 'right',
         },
     ];
@@ -59,7 +59,7 @@ const AboutUs = () => {
 
     useEffect(() => {
         window.addEventListener('scroll', handleScroll);
-        handleScroll(); // Run once on mount
+        handleScroll();
         return () => window.removeEventListener('scroll', handleScroll);
     }, []);
 
@@ -116,211 +116,211 @@ const AboutUs = () => {
                     backgroundColor="#26D287E5"
                     backgroundImage={aboutus}
                     title="About Us"
-                    description="Our vision is to serve you with best solutions."
+                    description="Empowering businesses with strategic, cutting-edge IT solutions globally."
                 />
             </Box>
 
             <Container>
-            <Box sx={{ py: 6 }}>
-                <Box >
-                    {/* Intro and Cards */}
-                    <Stack direction={{ xs: 'column', md: 'row' }} spacing={4} alignItems="center">
+                <Box sx={{ py: 6 }}>
+                    <Box >
+                        {/* Intro and Cards */}
+                        <Stack direction={{ xs: 'column', md: 'row' }} spacing={4} alignItems="center">
 
-                        <Box sx={{ flex: 1 }}>
-                            <Typography variant="h4"
-                                sx={{ fontWeight: 'bold', mb: 3, fontSize: isSmallScreen ? '24px' : '36px', }}   >
+                            <Box sx={{ flex: 1 }}>
+                                <Typography variant="h4"
+                                    sx={{ fontWeight: 'bold', mb: 3, fontSize: isSmallScreen ? '24px' : '36px', }}   >
+                                    <span style={{
+                                        textDecoration: 'underline',
+                                        textDecorationColor: '#FF8900',
+                                        textDecorationThickness: '3px',
+                                        textUnderlineOffset: '5px',
+                                    }}> About  </span> Us</Typography>
+
+                                <Typography variant="subtitle2" gutterBottom>
+                                    {aboutUsContent.companyName}
+                                </Typography>
+                                <Typography variant="body1  " gutterBottom sx={{ width: '95%' }}>
+                                    {aboutUsContent.intro}
+                                </Typography>
+                                <Typography
+                                    variant="body1"
+                                    sx={{ fontWeight: 600, mt: 2, mb: 4 }}
+                                    color="text.primary"
+                                >
+                                    {aboutUsContent.highlight}
+                                </Typography>
+                            </Box>
+
+                            {/* Right: Cards */}
+                            <Box sx={{ flex: 1 }}>
+                                <Stack direction={{ xs: 'column', sm: 'row' }} spacing={2}>
+                                    {aboutUsContent.cards.slice(0, 2).map((card, index) => (
+                                        <Paper
+                                            key={index}
+                                            elevation={3}
+                                            sx={{
+                                                backgroundColor: card.bgColor,
+                                                p: 2,
+                                                borderRadius: 3,
+                                                position: 'relative',
+                                                flex: 1,
+                                            }}
+                                        >
+                                            <Typography variant="h6" fontWeight="bold" gutterBottom>
+                                                {card.prefix}
+                                            </Typography>
+                                            <Typography variant="h5" fontWeight="bold">
+                                                {card.title}
+                                            </Typography>
+                                            <Typography variant="body2" sx={{ mt: 1 }}>
+                                                {card.description}
+                                            </Typography>
+                                            <Avatar
+                                                src={card.icon}
+                                                alt={`${card.title} Icon`}
+                                                sx={{
+                                                    width: 48,
+                                                    height: 48,
+                                                    position: 'absolute',
+                                                    top: 16,
+                                                    right: 16,
+                                                }}
+                                            />
+                                        </Paper>
+                                    ))}
+                                </Stack>
+
+                                {/* Card 3: Values */}
+                                <Paper
+                                    elevation={3}
+                                    sx={{
+                                        backgroundColor: aboutUsContent.cards[2].bgColor,
+                                        p: 2,
+                                        borderRadius: 3,
+                                        mt: 2,
+                                        position: 'relative',
+                                    }}
+                                >
+                                    <Typography variant="h6" fontWeight="bold" gutterBottom>
+                                        {aboutUsContent.cards[2].prefix}
+                                    </Typography>
+                                    <Typography variant="h5" fontWeight="bold">
+                                        {aboutUsContent.cards[2].title}
+                                    </Typography>
+                                    <Box sx={{ mt: 1 }}>
+                                        {aboutUsContent.cards[2].description.map((point, i) => (
+                                            <Typography variant="body2" key={i}>
+                                                • {point}
+                                            </Typography>
+                                        ))}
+                                    </Box>
+                                    <Avatar
+                                        src={aboutUsContent.cards[2].icon}
+                                        alt="Values Icon"
+                                        sx={{
+                                            width: 48,
+                                            height: 48,
+                                            position: 'absolute',
+                                            bottom: 45,
+                                            right: 16,
+                                        }}
+                                    />
+                                </Paper>
+                            </Box>
+                        </Stack>
+
+
+                        {/* Our History */}
+                        <Box ref={containerRef} sx={{ px: isSmallScreen ? 2 : 0, py: 6, position: 'relative', minHeight: '200px', }}>
+                            <Typography variant="h4" sx={{
+                                fontWeight: 'bold', mb: 6, fontSize: isSmallScreen ? '24px' : '36px',
+                            }}>
                                 <span style={{
                                     textDecoration: 'underline',
                                     textDecorationColor: '#FF8900',
                                     textDecorationThickness: '3px',
-                                    textUnderlineOffset: '5px',
-                                }}> About  </span> Us</Typography>
+                                    textUnderlineOffset: '7px',
+                                }}  > Our  </span>  History
+                            </Typography>
 
-                            <Typography variant="subtitle2" gutterBottom>
-                                {aboutUsContent.companyName}
-                            </Typography>
-                            <Typography variant="body1  " gutterBottom sx={{ width: '95%' }}>
-                                {aboutUsContent.intro}
-                            </Typography>
-                            <Typography
-                                variant="body1"
-                                sx={{ fontWeight: 600, mt: 2, mb: 4 }}
-                                color="text.primary"
-                            >
-                                {aboutUsContent.highlight}
-                            </Typography>
-                        </Box>
+                            {/* Gray Base Line */}
+                            <Box sx={{
+                                position: 'absolute', left: isSmallScreen ? '20px' : 'calc(50% - 2px)',
+                                top: 120, height: 'calc(81% - 60px)',
+                                width: '6px', backgroundColor: theme.palette.grey[300], zIndex: 0,
+                            }}
+                            />
 
-                        {/* Right: Cards */}
-                        <Box sx={{ flex: 1 }}>
-                            <Stack direction={{ xs: 'column', sm: 'row' }} spacing={2}>
-                                {aboutUsContent.cards.slice(0, 2).map((card, index) => (
-                                    <Paper
-                                        key={index}
-                                        elevation={3}
+                            {/* Blue Fill Line */}
+                            <Box sx={{
+                                position: 'absolute', left: isSmallScreen ? '20px' : 'calc(50% - 1px)',
+                                top: 120, height: `calc(${fillHeight}% - 40px)`, overflow: 'hidden', width: '6px',
+                                backgroundColor: theme.palette.primary.main, zIndex: 0,
+                                transition: 'height 0.3s ease-out',
+
+                            }}
+                            />
+
+                            {historydata.map((item, index) => {
+                                const isLeft = index % 2 === 1;
+
+                                const dotTop = dotRefs.current[index]?.getBoundingClientRect().top ?? 0;
+                                const containerTop = containerRef.current?.getBoundingClientRect().top ?? 0;
+                                const containerHeight = containerRef.current?.offsetHeight ?? 0;
+
+                                const relativeDotTop = dotTop - containerTop;
+                                const currentFillHeight = (fillHeight / 100) * containerHeight;
+
+                                const isDotFilled = currentFillHeight >= relativeDotTop;
+
+                                return (
+                                    <Box key={index}
                                         sx={{
-                                            backgroundColor: card.bgColor,
-                                            p: 2,
-                                            borderRadius: 3,
-                                            position: 'relative',
-                                            flex: 1,
+                                            display: 'flex', flexDirection: isSmallScreen ? 'column' : isLeft ? 'row-reverse' : 'row',
+                                            alignItems: 'flex-start', justifyContent: 'center', mb: 10, position: 'relative', zIndex: 0,
                                         }}
                                     >
-                                        <Typography variant="h6" fontWeight="bold" gutterBottom>
-                                            {card.prefix}
-                                        </Typography>
-                                        <Typography variant="h5" fontWeight="bold">
-                                            {card.title}
-                                        </Typography>
-                                        <Typography variant="body2" sx={{ mt: 1 }}>
-                                            {card.description}
-                                        </Typography>
-                                        <Avatar
-                                            src={card.icon}
-                                            alt={`${card.title} Icon`}
+                                        {/* DOT */}
+                                        <Box ref={(el) => (dotRefs.current[index] = el)}
                                             sx={{
-                                                width: 48,
-                                                height: 48,
-                                                position: 'absolute',
-                                                top: 16,
-                                                right: 16,
+                                                position: 'absolute', top: 0, left: isSmallScreen ? '-5px' : 'calc(50% - 10px)',
+                                                width: 24, height: 24, borderRadius: '50%',
+                                                backgroundColor: isDotFilled
+                                                    ? theme.palette.primary.main
+                                                    : theme.palette.grey[500],
+                                                zIndex: 0,
                                             }}
                                         />
-                                    </Paper>
-                                ))}
-                            </Stack>
 
-                            {/* Card 3: Values */}
-                            <Paper
-                                elevation={3}
-                                sx={{
-                                    backgroundColor: aboutUsContent.cards[2].bgColor,
-                                    p: 2,
-                                    borderRadius: 3,
-                                    mt: 2,
-                                    position: 'relative',
-                                }}
-                            >
-                                <Typography variant="h6" fontWeight="bold" gutterBottom>
-                                    {aboutUsContent.cards[2].prefix}
-                                </Typography>
-                                <Typography variant="h5" fontWeight="bold">
-                                    {aboutUsContent.cards[2].title}
-                                </Typography>
-                                <Box sx={{ mt: 1 }}>
-                                    {aboutUsContent.cards[2].description.map((point, i) => (
-                                        <Typography variant="body2" key={i}>
-                                            • {point}
-                                        </Typography>
-                                    ))}
-                                </Box>
-                                <Avatar
-                                    src={aboutUsContent.cards[2].icon}
-                                    alt="Values Icon"
-                                    sx={{
-                                        width: 48,
-                                        height: 48,
-                                        position: 'absolute',
-                                        bottom: 45,
-                                        right: 16,
-                                    }}
-                                />
-                            </Paper>
-                        </Box>
-                    </Stack>
-
-
-                    {/* Our History */}
-                    <Box ref={containerRef} sx={{ px: isSmallScreen ? 2 : 0, py: 6, position: 'relative', minHeight: '200px', }}>
-                        <Typography variant="h4" sx={{
-                            fontWeight: 'bold', mb: 6, fontSize: isSmallScreen ? '24px' : '36px',
-                        }}>
-                            <span style={{
-                                textDecoration: 'underline',
-                                textDecorationColor: '#FF8900',
-                                textDecorationThickness: '3px',
-                                textUnderlineOffset: '7px',
-                            }}  > Our  </span>  History
-                        </Typography>
-
-                        {/* Gray Base Line */}
-                        <Box sx={{
-                            position: 'absolute', left: isSmallScreen ? '20px' : 'calc(50% - 2px)',
-                            top: 120, height: 'calc(81% - 60px)',
-                            width: '6px', backgroundColor: theme.palette.grey[300], zIndex: 0,
-                        }}
-                        />
-
-                        {/* Blue Fill Line */}
-                        <Box sx={{
-                            position: 'absolute', left: isSmallScreen ? '20px' : 'calc(50% - 1px)',
-                            top: 120, height: `calc(${fillHeight}% - 40px)`, overflow: 'hidden', width: '6px',
-                            backgroundColor: theme.palette.primary.main, zIndex:0,
-                            transition: 'height 0.3s ease-out',
-                            
-                        }}
-                        />
-
-                        {historydata.map((item, index) => {
-                            const isLeft = index % 2 === 1;
-
-                            const dotTop = dotRefs.current[index]?.getBoundingClientRect().top ?? 0;
-                            const containerTop = containerRef.current?.getBoundingClientRect().top ?? 0;
-                            const containerHeight = containerRef.current?.offsetHeight ?? 0;
-
-                            const relativeDotTop = dotTop - containerTop;
-                            const currentFillHeight = (fillHeight / 100) * containerHeight;
-
-                            const isDotFilled = currentFillHeight >= relativeDotTop;
-
-                            return (
-                                <Box key={index}
-                                    sx={{
-                                        display: 'flex', flexDirection: isSmallScreen ? 'column' : isLeft ? 'row-reverse' : 'row',
-                                        alignItems: 'flex-start', justifyContent: 'center', mb: 10, position: 'relative', zIndex: 0,
-                                    }}
-                                >
-                                    {/* DOT */}
-                                    <Box ref={(el) => (dotRefs.current[index] = el)}
-                                        sx={{
-                                            position: 'absolute', top: 0, left: isSmallScreen ? '-5px' : 'calc(50% - 10px)',
-                                            width: 24, height: 24, borderRadius: '50%',
-                                            backgroundColor: isDotFilled
-                                                ? theme.palette.primary.main
-                                                : theme.palette.grey[500],
-                                            zIndex: 0,
+                                        {/* LEFT/RIGHT CONTENTS */}
+                                        <Box sx={{
+                                            textAlign: isSmallScreen ? 'left' : isLeft ? 'left' : 'right',
+                                            px: 2, pt: 1, pl: isSmallScreen ? '40px' : 2, flex: 1,
                                         }}
-                                    />
+                                        >
+                                            <Typography variant="h5" sx={{
+                                                // fontWeight: 700,// fontSize: '20px',
+                                                mb: 1, marginLeft: item.year === '2023–2024' ? '15px' : '0px',
+                                                marginRight: item.year === '2023–2024' ? '0px' : '15px',
+                                            }}
+                                            >  {item.year}
+                                            </Typography>
+                                        </Box>
 
-                                    {/* LEFT/RIGHT CONTENTS */}
-                                    <Box sx={{
-                                        textAlign: isSmallScreen ? 'left' : isLeft ? 'left' : 'right',
-                                        px: 2, pt: 1, pl: isSmallScreen ? '40px' : 2, flex: 1,
-                                    }}
-                                    >
-                                        <Typography variant="h5" sx={{
-                                            // fontWeight: 700,// fontSize: '20px',
-                                            mb: 1, marginLeft: item.year === '2023–2024' ? '15px' : '0px',
-                                            marginRight: item.year === '2023–2024' ? '0px' : '15px',
+                                        <Box sx={{
+                                            flex: 1, textAlign: item.year === '2023–2024' ? 'start' : 'left',
+                                            px: 2, pl: isSmallScreen ? '40px' : 2, whiteSpace: 'pre-line',
                                         }}
-                                        >  {item.year}
-                                        </Typography>
+                                        >
+                                            <Typography variant="body2" sx={{ color: '#444', fontSize: '14px', marginLeft: '15px' }}>
+                                                {item.description}
+                                            </Typography>
+                                        </Box>
                                     </Box>
+                                );
+                            })}
 
-                                    <Box sx={{
-                                        flex: 1, textAlign: item.year === '2023–2024' ? 'start' : 'left',
-                                        px: 2, pl: isSmallScreen ? '40px' : 2, whiteSpace: 'pre-line',
-                                    }}
-                                    >
-                                        <Typography variant="body2" sx={{ color: '#444', fontSize: '14px', marginLeft: '15px' }}>
-                                            {item.description}
-                                        </Typography>
-                                    </Box>
-                                </Box>
-                            );
-                        })}
-
-                        {/* {historydata.map((item, index) => {
+                            {/* {historydata.map((item, index) => {
     const isLeft = index % 2 === 1;
 
     // Calculate the threshold for each dot
@@ -395,74 +395,90 @@ const AboutUs = () => {
     );
 })} */}
 
-                    </Box>
-
-
-
-
-                    {/* Our Technologies */}
-                    <Stack
-                        direction={{ xs: 'column', md: 'row' }}
-                        spacing={4}
-                        alignItems="center"
-                        py={6}
-                    >
-                        <Box flex="1">
-                            <img
-                                src={aboutUsContent.technologies.image}
-                                alt="Technologies"
-                                style={{
-                                    width: '100%',
-                                    height: 'auto',
-                                    borderRadius: '8px',
-                                }}
-                            />
                         </Box>
 
-                        <Box
-                            flex="1"
-                            sx={{
-                                display: 'flex',
-                                flexDirection: 'column',
-                                justifyContent: 'center',
-                                alignItems: isSmallScreen ? 'center' : 'flex-start',
-                                textAlign: isSmallScreen ? 'center' : 'left',
-                                px: { xs: 0, md: 4 },
-                                pt: { xs: 4, md: 0 },
-                            }}
+
+
+
+                        {/* Our Technologies */}
+                        <Stack
+                            direction={{ xs: 'column', md: 'row' }}
+                            spacing={4}
+                            alignItems="center"
+                            py={3}
                         >
-                            <Typography
-                                variant="h4"
+                            <Box flex="1">
+                                <img
+                                    src={aboutUsContent.technologies.image}
+                                    alt="Technologies"
+                                    style={{
+                                        width: '100%',
+                                        height: 'auto',
+                                        borderRadius: '8px',
+                                    }}
+                                />
+                            </Box>
+
+                            <Box
+                                flex="1"
                                 sx={{
-                                    fontWeight: 'bold',
-                                    mb: 3,
-                                    fontSize: isSmallScreen ? '24px' : '36px',
-                                    width: '100%',
+                                    display: 'flex',
+                                    flexDirection: 'column',
+                                    justifyContent: 'center',
+                                    alignItems: isSmallScreen ? 'center' : 'flex-start',
                                     textAlign: isSmallScreen ? 'center' : 'left',
+                                    px: { xs: 0, md: 4 },
+                                    pt: { xs: 4, md: 0 },
                                 }}
                             >
-                                <span
-                                    style={{
-                                        textDecoration: 'underline',
-                                        textDecorationColor: '#FF8900',
-                                        textDecorationThickness: '3px',
-                                        textUnderlineOffset: '5px',
+                                <Typography
+                                    variant="h4"
+                                    sx={{
+                                        fontWeight: 'bold',
+                                        mb: 3,
+                                        fontSize: isSmallScreen ? '24px' : '36px',
+                                        width: '100%',
+                                        textAlign: isSmallScreen ? 'center' : 'left',
                                     }}
                                 >
-                                    Our
-                                </span>{' '}
-                                Technologies
-                            </Typography>
-
-                            {aboutUsContent.technologies.content.map((para, index) => (
-                                <Typography variant="body2" gutterBottom key={index}>
-                                    {para}
+                                    <span
+                                        style={{
+                                            textDecoration: 'underline',
+                                            textDecorationColor: '#FF8900',
+                                            textDecorationThickness: '3px',
+                                            textUnderlineOffset: '5px',
+                                        }}
+                                    >
+                                        Our
+                                    </span>{' '}
+                                    Technologies
                                 </Typography>
-                            ))}
-                        </Box>
-                    </Stack>
+
+                                {aboutUsContent.technologies.content.map((para, index) => {
+                                    const companyName = "At Abilio IT Solutions";
+                                    const isStartsWithCompany = para.startsWith(companyName);
+
+                                    return (
+                                        <Typography variant="body2" gutterBottom key={index}>
+                                            {isStartsWithCompany ? (
+                                                <>
+                                                    <Box component="span" sx={{ fontWeight: 'bold' }}>
+                                                        {companyName}
+                                                    </Box>
+                                                    {para.slice(companyName.length)}
+                                                </>
+                                            ) : (
+                                                para
+                                            )}
+                                        </Typography>
+                                    );
+                                })}
+
+
+                            </Box>
+                        </Stack>
+                    </Box>
                 </Box>
-            </Box>
             </Container>
         </>
     );

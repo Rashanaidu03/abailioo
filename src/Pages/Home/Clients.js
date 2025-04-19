@@ -37,8 +37,7 @@ const Clients = () => {
                         Our collaboration with them has been exceptionally rewarding.
                     </Typography>
                     <Typography variant="body1" color="grey">
-                        We are proud to build lasting partnerships with esteemed clients across the globe by delivering exceptional IT solutions.
-                    </Typography>
+                    We take pride in forging long-term partnerships with esteemed clients around the world by consistently delivering exceptional IT solutions.                    </Typography>
                 </Box>
             </Container>
 
