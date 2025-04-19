@@ -112,11 +112,8 @@ and implement the latest technology innovations that will keep your business on 
                                     },
                                 }}>
                                     <Box>
-                                        <img
-
-                                            width="40px"
-                                            height="40px"
-                                            src={director.image}
+                                        <img loading="lazy"   width="40px"
+                                            height="40px"   src={director.image}
                                             alt={director.name}
                                         />
                                         <Box sx={{ textAlign: "" }}>

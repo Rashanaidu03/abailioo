@@ -106,19 +106,13 @@ const OurClients = () => {
                                             p: 2,
                                         }}
                                     >
-                                        <img
-                                       
-                                            src={logo.file}
-                                            alt={logo.name}
-                                            style={{
-                                                maxHeight: 80,
-                                                maxWidth: '100%',
-                                                objectFit: 'contain',
+                                        <img loading="lazy"  src={logo.file}
+                                            alt={logo.name}  style={{
+                                                maxHeight: 80,maxWidth: '100%',  objectFit: 'contain',
                                             }}
                                         />
                                     </Box>
-                                    <Box
-                                        className="overlay"
+                                    <Box className="overlay"
                                         sx={{
                                             position: 'absolute',
                                             bottom: 0,

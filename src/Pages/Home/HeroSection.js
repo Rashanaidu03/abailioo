@@ -33,9 +33,9 @@ const HeroSection = () => {
                             <Grid container spacing={4} alignItems="center" justifyContent="space-between">
                                 <Grid item xs={12} md={4} sx={{ display: isSmallScreen ? "none" : "flex" }}>
                                     <Box sx={{ textAlign: 'center', position: 'relative' }}>
-                                        {/* <img src={msmeImage} alt="MSME Certified" style={{ width: '100px' }} /> */}
+                                        {/* <img loading="lazy"  src={msmeImage} alt="MSME Certified" style={{ width: '100px' }} /> */}
                                         <Box sx={{ position: 'absolute', top: '30px', right: '-220px' }}>
-                                            <img src={springImage} alt="Spring" style={{ maxWidth: '100px' }} />
+                                            <img loading="lazy"  src={springImage} alt="Spring" style={{ maxWidth: '100px' }} />
                                         </Box>
                                     </Box>
                                 </Grid>
@@ -56,9 +56,9 @@ const HeroSection = () => {
 
                                 <Grid item xs={12} md={4} sx={{ display: isSmallScreen ? 'none' : 'block', }}>
                                     <Box sx={{ textAlign: 'center', position: 'relative' }}>
-                                        {/* <img src={certifiedImge} alt="Certified" style={{ width: '100px' }} /> */}
+                                        {/* <img loading="lazy"  src={certifiedImge} alt="Certified" style={{ width: '100px' }} /> */}
                                         <Box sx={{ position: 'absolute', top: '0px', left: '-200px' }}>
-                                            <img src={springImage2} alt="Spring 2" style={{ maxWidth: '70px' }} />
+                                            <img loading="lazy"  src={springImage2} alt="Spring 2" style={{ maxWidth: '70px' }} />
                                         </Box>
                                     </Box>
                                 </Grid>
@@ -77,16 +77,16 @@ const HeroSection = () => {
 
                                     <Grid item xs={12} size={4}>
                                         <Box sx={{ display: 'flex', justifyContent: 'center', }}>
-                                            <img src={headerImage} alt="Hero" style={{ width: '550px',height:"350px" }} />
+                                            <img loading="lazy"  src={headerImage} alt="Hero" style={{ width: '550px',height:"350px" }} />
                                         </Box>
                                     </Grid>
 
                                     <Grid item xs={12} size={4} sx={{ textAlign: 'center' }}>
-                                        <img src={peopleImage} alt="People" style={{ maxWidth: '150px' }} />
+                                        <img loading="lazy"  src={peopleImage} alt="People" style={{ maxWidth: '150px' }} />
                                         <Typography variant="body2" sx={{ mt: 1 }}>
                                             Trusted by 50+ companies around the world
                                         </Typography>
-                                        <img src={ratings} alt="Ratings" style={{ width: '150px', marginTop: '10px' }} />
+                                        <img loading="lazy"  src={ratings} alt="Ratings" style={{ width: '150px', marginTop: '10px' }} />
                                         <Box sx={{ mt: 2, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: "10px" }}>
                                             <Typography variant="h4" fontWeight="bold">
                                                 7 Years
@@ -119,7 +119,7 @@ const HeroSection = () => {
                                 <Grid container spacing={4} alignItems="center" sx={{ display: 'flex', }}>
                                     <Grid item xs={12} size={12} >
                                         <Box sx={{ display: 'flex', justifyContent: 'center', }}>
-                                            <img src={headerImage} alt="Hero" style={{ width: '100%' }} />
+                                            <img loading="lazy" src={headerImage} alt="Hero" style={{ width: '100%' }} />
                                         </Box>
                                         {/* <Box sx={{ display: 'flex', justifyContent: 'center', mt: 2 }}>
                                             <Button variant="contained" color="primary" sx={{ backgroundColor: '#2979ff', color: '#fff', padding: '5px 10px', borderRadius: '50px', boxShadow: "0px 4px 4px 0px #00000040" }}>
@@ -133,11 +133,11 @@ const HeroSection = () => {
                                         </Typography>
                                     </Grid>
                                     <Grid item xs={12} size={12} sx={{ textAlign: 'center' }}>
-                                        <img src={peopleImage} alt="People" style={{ maxWidth: '150px' }} />
+                                        <img loading="lazy"  src={peopleImage} alt="People" style={{ maxWidth: '150px' }} />
                                         <Typography variant="body2" sx={{ mt: 1 }}>
                                             Trusted by 50+ companies around the world
                                         </Typography>
-                                        <img src={ratings} alt="Ratings" style={{ width: '150px', marginTop: '10px' }} />
+                                        <img loading="lazy"  src={ratings} alt="Ratings" style={{ width: '150px', marginTop: '10px' }} />
                                         <Box sx={{ mt: 2, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: "10px" }}>
                                             <Typography variant="h4" fontWeight="bold">
                                                 7 Years
@@ -195,7 +195,7 @@ const HeroSection = () => {
 
                             {/* Right Image */}
                             <Box sx={{ flex: 1, textAlign: 'center', mt: { xs: 4, md: 0 } }}>
-                                <img src={homeAppDevImg} alt="App Development" style={{ maxWidth: '100%', height: 'auto' }} />
+                                <img loading="lazy"  src={homeAppDevImg} alt="App Development" style={{ maxWidth: '100%', height: 'auto' }} />
                             </Box>
                         </Box>
                     </Container>

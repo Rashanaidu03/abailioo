@@ -33,7 +33,7 @@ const Events = () => {
 
                     <Box sx={{ marginTop: "20px", display: "flex", gap: "20px", flexWrap: "wrap" }}>
                         {galleryImages.map((img, index) => (
-                            <img key={index} src={img} style={{ width: "360px", height: "300px" }} alt={`Gallery ${index + 1}`} />
+                            <img loading="lazy"  key={index} src={img} style={{ width: "360px", height: "300px" }} alt={`Gallery ${index + 1}`} />
                         ))}
                     </Box>
 
@@ -45,7 +45,7 @@ const Events = () => {
 
                     <Box sx={{ marginTop: "20px", display: "flex", gap: "20px", flexWrap: "wrap" }}>
                         {galleryImages.map((img, index) => (
-                            <img key={index} src={img} style={{ width: "360px", height: "300px" }} alt={`Gallery ${index + 1}`} />
+                            <img loading="lazy"  key={index} src={img} style={{ width: "360px", height: "300px" }} alt={`Gallery ${index + 1}`} />
                         ))}
                     </Box>
 

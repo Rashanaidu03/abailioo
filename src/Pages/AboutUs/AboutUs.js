@@ -403,19 +403,13 @@ const AboutUs = () => {
                         {/* Our Technologies */}
                         <Stack
                             direction={{ xs: 'column', md: 'row' }}
-                            spacing={4}
-                            alignItems="center"
-                            py={3}
+                            spacing={4} alignItems="center" py={3}
                         >
                             <Box flex="1">
-                                <img
-                                    src={aboutUsContent.technologies.image}
-                                    alt="Technologies"
+                                <img loading="lazy" 
+                                    src={aboutUsContent.technologies.image} alt="Technologies"
                                     style={{
-                                        width: '100%',
-                                        height: 'auto',
-                                        borderRadius: '8px',
-                                    }}
+                                        width: '100%', height: 'auto',  borderRadius: '8px',  }}
                                 />
                             </Box>
 

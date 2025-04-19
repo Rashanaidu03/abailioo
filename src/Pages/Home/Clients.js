@@ -61,7 +61,7 @@ const Clients = () => {
                     }}
                 >
                     {infiniteLogos.map((logo, index) => (
-                        <Box
+                        <Box loading="lazy" 
                             key={index}
                             component="img"
                             src={logo}

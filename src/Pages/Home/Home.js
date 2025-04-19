@@ -46,12 +46,9 @@ const Home = () => {
                     {/* Close Button */}
                     <IconButton
                         onClick={() => setOpen(false)}
-                        sx={{
-                            position: 'absolute',
-                            top: 8,
-                            right: 8,
-                            backgroundColor: 'transparent',
-                            zIndex: 1,
+                        sx={{ position: 'absolute',
+                            top: 8,  right: 8,
+                            backgroundColor: 'transparent', zIndex: 1,
                             '&:hover': {
                                 backgroundColor: 'transparent',
                             },
@@ -61,15 +58,10 @@ const Home = () => {
                     </IconButton>
 
                     {/* Popup Image */}
-                    <img
-                        src={popupImg}
-                        alt="Popup"
+                    <img loading="lazy" src={popupImg} alt="Popup"
                         style={{
-                            width: '100%',
-                            height: 'auto',
-                            maxHeight: '500px',
-                            display: 'block',
-                            borderRadius: '8px',
+                            width: '100%', height: 'auto', maxHeight: '500px',
+                            display: 'block',  borderRadius: '8px',
                         }}
                     />
                 </Box>

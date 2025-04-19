@@ -206,7 +206,7 @@ const ContactUs = () => {
                                     InputProps={{
                                         startAdornment: (
                                             <InputAdornment position="start">
-                                                <img
+                                                <img loading="lazy" 
                                                     src="https://flagcdn.com/w40/in.png"
                                                     alt="India Flag"
                                                     width={20}

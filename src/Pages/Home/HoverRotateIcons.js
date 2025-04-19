@@ -205,7 +205,7 @@ const HoverRotateIcons = () => {
 
                                 }}
                             >
-                                <img
+                                <img loading="lazy" 
                                     src={activeIcon.image}
                                     alt="Main Graphic"
                                     width={isSmallScreen ? 140 : 250}
@@ -251,7 +251,7 @@ const HoverRotateIcons = () => {
                                                 overflow: "visible",
                                             }}
                                         >
-                                            <img
+                                            <img loading="lazy" 
                                                 src={item.icon}
                                                 alt={item.label}
                                                 style={{
