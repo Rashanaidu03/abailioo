@@ -38,11 +38,10 @@ const locationsData = [
 ];
 
 const ContactUs = () => {
-    // const [selectedMapUrl, setSelectedMapUrl] = useState(locationsData[0].mapUrl);
-    // const [selectedId, setSelectedId] = useState(locationsData[0].id);
+    const [selectedMapUrl, setSelectedMapUrl] = useState(locationsData[0].mapUrl);
+    const [selectedId, setSelectedId] = useState(locationsData[0].id);
 
-    const [selectedMapUrl, setSelectedMapUrl] = useState(null);
-    const [selectedId, setSelectedId] = useState(null);
+
 
     const { isSmallScreen } = useResponsive();
 

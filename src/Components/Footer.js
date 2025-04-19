@@ -19,6 +19,7 @@ import location from '../Assets/Images/location_on.png';
 import call from '../Assets/Images/call.png';
 import msme from '../Assets/Images/msme.png'
 import useResponsive from "../Hooks/useResponsive";
+import { useNavigate } from "react-router-dom";
 
 const FooterContainer = styled(Box)(({ theme }) => ({
     backgroundColor: '#25292C',
@@ -40,16 +41,16 @@ const FooterContainer = styled(Box)(({ theme }) => ({
 //     "Download Brochure",
 // ]
 
-const sites=[
+const sites = [
     { label: 'Home', link: "/", log: "Navigated to home" },
-    { label: 'About Us', link: ["About Us"], log: "Navigated to About Us" },
-    { label: 'Careers', log: "Navigated to Careers" },
+    { label: 'About Us', link: "/about-us", log: "Navigated to About Us" },
+    // { label: 'Careers', log: "Navigated to Careers" },
     { label: 'Clients', link: '/our-clients', log: "Navigated to Clients" },
     { label: 'Portfolio', link: '/portfolio', log: "Navigated to Portfolio" },
     { label: 'Contact Us', link: '/contact-us', log: "Navigated to Contact Us" },
-    { label:  "Privacy Policy", link: '/', log: "Navigated to Contact Us" },
+    { label: "Privacy Policy", link: '/', log: "Navigated to Contact Us" },
     { label: "Terms And Conditions", link: '/', log: "Navigated to Contact Us" },
-    { label:   "Download Brochure", link: '/', log: "Navigated to Contact Us" },
+    { label: "Download Brochure", link: '/', log: "Navigated to Contact Us" },
 ];
 
 const digitStyle = {
@@ -68,6 +69,7 @@ const viewCount = 0;
 const paddedCount = viewCount.toString().padStart(3, "0");
 
 const Footer = () => {
+    const navigate = useNavigate()
     const { isSmallScreen } = useResponsive()
     return (
         <FooterContainer>
@@ -110,11 +112,11 @@ const Footer = () => {
                         SITE
                     </Typography>
                     {sites.map((item, index) => (
-    <Typography variant="body1" sx={{ color: '#f5f5f5' }} key={index} mt={1}>
-        {item.label}
-    </Typography>
-))}
- 
+                        <Typography variant="body1" sx={{ color: '#f5f5f5', cursor: "pointer" }} key={index} mt={1} onClick={() => navigate(item.url)}>
+                            {item.label}
+                        </Typography>
+                    ))}
+
                 </Grid>
 
                 {/* Contact Info */}
