@@ -589,13 +589,13 @@ const Navbar = () => {
                                         mt: 1,
                                         // zIndex: 999,
                                         p: 2,
-                                        // maxWidth: '90%', // Limit the width
+                                        // maxWidth: '90%', 
                                         width: '165%',
                                         display: 'grid',
                                         gridTemplateColumns: 'repeat(3, 1fr)',
                                         gap: 3,
-                                        overflow: 'auto', // Prevent overflow
-                                        maxHeight: '80vh', // Limit height to prevent full screen expansion
+                                        overflow: 'auto',
+                                        maxHeight: '80vh',
                                     }}
                                 >
                                     {Object.keys(services).map((category, idx) => (
@@ -611,10 +611,7 @@ const Navbar = () => {
                                             </Typography>
                                             {services[category].map((service, idx2) => (
                                                 <Typography
-                                                    key={idx2}
-                                                    variant="body1"
-
-                                                    onClick={() => handleCloseMenus(service.link)}
+                                                    key={idx2}  variant="body1" onClick={() => handleCloseMenus(service.link)}
                                                     sx={{ py: 0.5, cursor: 'pointer', px: 4, '&:hover': { color: '#2B58D6E5' } }}
                                                 >
                                                     {service.name}
