@@ -44,7 +44,7 @@ const Home = () => {
                     outline="none"
                 >
                     {/* Close Button */}
-                    <IconButton
+                    <IconButton disableRipple disableFocusRipple
                         onClick={() => setOpen(false)}
                         sx={{ position: 'absolute',
                             top: 8,  right: 8,

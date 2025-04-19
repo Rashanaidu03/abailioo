@@ -254,7 +254,7 @@ const ContactUs = () => {
 
                             {/* Submit */}
                             <Grid item xs={12} width={'100%'}>
-                                <Button
+                                <Button disableRipple disableFocusRipple
                                     variant="contained"
                                     fullWidth
                                     sx={{

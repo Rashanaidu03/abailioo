@@ -83,7 +83,7 @@ const Clients = () => {
             </Box>
 
             <Box sx={{ display: 'flex', justifyContent: 'center' }}>
-                <Button variant="contained" color="primary" style={{
+                <Button disableRipple disableFocusRipples variant="contained" color="primary" style={{
                     padding: '8px 30px', borderRadius: '20px',
                     '&:hover': {
                         backgroundColor: 'primary', // maintain primary color on hover

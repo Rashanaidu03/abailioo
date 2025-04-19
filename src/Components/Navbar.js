@@ -490,7 +490,7 @@ const Navbar = () => {
                     </Box>
 
                     {isMobile ? (
-                        <IconButton edge="end" color="inherit" onClick={toggleDrawer(true)}>
+                        <IconButton disableFocusRipple disableRipple edge="end" color="inherit" onClick={toggleDrawer(true)}>
                             <MenuIcon />
                         </IconButton>
                     ) : (
@@ -585,7 +585,7 @@ const Navbar = () => {
                                     sx={{
                                         position: 'absolute',
                                         top: '30px',
-                                        left: '-60%',
+                                        left: '-70%',
                                         mt: 1,
                                         // zIndex: 999,
                                         p: 2,
@@ -646,7 +646,7 @@ const Navbar = () => {
                     <List disablePadding>
                         {deskMenuItems.map((item, index) => (
                             <React.Fragment key={index}>
-                                <ListItemButton
+                                <ListItemButton disableRipple disableFocusRipple
                                     onClick={(e) => {
                                         e.stopPropagation();
                                         if (item.label === 'OUR COMPANY' || item.label === 'SERVICES') {
@@ -669,7 +669,7 @@ const Navbar = () => {
                                     <Collapse in={openMain === 'OUR COMPANY'} timeout="auto" unmountOnExit>
                                         <List component="div" disablePadding sx={{ pl: 2 }}>
                                             {companySubItems.map((subItem, idx) => (
-                                                <ListItemButton
+                                                <ListItemButton disableRipple disableFocusRipple
                                                     key={idx}
                                                     onClick={() => handleAndClose(subItem.link)}
                                                 >
@@ -686,7 +686,7 @@ const Navbar = () => {
                                         <List component="div" disablePadding sx={{ pl: 2 }}>
                                             {Object.keys(services).map((category, idx) => (
                                                 <React.Fragment key={idx}>
-                                                    <ListItemButton
+                                                    <ListItemButton disableRipple disableFocusRipple
                                                         onClick={(e) => {
                                                             e.stopPropagation();
                                                             handleServiceCategoryClick(category);
@@ -700,7 +700,7 @@ const Navbar = () => {
                                                     <Collapse in={selectedCategory === category} timeout="auto" unmountOnExit>
                                                         <List component="div" disablePadding sx={{ pl: 4 }}>
                                                             {services[category].map((service, idx2) => (
-                                                                <ListItemButton
+                                                                <ListItemButton disableRipple disableFocusRipple
                                                                     key={idx2}
                                                                     onClick={() => handleAndClose(service.link)}
                                                                 >
