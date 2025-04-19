@@ -203,7 +203,7 @@ const BoardofExecutives = () => {
                             <Grid item xs={12} sm={4} key={index} sx={{ border: "1px solid #D9D9D9", padding: "10px", borderRadius: "10px" }}>
                                 <Box>
                                     <img
-
+loading="lazy" 
                                         height="140"
                                         src={director.image}
                                         alt={director.name}
@@ -246,7 +246,7 @@ const BoardofExecutives = () => {
                         {AssociatePartners.map((director, index) => (
                             <Grid item xs={12} sm={4} key={index} sx={{ border: "1px solid #D9D9D9", padding: "10px", borderRadius: "10px" }}>
                                 <Box>
-                                    <img
+                                    <img loading="lazy" 
 
                                         height="140"
                                         src={director.image}
@@ -290,7 +290,7 @@ const BoardofExecutives = () => {
                         {OurExpertsTeam.map((director, index) => (
                             <Grid item xs={12} sm={4} key={index} sx={{ border: "1px solid #D9D9D9", padding: "10px", borderRadius: "10px" }}>
                                 <Box>
-                                    <img
+                                    <img loading="lazy" 
 
                                         height="140"
                                         src={director.image}
@@ -334,8 +334,7 @@ const BoardofExecutives = () => {
                         {coreTeam.map((director, index) => (
                             <Grid item xs={12} sm={4} key={index} sx={{ border: "1px solid #D9D9D9", padding: "10px", borderRadius: "10px" }}>
                                 <Box>
-                                    <img
-
+                                    <img loading="lazy" 
                                         height="140"
                                         src={director.image}
                                         alt={director.name}
@@ -378,7 +377,7 @@ const BoardofExecutives = () => {
                         {BusinessPromoters.map((director, index) => (
                             <Grid item xs={12} sm={4} key={index} sx={{ border: "1px solid #D9D9D9", padding: "10px", borderRadius: "10px" }}>
                                 <Box>
-                                    <img
+                                    <img loading="lazy" 
 
                                         height="140"
                                         src={director.image}
@@ -422,7 +421,7 @@ const BoardofExecutives = () => {
                         {AdvisorsCouncil.map((director, index) => (
                             <Grid item xs={12} sm={4} key={index} sx={{ border: "1px solid #D9D9D9", padding: "10px", borderRadius: "10px" }}>
                                 <Box>
-                                    <img
+                                    <img loading="lazy" 
 
                                         height="140"
                                         src={director.image}

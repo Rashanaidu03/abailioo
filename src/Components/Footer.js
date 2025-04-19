@@ -88,9 +88,9 @@ const Footer = () => {
                             mt: 4,
                         }}
                     >
-                        <img src={Footerlogoone} alt="ISO" width="70" height='70' />
-                        <img src={Footerlogotwo} alt="Otabu" width="70" height='70' />
-                        <img src={Footerlogothree} alt="EGAC" width="70" height='70' />
+                        <img loading="lazy" src={Footerlogoone} alt="ISO" width="70" height='70' />
+                        <img loading="lazy"  src={Footerlogotwo} alt="Otabu" width="70" height='70' />
+                        <img loading="lazy"  src={Footerlogothree} alt="EGAC" width="70" height='70' />
                     </Box>
                     <Box
                         sx={{
@@ -101,15 +101,15 @@ const Footer = () => {
                             mt: 3
                         }}
                     >
-                        <img src={msme} alt="Otabu" width="70" height='70' />
-                        <img src={Footerlogofive} alt="EGAC" width="70" height='70' />
+                        <img  loading="lazy" src={msme} alt="Otabu" width="70" height='70' />
+                        <img loading="lazy"  src={Footerlogofive} alt="EGAC" width="70" height='70' />
                     </Box>
                 </Grid>
 
                 {/* Site Links */}
                 <Grid item xs={12} sm={6} md={2} sx={{ width: { xs: '100%', md: '20%' } }}>
                     <Typography variant="h6" sx={{ fontWeight: 'bold' }} gutterBottom>
-                        SITE
+                    DISCOVER MORE
                     </Typography>
                     {sites.map((item, index) => (
                         <Typography variant="body1" sx={{ color: '#f5f5f5', cursor: "pointer" }} key={index} mt={1} onClick={() => navigate(item.url)}>
@@ -128,45 +128,45 @@ const Footer = () => {
                     {/* Hyderabad */}
                     <Typography variant="subtitle1" fontWeight="bold">Head Office - Hyderabad</Typography>
                     <Box display="flex" alignItems="start" mt={1}>
-                        <img src={location} />
+                        <img loading="lazy"  src={location} />
                         <Typography ml={1} variant="body1" sx={{ color: '#f5f5f5', width: '100%' }}>
                             #102A Images Capital Park, Silicon Valley, Madhapur Hyderabad – 500081
                         </Typography>
                     </Box>
                     <Box display="flex" alignItems="center" flexWrap="wrap">
-                        <img src={email} />
+                        <img loading="lazy"  src={email} />
                         <Typography ml={1} variant="body1" sx={{ color: '#f5f5f5' }}>info@abilioit.com</Typography>
-                        <img src={call} style={{ marginLeft: 8 }} />
+                        <img  loading="lazy"  src={call} style={{ marginLeft: 8 }} />
                         <Typography ml={1} variant="body1" sx={{ color: '#f5f5f5' }}>040-40261333</Typography>
                     </Box>
 
                     {/* Bangalore */}
                     <Typography variant="subtitle1" fontWeight="bold" mt={2}>Bangalore</Typography>
                     <Box display="flex" alignItems="start" mt={1}>
-                        <img src={location} />
+                        <img loading="lazy"  src={location} />
                         <Typography ml={1} variant="body1" sx={{ color: '#f5f5f5', width: '100%' }}>
                             Abilio IT Solutions Pvt Ltd #C113, Ramagondanahalli, Whitefield-560037
                         </Typography>
                     </Box>
                     <Box display="flex" alignItems="center" flexWrap="wrap">
-                        <img src={email} />
+                        <img loading="lazy"  src={email} />
                         <Typography ml={1} variant="body1" sx={{ color: '#f5f5f5' }}>info.bangalore@abilioit.com</Typography>
-                        <img src={call} style={{ marginLeft: 8 }} />
+                        <img loading="lazy"  src={call} style={{ marginLeft: 8 }} />
                         <Typography ml={1} variant="body1" sx={{ color: '#f5f5f5' }}>080-40261333</Typography>
                     </Box>
 
                     {/* UK */}
                     <Typography variant="subtitle1" fontWeight="bold" mt={2}>United Kingdom</Typography>
                     <Box display="flex" alignItems="start" mt={1}>
-                        <img src={location} />
+                        <img loading="lazy"  src={location} />
                         <Typography ml={1} variant="body1" sx={{ color: '#f5f5f5', width: '100%' }}>
                             Abilio, 6-8 London Rd, Brighton and Hove, Brighton BN1 4JA.
                         </Typography>
                     </Box>
                     <Box display="flex" alignItems="center" flexWrap="wrap">
-                        <img src={email} />
+                        <img loading="lazy"  src={email} />
                         <Typography ml={1} variant="body1" sx={{ color: '#f5f5f5' }}>info@abilioit.com</Typography>
-                        <img src={call} style={{ marginLeft: 8 }} />
+                        <img loading="lazy"  src={call} style={{ marginLeft: 8 }} />
                         <Typography ml={1} variant="body1" sx={{ color: '#f5f5f5' }}>+44-77362092</Typography>
                     </Box>
                 </Grid>
@@ -191,8 +191,8 @@ const Footer = () => {
 
                     <Typography variant="h6" gutterBottom sx={{ color: '#f5f5f5', mb: 2 }}>OUR APPS</Typography>
                     <Box sx={{ display: 'flex', gap: 1, mb: 3, justifyContent: { xs: 'flex-start', md: 'flex-start' } }}>
-                        <img src={playstore} alt="Play Store" width="30" />
-                        <img src={appstore} alt="App Store" width="30" />
+                        <img loading="lazy"  src={playstore} alt="Play Store" width="30" />
+                        <img loading="lazy"  src={appstore} alt="App Store" width="30" />
                     </Box>
 
                     <Typography variant="body1" sx={{ color: '#f5f5f5', mb: 2 }} gutterBottom>VIEWS</Typography>

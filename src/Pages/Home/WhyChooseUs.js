@@ -34,7 +34,7 @@ const WhyChooseUs = () => {
                         {/* Left Text Column */}
 
                         <Box sx={{ flex: 1, textAlign: 'center', mt: { xs: 4, md: 0 } }}>
-                            <img src={whyChooseUs} alt="App Development" style={{ maxWidth: '100%', height: 'auto' }} />
+                            <img loading="lazy"  src={whyChooseUs} alt="App Development" style={{ maxWidth: '100%', height: 'auto' }} />
                         </Box>
 
 

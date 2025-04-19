@@ -135,7 +135,7 @@ const Testimonial = () => {
 
                         {/* View All Button */}
                         <Box sx={{ display: 'flex', justifyContent: 'left', width: '100%' }}>
-                            <Button
+                            <Button disableRipple disableFocusRipple
                                 variant="contained"
                                 sx={{
                                     backgroundColor: '#0057FF',

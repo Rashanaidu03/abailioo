@@ -37,8 +37,7 @@ const Clients = () => {
                         Our collaboration with them has been exceptionally rewarding.
                     </Typography>
                     <Typography variant="body1" color="grey">
-                        We are proud to build lasting partnerships with esteemed clients across the globe by delivering exceptional IT solutions.
-                    </Typography>
+                    We take pride in forging long-term partnerships with esteemed clients around the world by consistently delivering exceptional IT solutions.                    </Typography>
                 </Box>
             </Container>
 
@@ -62,7 +61,7 @@ const Clients = () => {
                     }}
                 >
                     {infiniteLogos.map((logo, index) => (
-                        <Box
+                        <Box loading="lazy" 
                             key={index}
                             component="img"
                             src={logo}
@@ -84,7 +83,7 @@ const Clients = () => {
             </Box>
 
             <Box sx={{ display: 'flex', justifyContent: 'center' }}>
-                <Button variant="contained" color="primary" style={{
+                <Button disableRipple disableFocusRipples variant="contained" color="primary" style={{
                     padding: '8px 30px', borderRadius: '20px',
                     '&:hover': {
                         backgroundColor: 'primary', // maintain primary color on hover

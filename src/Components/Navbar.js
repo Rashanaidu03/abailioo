@@ -450,7 +450,7 @@ const Navbar = () => {
             { name: 'ABAP Managed Database Procedures (AMDP)', link: '/services/sap-consulting' },
             { name: 'Application Programming Interface (API)', link: '/services/sap-consulting' },
         ],
-        'Staff Augmentation': [
+        'IT Resource Expansion': [
             { name: 'Tailored Solutions', link: '/services/staff-augmentation' },
             { name: 'Quality Assurance', link: '/services/staff-augmentation' },
             { name: 'Seamless Integration', link: '/services/staff-augmentation' },
@@ -486,11 +486,11 @@ const Navbar = () => {
                 <Toolbar sx={{ justifyContent: 'space-between' ,padding:'0 !important'}}>
 
                     <Box display="flex" alignItems="center" onClick={() => navigate('/')} sx={{ cursor: "pointer" }}>
-                        <img src={logo} alt="Logo" style={{ height: 40, marginRight: 10 }} />
+                        <img loading="lazy"  src={logo} alt="Logo" style={{ height: 40, marginRight: 10 }} />
                     </Box>
 
                     {isMobile ? (
-                        <IconButton edge="end" color="inherit" onClick={toggleDrawer(true)}>
+                        <IconButton disableFocusRipple disableRipple edge="end" color="inherit" onClick={toggleDrawer(true)}>
                             <MenuIcon />
                         </IconButton>
                     ) : (
@@ -585,17 +585,17 @@ const Navbar = () => {
                                     sx={{
                                         position: 'absolute',
                                         top: '30px',
-                                        left: '-60%',
+                                        left: '-70%',
                                         mt: 1,
                                         // zIndex: 999,
                                         p: 2,
-                                        // maxWidth: '90%', // Limit the width
+                                        // maxWidth: '90%', 
                                         width: '165%',
                                         display: 'grid',
                                         gridTemplateColumns: 'repeat(3, 1fr)',
                                         gap: 3,
-                                        overflow: 'auto', // Prevent overflow
-                                        maxHeight: '80vh', // Limit height to prevent full screen expansion
+                                        overflow: 'auto',
+                                        maxHeight: '80vh',
                                     }}
                                 >
                                     {Object.keys(services).map((category, idx) => (
@@ -611,10 +611,7 @@ const Navbar = () => {
                                             </Typography>
                                             {services[category].map((service, idx2) => (
                                                 <Typography
-                                                    key={idx2}
-                                                    variant="body1"
-
-                                                    onClick={() => handleCloseMenus(service.link)}
+                                                    key={idx2}  variant="body1" onClick={() => handleCloseMenus(service.link)}
                                                     sx={{ py: 0.5, cursor: 'pointer', px: 4, '&:hover': { color: '#2B58D6E5' } }}
                                                 >
                                                     {service.name}
@@ -646,7 +643,7 @@ const Navbar = () => {
                     <List disablePadding>
                         {deskMenuItems.map((item, index) => (
                             <React.Fragment key={index}>
-                                <ListItemButton
+                                <ListItemButton disableRipple disableFocusRipple
                                     onClick={(e) => {
                                         e.stopPropagation();
                                         if (item.label === 'OUR COMPANY' || item.label === 'SERVICES') {
@@ -669,7 +666,7 @@ const Navbar = () => {
                                     <Collapse in={openMain === 'OUR COMPANY'} timeout="auto" unmountOnExit>
                                         <List component="div" disablePadding sx={{ pl: 2 }}>
                                             {companySubItems.map((subItem, idx) => (
-                                                <ListItemButton
+                                                <ListItemButton disableRipple disableFocusRipple
                                                     key={idx}
                                                     onClick={() => handleAndClose(subItem.link)}
                                                 >
@@ -686,7 +683,7 @@ const Navbar = () => {
                                         <List component="div" disablePadding sx={{ pl: 2 }}>
                                             {Object.keys(services).map((category, idx) => (
                                                 <React.Fragment key={idx}>
-                                                    <ListItemButton
+                                                    <ListItemButton disableRipple disableFocusRipple
                                                         onClick={(e) => {
                                                             e.stopPropagation();
                                                             handleServiceCategoryClick(category);
@@ -700,7 +697,7 @@ const Navbar = () => {
                                                     <Collapse in={selectedCategory === category} timeout="auto" unmountOnExit>
                                                         <List component="div" disablePadding sx={{ pl: 4 }}>
                                                             {services[category].map((service, idx2) => (
-                                                                <ListItemButton
+                                                                <ListItemButton disableRipple disableFocusRipple
                                                                     key={idx2}
                                                                     onClick={() => handleAndClose(service.link)}
                                                                 >

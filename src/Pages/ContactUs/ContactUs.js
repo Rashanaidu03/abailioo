@@ -206,7 +206,7 @@ const ContactUs = () => {
                                     InputProps={{
                                         startAdornment: (
                                             <InputAdornment position="start">
-                                                <img
+                                                <img loading="lazy" 
                                                     src="https://flagcdn.com/w40/in.png"
                                                     alt="India Flag"
                                                     width={20}
@@ -254,7 +254,7 @@ const ContactUs = () => {
 
                             {/* Submit */}
                             <Grid item xs={12} width={'100%'}>
-                                <Button
+                                <Button disableRipple disableFocusRipple
                                     variant="contained"
                                     fullWidth
                                     sx={{
