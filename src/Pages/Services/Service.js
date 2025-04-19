@@ -71,7 +71,7 @@ const Service = () => {
                       mb: { xs: 2, md: 0 } // Add spacing below image in mobile
                     }}
                   >
-                    <img
+                    <img loading="lazy" 
                       src={item.image}
                       width="80%"
                       alt="Service"
@@ -234,7 +234,7 @@ const Service = () => {
                       flex: 1,
                     }}
                   >
-                    <img src={item.icon} height={100} width={100} alt="icon" />
+                    <img loading="lazy"  src={item.icon} height={100} width={100} alt="icon" />
                   </Box>
 
                   {/* Text Content */}
