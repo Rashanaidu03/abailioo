@@ -76,7 +76,7 @@ const ContactForm = () => {
                 <Grid container spacing={2} component="form" onSubmit={handleSubmit}>
                     {[
                         { label: 'Name*', name: 'name', placeholder: 'Enter Your Name' },
-                        { label: 'Email*', name: 'email', placeholder: 'info@gmail.com' },
+                        { label: 'Email*', name: 'email', placeholder: 'Enter your Email' },
                         { label: 'Phone Number*', name: 'phone', placeholder: '+91', phone: true },
                         { label: 'Subject*', name: 'subject', placeholder: 'Subject' },
                     ].map((field, index) => (
@@ -126,7 +126,8 @@ const ContactForm = () => {
                         />
                     </Grid>
 
-                    <Grid item xs={12} width={'100%'}>
+                    <Grid item xs={12}  width={'100%'} >
+                        
                         <Button
                             disableRipple
                             disableFocusRipple

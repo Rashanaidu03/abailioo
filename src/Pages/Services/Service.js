@@ -1,9 +1,11 @@
-import { Box, Typography, Paper, Container, useTheme } from '@mui/material';
+import { Box, Typography, Paper, Container, useTheme, IconButton } from '@mui/material';
 import React, { useRef, useState, useEffect } from 'react';
 import Data from '../../Json/Data';
 import { useLocation } from 'react-router-dom';
 import useResponsive from '../../Hooks/useResponsive';
 import process from '../../Json/Process';
+import ContactForm from '../../Common/ContactForm';
+import CloseIcon from '@mui/icons-material/Close'; // Import Close Icon
 
 const Service = () => {
   const { isSmallScreen } = useResponsive();
@@ -13,6 +15,7 @@ const Service = () => {
   const location = useLocation();
 
   const [fillHeight, setFillHeight] = useState(0);
+  const [showContactForm, setShowContactForm] = useState(false);
 
   const filterData = Data.filter((val) => val.slugName === location.pathname);
   const filteredProcess = process.filter((val) => val.slugName === location.pathname);
@@ -35,8 +38,21 @@ const Service = () => {
   useEffect(() => {
     window.addEventListener('scroll', handleScroll);
     handleScroll();
-    return () => window.removeEventListener('scroll', handleScroll);
+
+    const timer = setTimeout(() => {
+      setShowContactForm(true);
+    }, 3000);
+
+    return () => {
+      window.removeEventListener('scroll', handleScroll);
+      clearTimeout(timer);
+    };
   }, []);
+
+  // Function to close the contact form popup
+  const closeContactForm = () => {
+    setShowContactForm(false);
+  };
 
   return (
     <Container>
@@ -52,40 +68,18 @@ const Service = () => {
                   padding: isSmallScreen ? 2 : 2,
                   marginBottom: 3,
                   display: 'flex',
-                  flexDirection: {
-                    xs: 'column',
-                    md: isOdd ? 'row-reverse' : 'row'
-                  },
+                  flexDirection: { xs: 'column', md: isOdd ? 'row-reverse' : 'row' },
                   justifyContent: 'space-between',
-                  alignItems: 'center'
+                  alignItems: 'center',
                 }}
               >
                 {item.image && (
-                  <Box
-                    sx={{
-                      flex: 1,
-                      display: 'flex',
-                      justifyContent: 'center',
-                      width: { xs: '100%', md: 'auto' },
-                      mb: { xs: 2, md: 0 }
-                    }}
-                  >
-                    <img loading="lazy"
-                      src={item.image}
-                      width="80%"
-                      alt="Service"
-                      draggable={false}
-                    />
+                  <Box sx={{ flex: 1, display: 'flex', justifyContent: 'center', width: { xs: '100%', md: 'auto' }, mb: { xs: 2, md: 0 } }}>
+                    <img loading="lazy" src={item.image} width="80%" alt="Service" draggable={false} />
                   </Box>
                 )}
 
-                <Box
-                  sx={{
-                    flex: 1.1,
-                    paddingLeft: isSmallScreen ? 0 : 2,
-                    width: { xs: '100%', md: 'auto' }
-                  }}
-                >
+                <Box sx={{ flex: 1.1, paddingLeft: isSmallScreen ? 0 : 2, width: { xs: '100%', md: 'auto' } }}>
                   <Typography
                     variant="h5"
                     sx={{
@@ -98,20 +92,16 @@ const Service = () => {
                         display: 'block',
                         width: '100px',
                         borderBottom: '3px solid #FF8900',
-                        marginBottom: '-3px'
+                        marginBottom: '-3px',
                       },
-                      textDecoration: 'none'
+                      textDecoration: 'none',
                     }}
                   >
                     {item.title}
                   </Typography>
 
                   {item.paragraphs.map((para, idx) => (
-                    <div
-                      key={idx}
-                      style={{ paddingLeft: '0px' }}
-                      dangerouslySetInnerHTML={{ __html: para }}
-                    />
+                    <div key={idx} style={{ paddingLeft: '0px' }} dangerouslySetInnerHTML={{ __html: para }} />
                   ))}
                 </Box>
               </Paper>
@@ -124,26 +114,10 @@ const Service = () => {
         )}
       </Box>
 
-
       {filteredProcess.length > 0 && (
         <Box>
-          <Box
-            ref={containerRef}
-            sx={{
-              px: isSmallScreen ? 2 : 6,
-              py: 6,
-              position: 'relative',
-              minHeight: '200px',
-            }}
-          >
-            <Typography
-              variant="h4"
-              sx={{
-                fontWeight: 'bold',
-                mb: 6,
-                fontSize: isSmallScreen ? '24px' : '36px',
-              }}
-            >
+          <Box ref={containerRef} sx={{ px: isSmallScreen ? 2 : 6, py: 6, position: 'relative', minHeight: '200px' }}>
+            <Typography variant="h4" sx={{ fontWeight: 'bold', mb: 6, fontSize: isSmallScreen ? '24px' : '36px' }}>
               <span
                 style={{
                   textDecoration: 'underline',
@@ -157,31 +131,9 @@ const Service = () => {
               Process
             </Typography>
 
-            <Box
-              sx={{
-                position: 'absolute',
-                left: isSmallScreen ? '20px' : 'calc(50% - 2px)',
-                top: 120,
-                height: isSmallScreen ? 'calc(92% - 60px);' : 'calc(88% - 60px)',
-                width: '6px',
-                backgroundColor: theme.palette.grey[300],
-                zIndex: 0,
-              }}
-            />
+            <Box sx={{ position: 'absolute', left: isSmallScreen ? '20px' : 'calc(50% - 2px)', top: 120, height: isSmallScreen ? 'calc(92% - 60px);' : 'calc(88% - 60px)', width: '6px', backgroundColor: theme.palette.grey[300], zIndex: 0 }} />
 
-            <Box
-              sx={{
-                position: 'absolute',
-                left: isSmallScreen ? '20px' : 'calc(50% - 1px)',
-                top: 120,
-                height: `calc(${fillHeight}% - 40px)`,
-                overflow: 'hidden',
-                width: '6px',
-                backgroundColor: theme.palette.primary.main,
-                zIndex: 0,
-                transition: 'height 0.3s ease-out',
-              }}
-            />
+            <Box sx={{ position: 'absolute', left: isSmallScreen ? '20px' : 'calc(50% - 1px)', top: 120, height: `calc(${fillHeight}% - 40px)`, overflow: 'hidden', width: '6px', backgroundColor: theme.palette.primary.main, zIndex: 0, transition: 'height 0.3s ease-out' }} />
 
             {filteredProcess.map((item, index) => {
               const isLeft = index % 2 === 1;
@@ -195,19 +147,7 @@ const Service = () => {
               const isDotFilled = currentFillHeight >= relativeDotTop;
 
               return (
-                <Box
-                  key={index}
-                  sx={{
-                    display: 'flex',
-                    flexDirection: isSmallScreen ? 'column' : isLeft ? 'row-reverse' : 'row',
-                    alignItems: 'flex-start',
-                    justifyContent: 'center',
-                    mb: 10,
-                    position: 'relative',
-                    paddingLeft: isSmallScreen ? "25px" : "0px",
-                    zIndex: 0,
-                  }}
-                >
+                <Box key={index} sx={{ display: 'flex', flexDirection: isSmallScreen ? 'column' : isLeft ? 'row-reverse' : 'row', alignItems: 'flex-start', justifyContent: 'center', mb: 10, position: 'relative', paddingLeft: isSmallScreen ? '25px' : '0px', zIndex: 0 }}>
                   <Box
                     ref={(el) => (dotRefs.current[index] = el)}
                     sx={{
@@ -222,38 +162,60 @@ const Service = () => {
                     }}
                   />
 
-                  <Box
-                    sx={{
-                      textAlign: isLeft ? "left" : 'right',
-                      px: isSmallScreen ? 2 : 6,
-                      pt: 1,
-                      flex: 1,
-                    }}
-                  >
+                  <Box sx={{ textAlign: isLeft ? 'left' : 'right', px: isSmallScreen ? 2 : 6, pt: 1, flex: 1 }}>
                     <img loading="lazy" src={item.icon} height={100} width={100} alt="icon" />
                   </Box>
 
-                  <Box
-                    sx={{
-                      flex: 1,
-                      whiteSpace: 'pre-line',
-                      px: isSmallScreen ? 2 : 6,
-                    }}
-                  >
+                  <Box sx={{ flex: 1, whiteSpace: 'pre-line', px: isSmallScreen ? 2 : 6 }}>
                     <Typography variant="h5" sx={{ mb: 1 }}>
                       {item.title}
                     </Typography>
-                    <Box
-                      dangerouslySetInnerHTML={{ __html: item.content }}
-                      sx={{
-                        fontSize: '15px',
-                        color: '#444',
-                      }}
-                    />
+                    <Box dangerouslySetInnerHTML={{ __html: item.content }} sx={{ fontSize: '15px', color: '#444' }} />
                   </Box>
                 </Box>
               );
             })}
+          </Box>
+        </Box>
+      )}
+
+      {showContactForm && (
+        <Box
+          sx={{
+            position: 'fixed',
+            top: 0,
+            left: 0,
+            width: '100%',
+            height: '100%',
+            backgroundColor: 'rgba(0, 0, 0, 0.5)',
+            display: 'flex',
+            justifyContent: 'center',
+            alignItems: 'center',
+            zIndex: 9999,
+          }}
+        >
+          <Box
+            sx={{
+              backgroundColor: 'white',
+              // padding: 4,
+              borderRadius: 2,
+              // width: '80%',
+              boxShadow: 3,
+              position: 'relative',
+            }}
+          >
+            <IconButton
+              sx={{
+                position: 'absolute',
+                top: '23px !important',
+                right: 10,
+                color: 'grey.700',
+              }}
+              onClick={closeContactForm}
+            >
+              <CloseIcon />
+            </IconButton>
+            <ContactForm />
           </Box>
         </Box>
       )}

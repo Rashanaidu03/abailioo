@@ -78,25 +78,15 @@ const OurClients = () => {
                     <Grid container spacing={isSmallScreen ? 2 : 6}>
                         {logos.map((logo, index) => (
                             <Grid item xs={12} sm={6} md={3} key={index} >
-                                <Box
-                                    sx={{
-                                        position: 'relative',
-                                        borderRadius: 2,
-                                        overflow: 'hidden',
-                                        boxShadow: 2,
-                                        backgroundColor: '#fff',
-                                        transition: '0.3s',
-                                        '&:hover .overlay': {
-                                            opacity: 1,
-                                            transform: 'translateY(0)',
-                                        },
-                                        display: 'flex',
-                                       
-                                        justifyContent: 'space-around !important'
-                                    }}
+                                <Box sx={{
+                                    position: 'relative', borderRadius: 2, overflow: 'hidden', 
+                                    boxShadow: 2, backgroundColor: '#fff',  transition: '0.3s',
+                                    '&:hover .overlay': {
+                                        opacity: 1, transform: 'translateY(0)',
+                                    }, display: 'flex', justifyContent: 'space-around !important'
+                                }}
                                 >
-                                    <Box
-                                        elevation={0}
+                                    <Box elevation={0}
                                         sx={{
                                             height: 120,
                                             width: isSmallScreen ? 150 : 200,
@@ -106,9 +96,9 @@ const OurClients = () => {
                                             p: 2,
                                         }}
                                     >
-                                        <img loading="lazy"  src={logo.file}
-                                            alt={logo.name}  style={{
-                                                maxHeight: 80,maxWidth: '100%',  objectFit: 'contain',
+                                        <img loading="lazy" src={logo.file}
+                                            alt={logo.name} style={{
+                                                maxHeight: 80, maxWidth: '100%', objectFit: 'contain',
                                             }}
                                         />
                                     </Box>

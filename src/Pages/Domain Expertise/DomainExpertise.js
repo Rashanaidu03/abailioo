@@ -75,9 +75,7 @@ const DomainExpertise = () => {
                     backgroundColor="linear-gradient(90deg, rgba(38, 210, 135, 0.9) 0%, rgba(255, 162, 0, 0.9) 100%)"
                     backgroundImage={domainExpertise}
                     title="Domain Expertise"
-                    description="Implement leading technology solutions that scale with your business needs.
-Our experts work closely with your team to evaluate your requirements, and design 
-and implement the latest technology innovations that will keep your business on the path to success."
+                    description="Scalable technology solutions tailored for business growth."
                 />
             </Box>
 
@@ -102,7 +100,7 @@ and implement the latest technology innovations that will keep your business on 
                         </Box>
                         <Typography variant='body1'>These are some of the industries we’ve impacted through our specialized work.</Typography>
                     </Box>
-                    <Box sx={{ marginTop: "20px",marginBottom:"20px" }}>
+                    <Box sx={{ marginTop: "20px", marginBottom: "20px" }}>
                         <Grid container spacing={3} >
                             {domainExpert.map((director, index) => (
                                 <Grid item xs={12} size={isSmallScreen ? 12 : 4} key={index} sx={{
@@ -112,8 +110,8 @@ and implement the latest technology innovations that will keep your business on 
                                     },
                                 }}>
                                     <Box>
-                                        <img loading="lazy"   width="40px"
-                                            height="40px"   src={director.image}
+                                        <img loading="lazy" width="40px"
+                                            height="40px" src={director.image}
                                             alt={director.name}
                                         />
                                         <Box sx={{ textAlign: "" }}>

@@ -4,6 +4,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import useResponsive from '../../Hooks/useResponsive';
 import { useNavigate } from 'react-router-dom';
 import men from '../../Assets/Images/men.png';
+
 import girl from '../../Assets/Images/girl.png';
 
 const testimonials = [
@@ -116,7 +117,7 @@ const Testimonial = () => {
                                     >
                                         <CardContent sx={{ display: 'flex', flexDirection: 'column', gap: 1 }}>
                                             <Avatar
-                                                src=   {testimonials[index].image}
+                                                src={testimonials[index].image}
 
                                                 alt="customer"
                                                 sx={{ width: 60, height: 60 }}

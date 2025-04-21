@@ -11,6 +11,10 @@ import {
 import Header from '../../Common/Header';
 import services from '../../Assets/Images/Service-background.png';
 import useResponsive from '../../Hooks/useResponsive';
+import men from '../../Assets/Images/men.png';
+import girl from '../../Assets/Images/girl.png';
+import women from '../../Assets/Images/women.png';
+import men2 from '../../Assets/Images/men2.png';
 
 // Testimonials data
 const testimonials = [
@@ -19,28 +23,28 @@ const testimonials = [
     title: "Help us improve our productivity",
     text: "Abilio has changed epargati for the better. Our activities have advanced as a result of their superior IT solutions. Their experience in artificial intelligence, data science, and cybersecurity has strengthened our company's defences.",
     borderColor: "#00C853",
-    image: "/mnt/data/64861219-da49-4859-b9e5-ce181fd2899a.png"
+    image:girl
   },
   {
     id: 2,
     title: "Transformed our operations",
     text: "Partnering with Abilio helped us streamline key workflows and improved our operational efficiency. The support team is always responsive, and their custom solutions have been a game changer.",
     borderColor: "#FFAB00",
-    image: "/mnt/data/1b6afa8b-e887-4402-8833-0d70036d2c2f.png"
+    image: men 
   },
   {
     id: 3,
     title: "Exceptional service delivery",
     text: "From planning to deployment, Abilio’s team demonstrated professionalism and deep expertise. Their dedication is evident in the quality of their work.",
     borderColor: "#2962FF",
-    image: "/mnt/data/1b6afa8b-e887-4402-8833-0d70036d2c2f.png"
+    image:women
   },
   {
     id: 4,
     title: "Reliable and proactive partner",
     text: "We've seen tangible results since bringing Abilio on board. Their proactive suggestions and solid technical skills have helped us scale fast.",
     borderColor: "#D50000",
-    image: "/mnt/data/64861219-da49-4859-b9e5-ce181fd2899a.png"
+    image: men2
   }
 ];
 

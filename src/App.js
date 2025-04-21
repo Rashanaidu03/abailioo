@@ -70,6 +70,7 @@ const theme = createTheme({
     },
     body1: {
       fontFamily: "Heebo",
+      // fontFamily: "'Montserrat', sans-serif !important",
       fontWeight: 400,
       fontSize: "1rem",
       lineHeight: 1.5,

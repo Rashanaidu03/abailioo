@@ -27,15 +27,15 @@ const HeroSection = () => {
                     <Container sx={{ mt: 4, }} >
                         <Box >
 
-      
-                          
+
+
                             {/* Top Section with Positioned Images */}
                             <Grid container spacing={4} alignItems="center" justifyContent="space-between">
                                 <Grid item xs={12} md={4} sx={{ display: isSmallScreen ? "none" : "flex" }}>
                                     <Box sx={{ textAlign: 'center', position: 'relative' }}>
                                         {/* <img loading="lazy"  src={msmeImage} alt="MSME Certified" style={{ width: '100px' }} /> */}
                                         <Box sx={{ position: 'absolute', top: '30px', right: '-220px' }}>
-                                            <img loading="lazy"  src={springImage} alt="Spring" style={{ maxWidth: '100px' }} />
+                                            <img loading="lazy" src={springImage} alt="Spring" style={{ maxWidth: '100px' }} />
                                         </Box>
                                     </Box>
                                 </Grid>
@@ -43,10 +43,10 @@ const HeroSection = () => {
 
 
                                 <Grid item xs={12} size={isSmallScreen ? 12 : 8} sx={{ textAlign: isSmallScreen ? 'left' : 'center', mt: isSmallScreen ? "10px" : "0px" }}>
-                                    <Typography variant="h2" fontWeight="bold" sx={{ fontSize: isSmallScreen ? '28px' : '48px' }}>
+                                    <Typography variant="h2" fontWeight="bold" sx={{ fontSize: isSmallScreen ? '28px' : '60px' }}>
                                         Unlock Your Potential
                                     </Typography>
-                                    <Typography variant="h2" fontWeight="bold" sx={{ mt: 1, fontSize: isSmallScreen ? '28px' : '48px' }}>
+                                    <Typography variant="h2" fontWeight="bold" sx={{ mt: 1, fontSize: isSmallScreen ? '28px' : '54px' }}>
                                         Discover{' '}
                                         <Box component="span" sx={{ color: '#2979ff', textDecoration: 'none' }}>
                                             Success Strategies!
@@ -58,7 +58,7 @@ const HeroSection = () => {
                                     <Box sx={{ textAlign: 'center', position: 'relative' }}>
                                         {/* <img loading="lazy"  src={certifiedImge} alt="Certified" style={{ width: '100px' }} /> */}
                                         <Box sx={{ position: 'absolute', top: '0px', left: '-200px' }}>
-                                            <img loading="lazy"  src={springImage2} alt="Spring 2" style={{ maxWidth: '70px' }} />
+                                            <img loading="lazy" src={springImage2} alt="Spring 2" style={{ maxWidth: '70px' }} />
                                         </Box>
                                     </Box>
                                 </Grid>
@@ -70,29 +70,32 @@ const HeroSection = () => {
 
                                     <Grid item xs={12} size={4}>
                                         <Typography variant="body1">
-                                            Our approach combines personal growth, effective planning, and focused action.
-                                            Our strategies can help you harness your capabilities and provide you with a roadmap for success.
+                                            Our approach integrates personal development, strategic planning, and purposeful action.
+                                            Our methods empower you to unlock your potential and offer a clear roadmap to success.
                                         </Typography>
                                     </Grid>
 
                                     <Grid item xs={12} size={4}>
                                         <Box sx={{ display: 'flex', justifyContent: 'center', }}>
-                                            <img loading="lazy"  src={headerImage} alt="Hero" style={{ width: '550px',height:"350px" }} />
+                                            <img loading="lazy" src={headerImage} alt="Hero" style={{ width: '550px', height: "350px" }} />
                                         </Box>
                                     </Grid>
 
                                     <Grid item xs={12} size={4} sx={{ textAlign: 'center' }}>
-                                        <img loading="lazy"  src={peopleImage} alt="People" style={{ maxWidth: '150px' }} />
-                                        <Typography variant="body2" sx={{ mt: 1 }}>
+                                        <img loading="lazy" src={peopleImage} alt="People" style={{ maxWidth: '150px' }} />
+                                        <Typography variant="body2"  sx={{ 
+                                            mt: 1
+                                         }}
+                                        >
                                             Trusted by 50+ companies around the world
                                         </Typography>
-                                        <img loading="lazy"  src={ratings} alt="Ratings" style={{ width: '150px', marginTop: '10px' }} />
-                                        <Box sx={{ mt: 2, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: "10px" }}>
+                                        {/* <img loading="lazy"  src={ratings} alt="Ratings" style={{ width: '150px', marginTop: '10px' }} /> */}
+                                        {/* <Box sx={{ mt: 2, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: "10px" }}>
                                             <Typography variant="h4" fontWeight="bold">
                                                 7 Years
                                             </Typography>
                                             <Typography variant="body2">Of Experience</Typography>
-                                        </Box>
+                                        </Box> */}
                                     </Grid>
                                 </Grid>
 
@@ -133,11 +136,11 @@ const HeroSection = () => {
                                         </Typography>
                                     </Grid>
                                     <Grid item xs={12} size={12} sx={{ textAlign: 'center' }}>
-                                        <img loading="lazy"  src={peopleImage} alt="People" style={{ maxWidth: '150px' }} />
+                                        <img loading="lazy" src={peopleImage} alt="People" style={{ maxWidth: '150px' }} />
                                         <Typography variant="body2" sx={{ mt: 1 }}>
                                             Trusted by 50+ companies around the world
                                         </Typography>
-                                        <img loading="lazy"  src={ratings} alt="Ratings" style={{ width: '150px', marginTop: '10px' }} />
+                                        <img loading="lazy" src={ratings} alt="Ratings" style={{ width: '150px', marginTop: '10px' }} />
                                         <Box sx={{ mt: 2, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: "10px" }}>
                                             <Typography variant="h4" fontWeight="bold">
                                                 7 Years
@@ -164,7 +167,7 @@ const HeroSection = () => {
                             App Development Company in Hyderabad
                         </Typography>
                         <Typography variant="h6" sx={{ mb: 4, textAlign: 'center' }}>
-                        For over 7 years, we've fueled the growth of our clients and partners by combining strategic insight with cutting-edge technology.                        </Typography>
+                            For over 7 years, we've fueled the growth of our clients and partners by combining strategic insight with cutting-edge technology.                        </Typography>
 
                         <Box sx={{ display: 'flex', flexDirection: { xs: 'column', md: 'row' }, alignItems: 'center', justifyContent: 'space-between' }}>
                             {/* Left Text Column */}
@@ -195,7 +198,7 @@ const HeroSection = () => {
 
                             {/* Right Image */}
                             <Box sx={{ flex: 1, textAlign: 'center', mt: { xs: 4, md: 0 } }}>
-                                <img loading="lazy"  src={homeAppDevImg} alt="App Development" style={{ maxWidth: '100%', height: 'auto' }} />
+                                <img loading="lazy" src={homeAppDevImg} alt="App Development" style={{ maxWidth: '100%', height: 'auto' }} />
                             </Box>
                         </Box>
                     </Container>

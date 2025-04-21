@@ -1,6 +1,6 @@
 import React from "react";
 import { Box, Grid, Typography, IconButton } from "@mui/material";
-import { styled } from '@mui/system';
+import { styled, textAlign } from '@mui/system';
 
 import FacebookIcon from '@mui/icons-material/Facebook';
 import InstagramIcon from '@mui/icons-material/Instagram';
@@ -60,9 +60,10 @@ const digitStyle = {
     padding: "0.3rem 0.6rem",
     borderRadius: "4px",
     margin: "0 2px",
-    boxShadow: "0 0 8px #0f0",
+    boxShadow: "0 0 5px #0f0",
     width: '25px',
-    height: '16px',
+    height: '18px',
+    textAlign:'center'
 };
 
 const viewCount = 0;
@@ -81,11 +82,8 @@ const Footer = () => {
                     </Typography>
                     <Box
                         sx={{
-                            display: 'flex',
-                            justifyContent: "space-between",
-                            alignItems: 'center',
-                            gap: 2,
-                            mt: 4,
+                            display: 'flex', justifyContent: "space-between",
+                            alignItems: 'center', gap: 2, mt: 4,
                         }}
                     >
                         <img loading="lazy" src={Footerlogoone} alt="ISO" width="70" height='70' />
@@ -106,7 +104,6 @@ const Footer = () => {
                     </Box>
                 </Grid>
 
-                {/* Site Links */}
                 <Grid item xs={12} sm={6} md={2} sx={{ width: { xs: '100%', md: '20%' } }}>
                     <Typography variant="h6" sx={{ fontWeight: 'bold' }} gutterBottom>
                         DISCOVER MORE
@@ -181,25 +178,25 @@ const Footer = () => {
                         justifyContent: { xs: 'center', md: 'flex-start' },
                     }}
                     >
-                       <IconButton component="a" href="https://www.facebook.com/abilioitsolutions/" target="_blank" rel="noopener noreferrer">
-  <FacebookIcon sx={{ color: 'white' }} />
-</IconButton>
+                        <IconButton component="a" href="https://www.facebook.com/abilioitsolutions/" target="_blank" rel="noopener noreferrer">
+                            <FacebookIcon sx={{ color: 'white' }} />
+                        </IconButton>
 
-<IconButton component="a" href="https://www.instagram.com/abilio_it_solutions/" target="_blank" rel="noopener noreferrer">
-  <InstagramIcon sx={{ color: 'white' }} />
-</IconButton>
+                        <IconButton component="a" href="https://www.instagram.com/abilio_it_solutions/" target="_blank" rel="noopener noreferrer">
+                            <InstagramIcon sx={{ color: 'white' }} />
+                        </IconButton>
 
-<IconButton component="a" href="https://www.threads.net/@abilio_it_solutions" target="_blank" rel="noopener noreferrer">
-  <XIcon sx={{ color: 'white' }} />
-</IconButton>
+                        <IconButton component="a" href="https://www.threads.net/@abilio_it_solutions" target="_blank" rel="noopener noreferrer">
+                            <XIcon sx={{ color: 'white' }} />
+                        </IconButton>
 
-<IconButton component="a" href="https://www.linkedin.com/company/abilioit-solutions/" target="_blank" rel="noopener noreferrer">
-  <LinkedInIcon sx={{ color: 'white' }} />
-</IconButton>
+                        <IconButton component="a" href="https://www.linkedin.com/company/abilioit-solutions/" target="_blank" rel="noopener noreferrer">
+                            <LinkedInIcon sx={{ color: 'white' }} />
+                        </IconButton>
 
-<IconButton component="a" href="https://www.youtube.com/@AbilioITSolutionsPVTLTD" target="_blank" rel="noopener noreferrer">
-  <YouTubeIcon  sx={{ color: 'white' }} />
-</IconButton>
+                        <IconButton component="a" href="https://www.youtube.com/@AbilioITSolutionsPVTLTD" target="_blank" rel="noopener noreferrer">
+                            <YouTubeIcon sx={{ color: 'white' }} />
+                        </IconButton>
 
                     </Box>
 

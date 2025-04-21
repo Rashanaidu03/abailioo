@@ -12,10 +12,12 @@ import Events from '../Pages/Events/Events'
 import OurClients from '../Pages/Clients/OurClients'
 import ContactUs from '../Pages/ContactUs/ContactUs'
 import TestimonialsPage from '../Pages/Testimonials/TestimonialsPage'
+import NavbarInfo from '../Components/NavbarInfo'
 
 const PageRoute = () => {
     return (
         <Box>
+            <NavbarInfo/>
             <Box sx={{ position: "sticky", top: 0, zIndex: 1, backgroundColor: "#FFFFFF" }}>
                 <Navbar />
             </Box>
