@@ -4,7 +4,6 @@ import aboutus from '../../Assets/Images/aboutus-background.png';
 import { Box, Typography, Container, Paper, Avatar, useTheme, Stack, } from '@mui/material';
 import useResponsive from '../../Hooks/useResponsive';
 import languages from '../../Assets/Images/launguages.png';
-import { styled } from '@mui/system';
 
 import visions from '../../Assets/Images/visions.png'
 import values from '../../Assets/Images/values.png'
@@ -44,7 +43,6 @@ const AboutUs = () => {
     const handleScroll = () => {
         const container = containerRef.current;
         if (container) {
-            const rect = container.getBoundingClientRect();
             const windowHeight = window.innerHeight;
             const containerHeight = container.offsetHeight;
 
@@ -292,14 +290,12 @@ const AboutUs = () => {
                                             }}
                                         />
 
-                                        {/* LEFT/RIGHT CONTENTS */}
                                         <Box sx={{
                                             textAlign: isSmallScreen ? 'left' : isLeft ? 'left' : 'right',
                                             px: 2, pt: 1, pl: isSmallScreen ? '40px' : 2, flex: 1,
                                         }}
                                         >
                                             <Typography variant="h5" sx={{
-                                                // fontWeight: 700,// fontSize: '20px',
                                                 mb: 1, marginLeft: item.year === '2023–2024' ? '15px' : '0px',
                                                 marginRight: item.year === '2023–2024' ? '0px' : '15px',
                                             }}
@@ -312,104 +308,24 @@ const AboutUs = () => {
                                             px: 2, pl: isSmallScreen ? '40px' : 2, whiteSpace: 'pre-line',
                                         }}
                                         >
-                                            <Typography variant="body2" sx={{ color: '#444', fontSize: '14px', marginLeft: '15px' }}>
+                                            <Typography variant="body1" sx={{ color: '#444', fontSize: '14px', marginLeft: '15px' }}>
                                                 {item.description}
                                             </Typography>
                                         </Box>
                                     </Box>
                                 );
                             })}
-
-                            {/* {historydata.map((item, index) => {
-    const isLeft = index % 2 === 1;
-
-    // Calculate the threshold for each dot
-    const dotThreshold = (index / (historydata.length - 1)) * 100;
-
-    return (
-        <Box
-            key={index}
-            sx={{
-                display: 'flex',
-                flexDirection: isSmallScreen ? 'column' : isLeft ? 'row-reverse' : 'row',
-                alignItems: 'flex-start',
-                justifyContent: 'center',
-                mb: 10,
-                position: 'relative',
-                zIndex: 2,
-            }}
-        >
-            <Box
-                sx={{
-                    position: 'absolute',
-                    top: 0,
-                    left: isSmallScreen ? '-5px' : 'calc(50% - 10px)',
-                    width: 24,
-                    height: 24,
-                    borderRadius: '50%',
-                    backgroundColor:
-                        fillHeight >= dotThreshold
-                            ? theme.palette.primary.main // Blue if scrolled past
-                            : theme.palette.grey[500], // Grey if not
-                    zIndex: 3,
-                }}
-            />
-
-            <Box
-                sx={{
-                    flex: 1,
-                    textAlign: isSmallScreen ? 'left' : isLeft ? 'left' : 'right',
-                    px: 2,
-                    pt: 1,
-                    pl: isSmallScreen ? '40px' : 2,
-                }}
-            >
-                <Typography
-                    variant="h6"
-                    sx={{
-                        fontWeight: 700,
-                        mb: 1,
-                        fontSize: '20px',
-                        marginLeft: item.year === '2023–2024' ? '15px' : '0px',
-                        marginRight: item.year === '2023–2024' ? '0px' : '15px',
-                    }}
-                >
-                    {item.year}
-                </Typography>
-            </Box>
-
-            <Box
-                sx={{
-                    flex: 1,
-                    textAlign: item.year === '2023–2024' ? 'start' : 'left',
-                    px: 2,
-                    pl: isSmallScreen ? '40px' : 2,
-                    whiteSpace: 'pre-line',
-                }}
-            >
-                <Typography variant="body2" sx={{ color: '#444', fontSize: '14px', marginLeft: '15px' }}>
-                    {item.description}
-                </Typography>
-            </Box>
-        </Box>
-    );
-})} */}
-
                         </Box>
-
-
-
-
-                        {/* Our Technologies */}
                         <Stack
                             direction={{ xs: 'column', md: 'row' }}
                             spacing={4} alignItems="center" py={3}
                         >
                             <Box flex="1">
-                                <img loading="lazy" 
+                                <img loading="lazy"
                                     src={aboutUsContent.technologies.image} alt="Technologies"
                                     style={{
-                                        width: '100%', height: 'auto',  borderRadius: '8px',  }}
+                                        width: '100%', height: 'auto', borderRadius: '8px',
+                                    }}
                                 />
                             </Box>
 
@@ -453,17 +369,18 @@ const AboutUs = () => {
                                     const isStartsWithCompany = para.startsWith(companyName);
 
                                     return (
-                                        <Typography variant="body2" gutterBottom key={index}>
-                                            {isStartsWithCompany ? (
-                                                <>
-                                                    <Box component="span" sx={{ fontWeight: 'bold' }}>
-                                                        {companyName}
-                                                    </Box>
-                                                    {para.slice(companyName.length)}
-                                                </>
-                                            ) : (
-                                                para
-                                            )}
+                                        <Typography variant="body1" key={index} fontSize='14px'>
+                                            {
+                                                isStartsWithCompany ? (
+                                                    <>
+                                                        <Box component="span" sx={{ fontWeight: 'bold' }}>
+                                                            {companyName}
+                                                        </Box>
+                                                        {para.slice(companyName.length)}
+                                                    </>
+                                                ) : (
+                                                    para
+                                                )}
                                         </Typography>
                                     );
                                 })}
@@ -472,8 +389,8 @@ const AboutUs = () => {
                             </Box>
                         </Stack>
                     </Box>
-                </Box>
-            </Container>
+                </Box >
+            </Container >
         </>
     );
 };

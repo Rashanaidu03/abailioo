@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { Card, CardContent, Typography, Avatar, Box, Button } from '@mui/material';
+import { Card, CardContent, Typography, Avatar, Box, Button, Container } from '@mui/material';
 import { motion, AnimatePresence } from 'framer-motion';
 import useResponsive from '../../Hooks/useResponsive';
 
@@ -35,124 +35,128 @@ const Testimonial = () => {
         <Box sx={{
             height: 'auto',
             backgroundColor: '#FFA20033',
-            padding: isSmallScreen ? '20px 10px' : '48px 80px',
+            padding: isSmallScreen ? '20px 0px' : '48px 0px',
             marginBottom: isSmallScreen ? '20px' : '0'
         }}>
-            {/* Heading */}
-            <Typography
-                variant="h4"
-                sx={{
-                    fontWeight: 'bold',
-                    textAlign: 'center',
-                    mb: 6,
-                    fontSize: isSmallScreen ? '24px' : '36px',
-                }}
-            >
-                <span style={{
-                    textDecoration: 'underline',
-                    textDecorationColor: '#FF8900',
-                    textDecorationThickness: '3px',
-                    textUnderlineOffset: '5px'
-                }}>
-                    Testimonials
-                </span>
-                {' '}That Inspire
-            </Typography>
+            <Container>
 
-            {/* Content */}
-            <Box sx={{
-                display: 'flex',
-                flexDirection: isSmallScreen ? 'column-reverse' : 'row',
-                justifyContent: 'space-between',
-                alignItems: 'center',
-                gap: isSmallScreen ? 2 : 0,
-                width: '100%',
-            }}>
-                {/* Left side (Text) */}
+                {/* Heading */}
                 <Typography
                     variant="h4"
                     sx={{
-                        fontWeight: 600,
-                        width: isSmallScreen ? '100%' : '30%',
-                        fontSize: isSmallScreen ? '20px' : '28px',
-                        lineHeight: '1.3',
-                        textAlign: isSmallScreen ? 'center' : 'left'
+                        fontWeight: 'bold',
+                        textAlign: 'center',
+                        mb: 6,
+                        fontSize: isSmallScreen ? '24px' : '36px',
                     }}
                 >
-                    Hear what our <br />
-                    great customers say
+                    <span style={{
+                        textDecoration: 'underline',
+                        textDecorationColor: '#FF8900',
+                        textDecorationThickness: '3px',
+                        textUnderlineOffset: '5px'
+                    }}>
+                        Testimonials
+                    </span>
+                    {' '}That Inspire
                 </Typography>
 
-                {/* Right side (Testimonial Swiper) */}
+                {/* Content */}
                 <Box sx={{
-                    width: isSmallScreen ? '100%' : '45%',
                     display: 'flex',
-                    justifyContent: 'center'
+                    flexDirection: isSmallScreen ? 'column-reverse' : 'row',
+                    justifyContent: 'space-between',
+                    alignItems: 'center',
+                    gap: isSmallScreen ? 2 : 0,
+                    width: '100%',
                 }}>
-                    <Box sx={{
-                        display: 'flex',
-                        flexDirection: 'column',
-                        alignItems: 'center',
-                        gap: 4,
-                        overflow: 'hidden',
-                        width: '100%'
-                    }}>
-                        <AnimatePresence mode="wait">
-                            <motion.div
-                                key={testimonials[index].id}
-                                initial={{ opacity: 0, x: 200 }}
-                                animate={{ opacity: 1, x: 0 }}
-                                exit={{ opacity: 0, x: -200 }}
-                                transition={{ duration: 0.6 }}
-                            >
-                                <Card
-                                    sx={{
-                                        maxWidth: 500,
-                                        borderLeft: `8px solid ${testimonials[index].borderColor}`,
-                                        borderRadius: 3,
-                                        boxShadow: 3,
-                                        backgroundColor: '#f1f5f9',
-                                        height: '250px'
+                    {/* Left side (Text) */}
+                    <Typography
+                        variant="h4"
+                        sx={{
+                            fontWeight: 600,
+                            width: isSmallScreen ? '100%' : '30%',
+                            fontSize: isSmallScreen ? '20px' : '28px',
+                            lineHeight: '1.3',
+                            textAlign: isSmallScreen ? 'center' : 'left'
+                        }}
+                    >
+                        Hear what our <br />
+                        great customers say
+                    </Typography>
 
+                    {/* Right side (Testimonial Swiper) */}
+                    <Box sx={{
+                        width: isSmallScreen ? '100%' : '45%',
+                        display: 'flex',
+                        justifyContent: 'center'
+                    }}>
+                        <Box sx={{
+                            display: 'flex',
+                            flexDirection: 'column',
+                            alignItems: 'center',
+                            gap: 4,
+                            overflow: 'hidden',
+                            width: '100%'
+                        }}>
+                            <AnimatePresence mode="wait">
+                                <motion.div
+                                    key={testimonials[index].id}
+                                    initial={{ opacity: 0, x: 200 }}
+                                    animate={{ opacity: 1, x: 0 }}
+                                    exit={{ opacity: 0, x: -200 }}
+                                    transition={{ duration: 0.6 }}
+                                >
+                                    <Card
+                                        sx={{
+                                            maxWidth: 500,
+                                            borderLeft: `8px solid ${testimonials[index].borderColor}`,
+                                            borderRadius: 3,
+                                            boxShadow: 3,
+                                            backgroundColor: '#f1f5f9',
+                                            height: '250px'
+
+                                        }}
+                                    >
+                                        <CardContent sx={{ display: 'flex', flexDirection: 'column', gap: 1 }}>
+                                            <Avatar
+                                                src={`/mnt/data/${testimonials[index].image}`}
+                                                alt="customer"
+                                                sx={{ width: 60, height: 60 }}
+                                            />
+                                            <Typography variant="h6" sx={{ fontWeight: 'bold' }}>
+                                                {testimonials[index].title}
+                                            </Typography>
+                                            <Typography variant="body2" sx={{ color: '#333' }}>
+                                                {testimonials[index].text}
+                                            </Typography>
+                                        </CardContent>
+                                    </Card>
+                                </motion.div>
+                            </AnimatePresence>
+
+                            {/* View All Button */}
+                            <Box sx={{ display: 'flex', justifyContent: 'left', width: '100%' }}>
+                                <Button disableRipple disableFocusRipple
+                                    variant="contained"
+                                    sx={{
+                                        backgroundColor: '#0057FF',
+                                        borderRadius: '30px',
+                                        textTransform: 'none',
+                                        px: 4,
+                                        fontWeight: 'bold',
+                                        '&:hover': { backgroundColor: '#0046cc' }
                                     }}
                                 >
-                                    <CardContent sx={{ display: 'flex', flexDirection: 'column', gap: 1 }}>
-                                        <Avatar
-                                            src={`/mnt/data/${testimonials[index].image}`}
-                                            alt="customer"
-                                            sx={{ width: 60, height: 60 }}
-                                        />
-                                        <Typography variant="h6" sx={{ fontWeight: 'bold' }}>
-                                            {testimonials[index].title}
-                                        </Typography>
-                                        <Typography variant="body2" sx={{ color: '#333' }}>
-                                            {testimonials[index].text}
-                                        </Typography>
-                                    </CardContent>
-                                </Card>
-                            </motion.div>
-                        </AnimatePresence>
-
-                        {/* View All Button */}
-                        <Box sx={{ display: 'flex', justifyContent: 'left', width: '100%' }}>
-                            <Button disableRipple disableFocusRipple
-                                variant="contained"
-                                sx={{
-                                    backgroundColor: '#0057FF',
-                                    borderRadius: '30px',
-                                    textTransform: 'none',
-                                    px: 4,
-                                    fontWeight: 'bold',
-                                    '&:hover': { backgroundColor: '#0046cc' }
-                                }}
-                            >
-                                View All
-                            </Button>
+                                    View All
+                                </Button>
+                            </Box>
                         </Box>
                     </Box>
                 </Box>
-            </Box>
+            </Container>
         </Box>
+
     );
 };
 

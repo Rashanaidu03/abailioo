@@ -445,7 +445,7 @@ const data = [
         ]
     },
     {
-        "slugName": "/services/staffing",
+        "slugName": "/services/staff-augmentation",
         "title": "Top Workforce Enhancement Staffing Services Providing Company",
         // image: prototypeImg,
         "paragraphs": [
@@ -455,7 +455,7 @@ const data = [
     },
 
     {
-        "slugName": "/services/staffing",
+        "slugName": "/services/staff-augmentation",
         "title": "Tailored Solutions for Your Unique Needs",
         // image: prototypeImg,
         "paragraphs": [
@@ -463,7 +463,7 @@ const data = [
         ]
     },
     {
-        "slugName": "/services/staffing",
+        "slugName": "/services/staff-augmentation",
         "title": "Quality Assurance Guaranteed",
         // image: prototypeImg,
         "paragraphs": [
@@ -471,7 +471,7 @@ const data = [
         ]
     },
     {
-        "slugName": "/services/staffing",
+        "slugName": "/services/staff-augmentation",
         "title": "Seamless Integration with Your Team",
         // image: prototypeImg,
         "paragraphs": [
@@ -479,7 +479,7 @@ const data = [
         ]
     },
     {
-        "slugName": "/services/staffing",
+        "slugName": "/services/staff-augmentation",
         "title": "Scalability to Meet Your Evolving Needs",
         // image: prototypeImg,
         "paragraphs": [
@@ -487,7 +487,7 @@ const data = [
         ]
     },
     {
-        "slugName": "/services/staffing",
+        "slugName": "/services/staff-augmentation",
         "title": "Continuous Support for Sustainable Success",
         // image: prototypeImg,
         "paragraphs": [
@@ -495,7 +495,7 @@ const data = [
         ]
     },
     {
-        "slugName": "/services/staffing",
+        "slugName": "/services/staff-augmentation",
         "title": "Partner with Abilio IT Solutions",
         // image: prototypeImg,
         "paragraphs": [

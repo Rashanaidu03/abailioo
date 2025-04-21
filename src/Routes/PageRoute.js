@@ -16,10 +16,10 @@ import TestimonialsPage from '../Pages/Testimonials/TestimonialsPage'
 const PageRoute = () => {
     return (
         <Box>
-            <Box sx={{position:"sticky",top:0,zIndex:1,backgroundColor:"#FFFFFF"}}>
-            <Navbar />
+            <Box sx={{ position: "sticky", top: 0, zIndex: 1, backgroundColor: "#FFFFFF" }}>
+                <Navbar />
             </Box>
-           
+
             <Routes>
                 <Route path="/" element={<Home />} />
                 <Route path='/services/ml-ai-services' element={<Service />} />
@@ -28,14 +28,15 @@ const PageRoute = () => {
                 <Route path='/services/digital-marketing-and-seo' element={<Service />} />
                 <Route path='/services/sap-consulting' element={<Service />} />
                 <Route path='/services/web-development' element={<Service />} />
+                <Route path='/services/staff-augmentation' element={<Service />} />
                 <Route path='/services/staffing' element={<Service />} />
                 <Route path='/about-us' element={<AboutUs />} />
                 <Route path='/board-of-executives' element={<BoardofExecutives />} />
                 <Route path='/domain-expertise' element={<DomainExpertise />} />
                 <Route path='/our-events' element={<Events />} />
-                <Route path='/our-clients' element={<OurClients/>}/>
-                <Route path='/contact-us' element={<ContactUs/>}/>
-                <Route path='/testimonials' element={<TestimonialsPage/>}/>
+                <Route path='/our-clients' element={<OurClients />} />
+                <Route path='/contact-us' element={<ContactUs />} />
+                <Route path='/testimonials' element={<TestimonialsPage />} />
             </Routes>
             <Footer />
         </Box>

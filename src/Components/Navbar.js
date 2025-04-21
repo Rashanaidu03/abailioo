@@ -438,11 +438,11 @@ const Navbar = () => {
             { name: 'Wearable Apps Development', link: '/services/mobile-app-development' },
         ],
         'Digital Marketing': [
-            { name: 'Search Engine Optimization', link: '/services/digital-marketing' },
-            { name: 'Social Media Marketing', link: '/services/digital-marketing' },
-            { name: 'Social Media Optimization', link: '/services/digital-marketing' },
-            { name: 'Search Engine Marketing', link: '/services/digital-marketing' },
-            { name: 'Pay per click', link: '/services/digital-marketing' },
+            { name: 'Search Engine Optimization', link: '/services/digital-marketing-and-seo' },
+            { name: 'Social Media Marketing', link: '/services/digital-marketing-and-seo' },
+            { name: 'Social Media Optimization', link: '/services/digital-marketing-and-seo' },
+            { name: 'Search Engine Marketing', link: '/services/digital-marketing-and-seo' },
+            { name: 'Pay per click', link: '/services/digital-marketing-and-seo' },
         ],
         'SAP Consulting': [
             { name: 'ABAP Cloud', link: '/services/sap-consulting' },
