@@ -1,0 +1,154 @@
+import { Box, Button, Grid, InputAdornment, Paper, TextField, Typography } from '@mui/material'
+import React, { useState } from 'react'
+import useResponsive from '../Hooks/useResponsive';
+
+const ContactForm = () => {
+    const { isSmallScreen } = useResponsive();
+    const [formData, setFormData] = useState({
+        name: '',
+        email: '',
+        phone: '',
+        subject: '',
+        message: '',
+    });
+
+    const [errors, setErrors] = useState({});
+
+    const validate = () => {
+        let tempErrors = {};
+        const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+        if (!formData.name.trim()) tempErrors.name = true;
+        if (!formData.email.trim() || !emailRegex.test(formData.email)) tempErrors.email = true;
+        if (!formData.phone.trim() || formData.phone.length < 10) tempErrors.phone = true;
+        if (!formData.subject.trim()) tempErrors.subject = true;
+        if (!formData.message.trim()) tempErrors.message = true;
+
+        setErrors(tempErrors);
+        return Object.keys(tempErrors).length === 0;
+    };
+
+    const handleInputChange = (e) => {
+        const { name, value } = e.target;
+        setFormData({
+            ...formData,
+            [name]: value
+        });
+    };
+
+    const handleSubmit = async (e) => {
+        e.preventDefault();
+        if (!validate()) return;
+
+        try {
+            const response = await fetch('https://your-api-endpoint.com/contact', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json',
+                },
+                body: JSON.stringify(formData),
+            });
+
+            if (response.ok) {
+                alert('Form submitted successfully!');
+                setFormData({ name: '', email: '', phone: '', subject: '', message: '' });
+                setErrors({});
+            } else {
+                alert('Failed to submit form.');
+            }
+        } catch (error) {
+            console.error('Submission error:', error);
+            alert('An error occurred while submitting the form.');
+        }
+    };
+
+    return (
+        <Box sx={{ display: 'flex', justifyContent: 'center', my: 6 }}>
+            <Paper
+                elevation={3}
+                sx={{
+                    p: 4,
+                    width: { xs: '90%', md: '600px' },
+                    borderRadius: 2,
+                    backgroundColor: '#f5f5f5',
+                }}
+            >
+                <Grid container spacing={2} component="form" onSubmit={handleSubmit}>
+                    {[
+                        { label: 'Name*', name: 'name', placeholder: 'Enter Your Name' },
+                        { label: 'Email*', name: 'email', placeholder: 'info@gmail.com' },
+                        { label: 'Phone Number*', name: 'phone', placeholder: '+91', phone: true },
+                        { label: 'Subject*', name: 'subject', placeholder: 'Subject' },
+                    ].map((field, index) => (
+                        <Grid item xs={12} md={6} key={index} width={isSmallScreen ? '100%' : '48%'}>
+                            <Typography variant="body2" fontWeight="bold" mb={0.5}>
+                                {field.label}
+                            </Typography>
+                            <TextField
+                                fullWidth
+                                variant="outlined"
+                                size="small"
+                                name={field.name}
+                                placeholder={field.placeholder}
+                                value={formData[field.name]}
+                                onChange={handleInputChange}
+                                error={Boolean(errors[field.name])}
+                                InputProps={field.phone && {
+                                    startAdornment: (
+                                        <InputAdornment position="start">
+                                            <img loading="lazy"
+                                                src="https://flagcdn.com/w40/in.png"
+                                                alt="India Flag"
+                                                width={20}
+                                                style={{ borderRadius: '2px' }}
+                                            />
+                                        </InputAdornment>
+                                    ),
+                                }}
+                            />
+                        </Grid>
+                    ))}
+
+                    <Grid item xs={12} width={'100%'}>
+                        <Typography variant="body2" fontWeight="bold" mb={0.5}>
+                            Your Message*
+                        </Typography>
+                        <TextField
+                            fullWidth
+                            multiline
+                            rows={4}
+                            name="message"
+                            variant="outlined"
+                            size="small"
+                            value={formData.message}
+                            onChange={handleInputChange}
+                            error={Boolean(errors.message)}
+                        />
+                    </Grid>
+
+                    <Grid item xs={12} width={'100%'}>
+                        <Button
+                            disableRipple
+                            disableFocusRipple
+                            variant="contained"
+                            fullWidth
+                            type="submit"
+                            sx={{
+                                backgroundColor: '#0066ee',
+                                textTransform: 'none',
+                                fontWeight: 'bold',
+                                '&:hover': {
+                                    backgroundColor: '#0055cc',
+                                },
+                            }}
+                        >
+                            Submit
+                        </Button>
+                    </Grid>
+                </Grid>
+            </Paper>
+        </Box>
+    );
+};
+
+export default ContactForm;
