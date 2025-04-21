@@ -6,6 +6,7 @@ import PhoneIcon from '@mui/icons-material/Phone';
 import contactImg from '../../Assets/Images/contactImg.png';
 import Header from '../../Common/Header';
 import useResponsive from '../../Hooks/useResponsive';
+import ContactForm from '../../Common/ContactForm';
 
 const locationsData = [
     {
@@ -40,33 +41,7 @@ const locationsData = [
 const ContactUs = () => {
     const [selectedMapUrl, setSelectedMapUrl] = useState(locationsData[0].mapUrl);
     const [selectedId, setSelectedId] = useState(locationsData[0].id);
-
-
-
     const { isSmallScreen } = useResponsive();
-
-    const [formData, setFormData] = useState({
-        name: '',
-        email: '',
-        phone: '',
-        subject: '',
-        message: '',
-    });
-
-    const handleInputChange = (e) => {
-        const { name, value } = e.target;
-        setFormData({
-            ...formData,
-            [name]: value
-        });
-    };
-
-    const handleSubmit = (e) => {
-        console.log("first")
-        e.preventDefault();
-        console.log("Form Data Submitted:", formData);
-    };
-
     return (
         <Box sx={{ py: 5 }}>
             <Header
@@ -81,18 +56,6 @@ const ContactUs = () => {
                 </Typography>
 
                 <Box sx={{ display: 'flex', flexDirection: { xs: 'column', md: 'row' }, gap: 4 }}>
-                    {/* Map Section */}
-                    {/* <Box sx={{ flex: 2, minHeight: '450px' }}>
-                        <iframe
-                            src={selectedMapUrl}
-                            width="100%"
-                            height={isSmallScreen ? '450px' : '100%'}
-                            style={{ border: 'none' }}
-                            allowFullScreen=""
-                            loading="lazy"
-                            referrerPolicy="no-referrer-when-downgrade"
-                        ></iframe>
-                    </Box> */}
                     <Box sx={{ flex: 2, minHeight: '450px' }}>
                         <iframe
                             src={selectedMapUrl}
@@ -105,8 +68,6 @@ const ContactUs = () => {
                         ></iframe>
                     </Box>
 
-
-                    {/* Contact Cards */}
                     <Box sx={{ flex: 1 }}>
                         {locationsData.map((location) => (
                             <Box
@@ -119,7 +80,6 @@ const ContactUs = () => {
                                     backgroundColor: location.id === selectedId ? '#e0fff5' : '#fff',
                                     borderRadius: 2, p: 2, mb: 1,
                                     cursor: 'pointer', border: '1px solid lightgrey', transition: 'background-color 0.3s',
-                                    // '&:hover': { backgroundColor: '#f0f0f0' }
                                 }}
                             >
                                 <Typography variant="h6" fontWeight="bold" gutterBottom>{location.name}</Typography>
@@ -139,140 +99,7 @@ const ContactUs = () => {
                         ))}
                     </Box>
                 </Box>
-
-                {/* Contact Form */}
-                <Box
-                    sx={{
-                        display: 'flex',
-                        justifyContent: 'center',
-                        my: 6,
-                    }}
-                >
-                    <Paper
-                        elevation={3}
-                        sx={{
-                            p: 4,
-                            width: { xs: '90%', md: '600px' },
-                            borderRadius: 2,
-                            backgroundColor: '#f5f5f5',
-                        }}
-                    >
-                        <Grid container spacing={2} component="form" >
-                            {/* Name */}
-                            <Grid item xs={12} md={6} width={isSmallScreen ? '100%' : '48%'}>
-                                <Typography variant="body2" fontWeight="bold" mb={0.5}>
-                                    Name*
-                                </Typography>
-                                <TextField
-                                    fullWidth
-                                    placeholder="Enter Your Name"
-                                    variant="outlined"
-                                    size="small"
-                                    name="name"
-                                    value={formData.name}
-                                    onChange={handleInputChange}
-                                />
-                            </Grid>
-
-                            {/* Email */}
-                            <Grid item xs={12} md={6} width={isSmallScreen ? '100%' : '48%'}>
-                                <Typography variant="body2" fontWeight="bold" mb={0.5}>
-                                    Email*
-                                </Typography>
-                                <TextField
-                                    fullWidth
-                                    placeholder="Enter Your Email"
-                                    variant="outlined"
-                                    size="small"
-                                    name="email"
-                                    value={formData.email}
-                                    onChange={handleInputChange}
-                                />
-                            </Grid>
-
-                            {/* Phone Number */}
-                            <Grid item xs={12} md={6} width={isSmallScreen ? '100%' : '48%'}>
-                                <Typography variant="body2" fontWeight="bold" mb={0.5}>
-                                    Phone Number*
-                                </Typography>
-                                <TextField
-                                    fullWidth
-                                    variant="outlined"
-                                    size="small"
-                                    name="phone"
-                                    value={formData.phone}
-                                    onChange={handleInputChange}
-                                    placeholder="+91"
-                                    InputProps={{
-                                        startAdornment: (
-                                            <InputAdornment position="start">
-                                                <img loading="lazy" 
-                                                    src="https://flagcdn.com/w40/in.png"
-                                                    alt="India Flag"
-                                                    width={20}
-                                                    style={{ borderRadius: '2px' }}
-                                                />
-                                            </InputAdornment>
-                                        ),
-                                    }}
-                                />
-                            </Grid>
-
-                            {/* Subject */}
-                            <Grid item xs={12} md={6} width={isSmallScreen ? '100%' : '48%'}>
-                                <Typography variant="body2" fontWeight="bold" mb={0.5}>
-                                    Subject*
-                                </Typography>
-                                <TextField
-                                    fullWidth
-                                    placeholder="Subject"
-                                    variant="outlined"
-                                    size="small"
-                                    name="subject"
-                                    value={formData.subject}
-                                    onChange={handleInputChange}
-                                />
-                            </Grid>
-
-                            {/* Message */}
-                            <Grid item xs={12} width={'100%'}>
-                                <Typography variant="body2" fontWeight="bold" mb={0.5}>
-                                    Your Message*
-                                </Typography>
-                                <TextField
-                                    fullWidth
-                                    multiline
-                                    rows={4}
-                                    name="message"
-                                    variant="outlined"
-                                    size="small"
-                                    value={formData.message}
-                                    onChange={handleInputChange}
-
-                                />
-                            </Grid>
-
-                            {/* Submit */}
-                            <Grid item xs={12} width={'100%'}>
-                                <Button disableRipple disableFocusRipple
-                                    variant="contained"
-                                    fullWidth
-                                    sx={{
-                                        backgroundColor: '#0066ee',
-                                        textTransform: 'none',
-                                        fontWeight: 'bold',
-                                        '&:hover': {
-                                            backgroundColor: '#0055cc',
-                                        },
-                                    }}
-                                    onClick={handleSubmit}
-                                >
-                                    Submit
-                                </Button>
-                            </Grid>
-                        </Grid>
-                    </Paper>
-                </Box>
+                <ContactForm />
             </Container>
         </Box>
     );
