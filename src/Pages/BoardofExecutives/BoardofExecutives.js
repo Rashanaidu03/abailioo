@@ -4,61 +4,20 @@ import Header from '../../Common/Header'
 import boardOfexecutiveHeading from "../../Assets/Images/boadofExecutive.png"
 import boardMember from "../../Assets/Images/boardmenber.png"
 const BoardofExecutives = () => {
+    const OurCEO = [
+        {
+            image: boardMember,
+            name: "Suresh Babu",
+            designation: "CEO",
+        }
+    ];
     const OurDirectors = [
         {
             image: boardMember,
-            name: "Anika Sharma",
-            designation: "Lead Designer",
+            name: "Akhil Akula",
+            designation: "Director",
             heading: "Design with Purpose",
-        },
-        {
-            image: boardMember,
-            name: "Ravi Kumar",
-            designation: "Full Stack Developer",
-            heading: "Code That Connects",
-        },
-        {
-            image: boardMember,
-            name: "Maya Patel",
-            designation: "Marketing Strategist",
-            heading: "Ideas That Scale",
-        },
-        {
-            image: boardMember,
-            name: "Anika Sharma",
-            designation: "Lead Designer",
-            heading: "Design with Purpose",
-        },
-        {
-            image: boardMember,
-            name: "Ravi Kumar",
-            designation: "Full Stack Developer",
-            heading: "Code That Connects",
-        },
-        {
-            image: boardMember,
-            name: "Maya Patel",
-            designation: "Marketing Strategist",
-            heading: "Ideas That Scale",
-        },
-        {
-            image: boardMember,
-            name: "Anika Sharma",
-            designation: "Lead Designer",
-            heading: "Design with Purpose",
-        },
-        {
-            image: boardMember,
-            name: "Ravi Kumar",
-            designation: "Full Stack Developer",
-            heading: "Code That Connects",
-        },
-        {
-            image: boardMember,
-            name: "Maya Patel",
-            designation: "Marketing Strategist",
-            heading: "Ideas That Scale",
-        },
+        }
 
     ];
     const AssociatePartners = [
@@ -183,6 +142,47 @@ const BoardofExecutives = () => {
                 <Box sx={{ marginTop: "30px" }}>
                     <Box sx={{ mb: 3 }}>
                         <Typography variant="h4" fontWeight="bold" sx={{ position: 'relative', display: 'inline-block' }}>
+                            Our CEO
+                            <Box
+                                sx={{
+                                    height: '4px',
+                                    width: '40%',
+                                    bgcolor: '#f59e0b',
+                                    position: 'absolute',
+                                    bottom: -8,
+                                    left: 0,
+
+                                }}
+                            />
+                        </Typography>
+                    </Box>
+                    <Grid container spacing={3}>
+                        {OurCEO.map((director, index) => (
+                            <Grid item xs={12} sm={4} key={index} sx={{ border: "1px solid #D9D9D9", padding: "10px", borderRadius: "10px" }}>
+                                <Box>
+                                    <img
+                                        loading="lazy"
+                                        height="140"
+                                        src={director.image}
+                                        alt={director.name}
+                                    />
+                                    <Box sx={{ textAlign: "center" }}>
+                                        <Typography variant="h6" component="div">
+                                            {director.name}
+                                        </Typography>
+                                        <Typography variant="body2" color="text.secondary">
+                                            {director.designation}
+                                        </Typography>
+                                        <Typography variant="body2" color="text.secondary">
+                                            {director.heading}
+                                        </Typography>
+                                    </Box>
+                                </Box>
+                            </Grid>
+                        ))}
+                    </Grid>
+                    <Box sx={{ mb: 3, marginTop: "30px" }}>
+                        <Typography variant="h4" fontWeight="bold" sx={{ position: 'relative', display: 'inline-block' }}>
                             Our Directors
                             <Box
                                 sx={{
@@ -203,7 +203,7 @@ const BoardofExecutives = () => {
                             <Grid item xs={12} sm={4} key={index} sx={{ border: "1px solid #D9D9D9", padding: "10px", borderRadius: "10px" }}>
                                 <Box>
                                     <img
-loading="lazy" 
+                                        loading="lazy"
                                         height="140"
                                         src={director.image}
                                         alt={director.name}
@@ -246,7 +246,7 @@ loading="lazy"
                         {AssociatePartners.map((director, index) => (
                             <Grid item xs={12} sm={4} key={index} sx={{ border: "1px solid #D9D9D9", padding: "10px", borderRadius: "10px" }}>
                                 <Box>
-                                    <img loading="lazy" 
+                                    <img loading="lazy"
 
                                         height="140"
                                         src={director.image}
@@ -290,7 +290,7 @@ loading="lazy"
                         {OurExpertsTeam.map((director, index) => (
                             <Grid item xs={12} sm={4} key={index} sx={{ border: "1px solid #D9D9D9", padding: "10px", borderRadius: "10px" }}>
                                 <Box>
-                                    <img loading="lazy" 
+                                    <img loading="lazy"
 
                                         height="140"
                                         src={director.image}
@@ -334,7 +334,7 @@ loading="lazy"
                         {coreTeam.map((director, index) => (
                             <Grid item xs={12} sm={4} key={index} sx={{ border: "1px solid #D9D9D9", padding: "10px", borderRadius: "10px" }}>
                                 <Box>
-                                    <img loading="lazy" 
+                                    <img loading="lazy"
                                         height="140"
                                         src={director.image}
                                         alt={director.name}
@@ -377,7 +377,7 @@ loading="lazy"
                         {BusinessPromoters.map((director, index) => (
                             <Grid item xs={12} sm={4} key={index} sx={{ border: "1px solid #D9D9D9", padding: "10px", borderRadius: "10px" }}>
                                 <Box>
-                                    <img loading="lazy" 
+                                    <img loading="lazy"
 
                                         height="140"
                                         src={director.image}
@@ -421,7 +421,7 @@ loading="lazy"
                         {AdvisorsCouncil.map((director, index) => (
                             <Grid item xs={12} sm={4} key={index} sx={{ border: "1px solid #D9D9D9", padding: "10px", borderRadius: "10px" }}>
                                 <Box>
-                                    <img loading="lazy" 
+                                    <img loading="lazy"
 
                                         height="140"
                                         src={director.image}

@@ -12,7 +12,7 @@ import msmeImage from '../../Assets/Images/msme.png';
 import DoneIcon from '@mui/icons-material/Done';
 import homeAppDevImg from "../../Assets/Images/homeAppDev.png"
 import ArrowForwardIcon from '@mui/icons-material/ArrowForward';
-import headerImage from "../../Assets/Images/headerImage.png"
+import headerImage from "../../Assets/Images/hero.png"
 
 import frame from "../../Assets/Images/Frame.png"
 import useResponsive from '../../Hooks/useResponsive';
@@ -34,7 +34,7 @@ const HeroSection = () => {
                                 <Grid item xs={12} md={4} sx={{ display: isSmallScreen ? "none" : "flex" }}>
                                     <Box sx={{ textAlign: 'center', position: 'relative' }}>
                                         {/* <img loading="lazy"  src={msmeImage} alt="MSME Certified" style={{ width: '100px' }} /> */}
-                                        <Box sx={{ position: 'absolute', top: '30px', right: '-220px' }}>
+                                        <Box sx={{ position: 'absolute', right: '-220px' }}>
                                             <img loading="lazy" src={springImage} alt="Spring" style={{ maxWidth: '100px' }} />
                                         </Box>
                                     </Box>
@@ -69,10 +69,14 @@ const HeroSection = () => {
                                 <Grid container spacing={4} alignItems="center" sx={{ display: 'flex', justifyContent: 'space-between', }}>
 
                                     <Grid item xs={12} size={4}>
-                                        <Typography variant="body1">
+                                        <Typography variant="body1" width="90%">
                                             Our approach integrates personal development, strategic planning, and purposeful action.
                                             Our methods empower you to unlock your potential and offer a clear roadmap to success.
                                         </Typography>
+                                        <Box sx={{ display: "flex", alignItems: "center", paddingTop: "20px" }}>
+                                            <img src={startupImage} width="80px" height="90px" style={{ padding: " 0px 20px" }} loading="lazy" />
+                                            <img src={msmeImage} width="80px" height="90px" style={{ padding: "0px 20px" }} loading="lazy" />
+                                        </Box>
                                     </Grid>
 
                                     <Grid item xs={12} size={4}>
@@ -83,19 +87,16 @@ const HeroSection = () => {
 
                                     <Grid item xs={12} size={4} sx={{ textAlign: 'center' }}>
                                         <img loading="lazy" src={peopleImage} alt="People" style={{ maxWidth: '150px' }} />
-                                        <Typography variant="body2"  sx={{ 
+                                        <Typography variant="body2" sx={{
                                             mt: 1
-                                         }}
+                                        }}
                                         >
                                             Trusted by 50+ companies around the world
                                         </Typography>
-                                        {/* <img loading="lazy"  src={ratings} alt="Ratings" style={{ width: '150px', marginTop: '10px' }} /> */}
-                                        {/* <Box sx={{ mt: 2, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: "10px" }}>
-                                            <Typography variant="h4" fontWeight="bold">
-                                                7 Years
-                                            </Typography>
-                                            <Typography variant="body2">Of Experience</Typography>
-                                        </Box> */}
+                                        <Box sx={{ display: "flex", alignItems: "center", paddingTop: "20px", justifyContent: "end" }}>
+                                            <img src={certifiedImge} width="80px" height="90px" style={{ padding: " 0px 20px" }} loading="lazy" />
+                                            <img src={herologo} width="80px" height="90px" style={{ padding: "0px 20px" }} loading="lazy" />
+                                        </Box>
                                     </Grid>
                                 </Grid>
 
@@ -146,6 +147,12 @@ const HeroSection = () => {
                                                 7 Years
                                             </Typography>
                                             <Typography variant="body2" sx={{ mb: 2 }}>Of Experience</Typography>
+                                        </Box>
+                                        <Box sx={{ display: "flex", alignItems: "center", paddingTop: "20px" }}>
+                                            <img src={startupImage} width="60px" height="90px" style={{ padding: " 5px 10px" }} loading="lazy" />
+                                            <img src={msmeImage} width="60px" height="90px" style={{ padding: "5px 10px" }} loading="lazy" />
+                                            <img src={certifiedImge} width="60px" height="90px" style={{ padding: " 5px 10px" }} loading="lazy" />
+                                            <img src={herologo} width="60px" height="90px" style={{ padding: "5px 10px" }} loading="lazy" />
                                         </Box>
                                     </Grid>
                                 </Grid>
