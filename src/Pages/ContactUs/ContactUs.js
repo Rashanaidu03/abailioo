@@ -99,8 +99,6 @@ const ContactUs = () => {
                         ))}
                     </Box>
                 </Box>
-
-                {/* Contact Form */}
                 <ContactForm />
             </Container>
         </Box>

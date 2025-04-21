@@ -6,7 +6,7 @@ import FacebookIcon from '@mui/icons-material/Facebook';
 import InstagramIcon from '@mui/icons-material/Instagram';
 import XIcon from '@mui/icons-material/X';
 import LinkedInIcon from '@mui/icons-material/LinkedIn';
-import PinterestIcon from '@mui/icons-material/Pinterest';
+import YouTubeIcon from '@mui/icons-material/YouTube';
 
 import Footerlogoone from '../Assets/Images/Footerlogoone.png';
 import Footerlogotwo from '../Assets/Images/footerlogotwo.png';
@@ -181,11 +181,26 @@ const Footer = () => {
                         justifyContent: { xs: 'center', md: 'flex-start' },
                     }}
                     >
-                        <IconButton><FacebookIcon sx={{ color: 'white' }} /></IconButton>
-                        <IconButton><InstagramIcon sx={{ color: 'white' }} /></IconButton>
-                        <IconButton><XIcon sx={{ color: 'white' }} /></IconButton>
-                        <IconButton><LinkedInIcon sx={{ color: 'white' }} /></IconButton>
-                        <IconButton><PinterestIcon sx={{ color: 'white' }} /></IconButton>
+                       <IconButton component="a" href="https://www.facebook.com/abilioitsolutions/" target="_blank" rel="noopener noreferrer">
+  <FacebookIcon sx={{ color: 'white' }} />
+</IconButton>
+
+<IconButton component="a" href="https://www.instagram.com/abilio_it_solutions/" target="_blank" rel="noopener noreferrer">
+  <InstagramIcon sx={{ color: 'white' }} />
+</IconButton>
+
+<IconButton component="a" href="https://www.threads.net/@abilio_it_solutions" target="_blank" rel="noopener noreferrer">
+  <XIcon sx={{ color: 'white' }} />
+</IconButton>
+
+<IconButton component="a" href="https://www.linkedin.com/company/abilioit-solutions/" target="_blank" rel="noopener noreferrer">
+  <LinkedInIcon sx={{ color: 'white' }} />
+</IconButton>
+
+<IconButton component="a" href="https://www.youtube.com/@AbilioITSolutionsPVTLTD" target="_blank" rel="noopener noreferrer">
+  <YouTubeIcon  sx={{ color: 'white' }} />
+</IconButton>
+
                     </Box>
 
 
