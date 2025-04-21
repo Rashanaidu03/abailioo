@@ -17,10 +17,11 @@ import NavbarInfo from '../Components/NavbarInfo'
 const PageRoute = () => {
     return (
         <Box>
-            <NavbarInfo/>
             <Box sx={{ position: "sticky", top: 0, zIndex: 1, backgroundColor: "#FFFFFF" }}>
+                <NavbarInfo />
                 <Navbar />
             </Box>
+
 
             <Routes>
                 <Route path="/" element={<Home />} />
