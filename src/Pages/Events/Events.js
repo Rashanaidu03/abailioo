@@ -19,10 +19,8 @@ const Events = () => {
                 width: "100%"
             }}>
                 <Header
-                    backgroundColor="#2B58D6E5"
-                    backgroundImage={ourevenheadingimg}
-                    title="Our Events"
-                    description="Our Events"
+                    backgroundColor="#2B58D6E5"  backgroundImage={ourevenheadingimg}
+                    title="Our Events"  description="Discover the experiences that bring innovation to life."
                 />
             </Box>
             <Container>
@@ -33,19 +31,19 @@ const Events = () => {
 
                     <Box sx={{ marginTop: "20px", display: "flex", gap: "20px", flexWrap: "wrap" }}>
                         {galleryImages.map((img, index) => (
-                            <img loading="lazy"  key={index} src={img} style={{ width: "360px", height: "300px" }} alt={`Gallery ${index + 1}`} />
+                            <img loading="lazy" key={index} src={img} style={{ width: "360px", height: "300px" }} alt={`Gallery ${index + 1}`} />
                         ))}
                     </Box>
 
                 </Box>
-                <Box sx={{ mt: 3 ,mb:2}}>
+                <Box sx={{ mt: 3, mb: 2 }}>
                     <Typography variant="h4" sx={{ fontWeight: 'bold', textDecoration: 'underline', textDecorationColor: '#FF8900', textDecorationThickness: '3px', textUnderlineOffset: '10px' }}>
                         Videos
                     </Typography>
 
                     <Box sx={{ marginTop: "20px", display: "flex", gap: "20px", flexWrap: "wrap" }}>
                         {galleryImages.map((img, index) => (
-                            <img loading="lazy"  key={index} src={img} style={{ width: "360px", height: "300px" }} alt={`Gallery ${index + 1}`} />
+                            <img loading="lazy" key={index} src={img} style={{ width: "360px", height: "300px" }} alt={`Gallery ${index + 1}`} />
                         ))}
                     </Box>
 

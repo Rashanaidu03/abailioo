@@ -352,15 +352,8 @@
 import React, { useState, useRef, useMemo } from 'react';
 import {
     AppBar, Toolbar, IconButton, Drawer,
-    List, ListItemText,
-    ListItemButton,
-    Box,
-    useTheme,
-    useMediaQuery,
-    Typography,
-    Collapse,
-    Container,
-    Paper,
+    List, ListItemText, ListItemButton, Box, useTheme, useMediaQuery, Typography,
+    Collapse, Container, Paper,
     ListItem,
 } from '@mui/material';
 import MenuIcon from '@mui/icons-material/Menu';
@@ -483,10 +476,10 @@ const Navbar = () => {
     return (
         <Container>
             <AppBar position="static" color="transparent" elevation={0}>
-                <Toolbar sx={{ justifyContent: 'space-between' ,padding:'0 !important'}}>
+                <Toolbar sx={{ justifyContent: 'space-between', padding: '0 !important' }}>
 
                     <Box display="flex" alignItems="center" onClick={() => navigate('/')} sx={{ cursor: "pointer" }}>
-                        <img loading="lazy"  src={logo} alt="Logo" style={{ height: 40, marginRight: 10 }} />
+                        <img loading="lazy" src={logo} alt="Logo" style={{ height: 40, marginRight: 10 }} />
                     </Box>
 
                     {isMobile ? (
@@ -514,8 +507,9 @@ const Navbar = () => {
                                     }}
                                     onMouseLeave={() => {
                                         closeTimeout.current = setTimeout(() => {
-                                            setShowCompany(false);
+                                            // setShowCompany(false);
                                             setShowServices(false);
+                                            setSelectedMenu('');
                                         }, 200);
                                     }}
                                     onClick={() => {
@@ -531,17 +525,19 @@ const Navbar = () => {
                                         display: 'flex',
                                         alignItems: 'center',
                                         gap: 0.5,
-                                        '&:hover': { color: '#2B58D6E5' },
+                                        '&:hover': {
+                                            color: '#2B58D6E5',
+                                        },
                                     }}
                                 >
                                     {item.label} {item.subItems && <KeyboardArrowDownIcon fontSize="small" />}
                                 </Box>
                             ))}
 
+
                             {/* OUR COMPANY Dropdown */}
                             {showCompany && (
-                                <Paper
-                                    elevation={3}
+                                <Paper elevation={3}
                                     onMouseEnter={() => clearTimeout(closeTimeout.current)}
                                     onMouseLeave={() => {
                                         closeTimeout.current = setTimeout(() => {
@@ -550,32 +546,25 @@ const Navbar = () => {
                                         }, 200);
                                     }}
                                     sx={{
-                                        position: 'absolute',
-                                        top: '100%',
-                                        left: '5%',
-                                        mt: 1,
-                                        zIndex: 999,
-                                        p: 2,
-                                        minWidth: 150,
+                                        position: 'absolute', top: '100%', left: '5%',
+                                        mt: 1, zIndex: 999, minWidth: 150,
                                     }}
                                 >
                                     {companySubItems.map((item, idx) => (
-                                        <Typography
-                                            key={idx}
-                                            onClick={() => handleCloseMenus(item.link)}
-                                            sx={{ py: 0.5, cursor: 'pointer', '&:hover': { color: '#2B58D6E5' } }}
-                                        >
-                                            {item.name}
+                                        <Typography key={idx} onClick={() => handleCloseMenus(item.link)}
+                                            sx={{
+                                                py: 0.5, px: 0.5, cursor: 'pointer', display: 'block', width: 'auto',paddingX:'10px',py:'5px',
+                                                '&:hover': { color: '#2B58D6E5', backgroundColor: '#f9f9f9', },
+                                            }} > {item.name}
                                         </Typography>
                                     ))}
                                 </Paper>
                             )}
 
+
                             {/* SERVICES Dropdown */}
                             {showServices && (
-                                <Paper
-                                    elevation={3}
-                                    onMouseEnter={() => clearTimeout(closeTimeout.current)}
+                                <Paper elevation={3} onMouseEnter={() => clearTimeout(closeTimeout.current)}
                                     onMouseLeave={() => {
                                         closeTimeout.current = setTimeout(() => {
                                             setShowServices(false);
@@ -583,42 +572,56 @@ const Navbar = () => {
                                         }, 200);
                                     }}
                                     sx={{
-                                        position: 'absolute',
-                                        top: '30px',
-                                        left: '-70%',
-                                        mt: 1,
-                                        // zIndex: 999,
-                                        p: 2,
-                                        // maxWidth: '90%', 
-                                        width: '165%',
-                                        display: 'grid',
-                                        gridTemplateColumns: 'repeat(3, 1fr)',
-                                        gap: 3,
-                                        overflow: 'auto',
-                                        maxHeight: '80vh',
+                                        position: 'absolute', top: '30px', left: '-70%', mt: 1, p: 2,
+                                        // zIndex: 999, // maxWidth: '90%', 
+                                        width: '165%', display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)',
+                                        gap: 3, overflow: 'auto', maxHeight: '80vh',
                                     }}
                                 >
-                                    {Object.keys(services).map((category, idx) => (
+
+                                    {/* {Object.keys(services).map((category, idx) => (
                                         <Box key={idx}>
-                                            <Typography
-                                                variant="subtitle1"
-                                                fontWeight="bold"
-                                                gutterBottom
+                                            <Typography variant="subtitle1" fontWeight="bold" gutterBottom
                                                 onClick={() => handleCloseMenus(services[category][0].link)}
                                                 sx={{ cursor: 'pointer', backgroundColor: "#rgba(231, 238, 245, 0.01)", px: 2 }}
-                                            >
-                                                {category}
+                                            >{category}
                                             </Typography>
                                             {services[category].map((service, idx2) => (
+                                                <Typography key={idx2} variant="body1" onClick={() => handleCloseMenus(service.link)}
+                                                    sx={{
+                                                        py: 0.5, cursor: 'pointer', px: 4,
+                                                        // '&:hover': { color: '#2B58D6E5',backgroundColor: 'lightgrey' } }}
+                                                        '&:hover': { color: '#fff', backgroundColor: '#2B58D6E5' }
+                                                    }}
+                                                >  {service.name}
+                                                </Typography>
+                                            ))}
+                                        </Box>
+                                    ))} */}
+                                    {Object.keys(services).map((category, idx) => (
+                                        <Box key={idx}>
+                                            <Typography variant="subtitle1" fontWeight='500' gutterBottom
+                                                onClick={() => handleCloseMenus(services[category][0].link)}
+                                                sx={{ cursor: 'pointer', backgroundColor: '#f5f6f7', p: 0.5,
+                                                    '&:hover': {
+                                                    transition: 'background-color 0.3s ease' }, }}  >
+                                                      {category}
+                                            </Typography>
+
+                                            {services[category].map((service, idx2) => ( 
                                                 <Typography
-                                                    key={idx2}  variant="body1" onClick={() => handleCloseMenus(service.link)}
-                                                    sx={{ py: 0.5, cursor: 'pointer', px: 4, '&:hover': { color: '#2B58D6E5' } }}
-                                                >
-                                                    {service.name}
+                                                    key={idx2} variant="body1" fontSize={'14px'} onClick={() => handleCloseMenus(service.link)}
+                                                    sx={{
+                                                        py: 0.5, mb:0 ,cursor: 'pointer', p: '6px 0px 6px 24px ', color: "#rgba(0, 0, 0, 0.8)",
+                                                        '&:hover': {
+                                                            color: '#fff', backgroundColor: '#2B58D6E5',
+                                                        },
+                                                    }}  > {service.name}
                                                 </Typography>
                                             ))}
                                         </Box>
                                     ))}
+
 
                                 </Paper>
                             )}
@@ -628,30 +631,26 @@ const Navbar = () => {
             </AppBar>
 
             {/* Mobile Drawer */}
-            <Drawer
-                anchor="top"
-                open={drawerOpen}
-                onClose={toggleDrawer(false)}
+            <Drawer anchor="top"
+                open={drawerOpen} onClose={toggleDrawer(false)}
                 onKeyDown={(e) => e.key === 'Escape' && toggleDrawer(false)()}
             >
-                <Box
-                    sx={{ width: '100%' }}
-                    role="presentation"
-                    onClick={toggleDrawer(false)}
-                    onKeyDown={toggleDrawer(false)}
+                <Box sx={{ width: '100%' }} role="presentation"
+                    onClick={toggleDrawer(false)} onKeyDown={toggleDrawer(false)}
                 >
                     <List disablePadding>
                         {deskMenuItems.map((item, index) => (
                             <React.Fragment key={index}>
-                                <ListItemButton disableRipple disableFocusRipple
-                                    onClick={(e) => {
-                                        e.stopPropagation();
-                                        if (item.label === 'OUR COMPANY' || item.label === 'SERVICES') {
-                                            handleMainToggle(item.label);
-                                        } else {
-                                            handleAndClose(item.link);
-                                        }
-                                    }}
+                                <ListItemButton disableRipple disableFocusRipple sx={{
+                                    '&:hover': { color: '#fff', backgroundColor: '#2B58D6E5', },
+                                }} onClick={(e) => {
+                                    e.stopPropagation();
+                                    if (item.label === 'OUR COMPANY' || item.label === 'SERVICES') {
+                                        handleMainToggle(item.label);
+                                    } else {
+                                        handleAndClose(item.link);
+                                    }
+                                }}
                                 >
                                     <ListItemText primary={item.label} />
                                     {(item.label === 'OUR COMPANY' || item.label === 'SERVICES') && (
@@ -666,7 +665,12 @@ const Navbar = () => {
                                     <Collapse in={openMain === 'OUR COMPANY'} timeout="auto" unmountOnExit>
                                         <List component="div" disablePadding sx={{ pl: 2 }}>
                                             {companySubItems.map((subItem, idx) => (
-                                                <ListItemButton disableRipple disableFocusRipple
+                                                <ListItemButton disableRipple disableFocusRipple sx={{
+                                                    '&:hover': {
+                                                        color: '#fff',
+                                                        backgroundColor: '#2B58D6E5',
+                                                    },
+                                                }}
                                                     key={idx}
                                                     onClick={() => handleAndClose(subItem.link)}
                                                 >
@@ -683,13 +687,11 @@ const Navbar = () => {
                                         <List component="div" disablePadding sx={{ pl: 2 }}>
                                             {Object.keys(services).map((category, idx) => (
                                                 <React.Fragment key={idx}>
-                                                    <ListItemButton disableRipple disableFocusRipple
-                                                        onClick={(e) => {
+                                                    <ListItemButton disableRipple disableFocusRipple onClick={(e) => {
                                                             e.stopPropagation();
                                                             handleServiceCategoryClick(category);
                                                         }}
-                                                    >
-                                                        <ListItemText primary={category} />
+                                                    > <ListItemText primary={category} />
                                                         <Typography variant="body2" sx={{ ml: 1 }}>
                                                             {selectedCategory === category ? <RemoveIcon /> : <AddIcon />}
                                                         </Typography>
@@ -697,11 +699,9 @@ const Navbar = () => {
                                                     <Collapse in={selectedCategory === category} timeout="auto" unmountOnExit>
                                                         <List component="div" disablePadding sx={{ pl: 4 }}>
                                                             {services[category].map((service, idx2) => (
-                                                                <ListItemButton disableRipple disableFocusRipple
-                                                                    key={idx2}
+                                                                <ListItemButton disableRipple disableFocusRipple key={idx2}
                                                                     onClick={() => handleAndClose(service.link)}
-                                                                >
-                                                                    <ListItemText primary={service.name} />
+                                                                >  <ListItemText primary={service.name} />
                                                                 </ListItemButton>
                                                             ))}
                                                         </List>
