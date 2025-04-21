@@ -2,6 +2,9 @@ import React, { useState, useEffect } from 'react';
 import { Card, CardContent, Typography, Avatar, Box, Button, Container } from '@mui/material';
 import { motion, AnimatePresence } from 'framer-motion';
 import useResponsive from '../../Hooks/useResponsive';
+import { useNavigate } from 'react-router-dom';
+import men from '../../Assets/Images/men.png';
+import girl from '../../Assets/Images/girl.png';
 
 const testimonials = [
     {
@@ -9,20 +12,21 @@ const testimonials = [
         title: "Help us improve our productivity",
         text: "Abilio has changed epargati for the better. Our activities have advanced as a result of their superior IT solutions. Their experience in artificial intelligence, data science, and cybersecurity has strengthened our company's defences.",
         borderColor: "#00C853",
-        image: "64861219-da49-4859-b9e5-ce181fd2899a.png"
+        image: girl
     },
     {
         id: 2,
         title: "Transformed our operations",
         text: "Partnering with Abilio helped us streamline key workflows and improved our operational efficiency. The support team is always responsive, and their custom solutions have been a game changer.",
         borderColor: "#FFAB00",
-        image: "1b6afa8b-e887-4402-8833-0d70036d2c2f.png"
+        image: men
     }
 ];
 
 const Testimonial = () => {
     const [index, setIndex] = useState(0);
     const { isSmallScreen } = useResponsive();
+    const navigate = useNavigate();
 
     useEffect(() => {
         const interval = setInterval(() => {
@@ -41,12 +45,9 @@ const Testimonial = () => {
             <Container>
 
                 {/* Heading */}
-                <Typography
-                    variant="h4"
+                <Typography variant="h4"
                     sx={{
-                        fontWeight: 'bold',
-                        textAlign: 'center',
-                        mb: 6,
+                        fontWeight: 'bold', textAlign: 'center', mb: 6,
                         fontSize: isSmallScreen ? '24px' : '36px',
                     }}
                 >
@@ -63,26 +64,21 @@ const Testimonial = () => {
 
                 {/* Content */}
                 <Box sx={{
-                    display: 'flex',
+                    display: 'flex', width: '100%',
                     flexDirection: isSmallScreen ? 'column-reverse' : 'row',
                     justifyContent: 'space-between',
-                    alignItems: 'center',
-                    gap: isSmallScreen ? 2 : 0,
-                    width: '100%',
+                    alignItems: 'center', gap: isSmallScreen ? 2 : 0,
+
                 }}>
                     {/* Left side (Text) */}
-                    <Typography
-                        variant="h4"
+                    <Typography variant="h4"
                         sx={{
-                            fontWeight: 600,
+                            fontWeight: 600, lineHeight: '1.3',
                             width: isSmallScreen ? '100%' : '30%',
                             fontSize: isSmallScreen ? '20px' : '28px',
-                            lineHeight: '1.3',
                             textAlign: isSmallScreen ? 'center' : 'left'
                         }}
-                    >
-                        Hear what our <br />
-                        great customers say
+                    > Hear what our <br /> great customers say
                     </Typography>
 
                     {/* Right side (Testimonial Swiper) */}
@@ -120,7 +116,8 @@ const Testimonial = () => {
                                     >
                                         <CardContent sx={{ display: 'flex', flexDirection: 'column', gap: 1 }}>
                                             <Avatar
-                                                src={`/mnt/data/${testimonials[index].image}`}
+                                                src=   {testimonials[index].image}
+
                                                 alt="customer"
                                                 sx={{ width: 60, height: 60 }}
                                             />
@@ -139,6 +136,7 @@ const Testimonial = () => {
                             <Box sx={{ display: 'flex', justifyContent: 'left', width: '100%' }}>
                                 <Button disableRipple disableFocusRipple
                                     variant="contained"
+                                    onClick={() => navigate('/testimonials')}
                                     sx={{
                                         backgroundColor: '#0057FF',
                                         borderRadius: '30px',

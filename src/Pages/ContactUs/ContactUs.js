@@ -181,7 +181,7 @@ const ContactUs = () => {
                                 </Typography>
                                 <TextField
                                     fullWidth
-                                    placeholder="info@gmail.com"
+                                    placeholder="Enter Your Email"
                                     variant="outlined"
                                     size="small"
                                     name="email"
