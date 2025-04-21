@@ -20,7 +20,6 @@ const Service = () => {
   const handleScroll = () => {
     const container = containerRef.current;
     if (container) {
-      const rect = container.getBoundingClientRect();
       const windowHeight = window.innerHeight;
       const containerHeight = container.offsetHeight;
 
@@ -54,8 +53,8 @@ const Service = () => {
                   marginBottom: 3,
                   display: 'flex',
                   flexDirection: {
-                    xs: 'column', // Mobile: column layout
-                    md: isOdd ? 'row-reverse' : 'row' // Desktop: alternating row/row-reverse
+                    xs: 'column',
+                    md: isOdd ? 'row-reverse' : 'row'
                   },
                   justifyContent: 'space-between',
                   alignItems: 'center'
@@ -67,11 +66,11 @@ const Service = () => {
                       flex: 1,
                       display: 'flex',
                       justifyContent: 'center',
-                      width: { xs: '100%', md: 'auto' }, // Full width on mobile
-                      mb: { xs: 2, md: 0 } // Add spacing below image in mobile
+                      width: { xs: '100%', md: 'auto' },
+                      mb: { xs: 2, md: 0 }
                     }}
                   >
-                    <img loading="lazy" 
+                    <img loading="lazy"
                       src={item.image}
                       width="80%"
                       alt="Service"
@@ -84,7 +83,7 @@ const Service = () => {
                   sx={{
                     flex: 1.1,
                     paddingLeft: isSmallScreen ? 0 : 2,
-                    width: { xs: '100%', md: 'auto' } // Full width on mobile
+                    width: { xs: '100%', md: 'auto' }
                   }}
                 >
                   <Typography
@@ -158,20 +157,18 @@ const Service = () => {
               Process
             </Typography>
 
-            {/* Gray Base Line */}
             <Box
               sx={{
                 position: 'absolute',
                 left: isSmallScreen ? '20px' : 'calc(50% - 2px)',
                 top: 120,
-                height:isSmallScreen?'calc(92% - 60px);': 'calc(88% - 60px)',
+                height: isSmallScreen ? 'calc(92% - 60px);' : 'calc(88% - 60px)',
                 width: '6px',
                 backgroundColor: theme.palette.grey[300],
                 zIndex: 0,
               }}
             />
 
-            {/* Blue Fill Line */}
             <Box
               sx={{
                 position: 'absolute',
@@ -207,10 +204,10 @@ const Service = () => {
                     justifyContent: 'center',
                     mb: 10,
                     position: 'relative',
+                    paddingLeft: isSmallScreen ? "25px" : "0px",
                     zIndex: 0,
                   }}
                 >
-                  {/* DOT */}
                   <Box
                     ref={(el) => (dotRefs.current[index] = el)}
                     sx={{
@@ -225,7 +222,6 @@ const Service = () => {
                     }}
                   />
 
-                  {/* Icon */}
                   <Box
                     sx={{
                       textAlign: isLeft ? "left" : 'right',
@@ -234,10 +230,9 @@ const Service = () => {
                       flex: 1,
                     }}
                   >
-                    <img loading="lazy"  src={item.icon} height={100} width={100} alt="icon" />
+                    <img loading="lazy" src={item.icon} height={100} width={100} alt="icon" />
                   </Box>
 
-                  {/* Text Content */}
                   <Box
                     sx={{
                       flex: 1,
