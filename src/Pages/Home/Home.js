@@ -1,37 +1,49 @@
-import React, { useEffect, useState } from 'react'
-import HeroSection from './HeroSection'
-import WhyChooseUs from './WhyChooseUs'
-import Testimonial from './Testimonial'
-import HoverRotateIcons from './HoverRotateIcons'
-import { Box, IconButton, Modal } from '@mui/material'
+import React, { useEffect, useState } from 'react';
+import HeroSection from './HeroSection';
+import WhyChooseUs from './WhyChooseUs';
+import Testimonial from './Testimonial';
+import HoverRotateIcons from './HoverRotateIcons';
+import { Box, IconButton, Modal } from '@mui/material';
 import CloseIcon from '@mui/icons-material/Close';
-import popupImg from '../../Assets/Images/popupbackground.png'
-import Clients from './Clients'
+import popupImg from '../../Assets/Images/popupbackground.png';
+import Clients from './Clients';
+import ContactForm from '../../Common/ContactForm';
+// import ContactForm from './ContactForm'
 
 const Home = () => {
     const [open, setOpen] = useState(false);
+    const [showPopupImage, setShowPopupImage] = useState(false);
+    const [isInitialized, setIsInitialized] = useState(false);
 
     useEffect(() => {
+        const hasVisited = localStorage.getItem('hasVisited');
+
+        if (!hasVisited) {
+            setShowPopupImage(true);
+            localStorage.setItem('hasVisited', 'true');
+        } else {
+            setShowPopupImage(false);
+        }
+
         setTimeout(() => {
             setOpen(true);
-        }, 1000);
+            setIsInitialized(true);
+        }, 500);
     }, []);
 
     return (
         <Box>
-            {/* Main content */}
             <HeroSection />
             <HoverRotateIcons />
             <WhyChooseUs />
             <Testimonial />
-            <Clients/>
+            <Clients />
 
-            {/* Modal Popup */}
             <Modal
                 open={open}
                 onClose={() => setOpen(false)}
-                aria-labelledby="popup-image-modal"
-                aria-describedby="popup-image-description"
+                aria-labelledby="popup-modal"
+                aria-describedby="popup-modal-description"
                 closeAfterTransition
                 sx={{ display: 'flex', alignItems: 'center', justifyContent: 'center' }}
             >
@@ -42,32 +54,48 @@ const Home = () => {
                     maxWidth="800px"
                     maxHeight="85vh"
                     outline="none"
+                    p={2}
                 >
-                    {/* Close Button */}
-                    <IconButton disableRipple disableFocusRipple
+                    <IconButton
+                        disableRipple
+                        disableFocusRipple
                         onClick={() => setOpen(false)}
-                        sx={{ position: 'absolute',
-                            top: 8,  right: 8,
-                            backgroundColor: 'transparent', zIndex: 1,
+                        sx={{
+                            position: 'absolute',
+                            top: showPopupImage ? 8 : 65,
+                            right: showPopupImage ? 8 : 90,
+                            backgroundColor: 'transparent',
+                            zIndex: 1,
                             '&:hover': {
                                 backgroundColor: 'transparent',
                             },
                         }}
                     >
-                        <CloseIcon sx={{ color: '#ffffff' }} />
+                        <CloseIcon sx={{ color: showPopupImage ? '#ffffff' : "#000000" }} />
                     </IconButton>
 
-                    {/* Popup Image */}
-                    <img loading="lazy" src={popupImg} alt="Popup"
-                        style={{
-                            width: '100%', height: 'auto', maxHeight: '500px',
-                            display: 'block',  borderRadius: '8px',
-                        }}
-                    />
+                    {isInitialized && (
+                        showPopupImage ? (
+                            <img
+                                loading="lazy"
+                                src={popupImg}
+                                alt="Popup"
+                                style={{
+                                    width: '100%',
+                                    height: 'auto',
+                                    maxHeight: '500px',
+                                    display: 'block',
+                                    borderRadius: '8px',
+                                }}
+                            />
+                        ) : (
+                            <ContactForm />
+                        )
+                    )}
                 </Box>
             </Modal>
         </Box>
-    )
-}
+    );
+};
 
 export default Home;
