@@ -187,7 +187,7 @@ const Service = () => {
             left: 0,
             width: '100%',
             height: '100%',
-            backgroundColor: 'rgba(0, 0, 0, 0.5)',
+            backgroundColor: 'transparent',
             display: 'flex',
             justifyContent: 'center',
             alignItems: 'center',
@@ -196,18 +196,18 @@ const Service = () => {
         >
           <Box
             sx={{
-              backgroundColor: 'white',
+              // backgroundColor: 'white',
               // padding: 4,
               borderRadius: 2,
               // width: '80%',
-              boxShadow: 3,
+              boxShadow: 'none',
               position: 'relative',
             }}
           >
             <IconButton
               sx={{
                 position: 'absolute',
-                top: '23px !important',
+                top: '50px !important',
                 right: 10,
                 color: 'grey.700',
               }}

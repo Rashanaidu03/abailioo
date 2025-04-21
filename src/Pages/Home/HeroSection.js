@@ -74,8 +74,8 @@ const HeroSection = () => {
                                             Our methods empower you to unlock your potential and offer a clear roadmap to success.
                                         </Typography>
                                         <Box sx={{ display: "flex", alignItems: "center", paddingTop: "20px" }}>
-                                            <img src={startupImage} width="80px" height="90px" style={{ padding: " 0px 20px" }} loading="lazy" />
-                                            <img src={msmeImage} width="80px" height="90px" style={{ padding: "0px 20px" }} loading="lazy" />
+                                            <img src={startupImage} width="90px" height="90px" style={{ padding: " 0px 20px" }} loading="lazy" />
+                                            <img src={msmeImage} width="90px" height="90px" style={{ padding: "0px 20px" }} loading="lazy" />
                                         </Box>
                                     </Grid>
 
@@ -94,8 +94,8 @@ const HeroSection = () => {
                                             Trusted by 50+ companies around the world
                                         </Typography>
                                         <Box sx={{ display: "flex", alignItems: "center", paddingTop: "20px", justifyContent: "end" }}>
-                                            <img src={certifiedImge} width="80px" height="90px" style={{ padding: " 0px 20px" }} loading="lazy" />
-                                            <img src={herologo} width="80px" height="90px" style={{ padding: "0px 20px" }} loading="lazy" />
+                                            <img src={certifiedImge} width="90px" height="90px" style={{ padding: " 0px 20px" }} loading="lazy" />
+                                            <img src={herologo} width="90px" height="90px" style={{ padding: "0px 20px" }} loading="lazy" />
                                         </Box>
                                     </Grid>
                                 </Grid>
@@ -148,11 +148,11 @@ const HeroSection = () => {
                                             </Typography>
                                             <Typography variant="body2" sx={{ mb: 2 }}>Of Experience</Typography>
                                         </Box>
-                                        <Box sx={{ display: "flex", alignItems: "center", paddingTop: "20px" }}>
-                                            <img src={startupImage} width="60px" height="90px" style={{ padding: " 5px 10px" }} loading="lazy" />
-                                            <img src={msmeImage} width="60px" height="90px" style={{ padding: "5px 10px" }} loading="lazy" />
-                                            <img src={certifiedImge} width="60px" height="90px" style={{ padding: " 5px 10px" }} loading="lazy" />
-                                            <img src={herologo} width="60px" height="90px" style={{ padding: "5px 10px" }} loading="lazy" />
+                                        <Box sx={{ display: "flex",justifyContent:'space-between', alignItems: "center", paddingTop: "20px" }}>
+                                            <img src={startupImage} width="80px" height="80px" style={{ padding: " 5px 10px" }} loading="lazy" />
+                                            <img src={msmeImage} width="80px" height="80px" style={{ padding: "5px 10px" }} loading="lazy" />
+                                            <img src={certifiedImge} width="80px" height="80px" style={{ padding: " 5px 10px" }} loading="lazy" />
+                                            <img src={herologo} width="80px" height="80px" style={{ padding: "5px 10px" }} loading="lazy" />
                                         </Box>
                                     </Grid>
                                 </Grid>

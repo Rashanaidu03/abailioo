@@ -112,10 +112,12 @@ import CloseIcon from '@mui/icons-material/Close';
 import popupImg from '../../Assets/Images/popupbackground.png';
 import Clients from './Clients';
 import ContactForm from '../../Common/ContactForm';
+import useResponsive from '../../Hooks/useResponsive';
 
 const Home = () => {
     const [open, setOpen] = useState(false);
     const [showImagePopup, setShowImagePopup] = useState(false);
+    const {isSmallScreen} = useResponsive()
 
     useEffect(() => {
         const hasVisited = localStorage.getItem('hasVisited');
@@ -147,8 +149,8 @@ const Home = () => {
                 >
                     <IconButton onClick={() => setOpen(false)}
                         sx={{
-                              position: 'absolute', top: showImagePopup ? 8 : 65,
-                               right: showImagePopup ? 8 : 90,
+                              position: 'absolute', top: showImagePopup ? 8 : 65 , 
+                               right: showImagePopup ? 8 : isSmallScreen ? '25px': 90,
                             backgroundColor: 'transparent', zIndex: 1,
                             '&:hover': {  backgroundColor: 'transparent',  },
                         }}   ><CloseIcon sx={{ color: showImagePopup ? '#ffffff' : '#000000' }} />
