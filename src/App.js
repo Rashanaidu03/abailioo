@@ -3,8 +3,6 @@ import "./App.css";
 import React, { useEffect,useState } from "react";
 import PageRoute from "./Routes/PageRoute";
 import { useLocation } from "react-router-dom";
-import Loader from "./Common/Loader";
-
 
 const theme = createTheme({
   palette: {
@@ -138,20 +136,14 @@ const theme = createTheme({
 
 function App() {
   const location = useLocation();
-  const [loader, setLoader] = useState(false);
 
-  useEffect(() => {
-    setTimeout(() => {
-      setLoader(true);
-    }, 2000);
-  }, []);
 
   useEffect(() => {
     window.scrollTo(0, 0);
   }, [location]);
   return (
     <ThemeProvider theme={theme}>
-      {loader ? <PageRoute /> : <Loader />}
+   <PageRoute /> 
     </ThemeProvider>
   )
 }
