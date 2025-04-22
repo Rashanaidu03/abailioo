@@ -22,20 +22,18 @@ const HeroSection = () => {
         <>
             <Box sx={{ backgroundColor: "#EBF0FF" }}>
                 <Box sx={{
+                    // height:"100vh",
                     backgroundColor: "#FFFFFF", borderRadius: "0px 0px 50px 50px", boxShadow: "0px 4px 4px 0px #00000040"
                 }}>
                     <Container sx={{ mt: 4, }} >
                         <Box >
-
-
-
                             {/* Top Section with Positioned Images */}
                             <Grid container spacing={4} alignItems="center" justifyContent="space-between">
                                 <Grid item xs={12} md={4} sx={{ display: isSmallScreen ? "none" : "flex" }}>
                                     <Box sx={{ textAlign: 'center', position: 'relative' }}>
                                         {/* <img loading="lazy"  src={msmeImage} alt="MSME Certified" style={{ width: '100px' }} /> */}
-                                        <Box sx={{ position: 'absolute', right: '-220px' }}>
-                                            <img loading="lazy" src={springImage} alt="Spring" style={{ maxWidth: '100px' }} />
+                                        <Box sx={{ position: 'absolute', right: '-182px' }}>
+                                            <img loading="lazy" src={springImage} alt="Spring" style={{ maxWidth: '86px' }} />
                                         </Box>
                                     </Box>
                                 </Grid>
@@ -43,10 +41,10 @@ const HeroSection = () => {
 
 
                                 <Grid item xs={12} size={isSmallScreen ? 12 : 8} sx={{ textAlign: isSmallScreen ? 'left' : 'center', mt: isSmallScreen ? "10px" : "0px" }}>
-                                    <Typography variant="h2" fontWeight="bold" sx={{ fontSize: isSmallScreen ? '28px' : '60px' }}>
+                                    <Typography variant="h2" fontWeight="bold" sx={{ fontSize: isSmallScreen ? '28px' : '50px' }}>
                                         Unlock Your Potential
                                     </Typography>
-                                    <Typography variant="h2" fontWeight="bold" sx={{ mt: 1, fontSize: isSmallScreen ? '28px' : '54px' }}>
+                                    <Typography variant="h2" fontWeight="bold" sx={{ mt: 1, fontSize: isSmallScreen ? '28px' : '50px' }}>
                                         Discover{' '}
                                         <Box component="span" sx={{ color: '#2979ff', textDecoration: 'none' }}>
                                             Success Strategies!
@@ -65,7 +63,7 @@ const HeroSection = () => {
                             </Grid>
 
                             {/* Bottom Section with Relative Parent for Positioned Logos */}
-                            <Box sx={{ position: 'relative', display: isSmallScreen ? 'none' : 'block', }}>
+                            <Box sx={{ position: '', display: isSmallScreen ? 'none' : 'block', }}>
                                 <Grid container spacing={4} alignItems="center" sx={{ display: 'flex', justifyContent: 'space-between', }}>
 
                                     <Grid item xs={12} size={4}>
@@ -74,8 +72,8 @@ const HeroSection = () => {
                                             Our methods empower you to unlock your potential and offer a clear roadmap to success.
                                         </Typography>
                                         <Box sx={{ display: "flex", alignItems: "center", paddingTop: "20px" }}>
-                                            <img src={startupImage} width="90px" height="90px" style={{ padding: " 0px 20px" }} loading="lazy" />
-                                            <img src={msmeImage} width="90px" height="90px" style={{ padding: "0px 20px" }} loading="lazy" />
+                                            <img src={startupImage} width="90px" height="90px" alt='' style={{ padding: " 0px 20px" }} loading="lazy" />
+                                            <img src={msmeImage} width="90px" height="90px"  alt=""style={{ padding: "0px 20px" }} loading="lazy" />
                                         </Box>
                                     </Grid>
 

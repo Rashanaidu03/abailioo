@@ -354,7 +354,7 @@ import {
     AppBar, Toolbar, IconButton, Drawer,
     List, ListItemText, ListItemButton, Box, useTheme, useMediaQuery, Typography,
     Collapse, Container, Paper,
-    ListItem,
+
 } from '@mui/material';
 import MenuIcon from '@mui/icons-material/Menu';
 import KeyboardArrowDownIcon from '@mui/icons-material/KeyboardArrowDown';
@@ -398,44 +398,44 @@ const Navbar = () => {
         { label: 'OUR COMPANY', subItems: ["About Us"] },
         { label: 'SERVICES', subItems: ['ML & AI Services'] },
         { label: 'CLIENTS', link: '/our-clients' },
-        { label: 'PORTFOLIO', link: '/portfolio' },
+        // { label: 'PORTFOLIO', link: '/portfolio' },
         // { label: 'BLOG', link: '/blog' },
         { label: 'CONTACT US', link: '/contact-us' },
     ];
 
     const services = useMemo(() => ({
         'ML & AI Services': [
-            { name: 'Machine Learning Development', link: '/services/ml-ai-services' },
-            { name: 'Predictive Analytics', link: '/services/ml-ai-services' },
-            { name: 'Natural Language Processing (NLP)', link: '/services/ml-ai-services' },
-            { name: 'Computer Vision Solutions', link: '/services/ml-ai-services' },
-            { name: 'Business Intelligence (BI) & Analytics', link: '/services/ml-ai-services' },
+            { name: 'Machine Learning Development', link: '/services/ml-ai-services#machine-learning' },
+            { name: 'Predictive Analytics', link: '/services/ml-ai-services#predictive-analytics' },
+            { name: 'Natural Language Processing (NLP)', link: '/services/ml-ai-services#natural-language' },
+            { name: 'Computer Vision Solutions', link: '/services/ml-ai-services#computer-vision' },
+            { name: 'Business Intelligence (BI) & Analytics', link: '/services/ml-ai-services#business-intelligence' },
         ],
         'UX & UI Design': [
-            { name: 'Prototypes', link: '/services/ux-ui-design' },
-            { name: 'Wireframe Design', link: '/services/ux-ui-design' },
-            { name: 'Application Design', link: '/services/ux-ui-design' },
-            { name: 'Web Design', link: '/services/ux-ui-design' },
+            { name: 'Prototypes', link: '/services/ux-ui-design#prototypes' },
+            { name: 'Wireframe Design', link: '/services/ux-ui-design#wireframes' },
+            { name: 'Application Design', link: '/services/ux-ui-design#application-design' },
+            { name: 'Web Design', link: '/services/ux-ui-design#web-appication-design' },
         ],
         'Web Design & Development': [
-            { name: 'Angular Development', link: '/services/web-development' },
-            { name: 'React JS Development', link: '/services/web-development' },
-            { name: 'Node JS Development', link: '/services/web-development' },
-            { name: 'MongoDB Development', link: '/services/web-development' },
-            { name: 'PHP Development', link: '/services/web-development' },
+            { name: 'Angular Development', link: '/services/web-development#angular' },
+            { name: 'React JS Development', link: '/services/web-development#reactjs' },
+            { name: 'Node JS Development', link: '/services/web-development#nodejs' },
+            { name: 'MongoDB Development', link: '/services/web-development#mongodb' },
+            { name: 'PHP Development', link: '/services/web-development#php' },
         ],
         'Mobile Application Development': [
-            { name: 'Android Apps Development', link: '/services/mobile-app-development' },
-            { name: 'IOS Apps Development', link: '/services/mobile-app-development' },
-            { name: 'Ionic Apps Development', link: '/services/mobile-app-development' },
-            { name: 'Wearable Apps Development', link: '/services/mobile-app-development' },
+            { name: 'Android Apps Development', link: '/services/mobile-app-development#android' },
+            { name: 'IOS Apps Development', link: '/services/mobile-app-development#ios' },
+            { name: 'Ionic Apps Development', link: '/services/mobile-app-development#ionic' },
+            { name: 'Wearable Apps Development', link: '/services/mobile-app-development#wearable' },
         ],
         'Digital Marketing': [
-            { name: 'Search Engine Optimization', link: '/services/digital-marketing-and-seo' },
-            { name: 'Social Media Marketing', link: '/services/digital-marketing-and-seo' },
-            { name: 'Social Media Optimization', link: '/services/digital-marketing-and-seo' },
-            { name: 'Search Engine Marketing', link: '/services/digital-marketing-and-seo' },
-            { name: 'Pay per click', link: '/services/digital-marketing-and-seo' },
+            { name: 'Search Engine Optimization', link: '/services/digital-marketing-and-seo#seo' },
+            { name: 'Social Media Marketing', link: '/services/digital-marketing-and-seo#smm' },
+            { name: 'Social Media Optimization', link: '/services/digital-marketing-and-seo#smo' },
+            { name: 'Search Engine Marketing', link: '/services/digital-marketing-and-seo#sem' },
+            { name: 'Pay per click', link: '/services/digital-marketing-and-seo#ppc' },
         ],
         'SAP Consulting': [
             { name: 'ABAP Cloud', link: '/services/sap-consulting' },
@@ -472,15 +472,22 @@ const Navbar = () => {
         setOpenMain(null);
         setSelectedCategory(null);
     };
+    const handleLogoClick = () => {
+        navigate('/');  // Navigate to home
+        window.location.reload();  // Refresh the page
+    };
+
+
 
     return (
         <Container>
             <AppBar position="static" color="transparent" elevation={0}>
                 <Toolbar sx={{ justifyContent: 'space-between', padding: '0 !important' }}>
 
-                    <Box display="flex" alignItems="center" onClick={() => navigate('/')} sx={{ cursor: "pointer" }}>
+                    <Box display="flex" alignItems="center" onClick={handleLogoClick} sx={{ cursor: "pointer" }}>
                         <img loading="lazy" src={logo} alt="Logo" style={{ height: 40, marginRight: 10 }} />
                     </Box>
+
 
                     {isMobile ? (
                         <IconButton disableFocusRipple disableRipple edge="end" color="inherit" onClick={toggleDrawer(true)}>
@@ -553,7 +560,7 @@ const Navbar = () => {
                                     {companySubItems.map((item, idx) => (
                                         <Typography key={idx} onClick={() => handleCloseMenus(item.link)}
                                             sx={{
-                                                py: 0.5, px: 0.5, cursor: 'pointer', display: 'block', width: 'auto',paddingX:'10px',py:'5px',
+                                                py: 0.5, px: 0.5, cursor: 'pointer', display: 'block', width: 'auto', paddingX: '10px',
                                                 '&:hover': { color: '#2B58D6E5', backgroundColor: '#f9f9f9', },
                                             }} > {item.name}
                                         </Typography>
@@ -572,9 +579,9 @@ const Navbar = () => {
                                         }, 200);
                                     }}
                                     sx={{
-                                        position: 'absolute', top: '30px', left: '-70%', mt: 1, p: 2,
+                                        position: 'absolute', top: '30px', left: '-113%', mt: 1, p: 2,
                                         // zIndex: 999, // maxWidth: '90%', 
-                                        width: '165%', display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)',
+                                        width: '210%', display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)',
                                         gap: 3, overflow: 'auto', maxHeight: '80vh',
                                     }}
                                 >
@@ -600,19 +607,35 @@ const Navbar = () => {
                                     ))} */}
                                     {Object.keys(services).map((category, idx) => (
                                         <Box key={idx}>
-                                            <Typography variant="subtitle1" fontWeight='500' gutterBottom
+                                            <Typography
+                                                variant="body2"
+                                                fontSize="14px"
+                                                fontWeight="500"
+                                                gutterBottom
                                                 onClick={() => handleCloseMenus(services[category][0].link)}
-                                                sx={{ cursor: 'pointer', backgroundColor: '#f5f6f7', p: 0.5,
-                                                    '&:hover': {
-                                                    transition: 'background-color 0.3s ease' }, }}  >
-                                                      {category}
+                                                sx={{
+                                                    cursor: 'pointer',
+                                                    backgroundColor: '#f5f6f7',
+                                                    padding:"5px 10px 5px 10px",
+                                                  
+                                                    '& span': {
+                                                        display: 'inline-block',
+                                                        transition: 'transform 0.3s ease',
+                                                    },
+                                                    '&:hover span': {
+                                                        transform: 'translateX(-5px)',
+                                                    },
+                                                }}
+                                            >
+                                                <span>{category}</span>
                                             </Typography>
 
-                                            {services[category].map((service, idx2) => ( 
+
+                                            {services[category].map((service, idx2) => (
                                                 <Typography
-                                                    key={idx2} variant="body1" fontSize={'14px'} onClick={() => handleCloseMenus(service.link)}
+                                                    key={idx2} variant="body2" onClick={() => handleCloseMenus(service.link)}
                                                     sx={{
-                                                        py: 0.5, mb:0 ,cursor: 'pointer', p: '6px 0px 6px 24px ', color: "#rgba(0, 0, 0, 0.8)",
+                                                        py: 0.5, mb: 0, cursor: 'pointer', p: '6px 0px 6px 24px ', color: "#rgba(0, 0, 0, 0.8)",
                                                         '&:hover': {
                                                             color: '#fff', backgroundColor: '#2B58D6E5',
                                                         },
@@ -688,11 +711,12 @@ const Navbar = () => {
                                             {Object.keys(services).map((category, idx) => (
                                                 <React.Fragment key={idx}>
                                                     <ListItemButton disableRipple disableFocusRipple onClick={(e) => {
-                                                            e.stopPropagation();
-                                                            handleServiceCategoryClick(category);
-                                                        }}
+                                                        e.stopPropagation();
+                                                        handleServiceCategoryClick(category);
+                                                    }}
                                                     > <ListItemText primary={category} />
-                                                        <Typography variant="body2" sx={{ ml: 1 }}>
+                                                        <Typography variant="body2" sx={{ ml: 1, }}
+                                                        >
                                                             {selectedCategory === category ? <RemoveIcon /> : <AddIcon />}
                                                         </Typography>
                                                     </ListItemButton>
@@ -701,7 +725,12 @@ const Navbar = () => {
                                                             {services[category].map((service, idx2) => (
                                                                 <ListItemButton disableRipple disableFocusRipple key={idx2}
                                                                     onClick={() => handleAndClose(service.link)}
-                                                                >  <ListItemText primary={service.name} />
+                                                                    sx={{
+                                                                        '&:hover': { color: '#FFFFFF', backgroundColor: '#2B58D6E5', }
+                                                                    }}
+                                                                >  <ListItemText primary={service.name} sx={{
+                                                                    '&:hover': { color: '#fff', }
+                                                                }} />
                                                                 </ListItemButton>
                                                             ))}
                                                         </List>

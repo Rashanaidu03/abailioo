@@ -1,15 +1,18 @@
-import { Box, Button, Grid, InputAdornment, Paper, TextField, Typography } from '@mui/material'
+import { Box, Button, Grid, InputAdornment, MenuItem, Paper, TextField, Typography } from '@mui/material'
 import React, { useState } from 'react'
 import useResponsive from '../Hooks/useResponsive';
+import ReCAPTCHA from 'react-google-recaptcha';
 
 const ContactForm = () => {
     const { isSmallScreen } = useResponsive();
+    const [captcha, setCaptcha] = useState(null);
     const [formData, setFormData] = useState({
         name: '',
         email: '',
         phone: '',
         subject: '',
         message: '',
+        service:"",
     });
 
     const [errors, setErrors] = useState({});
@@ -67,7 +70,7 @@ const ContactForm = () => {
             <Paper
                 elevation={3}
                 sx={{
-                    p: 4,
+                    p: 3,
                     width: { xs: '90%', md: '600px' },
                     borderRadius: 2,
                     backgroundColor: '#f5f5f5',
@@ -79,6 +82,9 @@ const ContactForm = () => {
                         { label: 'Email*', name: 'email', placeholder: 'Enter your Email' },
                         { label: 'Phone Number*', name: 'phone', placeholder: '+91', phone: true },
                         { label: 'Subject*', name: 'subject', placeholder: 'Subject' },
+                        { label: 'Select Service*', name: 'service', placeholder: 'Choose a service', select: true,
+                             options: ['Website Development', 'Mobile App Development', 'Game development', 'ERP / Software Development','Logo / Graphic Designing',
+                                'Digital Marketing / SEO',"E-commerce Solution",'Hire Our Developers / Team','Web/App/Software/Maintenance'] },
                     ].map((field, index) => (
                         <Grid item xs={12} md={6} key={index} width={isSmallScreen ? '100%' : '48%'}>
                             <Typography variant="body2" fontWeight="bold" mb={0.5}>
@@ -93,10 +99,16 @@ const ContactForm = () => {
                                 value={formData[field.name]}
                                 onChange={handleInputChange}
                                 error={Boolean(errors[field.name])}
+                                select={field.select} 
+                   
+                                SelectProps={{
+                                    displayEmpty: true, 
+                                }}
                                 InputProps={field.phone && {
                                     startAdornment: (
                                         <InputAdornment position="start">
-                                            <img loading="lazy"
+                                            <img
+                                                loading="lazy"
                                                 src="https://flagcdn.com/w40/in.png"
                                                 alt="India Flag"
                                                 width={20}
@@ -104,8 +116,22 @@ const ContactForm = () => {
                                             />
                                         </InputAdornment>
                                     ),
+                                    
                                 }}
-                            />
+                             
+                            >
+                                <MenuItem value="" disabled>
+                                    {field.placeholder}
+                                </MenuItem>
+                                {field.select &&
+                                    field.options.map((option, idx) => (
+                                        <MenuItem key={idx} value={option} sx={{}}>
+                                            <Typography variant='subtitle2' >{option}</Typography>
+                                        </MenuItem>
+                                    ))
+                                }
+                            </TextField>
+
                         </Grid>
                     ))}
 
@@ -125,26 +151,26 @@ const ContactForm = () => {
                             error={Boolean(errors.message)}
                         />
                     </Grid>
-
-                    <Grid item xs={12}  width={'100%'} >
-                        
-                        <Button
-                            disableRipple
-                            disableFocusRipple
-                            variant="contained"
-                            fullWidth
-                            type="submit"
-                            sx={{
-                                backgroundColor: '#0066ee',
-                                textTransform: 'none',
-                                fontWeight: 'bold',
-                                '&:hover': {
-                                    backgroundColor: '#0055cc',
-                                },
-                            }}
-                        >
-                            Submit
-                        </Button>
+                    <Grid item size={12}>
+                        <Box sx={{ display: 'flex', justifyContent: 'center', alignItems: "center" }}>
+                            <Button
+                                disableRipple
+                                disableFocusRipple
+                                variant="contained"
+                                // fullWidth
+                                type="submit"
+                                sx={{
+                                    backgroundColor: '#0066ee',
+                                    textTransform: 'none',
+                                    fontWeight: 'bold',
+                                    '&:hover': {
+                                        backgroundColor: '#0055cc',
+                                    },
+                                }}
+                            >
+                                Submit
+                            </Button>
+                        </Box>
                     </Grid>
                 </Grid>
             </Paper>

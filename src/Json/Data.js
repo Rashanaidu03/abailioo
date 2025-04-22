@@ -41,6 +41,7 @@ const data = [
     {
         "slugName": "/services/ux-ui-design",
         "title": "Award Winning UI/UX Design Company",
+        "id":"award-winning",
         image: uiimg,
         "paragraphs": [
             "<p>At Abilio IT Solutions, we are a market leader within the design and development space. Known for our keen eye towards customer experience and satisfaction, every website we craft has been carefully designed and developed. With a team of over 70 individuals, with experience spanning over 10 years, we have produced some of the leading websites in India.</p>",
@@ -53,6 +54,7 @@ const data = [
     {
         "title": "Prototypes",
         "slugName": "/services/ux-ui-design",
+        "id":"prototypes",
         image: uiimg2,
         "paragraphs": [
             "<p>Once we’ve finalised on the page layouts, it’s now time to check the UX aspect of it. Within this section, we test design concepts and flows ensuring they are in line with our thoughts and goals.</p>",
@@ -67,6 +69,7 @@ const data = [
     {
         "slugName": "/services/ux-ui-design",
         "title": "Wireframes",
+        "id":"wireframes",
         "image": uiimg3,
         "paragraphs": [
             "<p>At Abilio IT Solutions, we aim to be a high-quality agency that solves for the user, addressing every pain point and providing a smooth user experience throughout the entire process.</p>",
@@ -80,6 +83,7 @@ const data = [
     {
         "slugName": "/services/ux-ui-design",
         "title": "Mobile Application Design",
+        "id":"application-design",
         "image": uiimg4,
         "paragraphs": [
             "<p>Every single person we interact with nowadays has a cellphone, which demonstrates the demand for mobile applications.</p>",
@@ -93,6 +97,7 @@ const data = [
     {
         "slugName": "/services/ux-ui-design",
         "title": "Web Application Design",
+        "id":"web-appication-design",
         "image": uiimg5,
         "paragraphs": [
             "<p>Website design is a fundamental part of business and a strategic tool you can use to attract, educate, and inform consumers of your offerings. Any traffic on your website can convert into a lead and into a customer – that’s why we believe it is the first and last impression a visitor has.</p>",
@@ -114,6 +119,7 @@ const data = [
     {
         "slugName": "/services/ml-ai-services",
         "title": "Machine Learning Development",
+        "id":"machine-learning",
         image: mlimg2,
         "paragraphs": [
             "<p>At Abilio IT Solutions, our Machine Learning Development services empower businesses to transform raw data into actionable insights that drive growth and innovation. Our expert team of data scientists and engineers builds tailored machine learning models that uncover patterns, trends, and predictive intelligence to enhance strategic decision-making. We utilize a wide array of machine learning methodologies—including supervised, unsupervised, and reinforcement learning, as well as neural networks—to deliver solutions that anticipate outcomes, personalize user experiences, and streamline operations. From predictive maintenance in manufacturing to intelligent recommendation systems in e-commerce, our machine learning capabilities help businesses increase efficiency, reduce operational costs, and maintain a competitive edge in their industries.</p>"
@@ -122,6 +128,7 @@ const data = [
     {
         "slugName": "/services/ml-ai-services",
         "title": "Predictive Analytics",
+        "id":"predictive-analytics",
         image: mlimg3,
         "paragraphs": [
             "<p>At Abilio IT Solutions, we understand the power of foresight in today’s data-driven landscape. Our Predictive Analytics services harness historical data and advanced machine learning algorithms to deliver accurate forecasts that drive smarter business decisions. By building robust predictive models, we help companies optimize inventory, reduce customer churn, and personalize marketing strategies based on real-time behavior and trends. From finance and healthcare to retail, our solutions empower industries with actionable insights for risk management, customer engagement, and supply chain optimization. With our expertise, raw data becomes a strategic asset—enabling businesses to stay agile, proactive, and ahead of the curve.</p>"]
@@ -129,6 +136,7 @@ const data = [
     {
         "slugName": "/services/ml-ai-services",
         "title": "Natural Language Processing",
+        "id":"natural-language",
         image: mlimg4,
         "paragraphs": [
             "<p>At Abilio IT Solutions, our Natural Language Processing (NLP) solutions empower businesses to extract actionable insights from text, voice, and language data. NLP enables systems to understand, interpret, and respond to human language, converting unstructured information into meaningful intelligence. We develop advanced NLP applications for sentiment analysis, entity recognition, machine translation, and document classification—helping organizations automate customer service, gauge brand sentiment, and deliver smarter content recommendations. Our goal is to enhance human-computer interaction by making digital experiences more intuitive and personalized. Whether you're looking to build a virtual assistant or deploy a powerful text analysis tool, our NLP services are designed to help businesses better understand and engage with their customers.</p>"]
@@ -136,6 +144,7 @@ const data = [
     {
         "slugName": "/services/ml-ai-services",
         "title": "Computer Vision Solutions",
+        "id":"computer-vision",
         image: mlimg5,
         "paragraphs": [
             "<p>Abilio IT Solutions specializes in Computer Vision, a branch of AI that empowers machines to interpret and process visual data from the surrounding environment. Our Computer Vision solutions utilize deep learning techniques to power applications such as facial recognition, object detection, and image classification—revolutionizing how businesses extract value from visual inputs. In healthcare, we support medical image diagnostics for early disease detection, while in retail, our solutions enhance customer experiences through visual search and automated checkout systems. With our deep expertise, we develop tailored computer vision solutions that automate operations, reduce human error, and unlock new potential from visual data across industries.</p>"]
@@ -143,6 +152,7 @@ const data = [
     {
         "slugName": "/services/ml-ai-services",
         "title": "Business Intelligence (BI) & Analytics",
+        "id":"business-intelligence",
         image: mlimg6,
         "paragraphs": [
             "<p>Business Intelligence (BI) plays a vital role in transforming data into actionable insights that support strategic decision-making. At Abilio IT Solutions, our BI & Analytics services equip organizations with advanced tools to visualize data, monitor key performance indicators, and gain comprehensive operational visibility. We develop custom dashboards and reports that deliver real-time insights, enabling businesses to track progress, uncover opportunities, and respond to challenges promptly. Designed to be scalable and secure, our BI solutions are tailored to meet the unique needs of various industries, ensuring informed decision-making at every organizational level. From finance to retail, our BI services empower companies to convert data into strategic assets that drive growth, efficiency, and profitability.</p>"
@@ -164,6 +174,7 @@ const data = [
     {
         "slugName": "/services/web-development",
         "title": "Angular",
+        "id":"angular",
         image: angular,
         "paragraphs": [
             "<p>AngularJS is a framework developed and maintained by Google, allowing us to build interactive and dynamic user interfaces for websites and mobile apps. It is primarily used for Single Page Application (SPA) projects, enabling us to build applications using only HTML, CSS, and JavaScript.</p>",
@@ -180,6 +191,7 @@ const data = [
     {
         "slugName": "/services/web-development",
         "title": "React JS",
+        "id":"reactjs",
         image: react,
         "paragraphs": [
             "<p>React JS, a framework initially created by Facebook and now maintained by a vibrant community, stands out as one of the most flexible and powerful technologies for web development. It is specifically designed for developing premier user interfaces that require fast updates, scalability, and simplicity. React uses JSX, a syntax that resembles HTML but operates inside JavaScript, making it unique in its approach.</p>",
@@ -194,6 +206,7 @@ const data = [
     {
         "slugName": "/services/web-development",
         "title": "Node JS",
+        "id":"nodejs",
         image: js,
         "paragraphs": [
             "<p>Node JS is an open-source, cross-platform technology widely used for executing JavaScript code on the server-side. It empowers businesses to create cross-platform, real-time applications for both web and mobile platforms, ensuring efficient back-ends and user-friendly front-ends.</p>",
@@ -210,6 +223,7 @@ const data = [
     {
         "slugName": "/services/web-development",
         "title": "Mongo DB",
+        "id":"mongodb",
         image: mongo,
         "paragraphs": [
             "<p>MongoDB, an agile solution created for high performance, is the leading NoSQL database choice for enterprises seeking powerful, scalable web applications. It is the go-to solution for both large and small enterprises with heavy data requirements, including write, read, and location-based data. We’ve used MongoDB as the language of choice for scaling from single server deployments to multiple architectures.</p>",
@@ -224,6 +238,7 @@ const data = [
     {
         "slugName": "/services/web-development",
         "title": "PHP",
+        "id":"php",
         image: php,
         "paragraphs": [
             "<p>PHP Development is dynamic programming language used for server-side scripting, primarily designed for website development. As a server-side scripting language, PHP processes on the server before the results are delivered to the user's web browser.</p>",
@@ -253,6 +268,7 @@ const data = [
     {
         "slugName": "/services/mobile-app-development",
         "title": "Android Application Development",
+        "id":"android",
         image: appdev2,
         "paragraphs": [
             "<p>Abilio is a top-tier Android app development company that empowers businesses to build native mobile applications, helping them stay ahead of the competition. We have successfully developed, supported, and maintained close to 50 apps to date.</p>",
@@ -273,6 +289,7 @@ const data = [
     {
         "slugName": "/services/mobile-app-development",
         "title": "iOS Application Development",
+        "id":"ios",
         image: appdev3,
         "paragraphs": [
             "<p>With Apple’s ecosystem ranging from iPhones to iPads, the spectrum of apps we develop is just as diverse and adaptable.</p>",
@@ -288,6 +305,7 @@ const data = [
     {
         "slugName": "/services/mobile-app-development",
         "title": "Ionic Application Development",
+        "id":"ionic",
         image: appdev4,
         "paragraphs": [
             "<p>An Ionic app is designed to run seamlessly across multiple mobile operating systems. Since its creation in 2013, Ionic has empowered developers to accelerate development cycles and deliver faster builds. It’s also a cost-effective solution for solo developers, thanks to its cross-platform capabilities.</p>",
@@ -302,6 +320,7 @@ const data = [
     {
         "slugName": "/services/mobile-app-development",
         "title": "Wearable Application Development",
+        "id":"wearable",
         image: appdev5,
         "paragraphs": [
             "<p>Wearable apps represent the most compact form of applications, sitting right on your wrist. We have extensive experience developing apps for smartwatches and fitness bands, providing customized solutions that cater to both enterprise needs and individual use cases.</p>",
@@ -330,6 +349,7 @@ const data = [
     {
         "slugName": "/services/digital-marketing-and-seo",
         "title": "Search Engine Optimization",
+        "id":"seo",
         image: dgimg2,
         "paragraphs": [
             "<p>One of the most widely spread digital marketing channels is SEO – Search Engine Optimisation. Getting Google to recognize and rank your website is a task that is ongoing and continuous.</p>",
@@ -345,6 +365,7 @@ const data = [
     {
         "slugName": "/services/digital-marketing-and-seo",
         "title": "Search Engine Marketing",
+        "id":"sem",
         image: dgimg3,
         "paragraphs": [
             "<p>Search Engine Marketing is a strategy to increase the visibility of your website to the target audience. SEM is a paid activity and does encourage more views and traffic to your website on the keywords you’re targeting.</p>",
@@ -359,6 +380,7 @@ const data = [
     {
         "slugName": "/services/digital-marketing-and-seo",
         "title": "Social Media Optimization",
+        "id":"smo",
         image: dgimg4,
         "paragraphs": [
             "<p>SMO is a strategy to integrate social channels on your website. This is so that Google understands your social feeds standing and your presence.</p>",
@@ -376,6 +398,7 @@ const data = [
     {
         "slugName": "/services/digital-marketing-and-seo",
         "title": "Social Media Marketing",
+        "id":"smm",
         image: dgimg5,
         "paragraphs": [
             "<p>Social media marketing or SMM is something we are all familiar with in this day and age! It involves posting, engaging, uploading and reacting to content that drives engagement and customer eyeballs. Over the years we have picked up skills and insights for platforms such as Facebook, Twitter, Instagram and Pinterest.</p>",
@@ -393,6 +416,7 @@ const data = [
     {
         "slugName": "/services/digital-marketing-and-seo",
         "title": "Pay per click",
+        "id":"ppc",
         image: dgimg6,
         "paragraphs": [
             "<p>Pay Per Click is a new-age method of marketing wherein we attract customers through paid and sponsored content on search engines. PPC requires a lot of strategic planning in terms of landing pages, content, A/B testing and finally, targeting. All this requires experts to conceptualize, manage and run the campaign.</p>",
