@@ -18,6 +18,7 @@ const Service = () => {
   const [showContactForm, setShowContactForm] = useState(false);
 
   const filterData = Data.filter((val) => val.slugName === location.pathname);
+  console.log(filterData,"filedta")
   const filteredProcess = process.filter((val) => val.slugName === location.pathname);
 
   const handleScroll = () => {
@@ -35,19 +36,49 @@ const Service = () => {
     }
   };
 
+
   useEffect(() => {
     window.addEventListener('scroll', handleScroll);
     handleScroll();
-
+  
     const timer = setTimeout(() => {
       setShowContactForm(true);
-    }, 3000);
-
+    }, 2000);
+  
+    // Scroll to section ID if hash exists
+    if (location.hash) {
+      const targetId = location.hash.replace('#', '');
+      const targetElement = document.getElementById(targetId);
+      if (targetElement) {
+        setTimeout(() => {
+          const yOffset = -100; 
+          const yPosition = targetElement.getBoundingClientRect().top + window.pageYOffset + yOffset;
+          window.scrollTo({ top: yPosition, behavior: 'smooth' });
+        }, 100); 
+      }
+    }
+  
     return () => {
       window.removeEventListener('scroll', handleScroll);
       clearTimeout(timer);
     };
-  }, []);
+  }, [location]);
+  
+  
+
+  // useEffect(() => {
+  //   window.addEventListener('scroll', handleScroll);
+  //   handleScroll();
+
+  //   const timer = setTimeout(() => {
+  //     setShowContactForm(true);
+  //   }, 3000);
+
+  //   return () => {
+  //     window.removeEventListener('scroll', handleScroll);
+  //     clearTimeout(timer);
+  //   };
+  // }, []);
 
   // Function to close the contact form popup
   const closeContactForm = () => {
@@ -64,6 +95,7 @@ const Service = () => {
             return (
               <Paper
                 key={index}
+                id={item.id}
                 sx={{
                   padding: isSmallScreen ? 2 : 2,
                   marginBottom: 3,
@@ -79,7 +111,7 @@ const Service = () => {
                   </Box>
                 )}
 
-                <Box sx={{ flex: 1.1, paddingLeft: isSmallScreen ? 0 : 2, width: { xs: '100%', md: 'auto' } }}>
+                <Box  sx={{ flex: 1.1, paddingLeft: isSmallScreen ? 0 : 2, width: { xs: '100%', md: 'auto' } }}>
                   <Typography
                     variant="h5"
                     sx={{
@@ -183,7 +215,7 @@ const Service = () => {
         <Box
           sx={{
             position: 'fixed',
-            top: 0,
+            top: 50,
             left: 0,
             width: '100%',
             height: '100%',
@@ -191,7 +223,7 @@ const Service = () => {
             display: 'flex',
             justifyContent: 'center',
             alignItems: 'center',
-            zIndex: 9999,
+            // zIndex: 9999,
           }}
         >
           <Box

@@ -73,8 +73,8 @@ const WhyChooseUs = () => {
                                             justifyContent: 'center',
                                             alignItems: 'center',
                                             borderRadius: '50%',
-                                            width: isSmallScreen ? '210px' : '145px',
-                                            height: '52px',
+                                            width: isSmallScreen ? '210px' : '156px',
+                                            height: '49px',
                                             textAlign: 'center',
                                             backgroundColor: '#8BE7BF',
                                         }}

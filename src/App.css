@@ -41,3 +41,7 @@
 .css-d64g0g-MuiGrid-root{
   justify-content: space-around !important;
 }
+
+html {
+  scroll-behavior: smooth;
+}

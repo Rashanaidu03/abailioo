@@ -1,5 +1,5 @@
 import React, { useState, useRef, useEffect } from "react";
-import { Box, Typography, Container } from "@mui/material";
+import { Box, Typography, Container, Button } from "@mui/material";
 import { motion, useMotionValue } from "framer-motion";
 
 import webicon from '../../Assets/Images/web-icon.png';
@@ -18,21 +18,28 @@ import digitalimage from '../../Assets/Images/digital-image.png';
 import sassimage from '../../Assets/Images/saas-image.png';
 import staffingimage from '../../Assets/Images/staffing-image.png';
 import useResponsive from "../../Hooks/useResponsive";
+import { useNavigate } from "react-router-dom";
 
 const iconData = [
-    { id: 1, label: "Web App Development", icon: webicon, image: webimage, content: "We lead the way in web development, creating cutting-edge digital solutions that empower businesses to grow. Our path in the digital world has been defined by innovation, deep expertise, and a relentless commitment to excellence." },
-    { id: 2, label: "Mobile App Development", icon: appicon, image: appimage, content: "Elevate your business with our forward-thinking IT services, tailored to boost your organization's productivity and operational efficiency." },
-    { id: 3, label: "ML & AI Services", icon: mlicon, image: mlimage, content: "Our ML and AI services help you achieve high-quality, highly accurate capabilities that enable the development of scalable, cost-efficient digital products and solutions" },
-    { id: 4, label: "UX & UI Design", icon: uiuxicon, image: uiuximage, content: "We bring imagination to life by crafting authentic visual identities through thoughtful logo design, cohesive brand strategy, and impactful collateral solutions." },
-    { id: 5, label: "Digital Marketing", icon: digitalicon, image: digitalimage, content: "We craft custom digital strategies and deliver tailored services that ensure a seamless brand journey and maximum reach to your target audience." },
-    { id: 6, label: "SAP", icon: sassicon, image: sassimage, content: "We provide end-to-end guidance throughout your SAP implementation journey, from initial planning to successful execution, ensuring a smooth and seamless transition." },
-    { id: 7, label: "IT Resource Expansion", image: staffingimage, icon: staffingicon, content: "We help you strike a perfect balance between project progress and cost-effectiveness. Build your team up and down with ease based on the current development needs." },
+    { id: 1, label: "Web App Development", icon: webicon, image: webimage, content: "We lead the way in web development, creating cutting-edge digital solutions that empower businesses to grow. Our path in the digital world has been defined by innovation, deep expertise, and a relentless commitment to excellence.", link: "/services/web-development" },
+
+    { id: 2, label: "Mobile App Development", icon: appicon, image: appimage, content: "Elevate your business with our forward-thinking IT services, tailored to boost your organization's productivity and operational efficiency.", link: "/services/mobile-app-development" },
+
+    { id: 3, label: "ML & AI Services", icon: mlicon, image: mlimage, content: "Our ML and AI services help you achieve high-quality, highly accurate capabilities that enable the development of scalable, cost-efficient digital products and solutions.", link: "/services/ml-ai-services" },
+
+    { id: 4, label: "UX & UI Design", icon: uiuxicon, image: uiuximage, content: "We bring imagination to life by crafting authentic visual identities through thoughtful logo design, cohesive brand strategy, and impactful collateral solutions.", link: "/services/ux-ui-design" },
+
+    { id: 5, label: "Digital Marketing", icon: digitalicon, image: digitalimage, content: "We craft custom digital strategies and deliver tailored services that ensure a seamless brand journey and maximum reach to your target audience.", link: "/services/digital-marketing-and-seo" },
+
+    { id: 6, label: "SAP", icon: sassicon, image: sassimage, content: "We provide end-to-end guidance throughout your SAP implementation journey, from initial planning to successful execution, ensuring a smooth and seamless transition.", link: "/services/sap-consulting" },
+
+    { id: 7, label: "IT Resource Expansion", image: staffingimage, icon: staffingicon, content: "We help you strike a perfect balance between project progress and cost-effectiveness. Build your team up and down with ease based on the current development needs.", link: "/services/staff-augmentation" },
 ];
 
 const HoverRotateIcons = () => {
     const { isSmallScreen } = useResponsive();
     const radius = isSmallScreen ? 130 : 180;
-
+    const navigate = useNavigate()
     const [activeIcon, setActiveIcon] = useState(iconData[0]);
     const rotation = useMotionValue(0);
     const containerRef = useRef(null);
@@ -130,7 +137,8 @@ const HoverRotateIcons = () => {
                                     sx={{
                                         fontWeight: 'bold', textAlign: 'start',
                                         fontSize: isSmallScreen ? '24px' : '36px',
-                                        paddingTop: "10px", marginBottom: 12
+                                        paddingTop: "10px",
+                                        marginBottom: 12
                                     }}
                                 >
                                     <span style={{
@@ -143,9 +151,26 @@ const HoverRotateIcons = () => {
                                 <Typography variant="h5" sx={{ marginBottom: "20px", fontSize: "30px" }}>
                                     {activeIcon.label}
                                 </Typography>
-                                <Typography variant="body1" sx={{ width: { xs: "100%", md: "350px" }, mx: { xs: "auto", md: 0 } }}>
+                                <Typography variant="body1" sx={{ width: { xs: "100%", md: "450px" }, mx: { xs: "auto", md: 0 } }}>
                                     {activeIcon.content}
                                 </Typography>
+
+                                <Box sx={{ display: 'flex', justifyContent: 'left', width: '100%',mt:3 }}>
+                                    <Button disableRipple disableFocusRipple
+                                        variant="contained"
+                                        onClick={() => navigate(activeIcon?.link)}
+                                        sx={{
+                                            backgroundColor: '#0057FF',
+                                            borderRadius: '30px',
+                                            textTransform: 'none',
+                                            px: 4,
+                                            fontWeight: 'bold',
+                                            '&:hover': { backgroundColor: '#0046cc' }
+                                        }}
+                                    >
+                                        View All
+                                    </Button>
+                                </Box>
                             </>
                         )}
                     </Box>
@@ -170,7 +195,7 @@ const HoverRotateIcons = () => {
                                     transform: "translate(-50%, -50%)", zIndex: 0,
                                 }}
                             />
-
+                           width={isSmallScreen ? 140 : 250}
                             <Box sx={{
                                 position: "absolute", top: "50%", left: "50%",
                                 transform: "translate(-50%, -50%)", pointerEvents: "none",
@@ -208,9 +233,13 @@ const HoverRotateIcons = () => {
                                                 fontSize: isActive ? 40 : 30, zIndex: isActive ? 2 : 1,
                                                 transform: `translate(-50%, -50%) scale(${isActive ? 1.5 : 1})`,
                                                 transition: "transform 0.3s ease, font-size 0.3s ease",
-                                                padding: "10px", overflow: "visible",
-                                            }}>
-                                            <img loading="lazy" src={item.icon} alt={item.label}
+                                                padding: "10px",
+                                                overflow: "visible",
+                                            }}
+                                        >
+                                            <img loading="lazy"
+                                                src={item.icon}
+                                                alt={item.label}
                                                 style={{
                                                     width: isSmallScreen
                                                         ? isActive ? "35px" : "25px"
