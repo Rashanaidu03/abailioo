@@ -1,5 +1,5 @@
 import { Box, Button, Grid, InputAdornment, Paper, TextField, Typography } from '@mui/material'
-import React, { useState } from 'react'
+import React, { useState, useRef, useEffect } from 'react';
 import useResponsive from '../Hooks/useResponsive';
 
 const ContactForm = () => {
@@ -10,7 +10,18 @@ const ContactForm = () => {
         phone: '',
         subject: '',
         message: '',
-    });
+    }); 
+    const formRef = useRef(null);
+
+    useEffect(() => {
+        if (formRef.current) {
+            const yOffset = -150; 
+            const y = formRef.current.getBoundingClientRect().top + window.pageYOffset + yOffset;
+            window.scrollTo({ top: y, behavior: 'smooth' });
+        }
+    }, []);
+    
+
 
     const [errors, setErrors] = useState({});
 
@@ -64,16 +75,12 @@ const ContactForm = () => {
 
     return (
         <Box sx={{ display: 'flex', justifyContent: 'center', my: 6 }}>
-            <Paper
-                elevation={3}
+            <Paper elevation={3}
                 sx={{
-                    p: 4,
-                    width: { xs: '90%', md: '600px' },
-                    borderRadius: 2,
-                    backgroundColor: '#f5f5f5',
+                    p: 4, width: { xs: '90%', md: '600px' }, borderRadius: 2, backgroundColor: '#f5f5f5',
                 }}
             >
-                <Grid container spacing={2} component="form" onSubmit={handleSubmit}>
+                <Grid ref={formRef}  container spacing={2} component="form" onSubmit={handleSubmit}>
                     {[
                         { label: 'Name*', name: 'name', placeholder: 'Enter Your Name' },
                         { label: 'Email*', name: 'email', placeholder: 'Enter your Email' },
@@ -81,7 +88,7 @@ const ContactForm = () => {
                         { label: 'Subject*', name: 'subject', placeholder: 'Subject' },
                     ].map((field, index) => (
                         <Grid item xs={12} md={6} key={index} width={isSmallScreen ? '100%' : '48%'}>
-                            <Typography variant="body2" fontWeight="bold" mb={0.5}>
+                            <Typography  variant="body2" fontWeight="bold" mb={0.5}>
                                 {field.label}
                             </Typography>
                             <TextField
@@ -126,25 +133,25 @@ const ContactForm = () => {
                         />
                     </Grid>
 
-                    <Grid item xs={12}  width={'100%'} >
-                        
-                        <Button
-                            disableRipple
-                            disableFocusRipple
-                            variant="contained"
-                            fullWidth
-                            type="submit"
-                            sx={{
-                                backgroundColor: '#0066ee',
-                                textTransform: 'none',
-                                fontWeight: 'bold',
-                                '&:hover': {
-                                    backgroundColor: '#0055cc',
-                                },
-                            }}
-                        >
-                            Submit
-                        </Button>
+                    <Grid item xs={12}   >
+                        <Box sx={{ display: 'flex', justifyContent: 'center', alignItems: 'center' }}>
+
+                            <Button
+                                disableRipple disableFocusRipple variant="contained"
+                                // fullWidth
+                                type="submit"
+                                sx={{
+                                    backgroundColor: '#0066ee',
+                                    textTransform: 'none',
+                                    fontWeight: 'bold',
+                                    '&:hover': {
+                                        backgroundColor: '#0055cc',
+                                    },
+                                }}
+                            >
+                                Submit
+                            </Button>
+                        </Box>
                     </Grid>
                 </Grid>
             </Paper>

@@ -111,10 +111,10 @@ const AboutUs = () => {
         <>
             <Box>
                 <Header
-                    backgroundColor="#26D287E5"
-                    backgroundImage={aboutus}
-                    title="About Us"
-                    description="Empowering businesses with strategic, cutting-edge IT solutions globally."
+                    // backgroundColor="#26D287E5"
+                    backgroundColor= 'linear-gradient(90deg, rgba(20, 108, 69, 0.9) 0%, rgba(38, 210, 135, 0.9) 100%)'
+
+                    backgroundImage={aboutus} title="About Us" description="Empowering businesses with strategic, cutting-edge IT solutions globally."
                 />
             </Box>
 
@@ -134,17 +134,13 @@ const AboutUs = () => {
                                         textUnderlineOffset: '5px',
                                     }}> About  </span> Us</Typography>
 
-                                <Typography variant="subtitle2" gutterBottom>
+                                <Typography variant="body1" gutterBottom>
                                     {aboutUsContent.companyName}
                                 </Typography>
-                                <Typography variant="body1  " gutterBottom sx={{ width: '95%' }}>
+                                <Typography variant="body1"  sx={{ width: '95%' }}>
                                     {aboutUsContent.intro}
                                 </Typography>
-                                <Typography
-                                    variant="body1"
-                                    sx={{ fontWeight: 600, mt: 2, mb: 4 }}
-                                    color="text.primary"
-                                >
+                                <Typography  variant="body1" sx={{  mt: 2, mb: 4 }} >
                                     {aboutUsContent.highlight}
                                 </Typography>
                             </Box>
@@ -153,15 +149,9 @@ const AboutUs = () => {
                             <Box sx={{ flex: 1 }}>
                                 <Stack direction={{ xs: 'column', sm: 'row' }} spacing={2}>
                                     {aboutUsContent.cards.slice(0, 2).map((card, index) => (
-                                        <Paper
-                                            key={index}
-                                            elevation={3}
-                                            sx={{
-                                                backgroundColor: card.bgColor,
-                                                p: 2,
-                                                borderRadius: 3,
-                                                position: 'relative',
-                                                flex: 1,
+                                        <Paper  key={index} elevation={3}
+                                            sx={{ backgroundColor: card.bgColor,   p: 2,
+                                                borderRadius: 3, position: 'relative',  flex: 1,
                                             }}
                                         >
                                             <Typography variant="h6" fontWeight="bold" gutterBottom>
@@ -173,15 +163,10 @@ const AboutUs = () => {
                                             <Typography variant="body2" sx={{ mt: 1 }}>
                                                 {card.description}
                                             </Typography>
-                                            <Avatar
-                                                src={card.icon}
-                                                alt={`${card.title} Icon`}
+                                            <Avatar  src={card.icon} alt={`${card.title} Icon`}
                                                 sx={{
-                                                    width: 48,
-                                                    height: 48,
-                                                    position: 'absolute',
-                                                    top: 16,
-                                                    right: 16,
+                                                    width: 48, height: 48, position: 'absolute',
+                                                    top: 16,  right: 16,
                                                 }}
                                             />
                                         </Paper>
@@ -189,14 +174,10 @@ const AboutUs = () => {
                                 </Stack>
 
                                 {/* Card 3: Values */}
-                                <Paper
-                                    elevation={3}
+                                <Paper elevation={3}
                                     sx={{
-                                        backgroundColor: aboutUsContent.cards[2].bgColor,
-                                        p: 2,
-                                        borderRadius: 3,
-                                        mt: 2,
-                                        position: 'relative',
+                                        backgroundColor: aboutUsContent.cards[2].bgColor,  p: 2,
+                                        borderRadius: 3,mt: 2,   position: 'relative',
                                     }}
                                 >
                                     <Typography variant="h6" fontWeight="bold" gutterBottom>

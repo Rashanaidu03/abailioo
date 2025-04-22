@@ -45,8 +45,8 @@ const ContactUs = () => {
     return (
         <Box sx={{ py: 5 }}>
             <Header
-                backgroundColor="#26D287E5" backgroundImage={contactImg}
-                title="Contact"
+                backgroundColor='linear-gradient(90deg, rgba(20, 108, 69, 0.9) 0%, rgba(38, 210, 135, 0.9) 100%)'
+                backgroundImage={contactImg} title="Contact"
                 description="While we're good with our services, there are simpler ways for us to get in touch and answer your questions."
             />
 
