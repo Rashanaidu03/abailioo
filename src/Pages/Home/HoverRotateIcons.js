@@ -39,7 +39,7 @@ const HoverRotateIcons = () => {
     const prevClientX = useRef(null);
     const prevClientY = useRef(null);
     const [isHovered, setIsHovered] = useState(false);
-    const rotationSpeed = 0.6;
+    const rotationSpeed = 0.3;
 
     const getClosestToLeft = (angleOffset = 0) => {
         let closest = null;
@@ -118,26 +118,19 @@ const HoverRotateIcons = () => {
         <Box py={6} sx={{ backgroundColor: '#ABFFDB' }}>
             <Container sx={{ overflow: "hidden" }}>
 
-                <Box
-                    display="flex"
-                    justifyContent="space-between"
-                    alignItems="center"
-                    sx={{
-                        flexWrap: "wrap",
-                        flexDirection: isSmallScreen ? "column" : "row",
-                    }}
+                <Box sx={{
+                    display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: "wrap",
+                    flexDirection: isSmallScreen ? "column" : "row",
+                }}
                 >
                     <Box sx={{ width: { xs: "100%", md: "50%" }, textAlign: { xs: 'center', md: 'left' } }}>
                         {activeIcon && (
                             <>
-                                <Typography
-                                    variant="h4"
+                                <Typography variant="h4"
                                     sx={{
-                                        fontWeight: 'bold',
-                                        textAlign: 'start',
+                                        fontWeight: 'bold', textAlign: 'start',
                                         fontSize: isSmallScreen ? '24px' : '36px',
-                                        paddingTop: "10px",
-                                        marginBottom:12
+                                        paddingTop: "10px", marginBottom: 12
                                     }}
                                 >
                                     <span style={{
@@ -145,10 +138,7 @@ const HoverRotateIcons = () => {
                                         textDecorationColor: '#FF8900',
                                         textDecorationThickness: '3px',
                                         textUnderlineOffset: '5px'
-                                    }}>
-                                        Our
-                                    </span>
-                                    {' '}Services
+                                    }}> Our </span> {' '}Services
                                 </Typography>
                                 <Typography variant="h5" sx={{ marginBottom: "20px", fontSize: "30px" }}>
                                     {activeIcon.label}
@@ -160,70 +150,44 @@ const HoverRotateIcons = () => {
                         )}
                     </Box>
 
-                    <Box
-                        sx={{
-                            width: { xs: "100%", md: "50%" },
-                            overflow: "hidden",
-                            display: "flex",
-                            justifyContent: "center",
-                            alignItems: "center",
-                        }}
+                    <Box sx={{
+                        width: { xs: "100%", md: "50%" },
+                        overflow: "hidden", display: "flex",
+                        justifyContent: "center", alignItems: "center",
+                    }}
                         onMouseEnter={() => setIsHovered(true)}
                         onMouseLeave={() => setIsHovered(false)}
                     >
-                        <Box
-                            position="relative"
-                            ref={containerRef}
-                            sx={{
-                                width: isSmallScreen ? '300px' : `${radius * 2 + 100}px`,
-                                height: isSmallScreen ? 320 : 400,
-                                overflow: "visible",
-                            }}
-                        >
-                            <Box
-                                position="absolute"
-                                top="50%"
-                                left="50%"
+                        <Box position="relative" ref={containerRef} sx={{
+                            width: isSmallScreen ? '300px' : `${radius * 2 + 100}px`,
+                            height: isSmallScreen ? 320 : 400, overflow: "visible",
+                        }} >
+                            <Box position="absolute" top="50%" left="50%"
                                 sx={{
                                     width: isSmallScreen ? '260px' : `${radius * 2}px`,
                                     height: isSmallScreen ? '260px' : `${radius * 2}px`,
-                                    borderRadius: "50%",
-                                    border: "2px dotted #FFA200",
-                                    transform: "translate(-50%, -50%)",
-                                    zIndex: 0,
+                                    borderRadius: "50%", border: "2px dotted #FFA200",
+                                    transform: "translate(-50%, -50%)", zIndex: 0,
                                 }}
                             />
 
-                            <Box
-                                sx={{
-                                    position: "absolute",
-                                    top: "50%",
-                                    left: "50%",
-                                    transform: "translate(-50%, -50%)",
-                                    // zIndex: 1,
-                                    pointerEvents: "none",
-
-                                }}
-                            >
-                                <img loading="lazy" 
-                                    src={activeIcon.image}
-                                    alt="Main Graphic"
-                                    width={isSmallScreen ? 140 : 250}
+                            <Box sx={{
+                                position: "absolute", top: "50%", left: "50%",
+                                transform: "translate(-50%, -50%)", pointerEvents: "none",
+                                // zIndex: 1,
+                            }} >
+                                <img loading="lazy" src={activeIcon.image} draggable={false}
+                                    alt="Main Graphic" width={isSmallScreen ? 140 : 250}
                                     height={isSmallScreen ? 140 : 250}
-                                    draggable={false}
                                 />
                             </Box>
 
-                            <motion.div
-                                style={{
-                                    rotate: rotation,
-                                    position: "absolute",
-                                    inset: 0,
-                                    cursor: "grab",
-                                    transformOrigin: "center center",
-                                    willChange: "transform",
-                                    overflow: "visible",
-                                }}
+                            <motion.div style={{
+                                rotate: rotation, position: "absolute",
+                                inset: 0, cursor: "grab", overflow: "visible",
+                                transformOrigin: "center center", willChange: "transform",
+
+                            }}
                                 onMouseDown={handleDragStart}
                                 onMouseMove={handleDragMove}
                                 onMouseUp={handleDragEnd}
@@ -238,22 +202,15 @@ const HoverRotateIcons = () => {
                                     const isActive = activeIcon.id === item.id;
 
                                     return (
-                                        <Box
-                                            position="absolute"
-                                            top={`calc(50% + ${y}px)`}
-                                            left={`calc(50% + ${x}px)`}
+                                        <Box position="absolute"
+                                            top={`calc(50% + ${y}px)`} left={`calc(50% + ${x}px)`}
                                             sx={{
-                                                fontSize: isActive ? 40 : 30,
-                                                zIndex: isActive ? 2 : 1,
+                                                fontSize: isActive ? 40 : 30, zIndex: isActive ? 2 : 1,
                                                 transform: `translate(-50%, -50%) scale(${isActive ? 1.5 : 1})`,
                                                 transition: "transform 0.3s ease, font-size 0.3s ease",
-                                                padding: "10px",
-                                                overflow: "visible",
-                                            }}
-                                        >
-                                            <img loading="lazy" 
-                                                src={item.icon}
-                                                alt={item.label}
+                                                padding: "10px", overflow: "visible",
+                                            }}>
+                                            <img loading="lazy" src={item.icon} alt={item.label}
                                                 style={{
                                                     width: isSmallScreen
                                                         ? isActive ? "35px" : "25px"

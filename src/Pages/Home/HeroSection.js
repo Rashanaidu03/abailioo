@@ -46,7 +46,7 @@ const HeroSection = () => {
                                     <Typography variant="h2" fontWeight="bold" sx={{ fontSize: isSmallScreen ? '28px' : '60px' }}>
                                         Unlock Your Potential
                                     </Typography>
-                                    <Typography variant="h2" fontWeight="bold" sx={{ mt: 1, fontSize: isSmallScreen ? '28px' : '54px' }}>
+                                    <Typography variant="h2" fontWeight="bold" sx={{ mt: 1, fontSize: isSmallScreen ? '28px' : '50px' }}>
                                         Discover{' '}
                                         <Box component="span" sx={{ color: '#2979ff', textDecoration: 'none' }}>
                                             Success Strategies!
@@ -148,11 +148,17 @@ const HeroSection = () => {
                                             </Typography>
                                             <Typography variant="body2" sx={{ mb: 2 }}>Of Experience</Typography>
                                         </Box>
-                                        <Box sx={{ display: "flex",justifyContent:'space-between', alignItems: "center", paddingTop: "20px" }}>
+                                        {/* <Box sx={{ display: "flex",justifyContent:'space-between', alignItems: "center", paddingTop: "20px" }}>
                                             <img src={startupImage} width="80px" height="80px" style={{ padding: " 5px 10px" }} loading="lazy" />
                                             <img src={msmeImage} width="80px" height="80px" style={{ padding: "5px 10px" }} loading="lazy" />
                                             <img src={certifiedImge} width="80px" height="80px" style={{ padding: " 5px 10px" }} loading="lazy" />
                                             <img src={herologo} width="80px" height="80px" style={{ padding: "5px 10px" }} loading="lazy" />
+                                        </Box> */}
+                                         <Box sx={{ display: "flex", alignItems: "center", paddingTop: "20px" }}>
+                                            <img src={startupImage} width={isSmallScreen ? '60px' : "60px"} height={isSmallScreen ? '60px' : "90px"} style={{ padding: " 5px 10px" }} loading="lazy" />
+                                            <img src={msmeImage} width={isSmallScreen ? '60px' : "60px"} height={isSmallScreen ? '60px' : "90px"} style={{ padding: "5px 10px" }} loading="lazy" />
+                                            <img src={certifiedImge} width={isSmallScreen ? '60px' : "60px"} height={isSmallScreen ? '60px' : "90px"} style={{ padding: " 5px 10px" }} loading="lazy" />
+                                            <img src={herologo} width={isSmallScreen ? '60px' : "60px"} height={isSmallScreen ? '60px' : "90px"} style={{ padding: "5px 10px" }} loading="lazy" />
                                         </Box>
                                     </Grid>
                                 </Grid>

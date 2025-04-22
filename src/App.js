@@ -1,8 +1,9 @@
 import { createTheme, ThemeProvider } from "@mui/material";
 import "./App.css";
-import React, { useEffect } from "react";
+import React, { useEffect,useState } from "react";
 import PageRoute from "./Routes/PageRoute";
 import { useLocation } from "react-router-dom";
+import Loader from "./Common/Loader";
 
 
 const theme = createTheme({
@@ -69,16 +70,17 @@ const theme = createTheme({
       lineHeight: "25.6px",
     },
     body1: {
-      fontFamily: "Heebo",
+      // fontFamily: "Heebo",
       fontFamily: "'Montserrat', sans-serif !important",
       fontWeight: 400,
-      fontSize: "1rem",
+      fontSize: "14px",
       lineHeight: 1.5,
       letterSpacing: "0.00938em",
       color: "#000000",
     },
     body2: {
-      fontFamily: "Heebo",
+      // fontFamily: "Heebo",
+      fontFamily: "'Montserrat', sans-serif !important",
       fontWeight: 400,
       fontSize: "12px",
       lineHeight: "20px",
@@ -135,13 +137,20 @@ const theme = createTheme({
 
 function App() {
   const location = useLocation();
+  const [loader, setLoader] = useState(false);
+
+  useEffect(() => {
+    setTimeout(() => {
+      setLoader(true);
+    }, 2000);
+  }, []);
 
   useEffect(() => {
     window.scrollTo(0, 0);
   }, [location]);
   return (
     <ThemeProvider theme={theme}>
-      <PageRoute />
+      {loader ? <PageRoute /> : <Loader />}
     </ThemeProvider>
   )
 }

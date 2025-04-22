@@ -20,6 +20,7 @@ import call from '../Assets/Images/call.png';
 import msme from '../Assets/Images/msme.png'
 import useResponsive from "../Hooks/useResponsive";
 import { useNavigate } from "react-router-dom";
+import CallbackBanner from "../Common/CallbackBanner";
 
 const FooterContainer = styled(Box)(({ theme }) => ({
     backgroundColor: '#25292C',
@@ -73,6 +74,8 @@ const Footer = () => {
     const navigate = useNavigate()
     const { isSmallScreen } = useResponsive()
     return (
+        <>
+        <CallbackBanner/>
         <FooterContainer>
             <Grid container spacing={5}>
                 {/* Certifications */}
@@ -211,18 +214,16 @@ const Footer = () => {
                     <Box
                         display="flex"
                         justifyContent={{ xs: 'flex-start', md: 'flex-start' }}
-                        alignItems="center"
-                        sx={{ mt: 2 }}
+                        alignItems="center"  sx={{ mt: 2 }}
                     >
                         {paddedCount.split("").map((digit, index) => (
-                            <Typography key={index} sx={digitStyle}>
-                                {digit}
-                            </Typography>
+                            <Typography key={index} sx={digitStyle}> {digit} </Typography>
                         ))}
                     </Box>
                 </Grid>
             </Grid>
         </FooterContainer>
+        </>
     );
 };
 

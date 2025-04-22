@@ -478,7 +478,7 @@ const Navbar = () => {
             <AppBar position="static" color="transparent" elevation={0}>
                 <Toolbar sx={{ justifyContent: 'space-between', padding: '0 !important' }}>
 
-                    <Box display="flex" alignItems="center" onClick={() => navigate('/')} sx={{ cursor: "pointer" }}>
+                    <Box display="flex" alignItems="center" onClick={() => { navigate('/', { replace: true }); window.location.reload(); }} sx={{ cursor: "pointer" }}>
                         <img loading="lazy" src={logo} alt="Logo" style={{ height: 40, marginRight: 10 }} />
                     </Box>
 
