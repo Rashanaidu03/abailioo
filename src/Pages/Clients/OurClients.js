@@ -1,7 +1,9 @@
 import React from 'react';
 import { Box, Grid, Typography, Card, CardMedia, Container } from '@mui/material';
 
-
+import clientbg from '../../Assets/Images/clientbg.png'
+import Header from '../../Common/Header';
+import useResponsive from '../../Hooks/useResponsive';
 import logo1 from '../../Assets/Images/clilogo1.png';
 import logo2 from '../../Assets/Images/clilogo2.png';
 import logo3 from '../../Assets/Images/clilogo3.png';
@@ -23,10 +25,14 @@ import logo18 from '../../Assets/Images/clilogo18.png';
 import logo19 from '../../Assets/Images/clilogo19.png';
 import logo20 from '../../Assets/Images/clilogo20.png';
 import logo21 from '../../Assets/Images/clilogo21.png';
+import logo22 from '../../Assets/Images/stellargs.png';
+import logo23 from '../../Assets/Images/fud.png'
+import logo24 from '../../Assets/Images/randstad.jpg'
+import logo25 from '../../Assets/Images/exeevo.jpg'
+import logo26 from '../../Assets/Images/Musquare.jpg'
+import logo27 from '../../Assets/Images/datamatics.jpg'
 
-import clientbg from '../../Assets/Images/clientbg.png'
-import Header from '../../Common/Header';
-import useResponsive from '../../Hooks/useResponsive';
+
 
 const logos = [
     { name: 'Infovision', file: logo1 },
@@ -35,6 +41,7 @@ const logos = [
     { name: 'Persistent', file: logo4 },
     { name: 'Intelliswift', file: logo5 },
     { name: 'Procorp Systems', file: logo6 },
+    { name: 'Stellargs Global ', file: logo22 },
     { name: 'Sevaki', file: logo7 },
     { name: 'Techniverse Software', file: logo8 },
     { name: 'CVR News', file: logo9 },
@@ -50,6 +57,11 @@ const logos = [
     { name: 'Microsoft', file: logo19 },
     { name: 'HP', file: logo20 },
     { name: 'IBM', file: logo21 },
+    { name: 'Fly Your Dream', file: logo23 },
+    { name: 'Randstad', file: logo24 },
+    { name: 'Exeevo', file: logo25 },
+    { name: 'Musquare', file: logo26 },
+    { name: 'Datamatics', file: logo27 },
 ];
 
 const OurClients = () => {
@@ -58,7 +70,8 @@ const OurClients = () => {
         <>
             <Box>
                 <Header
-                    backgroundColor="#2B58D6E5"
+                 backgroundColor='linear-gradient(90deg, rgba(43, 88, 214, 0.9) 0%, rgba(0, 16,20, 0.9) 100%)'
+
                     backgroundImage={clientbg}
                     title="Our Clients"
                     description="Discover the diverse range of companies and organizations that trust us to deliver exceptional 

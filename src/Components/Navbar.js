@@ -485,6 +485,7 @@ const Navbar = () => {
                 <Toolbar sx={{ justifyContent: 'space-between', padding: '0 !important' }}>
 
                     <Box display="flex" alignItems="center" onClick={handleLogoClick} sx={{ cursor: "pointer" }}>
+
                         <img loading="lazy" src={logo} alt="Logo" style={{ height: 40, marginRight: 10 }} />
                     </Box>
 

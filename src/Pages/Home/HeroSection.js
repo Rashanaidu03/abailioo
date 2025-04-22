@@ -146,11 +146,17 @@ const HeroSection = () => {
                                             </Typography>
                                             <Typography variant="body2" sx={{ mb: 2 }}>Of Experience</Typography>
                                         </Box>
-                                        <Box sx={{ display: "flex",justifyContent:'space-between', alignItems: "center", paddingTop: "20px" }}>
+                                        {/* <Box sx={{ display: "flex",justifyContent:'space-between', alignItems: "center", paddingTop: "20px" }}>
                                             <img src={startupImage} width="80px" height="80px" style={{ padding: " 5px 10px" }} loading="lazy" />
                                             <img src={msmeImage} width="80px" height="80px" style={{ padding: "5px 10px" }} loading="lazy" />
                                             <img src={certifiedImge} width="80px" height="80px" style={{ padding: " 5px 10px" }} loading="lazy" />
                                             <img src={herologo} width="80px" height="80px" style={{ padding: "5px 10px" }} loading="lazy" />
+                                        </Box> */}
+                                         <Box sx={{ display: "flex", alignItems: "center", paddingTop: "20px" }}>
+                                            <img src={startupImage} width={isSmallScreen ? '60px' : "60px"} height={isSmallScreen ? '60px' : "90px"} style={{ padding: " 5px 10px" }} loading="lazy" />
+                                            <img src={msmeImage} width={isSmallScreen ? '60px' : "60px"} height={isSmallScreen ? '60px' : "90px"} style={{ padding: "5px 10px" }} loading="lazy" />
+                                            <img src={certifiedImge} width={isSmallScreen ? '60px' : "60px"} height={isSmallScreen ? '60px' : "90px"} style={{ padding: " 5px 10px" }} loading="lazy" />
+                                            <img src={herologo} width={isSmallScreen ? '60px' : "60px"} height={isSmallScreen ? '60px' : "90px"} style={{ padding: "5px 10px" }} loading="lazy" />
                                         </Box>
                                     </Grid>
                                 </Grid>
