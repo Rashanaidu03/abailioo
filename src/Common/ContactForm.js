@@ -1,5 +1,5 @@
 import { Box, Button, Grid, InputAdornment, MenuItem, Paper, TextField, Typography } from '@mui/material'
-import React, { useState } from 'react'
+import React, { useState, useEffect, useRef } from 'react'
 import useResponsive from '../Hooks/useResponsive';
 import ReCAPTCHA from 'react-google-recaptcha';
 
@@ -12,19 +12,19 @@ const ContactForm = () => {
         phone: '',
         subject: '',
         message: '',
-        service:"",
+        service: "",
     });
 
     const formRef = useRef(null);
 
     useEffect(() => {
         if (formRef.current) {
-            const yOffset = -150; 
+            const yOffset = -150;
             const y = formRef.current.getBoundingClientRect().top + window.pageYOffset + yOffset;
             window.scrollTo({ top: y, behavior: 'smooth' });
         }
     }, []);
-    
+
 
 
     const [errors, setErrors] = useState({});
@@ -88,18 +88,20 @@ const ContactForm = () => {
 
                 }}
             >
-                <Grid ref={formRef}  container spacing={2} component="form" onSubmit={handleSubmit}>
+                <Grid ref={formRef} container spacing={2} component="form" onSubmit={handleSubmit}>
                     {[
                         { label: 'Name*', name: 'name', placeholder: 'Enter Your Name' },
                         { label: 'Email*', name: 'email', placeholder: 'Enter your Email' },
                         { label: 'Phone Number*', name: 'phone', placeholder: '+91', phone: true },
                         { label: 'Subject*', name: 'subject', placeholder: 'Subject' },
-                        { label: 'Select Service*', name: 'service', placeholder: 'Choose a service', select: true,
-                             options: ['Website Development', 'Mobile App Development', 'Game development', 'ERP / Software Development','Logo / Graphic Designing',
-                                'Digital Marketing / SEO',"E-commerce Solution",'Hire Our Developers / Team','Web/App/Software/Maintenance'] },
+                        {
+                            label: 'Select Service*', name: 'service', placeholder: 'Choose a service', select: true,
+                            options: ['Website Development', 'Mobile App Development', 'Game development', 'ERP / Software Development', 'Logo / Graphic Designing',
+                                'Digital Marketing / SEO', "E-commerce Solution", 'Hire Our Developers / Team', 'Web/App/Software/Maintenance']
+                        },
                     ].map((field, index) => (
                         <Grid item xs={12} md={6} key={index} width={isSmallScreen ? '100%' : '48%'}>
-                            <Typography  variant="body2" fontWeight="bold" mb={0.5}>
+                            <Typography variant="body2" fontWeight="bold" mb={0.5}>
                                 {field.label}
                             </Typography>
                             <TextField
@@ -111,10 +113,10 @@ const ContactForm = () => {
                                 value={formData[field.name]}
                                 onChange={handleInputChange}
                                 error={Boolean(errors[field.name])}
-                                select={field.select} 
-                   
+                                select={field.select}
+
                                 SelectProps={{
-                                    displayEmpty: true, 
+                                    displayEmpty: true,
                                 }}
                                 InputProps={field.phone && {
                                     startAdornment: (
@@ -128,9 +130,9 @@ const ContactForm = () => {
                                             />
                                         </InputAdornment>
                                     ),
-                                    
+
                                 }}
-                             
+
                             >
                                 <MenuItem value="" disabled>
                                     {field.placeholder}

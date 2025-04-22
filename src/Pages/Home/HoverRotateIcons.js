@@ -1,6 +1,6 @@
 import React, { useState, useRef, useEffect } from "react";
 import { Box, Typography, Container, Button } from "@mui/material";
-import { motion, useMotionValue } from "framer-motion";
+import { color, motion, useMotionValue } from "framer-motion";
 
 import webicon from '../../Assets/Images/web-icon.png';
 import appicon from '../../Assets/Images/app-icon.png';
@@ -21,20 +21,65 @@ import useResponsive from "../../Hooks/useResponsive";
 import { useNavigate } from "react-router-dom";
 
 const iconData = [
-    { id: 1, label: "Web App Development", icon: webicon, image: webimage, content: "We lead the way in web development, creating cutting-edge digital solutions that empower businesses to grow. Our path in the digital world has been defined by innovation, deep expertise, and a relentless commitment to excellence.", link: "/services/web-development" },
-
-    { id: 2, label: "Mobile App Development", icon: appicon, image: appimage, content: "Elevate your business with our forward-thinking IT services, tailored to boost your organization's productivity and operational efficiency.", link: "/services/mobile-app-development" },
-
-    { id: 3, label: "ML & AI Services", icon: mlicon, image: mlimage, content: "Our ML and AI services help you achieve high-quality, highly accurate capabilities that enable the development of scalable, cost-efficient digital products and solutions.", link: "/services/ml-ai-services" },
-
-    { id: 4, label: "UX & UI Design", icon: uiuxicon, image: uiuximage, content: "We bring imagination to life by crafting authentic visual identities through thoughtful logo design, cohesive brand strategy, and impactful collateral solutions.", link: "/services/ux-ui-design" },
-
-    { id: 5, label: "Digital Marketing", icon: digitalicon, image: digitalimage, content: "We craft custom digital strategies and deliver tailored services that ensure a seamless brand journey and maximum reach to your target audience.", link: "/services/digital-marketing-and-seo" },
-
-    { id: 6, label: "SAP", icon: sassicon, image: sassimage, content: "We provide end-to-end guidance throughout your SAP implementation journey, from initial planning to successful execution, ensuring a smooth and seamless transition.", link: "/services/sap-consulting" },
-
-    { id: 7, label: "IT Resource Expansion", image: staffingimage, icon: staffingicon, content: "We help you strike a perfect balance between project progress and cost-effectiveness. Build your team up and down with ease based on the current development needs.", link: "/services/staff-augmentation" },
+    {
+        id: 1,
+        label: "Web App Development",
+        icon: webicon,
+        image: webimage,
+        content: "We create innovative web applications tailored to meet business goals, using cutting-edge technologies, expert strategy, and a client-focused approach that ensures scalable, secure, and seamless user experiences online.",
+        link: "/services/web-development"
+    },
+    {
+        id: 2,
+        label: "Mobile App Development",
+        icon: appicon,
+        image: appimage,
+        content: "We design and develop high-performance mobile applications for Android and iOS, delivering user-friendly, scalable, and efficient digital products that enhance productivity, engagement, and brand visibility across all platforms.",
+        link: "/services/mobile-app-development"
+    },
+    {
+        id: 3,
+        label: "ML & AI Services",
+        icon: mlicon,
+        image: mlimage,
+        content: "Our ML and AI solutions use intelligent algorithms to help automate processes, predict outcomes, improve decision-making, and create smart, efficient digital systems that transform your business operations successfully.",
+        link: "/services/ml-ai-services"
+    },
+    {
+        id: 4,
+        label: "UX & UI Design",
+        icon: uiuxicon,
+        image: uiuximage,
+        content: "We deliver compelling UX and UI design experiences that combine visual storytelling, intuitive navigation, and thoughtful branding to create digital products users love and businesses rely on for success.",
+        link: "/services/ux-ui-design"
+    },
+    {
+        id: 5,
+        label: "Digital Marketing",
+        icon: digitalicon,
+        image: digitalimage,
+        content: "Our digital marketing experts craft custom strategies that increase visibility, drive traffic, engage customers, and grow your brand online through SEO, content, social media, advertising, and performance-based campaigns.",
+        link: "/services/digital-marketing-and-seo"
+    },
+    {
+        id: 6,
+        label: "SAP",
+        icon: sassicon,
+        image: sassimage,
+        content: "We support seamless SAP implementations from start to finish, offering consultation, system integration, optimization, and continuous improvement that drive operational efficiency and digital transformation within your enterprise ecosystem.",
+        link: "/services/sap-consulting"
+    },
+    {
+        id: 7,
+        label: "IT Resource Expansion",
+        icon: staffingicon,
+        image: staffingimage,
+        content: "Our flexible IT staffing solutions help scale your team quickly, ensuring the right talent is in place to meet project needs while staying agile, cost-effective, and focused on delivery excellence.",
+        link: "/services/staff-augmentation"
+    },
 ];
+
+
 
 const HoverRotateIcons = () => {
     const { isSmallScreen } = useResponsive();
@@ -151,26 +196,27 @@ const HoverRotateIcons = () => {
                                 <Typography variant="h5" sx={{ marginBottom: "20px", fontSize: "30px" }}>
                                     {activeIcon.label}
                                 </Typography>
-                                <Typography variant="body1" sx={{ width: { xs: "100%", md: "450px" }, mx: { xs: "auto", md: 0 } }}>
-                                    {activeIcon.content}
-                                </Typography>
-
-                                <Box sx={{ display: 'flex', justifyContent: 'left', width: '100%',mt:3 }}>
-                                    <Button disableRipple disableFocusRipple
-                                        variant="contained"
+                                <Typography
+                                    variant="body1"
+                                    sx={{ width: { xs: "100%", md: "450px" }, mx: { xs: "auto", md: 0 } }}
+                                >
+                                    {activeIcon.content.split(" ").slice(0, 20).join(" ")}...
+                                    <span
                                         onClick={() => navigate(activeIcon?.link)}
-                                        sx={{
-                                            backgroundColor: '#0057FF',
+                                        style={{
+                                            color: '#0057FF',
                                             borderRadius: '30px',
                                             textTransform: 'none',
-                                            px: 4,
+                                            paddingLeft: 8,
+                                            cursor: "pointer",
+                                            textDecoration: "underline",
                                             fontWeight: 'bold',
-                                            '&:hover': { backgroundColor: '#0046cc' }
                                         }}
                                     >
-                                        View All
-                                    </Button>
-                                </Box>
+                                        view more
+                                    </span>
+                                </Typography>
+
                             </>
                         )}
                     </Box>
@@ -195,7 +241,7 @@ const HoverRotateIcons = () => {
                                     transform: "translate(-50%, -50%)", zIndex: 0,
                                 }}
                             />
-                           width={isSmallScreen ? 140 : 250}
+
                             <Box sx={{
                                 position: "absolute", top: "50%", left: "50%",
                                 transform: "translate(-50%, -50%)", pointerEvents: "none",
