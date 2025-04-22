@@ -71,7 +71,7 @@ const Clients = () => {
 
             <Box sx={{ display: 'flex', justifyContent: 'center' }}>
                 <Button disableRipple disableFocusRipples variant="contained" color="primary" style={{
-                    padding: '8px 30px', borderRadius: '20px',
+                    padding: '8px 30px', borderRadius: '20px',   fontWeight: 'bold',
 
                 }} onClick={() => navigate('/our-clients')}>
                     View All
