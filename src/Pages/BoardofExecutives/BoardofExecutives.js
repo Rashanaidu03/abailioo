@@ -54,25 +54,25 @@ const BoardofExecutives = () => {
             image: dev,
             name: "Raghavendra Madhani",
             designation: "Full Stack Developer",
-            heading: "Leading with Vision",
+           
         },
         {
             image: dev3,
             name: "Venkataraju Kanakam",
             designation: "MERN Developer",
-            heading: "Bridging Frontend & Backend",
+           
         },
         {
             image: dev2,
             name: "Vishal Janganapalli",
             designation: "Frontend Developer",
-            heading: "Crafting Clean Interfaces",
+           
         },
         {
             image: dev5,
             name: "Reshander Padakala",
             designation: "Jr. Frontend Developer",
-            heading: "Building Seamless Experiences",
+          
         },
     ];
 
@@ -103,19 +103,19 @@ const BoardofExecutives = () => {
             image: dev6,
             name: "Shiva Krishna",
             designation: "Tech Consultant",
-            heading: "Design with Purpose",
+          
         },
         {
             image: dev4,
             name: "Shalini",
             designation: "BDA",
-            heading: "Code That Connects",
+           
         },
         {
             image: dev1,
             name: "Venkatesh",
             designation: "BDA",
-            heading: "Ideas That Scale",
+        
         },
 
     ];
@@ -143,13 +143,11 @@ const BoardofExecutives = () => {
 
     return (
         <>
-            <Box sx={{
-                width: "100%"
+            <Box sx={{ width: "100%"
             }}>
                 <Header
                     backgroundColor="linear-gradient(90deg, rgba(43, 88, 214, 0.9) 0%, rgba(255, 162, 0, 0.9) 100%)"
-                    backgroundImage={boardOfexecutiveHeading}
-                    title="Board of Executives"
+                    backgroundImage={boardOfexecutiveHeading}  title="Board of Executives"
                     description="The magic team behind the wheels."
                 />
             </Box>
@@ -158,16 +156,8 @@ const BoardofExecutives = () => {
                     <Box sx={{ mb: 3 }}>
                         <Typography variant="h4" fontWeight="bold" sx={{ position: 'relative', display: 'inline-block' }}>
                             Our CEO
-                            <Box
-                                sx={{
-                                    height: '4px',
-                                    width: '40%',
-                                    bgcolor: '#f59e0b',
-                                    position: 'absolute',
-                                    bottom: -8,
-                                    left: 0,
-
-                                }}
+                            <Box  sx={{
+                                    height: '4px',  width: '40%',   bgcolor: '#f59e0b',  position: 'absolute',  bottom: -8,left: 0, }}
                             />
                         </Typography>
                     </Box>
@@ -289,16 +279,8 @@ const BoardofExecutives = () => {
                     <Box sx={{ mb: 3 }}>
                         <Typography variant="h4" fontWeight="bold" sx={{ position: 'relative', display: 'inline-block' }}>
                             Our Experts Team
-                            <Box
-                                sx={{
-                                    height: '4px',
-                                    width: '40%',
-                                    bgcolor: '#f59e0b',
-                                    position: 'absolute',
-                                    bottom: -8,
-                                    left: 0,
-
-                                }}
+                            <Box  sx={{
+                                    height: '4px',  width: '40%', bgcolor: '#f59e0b',  position: 'absolute', bottom: -8,  left: 0,  }}
                             />
                         </Typography>
                     </Box>
@@ -311,15 +293,9 @@ const BoardofExecutives = () => {
                                         height="140"  src={director.image}  alt={director.name}
                                     />
                                     <Box sx={{ textAlign: "center" }}>
-                                        <Typography variant="h6" component="div">
-                                            {director.name}
-                                        </Typography>
-                                        <Typography variant="body2" color="text.secondary">
-                                            {director.designation}
-                                        </Typography>
-                                        <Typography variant="body2" color="text.secondary">
-                                            {director.heading}
-                                        </Typography>
+                                        <Typography variant="h6" component="div">  {director.name} </Typography>
+                                        <Typography variant="body2" color="text.secondary">  {director.designation}</Typography>
+                                        <Typography variant="body2" color="text.secondary"> {director.heading} </Typography>
                                     </Box>
                                 </Box>
                             </Grid>
@@ -373,16 +349,7 @@ const BoardofExecutives = () => {
                     <Box sx={{ mb: 3 }}>
                         <Typography variant="h4" fontWeight="bold" sx={{ position: 'relative', display: 'inline-block' }}>
                             Business Team
-                            <Box
-                                sx={{
-                                    height: '4px',
-                                    width: '40%',
-                                    bgcolor: '#f59e0b',
-                                    position: 'absolute',
-                                    bottom: -8,
-                                    left: 0,
-
-                                }}
+                            <Box  sx={{height: '4px',width: '40%',  bgcolor: '#f59e0b', position: 'absolute', bottom: -8,  left: 0,  }}
                             />
                         </Typography>
                     </Box>
@@ -391,22 +358,11 @@ const BoardofExecutives = () => {
                         {BusinessPromoters.map((director, index) => (
                             <Grid item xs={12} sm={4} key={index} sx={{ border: "1px solid #D9D9D9", padding: "10px", borderRadius: "10px" }}>
                                 <Box>
-                                    <img loading="lazy"
-
-                                        height="140"
-                                        src={director.image}
-                                        alt={director.name}
-                                    />
+                                    <img loading="lazy" height="140"  src={director.image} alt={director.name} />
                                     <Box sx={{ textAlign: "center" }}>
-                                        <Typography variant="h6" component="div">
-                                            {director.name}
-                                        </Typography>
-                                        <Typography variant="body2" color="text.secondary">
-                                            {director.designation}
-                                        </Typography>
-                                        <Typography variant="body2" color="text.secondary">
-                                            {director.heading}
-                                        </Typography>
+                                        <Typography variant="h6" component="div">  {director.name}  </Typography>
+                                        <Typography variant="body2" color="text.secondary"> {director.designation}</Typography>
+                                        <Typography variant="body2" color="text.secondary"> {director.heading} </Typography>
                                     </Box>
                                 </Box>
                             </Grid>

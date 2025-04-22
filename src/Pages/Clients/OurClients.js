@@ -117,18 +117,9 @@ const OurClients = () => {
                                     </Box>
                                     <Box className="overlay"
                                         sx={{
-                                            position: 'absolute',
-                                            bottom: 0,
-                                            right: 0,
-                                            width: '50%',
-                                            textAlign: 'center',
-                                            backgroundColor: '#003f88',
-                                            color: 'white',
-                                            py: 1,
-                                            fontSize: '14px',
-                                            opacity: 0,
-                                            transition: 'all 0.3s ease',
-                                            transform: 'translateX(100%)',
+                                            position: 'absolute', bottom: 0,   right: 0,  width: '50%',textAlign: 'center',
+                                            backgroundColor: '#003f88', color: 'white', py: 1, fontWeight:'bold', opacity: 0,
+                                            transition: 'all 0.3s ease',transform: 'translateX(100%)',
                                         }}
                                     >
                                         {logo.name}

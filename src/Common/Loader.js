@@ -150,27 +150,24 @@ const Loader = () => {
                 }}
             >
                 <Box sx={{ display: 'flex', justifyContent: 'center', alignItems: 'center' }}>
-                <Box
-    sx={{
-        width: 250,
-        height: 250,
-        background: `url(${logo}) no-repeat center center`,
-        backgroundSize: 'contain',
-        filter: `grayscale(${100 - progress}%)`,
-        WebkitMaskImage:
-            progress === 100
-                ? 'none'
-                : `linear-gradient(to top, black ${progress}%, transparent 100%)`,
-        maskImage:
-            progress === 100
-                ? 'none'
-                : `linear-gradient(to top, black ${progress}%, transparent 100%)`,
-        transition: 'none', // Disable transition so filter syncs with progress
-    }}
-/>
+                    <Box
+                        sx={{
+                            width: 250, height: 250, background: `url(${logo}) no-repeat center center`,
+                            backgroundSize: 'contain', filter: `grayscale(${100 - progress}%)`,
+                            WebkitMaskImage:
+                                progress === 100
+                                    ? 'none'
+                                    : `linear-gradient(to top, black ${progress}%, transparent 100%)`,
+                            maskImage:
+                                progress === 100
+                                    ? 'none'
+                                    : `linear-gradient(to top, black ${progress}%, transparent 100%)`,
+                            transition: 'none', // Disable transition so filter syncs with progress
+                        }}
+                    />
 
                 </Box>
-                <Typography variant="body1" sx={{ marginTop: 2, color: 'black', fontFamily: "'Orbitron', monospace"}}>
+                <Typography variant="body1" sx={{ marginTop: 2, color: 'black', fontFamily: "'Orbitron', monospace" }}>
                     {progress}%
                 </Typography>
             </Box>
