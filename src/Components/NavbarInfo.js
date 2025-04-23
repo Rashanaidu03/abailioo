@@ -2,12 +2,14 @@ import React from 'react';
 import { Box, Typography } from '@mui/material';
 import india from '../Assets/Images/india.png'
 import usa from '../Assets/Images/usa.png'
+import useResponsive from '../Hooks/useResponsive';
 
 const NavbarInfo = () => {
+    const { isSmallScreen } = useResponsive();
     return (
         <Box  sx={{
-                backgroundColor: '#150e3e', display: 'flex',
-                justifyContent: 'flex-end',  alignItems: 'center',
+                backgroundColor: '#FFA200', display: 'flex',
+                justifyContent:isSmallScreen?'space-between': 'flex-end',  alignItems: 'center',
                 padding: '8px 16px', gap: 4, fontSize: '14px',
             }}
         >
