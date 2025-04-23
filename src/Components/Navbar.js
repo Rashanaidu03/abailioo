@@ -459,7 +459,7 @@ const Navbar = () => {
 
     const handleMainToggle = (label) => {
         setOpenMain(prev => (prev === label ? null : label));
-        setSelectedCategory(null); // Reset nested categories when switching main
+        setSelectedCategory(null); 
     };
 
     const handleServiceCategoryClick = (category) => {
@@ -473,15 +473,15 @@ const Navbar = () => {
         setSelectedCategory(null);
     };
     const handleLogoClick = () => {
-        navigate('/');  // Navigate to home
-        window.location.reload();  // Refresh the page
+        navigate('/');
+        window.location.reload();
     };
 
 
 
     return (
-        <Container>
-            <AppBar position="static" color="transparent" elevation={0}>
+        <Container >
+            <AppBar position="static" color="transparent" elevation={0} >
                 <Toolbar sx={{ justifyContent: 'space-between', padding: '0 !important' }}>
 
                     <Box display="flex" alignItems="center" onClick={handleLogoClick} sx={{ cursor: "pointer" }}>
@@ -497,8 +497,7 @@ const Navbar = () => {
                     ) : (
                         <Box display="flex" gap={4} alignItems="center" position="relative">
                             {deskMenuItems.map((item, index) => (
-                                <Box
-                                    key={index}
+                                <Box key={index}
                                     onMouseEnter={() => {
                                         clearTimeout(closeTimeout.current);
                                         if (item.label === 'OUR COMPANY') {
@@ -524,15 +523,11 @@ const Navbar = () => {
                                         if (item.link) handleCloseMenus(item.link);
                                     }}
                                     sx={{
-                                        cursor: 'pointer',
-                                        fontWeight: 600,
-                                        fontSize: '0.875rem',
-                                        fontFamily: 'Poppins, sans-serif',
+                                        cursor: 'pointer', fontWeight: 600,
+                                        fontSize: '0.875rem', fontFamily: 'Poppins, sans-serif',
                                         textTransform: 'uppercase',
                                         color: selectedMenu === item.label ? '#2B58D6E5' : 'black',
-                                        display: 'flex',
-                                        alignItems: 'center',
-                                        gap: 0.5,
+                                        display: 'flex', alignItems: 'center', gap: 0.5,
                                         '&:hover': {
                                             color: '#2B58D6E5',
                                         },
@@ -609,16 +604,12 @@ const Navbar = () => {
                                     {Object.keys(services).map((category, idx) => (
                                         <Box key={idx}>
                                             <Typography
-                                                variant="body2"
-                                                fontSize="14px"
-                                                fontWeight="500"
-                                                gutterBottom
+                                                variant="body2" fontSize="14px"
+                                                fontWeight="500" gutterBottom
                                                 onClick={() => handleCloseMenus(services[category][0].link)}
                                                 sx={{
-                                                    cursor: 'pointer',
-                                                    backgroundColor: '#f5f6f7',
-                                                    padding:"5px 10px 5px 10px",
-                                                  
+                                                    cursor: 'pointer', backgroundColor: '#f5f6f7', padding: "5px 10px 5px 10px",
+
                                                     '& span': {
                                                         display: 'inline-block',
                                                         transition: 'transform 0.3s ease',
@@ -633,8 +624,7 @@ const Navbar = () => {
 
 
                                             {services[category].map((service, idx2) => (
-                                                <Typography
-                                                    key={idx2} variant="body2" onClick={() => handleCloseMenus(service.link)}
+                                                <Typography key={idx2} variant="body2" onClick={() => handleCloseMenus(service.link)}
                                                     sx={{
                                                         py: 0.5, mb: 0, cursor: 'pointer', p: '6px 0px 6px 24px ', color: "#rgba(0, 0, 0, 0.8)",
                                                         '&:hover': {

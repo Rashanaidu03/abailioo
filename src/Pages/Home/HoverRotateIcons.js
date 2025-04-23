@@ -20,6 +20,65 @@ import staffingimage from '../../Assets/Images/staffing-image.png';
 import useResponsive from "../../Hooks/useResponsive";
 import { useNavigate } from "react-router-dom";
 
+// const iconData = [
+//     {
+//         id: 1,
+//         label: "Web App Development",
+//         icon: webicon,
+//         image: webimage,
+//         content: "We create innovative web applications tailored to meet business goals, using cutting-edge technologies, expert strategy, and a client-focused approach that ensures scalable, secure, and seamless user experiences online.",
+//         link: "/services/web-development"
+//     },
+//     {
+//         id: 2,
+//         label: "Mobile App Development",
+//         icon: appicon,
+//         image: appimage,
+//         content: "We design and develop high-performance mobile applications for Android and iOS, delivering user-friendly, scalable, and efficient digital products that enhance productivity, engagement, and brand visibility across all platforms.",
+//         link: "/services/mobile-app-development"
+//     },
+//     {
+//         id: 3,
+//         label: "ML & AI Services",
+//         icon: mlicon,
+//         image: mlimage,
+//         content: "Our ML and AI solutions use intelligent algorithms to help automate processes, predict outcomes, improve decision-making, and create smart, efficient digital systems that transform your business operations successfully.",
+//         link: "/services/ml-ai-services"
+//     },
+//     {
+//         id: 4,
+//         label: "UX & UI Design",
+//         icon: uiuxicon,
+//         image: uiuximage,
+//         content: "We deliver compelling UX and UI design experiences that combine visual storytelling, intuitive navigation, and thoughtful branding to create digital products users love and businesses rely on for success.",
+//         link: "/services/ux-ui-design"
+//     },
+//     {
+//         id: 5,
+//         label: "Digital Marketing",
+//         icon: digitalicon,
+//         image: digitalimage,
+//         content: "Our digital marketing experts craft custom strategies that increase visibility, drive traffic, engage customers, and grow your brand online through SEO, content, social media, advertising, and performance-based campaigns.",
+//         link: "/services/digital-marketing-and-seo"
+//     },
+//     {
+//         id: 6,
+//         label: "SAP",
+//         icon: sassicon,
+//         image: sassimage,
+//         content: "We support seamless SAP implementations from start to finish, offering consultation, system integration, optimization, and continuous improvement that drive operational efficiency and digital transformation within your enterprise ecosystem.",
+//         link: "/services/sap-consulting"
+//     },
+//     {
+//         id: 7,
+//         label: "IT Resource Expansion",
+//         icon: staffingicon,
+//         image: staffingimage,
+//         content: "Our flexible IT staffing solutions help scale your team quickly, ensuring the right talent is in place to meet project needs while staying agile, cost-effective, and focused on delivery excellence.",
+//         link: "/services/staff-augmentation"
+//     },
+// ];
+
 const iconData = [
     {
         id: 1,
@@ -58,7 +117,7 @@ const iconData = [
         label: "Digital Marketing",
         icon: digitalicon,
         image: digitalimage,
-        content: "Our digital marketing experts craft custom strategies that increase visibility, drive traffic, engage customers, and grow your brand online through SEO, content, social media, advertising, and performance-based campaigns.",
+        content: "Our digital marketing experts craft custom strategies that grow your brand online through SEO, social media, advertising, and performance-based campaigns.",
         link: "/services/digital-marketing-and-seo"
     },
     {
@@ -66,7 +125,7 @@ const iconData = [
         label: "SAP",
         icon: sassicon,
         image: sassimage,
-        content: "We support seamless SAP implementations from start to finish, offering consultation, system integration, optimization, and continuous improvement that drive operational efficiency and digital transformation within your enterprise ecosystem.",
+        content: "We offer end-to-end SAP solutions including , seamless at implementation, optimization, and improvement efficiency and drive enterprise-wide digital transformation.",
         link: "/services/sap-consulting"
     },
     {
@@ -74,11 +133,11 @@ const iconData = [
         label: "IT Resource Expansion",
         icon: staffingicon,
         image: staffingimage,
-        content: "Our flexible IT staffing solutions help scale your team quickly, ensuring the right talent is in place to meet project needs while staying agile, cost-effective, and focused on delivery excellence.",
+        content: "We offer flexible IT resource expansion services that provide skilled professionals quickly, ensuring seamless team scaling, efficient delivery, and cost-effective execution of your business initiatives.",
         link: "/services/staff-augmentation"
-    },
-];
+    }
 
+];
 
 
 const HoverRotateIcons = () => {
@@ -196,7 +255,7 @@ const HoverRotateIcons = () => {
                                 <Typography variant="h5" sx={{ marginBottom: "20px", fontSize: "30px" }}>
                                     {activeIcon.label}
                                 </Typography>
-                                <Typography
+                                {/* <Typography
                                     variant="body1"
                                     sx={{ width: { xs: "100%", md: "450px" }, mx: { xs: "auto", md: 0 } }}
                                 >
@@ -215,7 +274,33 @@ const HoverRotateIcons = () => {
                                     >
                                         view more
                                     </span>
+                                </Typography> */}
+                                <Typography
+                                    variant="body1"
+                                    sx={{
+                                        width: { xs: "100%", md: "450px" },
+                                        mx: { xs: "auto", md: 0 },
+                                        minHeight: "80px", // or whatever height fits your content
+
+                                    }}
+                                >
+                                    {activeIcon.content.split(" ").slice(0, 20).join(" ")}...
+                                    <span
+                                        onClick={() => navigate(activeIcon?.link)}
+                                        style={{
+                                            color: '#0057FF',
+                                            borderRadius: '30px',
+                                            textTransform: 'none',
+                                            paddingLeft: 8,
+                                            cursor: "pointer",
+                                            textDecoration: "underline",
+                                            fontWeight: 'bold',
+                                        }}
+                                    >
+                                        view more
+                                    </span>
                                 </Typography>
+
 
                             </>
                         )}

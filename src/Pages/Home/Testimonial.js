@@ -37,11 +37,7 @@ const Testimonial = () => {
     }, []);
 
     return (
-        <Box sx={{
-            height: 'auto',
-            backgroundColor: '#FFA20033',
-            padding: isSmallScreen ? '20px 0px' : '48px 0px',
-            marginBottom: isSmallScreen ? '20px' : '0'
+        <Box sx={{ height: 'auto',backgroundColor: '#FFA20033',padding: isSmallScreen ? '20px 0px' : '48px 0px',marginBottom: isSmallScreen ? '20px' : '0'
         }}>
             <Container>
 
@@ -83,18 +79,9 @@ const Testimonial = () => {
                     </Typography>
 
                     {/* Right side (Testimonial Swiper) */}
-                    <Box sx={{
-                        width: isSmallScreen ? '100%' : '45%',
-                        display: 'flex',
-                        justifyContent: 'center'
-                    }}>
+                    <Box sx={{ width: isSmallScreen ? '100%' : '45%',  display: 'flex',  justifyContent: 'center' }}>
                         <Box sx={{
-                            display: 'flex',
-                            flexDirection: 'column',
-                            alignItems: 'center',
-                            gap: 4,
-                            overflow: 'hidden',
-                            width: '100%'
+                            display: 'flex', flexDirection: 'column', alignItems: 'center',  gap: 4,overflow: 'hidden', width: '100%'
                         }}>
                             <AnimatePresence mode="wait">
                                 <motion.div
@@ -104,17 +91,10 @@ const Testimonial = () => {
                                     exit={{ opacity: 0, x: -200 }}
                                     transition={{ duration: 0.6 }}
                                 >
-                                    <Card
-                                        sx={{
-                                            maxWidth: 500,
+                                    <Card sx={{ maxWidth: 500,height: '250px',
                                             borderLeft: `8px solid ${testimonials[index].borderColor}`,
-                                            borderRadius: 3,
-                                            boxShadow: 3,
-                                            backgroundColor: '#f1f5f9',
-                                            height: '250px'
-
-                                        }}
-                                    >
+                                            borderRadius: 3,  boxShadow: 3, backgroundColor: '#f1f5f9',
+                                             }}  >
                                         <CardContent sx={{ display: 'flex', flexDirection: 'column', gap: 1 }}>
                                             <Avatar
                                                 src={testimonials[index].image}
@@ -135,15 +115,9 @@ const Testimonial = () => {
 
                             {/* View All Button */}
                             <Box sx={{ display: 'flex', justifyContent: 'left', width: '100%' }}>
-                                <Button disableRipple disableFocusRipple
-                                    variant="contained"
-                                    onClick={() => navigate('/testimonials')}
+                                <Button disableRipple disableFocusRipple  variant="contained"  onClick={() => navigate('/testimonials')}
                                     sx={{
-                                        backgroundColor: '#0057FF',
-                                        borderRadius: '30px',
-                                        textTransform: 'none',
-                                        px: 4,
-                                        fontWeight: 'bold',
+                                        backgroundColor: '#0057FF',  borderRadius: '30px', textTransform: 'none', px: 4,   fontWeight: 'bold',
                                         '&:hover': { backgroundColor: '#0046cc' }
                                     }}
                                 >
