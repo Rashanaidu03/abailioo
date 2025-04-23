@@ -17,7 +17,7 @@ import NavbarInfo from '../Components/NavbarInfo'
 const PageRoute = () => {
     return (
         <Box>
-            <Box sx={{ position: "sticky", top: 0, zIndex: 1, backgroundColor: "#FFFFFF" }}>
+            <Box sx={{ position: "sticky", top: 0, zIndex: 9999, backgroundColor: "#FFFFFF" }}>
                 <NavbarInfo />
                 <Navbar />
             </Box>

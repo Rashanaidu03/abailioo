@@ -321,7 +321,8 @@ const HeroSection = () => {
 
   return (
     <Box>
-      <Box sx={{display: 'flex', alignItems: 'center',
+      <Box sx={{
+        display: 'flex', alignItems: 'center',
         //  height: { md: '100vh', xs: 'auto' },
         py: { xs: 4, md: 6 }, backgroundColor: "#FFFFFF", borderRadius: "0px 0px 50px 50px", boxShadow: "0px 4px 4px 0px #00000040"
       }}>
@@ -332,20 +333,20 @@ const HeroSection = () => {
               {/* Headings and Description */}
               <Box textAlign={{ xs: 'center', md: 'left' }} sx={{ position: "relative" }} >
                 <Typography variant={isSmallScreen ? 'h4' : 'h3'} fontWeight="bold"
-                //  sx={{position:'relative',zIndex:1}}
+                  //  sx={{position:'relative',zIndex:1}}
                   gutterBottom >
                   Unlock Your Potential Discover
                 </Typography>
                 <Typography variant={isSmallScreen ? 'h5' : 'h3'} fontWeight="bold" color="primary" gutterBottom  >
                   Success Strategies!
                 </Typography>
-                <Typography variant="body1" sx={{ maxWidth: 600, mb: 4, mx: { xs: 'auto', md: 0 } }}>
+                <Typography variant="body1" sx={{ maxWidth: 680, mb: 4, mx: { xs: 'auto', md: 0 } }}>
                   Our approach combines personal growth, effective planning, and focused action. Our strategies can help you harness your capabilities and provide you with a roadmap for success.
                 </Typography>
 
-                {/* <Box sx={{display:isSmallScreen?'none':'auto', position: 'absolute', right: -86, top: -42, }}>
-                  <img src={vector} height={210} width={210} />
-                </Box> */}
+                <Box sx={{ display: isSmallScreen ? 'none' : 'auto', position: 'absolute', right: -86, top: -42, }}>
+                  <img src={vector} height={180} width={180} alt='' />
+                </Box>
               </Box>
 
               {/* Trusted by Section */}
@@ -383,25 +384,71 @@ const HeroSection = () => {
 
 
             {/* Right Image with Responsive Background Dots */}
-            <Box flexShrink={0}
-              sx={{display: 'flex',   flexDirection: 'column',alignItems: 'flex-end', position: "relative",
-                gap: 2,  mt: { xs: 4, md: 0 }, width: isSmallScreen ? 300 : 400,
-                height: isSmallScreen ? 300 : 400,
-                // position: 'relative',
-                backgroundImage: `url(${dot}), url(${dot2})`,
-                backgroundRepeat: 'no-repeat, no-repeat',
-                backgroundPosition: 'top right, bottom left',
-                backgroundSize: isSmallScreen ? '80px, 80px' : '120px, 120px',
-              }}
-            >
-              <img  src={abilioheader}   alt="Abilio Header"
-                style={{ height: isSmallScreen ? 280 : 380, width: isSmallScreen ? 280 : 380,}}
-              />
+            <Box sx={{ position: "relative" }}>
+              <Box
+                flexShrink={0}
+                sx={{
+                  display: 'flex',
+                  flexDirection: 'column',
+                  alignItems: 'flex-end',
+                  position: '',
+                  gap: 2,
+
+                  mt: { xs: 4, md: 0 },
+                  width: isSmallScreen ? 300 : 400,
+                  height: isSmallScreen ? 300 : 400,
+                }}
+              >
+                {/* Decorative dot top-right */}
+                <Box
+                  component="img"
+                  src={dot}
+                  alt="Dot Top Right"
+                  sx={{
+                    position: 'absolute',
+                    top: -50,
+                    right: 0,
+                    display: isSmallScreen ? 'none' : 'flex',
+                    width: isSmallScreen ? 80 : 120,
+                    height: isSmallScreen ? 80 : 120,
+                  }}
+                />
+
+                {/* Decorative dot bottom-left */}
+                <Box
+                  component="img"
+                  src={dot2}
+                  alt="Dot Bottom Left"
+                  sx={{
+                    position: 'absolute',
+                    bottom: -43,
+                    left: -30,
+                    width: isSmallScreen ? 80 : 120,
+                    height: isSmallScreen ? 80 : 150,
+                    display: isSmallScreen ? 'none' : 'flex'
+                  }}
+                />
+
+                {/* Main image */}
+                <Box>
+
+                </Box>
+                <img
+                  src={abilioheader}
+                  alt="Abilio Header"
+                  style={{
+                    height: isSmallScreen ? 200 : 400,
+                    width: isSmallScreen ? 200 : 400,
+                    zIndex: 1
+                  }}
+                />
+              </Box>
             </Box>
+
           </Box>
         </Container>
       </Box>
-      <Box sx={{  pt: 17, pb: "50px", marginTop: "-50px", zIndex: "1000px" }}>
+      <Box sx={{ pt: 17, pb: "50px", marginTop: "-50px", zIndex: "1000px" }}>
         <Container>
           <Typography variant="h2" sx={{ fontWeight: 'bold', mb: 1, textAlign: 'center', fontSize: '40px' }}>
             App Development Company in Hyderabad
