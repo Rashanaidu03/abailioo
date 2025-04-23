@@ -297,8 +297,6 @@
 
 
 
-
-
 // ----------------------------------------------
 import React from 'react';
 import { Box, Typography, Stack, Container } from '@mui/material';
@@ -321,8 +319,7 @@ const HeroSection = () => {
 
   return (
     <Box>
-      <Box sx={{
-        display: 'flex', alignItems: 'center',
+      <Box sx={{  display: 'flex', alignItems: 'center',
         //  height: { md: '100vh', xs: 'auto' },
         py: { xs: 4, md: 6 }, backgroundColor: "#FFFFFF", borderRadius: "0px 0px 50px 50px", boxShadow: "0px 4px 4px 0px #00000040"
       }}>
@@ -333,9 +330,7 @@ const HeroSection = () => {
               {/* Headings and Description */}
               <Box textAlign={{ xs: 'center', md: 'left' }} sx={{ position: "relative" }} >
                 <Typography variant={isSmallScreen ? 'h4' : 'h3'} fontWeight="bold"
-                  sx={{ position: 'relative', zIndex: 0 }}
-                  gutterBottom >
-                  Unlock Your Potential Discover
+                  sx={{ position: 'relative', zIndex: 0 }} gutterBottom > Unlock Your Potential Discover
                 </Typography>
                 <Typography variant={isSmallScreen ? 'h5' : 'h3'} fontWeight="bold" color="primary" gutterBottom  >
                   Success Strategies!
