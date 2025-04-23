@@ -302,6 +302,8 @@
 // ----------------------------------------------
 import React from 'react';
 import { Box, Typography, Stack, Container } from '@mui/material';
+import useResponsive from '../../Hooks/useResponsive';
+
 import abilioheader from '../../Assets/Images/abilioheader.png';
 import peoples from '../../Assets/Images/peoples.png';
 import iso from '../../Assets/Images/iso.png';
@@ -310,18 +312,15 @@ import msmi from '../../Assets/Images/msmi.png';
 import otabu from '../../Assets/Images/otabu.png';
 import dot from '../../Assets/Images/dot.png';
 import dot2 from '../../Assets/Images/dot2.png';
-import useResponsive from '../../Hooks/useResponsive';
 import homeAppDevImg from "../../Assets/Images/homeAppDev.png"
 import DoneIcon from '@mui/icons-material/Done';
 import vector from '../../Assets/Images/Vector.png'
-
 
 const HeroSection = () => {
   const { isSmallScreen } = useResponsive();
 
   return (
     <Box>
-
       <Box sx={{display: 'flex', alignItems: 'center',
         //  height: { md: '100vh', xs: 'auto' },
         py: { xs: 4, md: 6 }, backgroundColor: "#FFFFFF", borderRadius: "0px 0px 50px 50px", boxShadow: "0px 4px 4px 0px #00000040"
