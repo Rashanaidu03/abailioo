@@ -1,8 +1,9 @@
 import { createTheme, ThemeProvider } from "@mui/material";
 import "./App.css";
-import React, { useEffect,useState } from "react";
+import React, { useEffect, useState } from "react";
 import PageRoute from "./Routes/PageRoute";
 import { useLocation } from "react-router-dom";
+
 
 const theme = createTheme({
   palette: {
@@ -143,7 +144,8 @@ function App() {
   }, [location]);
   return (
     <ThemeProvider theme={theme}>
-   <PageRoute /> 
+      <PageRoute /> 
+     
     </ThemeProvider>
   )
 }
