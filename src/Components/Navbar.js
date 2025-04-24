@@ -404,52 +404,67 @@ const Navbar = () => {
     ];
 
     const services = useMemo(() => ({
-        'ML & AI Services': [
-            { name: 'Machine Learning Development', link: '/services/ml-ai-services#machine-learning' },
-            { name: 'Predictive Analytics', link: '/services/ml-ai-services#predictive-analytics' },
-            { name: 'Natural Language Processing (NLP)', link: '/services/ml-ai-services#natural-language' },
-            { name: 'Computer Vision Solutions', link: '/services/ml-ai-services#computer-vision' },
-            { name: 'Business Intelligence (BI) & Analytics', link: '/services/ml-ai-services#business-intelligence' },
-        ],
-        'UX & UI Design': [
-            { name: 'Prototypes', link: '/services/ux-ui-design#prototypes' },
-            { name: 'Wireframe Design', link: '/services/ux-ui-design#wireframes' },
-            { name: 'Application Design', link: '/services/ux-ui-design#application-design' },
-            { name: 'Web Design', link: '/services/ux-ui-design#web-appication-design' },
-        ],
-        'Web Design & Development': [
-            { name: 'Angular Development', link: '/services/web-development#angular' },
-            { name: 'React JS Development', link: '/services/web-development#reactjs' },
-            { name: 'Node JS Development', link: '/services/web-development#nodejs' },
-            { name: 'MongoDB Development', link: '/services/web-development#mongodb' },
-            { name: 'PHP Development', link: '/services/web-development#php' },
-        ],
-        'Mobile Application Development': [
-            { name: 'Android Apps Development', link: '/services/mobile-app-development#android' },
-            { name: 'IOS Apps Development', link: '/services/mobile-app-development#ios' },
-            { name: 'Ionic Apps Development', link: '/services/mobile-app-development#ionic' },
-            { name: 'Wearable Apps Development', link: '/services/mobile-app-development#wearable' },
-        ],
-        'Digital Marketing': [
-            { name: 'Search Engine Optimization', link: '/services/digital-marketing-and-seo#seo' },
-            { name: 'Social Media Marketing', link: '/services/digital-marketing-and-seo#smm' },
-            { name: 'Social Media Optimization', link: '/services/digital-marketing-and-seo#smo' },
-            { name: 'Search Engine Marketing', link: '/services/digital-marketing-and-seo#sem' },
-            { name: 'Pay per click', link: '/services/digital-marketing-and-seo#ppc' },
-        ],
-        'SAP Consulting': [
-            { name: 'ABAP Cloud', link: '/services/sap-consulting' },
-            { name: 'ABAP Development Tools (ADT)', link: '/services/sap-consulting' },
-            { name: 'ABAP Managed Database Procedures (AMDP)', link: '/services/sap-consulting' },
-            { name: 'Application Programming Interface (API)', link: '/services/sap-consulting' },
-        ],
-        'IT Resource Expansion': [
-            { name: 'Tailored Solutions', link: '/services/staff-augmentation' },
-            { name: 'Quality Assurance', link: '/services/staff-augmentation' },
-            { name: 'Seamless Integration', link: '/services/staff-augmentation' },
-            { name: 'Scalability', link: '/services/staff-augmentation' },
-            { name: 'Continuous Support', link: '/services/staff-augmentation' },
-        ],
+        'ML & AI Services': {
+            link: "/services/ml-ai-services",
+            items: [
+                { name: 'Machine Learning Development', link: '/services/ml-ai-services#machine-learning' },
+                { name: 'Predictive Analytics', link: '/services/ml-ai-services#predictive-analytics' },
+                { name: 'Natural Language Processing (NLP)', link: '/services/ml-ai-services#natural-language' },
+                { name: 'Computer Vision Solutions', link: '/services/ml-ai-services#computer-vision' },
+                { name: 'Business Intelligence (BI) & Analytics', link: '/services/ml-ai-services#business-intelligence' },
+            ]
+        },
+        'UX & UI Design': {
+            link: "/services/ux-ui-design", items: [
+                { name: 'Prototypes', link: '/services/ux-ui-design#prototypes' },
+                { name: 'Wireframe Design', link: '/services/ux-ui-design#wireframes' },
+                { name: 'Application Design', link: '/services/ux-ui-design#application-design' },
+                { name: 'Web Design', link: '/services/ux-ui-design#web-appication-design' },
+            ]
+        },
+        'Web Design & Development': {
+            link: "/services/web-development", items: [
+                { name: 'Angular Development', link: '/services/web-development#angular' },
+                { name: 'React JS Development', link: '/services/web-development#reactjs' },
+                { name: 'Node JS Development', link: '/services/web-development#nodejs' },
+                { name: 'MongoDB Development', link: '/services/web-development#mongodb' },
+                { name: 'PHP Development', link: '/services/web-development#php' },
+            ]
+        },
+        'Mobile Application Development': {
+            link: "/services/mobile-app-development", items: [
+                { name: 'Android Apps Development', link: '/services/mobile-app-development#android' },
+                { name: 'IOS Apps Development', link: '/services/mobile-app-development#ios' },
+                { name: 'Ionic Apps Development', link: '/services/mobile-app-development#ionic' },
+                { name: 'Wearable Apps Development', link: '/services/mobile-app-development#wearable' },
+            ]
+        },
+        'Digital Marketing': {
+            link: "/services/digital-marketing-and-seo", items: [
+                { name: 'Search Engine Optimization', link: '/services/digital-marketing-and-seo#seo' },
+                { name: 'Social Media Marketing', link: '/services/digital-marketing-and-seo#smm' },
+                { name: 'Social Media Optimization', link: '/services/digital-marketing-and-seo#smo' },
+                { name: 'Search Engine Marketing', link: '/services/digital-marketing-and-seo#sem' },
+                { name: 'Pay per click', link: '/services/digital-marketing-and-seo#ppc' },
+            ]
+        },
+        'SAP Consulting': {
+            link: "/services/sap-consulting", items: [
+                { name: 'ABAP Cloud', link: '/services/sap-consulting' },
+                { name: 'ABAP Development Tools (ADT)', link: '/services/sap-consulting' },
+                { name: 'ABAP Managed Database Procedures (AMDP)', link: '/services/sap-consulting' },
+                { name: 'Application Programming Interface (API)', link: '/services/sap-consulting' },
+            ]
+        },
+        'IT Resource Expansion': {
+            link: "/services/staff-augmentation", items: [
+                { name: 'Tailored Solutions', link: '/services/staff-augmentation' },
+                { name: 'Quality Assurance', link: '/services/staff-augmentation' },
+                { name: 'Seamless Integration', link: '/services/staff-augmentation' },
+                { name: 'Scalability', link: '/services/staff-augmentation' },
+                { name: 'Continuous Support', link: '/services/staff-augmentation' },
+            ]
+        }
 
     }), []);
 
@@ -459,7 +474,7 @@ const Navbar = () => {
 
     const handleMainToggle = (label) => {
         setOpenMain(prev => (prev === label ? null : label));
-        setSelectedCategory(null); 
+        setSelectedCategory(null);
     };
 
     const handleServiceCategoryClick = (category) => {
@@ -476,6 +491,8 @@ const Navbar = () => {
         navigate('/');
         window.location.reload();
     };
+
+
 
 
 
@@ -581,32 +598,13 @@ const Navbar = () => {
                                         gap: 3, overflow: 'auto', maxHeight: '80vh',
                                     }}
                                 >
-
-                                    {/* {Object.keys(services).map((category, idx) => (
-                                        <Box key={idx}>
-                                            <Typography variant="subtitle1" fontWeight="bold" gutterBottom
-                                                onClick={() => handleCloseMenus(services[category][0].link)}
-                                                sx={{ cursor: 'pointer', backgroundColor: "#rgba(231, 238, 245, 0.01)", px: 2 }}
-                                            >{category}
-                                            </Typography>
-                                            {services[category].map((service, idx2) => (
-                                                <Typography key={idx2} variant="body1" onClick={() => handleCloseMenus(service.link)}
-                                                    sx={{
-                                                        py: 0.5, cursor: 'pointer', px: 4,
-                                                        // '&:hover': { color: '#2B58D6E5',backgroundColor: 'lightgrey' } }}
-                                                        '&:hover': { color: '#fff', backgroundColor: '#2B58D6E5' }
-                                                    }}
-                                                >  {service.name}
-                                                </Typography>
-                                            ))}
-                                        </Box>
-                                    ))} */}
                                     {Object.keys(services).map((category, idx) => (
                                         <Box key={idx}>
+                                            {console.log(category.item, "category")}
                                             <Typography
                                                 variant="body2" fontSize="14px"
                                                 fontWeight="500" gutterBottom
-                                                onClick={() => handleCloseMenus(services[category][0].link)}
+                                                onClick={() => handleCloseMenus(services[category]?.link)}
                                                 sx={{
                                                     cursor: 'pointer', backgroundColor: '#f5f6f7', padding: "5px 10px 5px 10px",
 
@@ -623,16 +621,24 @@ const Navbar = () => {
                                             </Typography>
 
 
-                                            {services[category].map((service, idx2) => (
+                                            {services[category]?.items?.map((service, idx2) => (
                                                 <Typography key={idx2} variant="body2" onClick={() => handleCloseMenus(service.link)}
                                                     sx={{
-                                                        py: 0.5, mb: 0, cursor: 'pointer', p: '6px 0px 6px 24px ', color: "#rgba(0, 0, 0, 0.8)",
+                                                        py: 0.5,
+                                                        mb: 0,
+                                                        cursor: 'pointer',
+                                                        p: '6px 0px 6px 24px',
+                                                        color: "rgba(0, 0, 0, 0.8)",
                                                         '&:hover': {
-                                                            color: '#fff', backgroundColor: '#2B58D6E5',
+                                                            color: '#fff',
+                                                            backgroundColor: '#2B58D6E5',
                                                         },
-                                                    }}  > {service.name}
+                                                    }}
+                                                >
+                                                    {service.name}
                                                 </Typography>
                                             ))}
+
                                         </Box>
                                     ))}
 
@@ -652,7 +658,7 @@ const Navbar = () => {
                 <Box sx={{ width: '100%' }} role="presentation"
                     onClick={toggleDrawer(false)} onKeyDown={toggleDrawer(false)}
                 >
-                    <List disablePadding>
+                    <List disablePadding sx={{marginTop:"100px"}}>
                         {deskMenuItems.map((item, index) => (
                             <React.Fragment key={index}>
                                 <ListItemButton disableRipple disableFocusRipple sx={{
@@ -713,7 +719,7 @@ const Navbar = () => {
                                                     </ListItemButton>
                                                     <Collapse in={selectedCategory === category} timeout="auto" unmountOnExit>
                                                         <List component="div" disablePadding sx={{ pl: 4 }}>
-                                                            {services[category].map((service, idx2) => (
+                                                            {services[category].items.map((service, idx2) => (
                                                                 <ListItemButton disableRipple disableFocusRipple key={idx2}
                                                                     onClick={() => handleAndClose(service.link)}
                                                                     sx={{

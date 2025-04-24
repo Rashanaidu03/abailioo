@@ -1,5 +1,6 @@
 import React from 'react';
 import { Box, Container, Typography } from '@mui/material';
+
 import india from '../Assets/Images/india.png';
 import usa from '../Assets/Images/usa.png';
 import useResponsive from '../Hooks/useResponsive';
@@ -8,6 +9,7 @@ const NavbarInfo = () => {
     const { isSmallScreen } = useResponsive();
 
     return (
+
         <Box sx={{ backgroundColor: '#FFA200' }}>
             <Container>
                 <Box sx={{

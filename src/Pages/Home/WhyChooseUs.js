@@ -2,7 +2,7 @@ import { Box, Container, Typography } from '@mui/material'
 import React from 'react'
 // import CheckCircleIcon from '@mui/icons-material/CheckCircle';
 import CheckCircleIcon from '@mui/icons-material/CheckCircle';
-import whyChooseUs from "../../Assets/Images/whychooseus.png"
+import whyChooseUs from "../../Assets/Images/whychouseImag.png"
 import useResponsive from '../../Hooks/useResponsive';
 import CheckIcon from '@mui/icons-material/Check';
 const WhyChooseUs = () => {
@@ -57,6 +57,7 @@ const WhyChooseUs = () => {
                                         alignItems: 'flex-start',
                                         mb: 3,
                                         gap: 2,
+                                        padding:'10px 0px 10px 0px ',
                                         borderRadius: 2,
                                         transition: '0.3s ease',
                                         cursor: 'pointer',
@@ -73,7 +74,7 @@ const WhyChooseUs = () => {
                                             justifyContent: 'center',
                                             alignItems: 'center',
                                             borderRadius: '50%',
-                                            width: isSmallScreen ? '210px' : '156px',
+                                            width: isSmallScreen ? '210px' : '133px',
                                             height: '49px',
                                             textAlign: 'center',
                                             backgroundColor: '#8BE7BF',
