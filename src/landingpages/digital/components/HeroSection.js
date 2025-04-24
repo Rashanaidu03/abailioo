@@ -140,18 +140,17 @@ const HeroSection = () => {
                     <Grid container spacing={3} alignItems="center" flexWrap={isSmallScreen?'wrap':'nowrap'}>
                         {/* Text Section */}
                         <Grid item xs={12} md={7}>
-                            <Typography
+                        <Typography
                                 variant="h1"
                                 sx={{
-                                    fontSize: { xs: 40, md: 42 },
+                                    fontSize: { xs: 40, md: 45   },
                                     lineHeight: { xs: "50px", md: "55px" },
-                                    fontWeight: "800",
-                                    color: "#fff",
-                                    mb: 2.5
+                                    fontWeight: "600",  color: "#fff", mb: 2.5
                                 }}
                             >
-                                Get More Leads & Sales with The Best Digital Marketing Agency in Hyderabad
-                            </Typography>
+                                Enhance your Business Growth with <span style={{color:'#FFA200'}}>
+                                    Top-notch Digital Marketing Solutions
+                                </span> </Typography>
                             <Typography
                                 variant="body2"
                                 sx={{

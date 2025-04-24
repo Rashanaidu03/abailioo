@@ -6,6 +6,7 @@ import useResponsive from '../../Hooks/useResponsive';
 import process from '../../Json/Process';
 import ContactForm from '../../Common/ContactForm';
 import CloseIcon from '@mui/icons-material/Close'; // Import Close Icon
+import { Helmet } from 'react-helmet';
 
 const Service = () => {
   const { isSmallScreen } = useResponsive();
@@ -84,9 +85,29 @@ const Service = () => {
   const closeContactForm = () => {
     setShowContactForm(false);
   };
-
   return (
     <Container>
+
+      <Helmet>
+        {/* Google Tag Manager */}
+        <script>{`
+          (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+          new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+          j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+          'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+          })(window,document,'script','dataLayer','GTM-MCHFP96W');
+        `}</script>
+      </Helmet>
+
+      <noscript>
+        <iframe
+          src="https://www.googletagmanager.com/ns.html?id=GTM-MCHFP96W"
+          height="0"
+          width="0"
+          style={{ display: 'none', visibility: 'hidden' }}
+          title="gtm"
+        ></iframe>
+      </noscript>
       <Box sx={{ paddingY: isSmallScreen ? 0 : 3 }}>
         {filterData.length > 0 ? (
           filterData.map((item, index) => {
@@ -249,7 +270,7 @@ const Service = () => {
               </IconButton>
               <ContactForm />
             </Box>
-        
+
         </Box>
       )} */}
 
@@ -269,8 +290,8 @@ const Service = () => {
             <IconButton onClick={() => setShowContactForm(false)}
               sx={{
                 position: 'absolute', top: "65px",
-                right:  isSmallScreen ? '25px' : 90,
-             
+                right: isSmallScreen ? '25px' : 90,
+
                 backgroundColor: 'transparent', zIndex: 1,
                 '&:hover': { backgroundColor: 'transparent', },
               }}   ><CloseIcon sx={{ color: '#000000' }} />
@@ -288,3 +309,4 @@ const Service = () => {
 };
 
 export default Service;
+

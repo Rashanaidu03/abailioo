@@ -16,6 +16,8 @@ import NavbarInfo from '../Components/NavbarInfo'
 import AppMain from '../landingpages/app/AppMain'
 import DigitalMain from '../landingpages/digital/DigitalMain'
 import WebMain from '../landingpages/web/WebMain'
+import Thankyou from '../landingpages/Thankyou'
+// import WebMain from '../landingpages/web/WebMain'
 
 const PageRoute = () => {
     return (
@@ -46,6 +48,7 @@ const PageRoute = () => {
                 <Route path='/app' element={<AppMain />} />
                 <Route path='/digital' element={<DigitalMain/>}/>
                 <Route path='/web' element={<WebMain />} />
+                <Route path='/thankyou' element={<Thankyou />} />
 
             </Routes>
             <Footer />
