@@ -1,0 +1,74 @@
+import { CssBaseline, ThemeProvider } from '@mui/material';
+import { useEffect } from 'react';
+import AOS from 'aos';
+import 'aos/dist/aos.css';
+import './WebMain.css';
+
+import Clients from './components/Clients';
+import Testimonials from './components/Testimonials';
+import theme from './theme';
+import Footer from './components/Footer';
+import Navbar from './components/Navbar';
+import WhoAreWe from './newcomponents/WhoWeAre';
+import OurServices from './newcomponents/OurServices';
+import Technologies from './newcomponents/Technologies';
+import ContactForm from './newcomponents/ContactForm';
+import HeroSection from './newcomponents/HeroSection';
+import Achievements from './newcomponents/Achievements';
+import Process from './newcomponents/Process';
+import Portfolio from './newcomponents/Portfolio';
+
+// Import Floating Icons
+import WhatsAppIcon from './assets/whatsapp.png'; 
+import call from './assets/call.png';
+import form from './assets/google-forms.png';
+
+function WebMain() {
+  useEffect(() => {
+    AOS.init({ duration: 2000, once: true }); // Initializes AOS with duration and runs only once
+  }, []);
+
+  const scrollToContact = () => {
+    const contactSection = document.getElementById('contact-us');
+    if (contactSection) {
+      contactSection.scrollIntoView({ behavior: 'smooth' });
+    }
+  };
+
+  return (
+    <div className="App">
+      <ThemeProvider theme={theme}>
+        <CssBaseline />
+        <Navbar />
+        <HeroSection data-aos="fade-up" />
+        <WhoAreWe data-aos="fade-up" />
+        <section id="services" data-aos="fade-up"><OurServices /></section>
+        <section id="achievements" data-aos="fade-up"><Achievements /></section>
+        <section id="technologies" data-aos="fade-up"><Technologies /></section>
+        <section id="portfolio" data-aos="fade-up"><Portfolio /></section>
+        <section id="process" data-aos="fade-up"><Process /></section>
+        <section id="clients" data-aos="fade-up"><Clients /></section>
+        <section id="testimonials" data-aos="fade-up"><Testimonials /></section>
+        <section id="contact-us" data-aos="fade-up"><ContactForm /></section>
+        <Footer />
+
+        {/* Floating Contact Icons */}
+        <div className="contact-icons">
+          <a href="tel:+918019120404" className="call-float" target="_blank" rel="noopener noreferrer">
+            <img src={call} alt="Call" className="contact-icon" />
+          </a>
+
+          <a href="https://wa.me/918019120404" className="whatsapp-float" target="_blank" rel="noopener noreferrer">
+            <img src={WhatsAppIcon} alt="WhatsApp" className="contact-icon" />
+          </a>
+
+          <button className="form-float" onClick={scrollToContact}>
+            <img src={form} alt="Contact Form" className="contact-icon" />
+          </button>
+        </div>
+      </ThemeProvider>
+    </div>
+  );
+}
+
+export default WebMain;

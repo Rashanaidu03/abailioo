@@ -1,0 +1,296 @@
+import React, { useRef, useState } from "react";
+import { Box, Button, CircularProgress, Container, Grid, Paper, TextField, Typography } from "@mui/material";
+import bgimg from '../assets/bgImg.jpg';
+import axios from "axios";
+import emailjs from 'emailjs-com'
+import { ToastContainer, toast } from 'react-toastify'; // Import ToastContainer and toast
+import 'react-toastify/dist/ReactToastify.css'; // Import the Toastify CSS
+
+const HeroSection = () => {
+    const nameInputRef = useRef(null);
+    const [formData, setFormData] = useState({
+        name: "",
+        email: "",
+        phone: "",
+        city: "",
+        businessName: "",
+        service: "Web Development",
+        message: ""
+    });
+
+    const [errors, setErrors] = useState({
+        phone: ""
+    });
+
+    const [loading, setLoading] = useState(false);
+
+    const handleGetQuoteClick = () => {
+        if (nameInputRef.current) {
+            nameInputRef.current.focus();
+        }
+    };
+
+    const handleChange = (e) => {
+        setFormData({ ...formData, [e.target.name]: e.target.value });
+        validateField(e.target.name, e.target.value);
+    };
+
+    const validateField = (fieldName, value) => {
+        let error = "";
+        switch (fieldName) {
+            case "phone":
+                if (!/^[6-9]\d{9}$/.test(value)) {
+                    error = "Invalid mobile number. Please enter a 10 digit number starting with 6, 7, 8 or 9.";
+                }
+                break;
+            default:
+                break;
+        }
+        setErrors({ ...errors, [fieldName]: error });
+    };
+
+    const handleSubmit = async (e) => {
+        e.preventDefault();
+        setLoading(true);
+
+        if (errors.phone !== "") {
+            toast.error("Please fix the errors before submitting", {
+                autoClose: 2000,
+            });
+            return;
+        }
+
+        const templateParams = {
+            name: formData.name,
+            email: formData.email,
+            phone: formData.phone,
+            businessName: formData.businessName,
+            service: formData.service,
+            city: formData.city,
+            message: formData.message,
+            // to_email: 'info@abilioit.com'  
+        };
+
+        emailjs.send(
+            "service_lom1qgm",
+            "template_vmkkelj",
+            templateParams,
+            "VW3s37X5rV6mh-cqz"
+        )
+            .then(
+                (response) => {
+                    console.log("Email sent successfully:");
+                },
+                (error) => {
+                    console.log("Error sending email:", error);
+                }
+            );
+        try {
+            const response = await axios.post("https://api.abilioit.com/contact", formData);
+            if (response.data.status) {
+                toast.success("Your message has been received!", {
+                    autoClose: 2000,
+                });
+                setFormData({
+                    name: "",
+                    email: "",
+                    phone: "",
+                    city: "",
+                    businessName: "",
+                    service: "Web Development",
+                    message: ""
+                });
+                window.location.href = '/thankyou.html';
+            }
+        } catch (error) {
+            console.error("Error sending to backend:", error);
+        } finally {
+            setLoading(false)
+        }
+    };
+
+    return (
+        <Box
+            sx={{
+                backgroundImage: `url(${bgimg})`,
+                height: { sm: '100%', xs: '100%', md: '90vh', lg: '90vh' },
+                backgroundSize: "cover",
+                backgroundPosition: "center",
+                display: "flex",
+                alignItems: "center",
+                justifyContent: "center",
+            }}
+        >
+            <Box
+                sx={{
+                    backgroundColor: "rgba(0, 0, 0, 0.8)",
+                    width: "100%",
+                    height: "100%",
+                    display: "flex",
+                    alignItems: "center",
+                    py: { xs: 3, sm: 3 }
+                }}
+            >
+                <Container>
+                    <Grid container spacing={3} alignItems="center">
+                        {/* Text Section */}
+                        <Grid item size={{xs:12, md:7}} textAlign={'left'}>
+                            <Typography
+                                variant="h1"
+                                sx={{
+                                    fontSize: { xs: 40, md: 42 },
+                                    lineHeight: { xs: "50px", md: "55px" },
+                                    fontWeight: "800",
+                                    color: "#fff",
+                                    mb: 2.5
+                                }}
+                            >
+                                Best Website Development Services in Hyderabad
+                            </Typography>
+                            <Typography
+                                variant="body2"
+                                sx={{
+                                    lineHeight: "25px",
+                                    // fontWeight: "600",
+                                    color: "#fff",
+                                }}
+                            >
+                                Abilio IT Solutions is pleased to offer exceptional website development services for businesses in Hyderabad. Our expert team creates high-quality, tailor-made websites that ensure your business has secure and adaptable communication platforms.
+                            </Typography>
+
+                            {/* Points Section */}
+                            <Grid container spacing={2} sx={{ mt: 2, textAlign:'left' }}>
+                                {[
+                                    "Custom Web Development", "Digital Marketing Friendly Sites",
+                                    "Informative Websites", "Lead Generation Friendly",
+                                    "SEO Friendly", "Content & Graphics",
+                                    "Monthly Maintenance"
+                                ].map((point, index) => (
+                                    <Grid item size={{xs:12, md:6}} key={index}>
+                                        <Typography variant="body1" sx={{ color: "#fff", lineHeight: '15px' }}>
+                                            ✔  {point}
+                                        </Typography>
+                                    </Grid>
+                                ))}
+                            </Grid>
+
+                            <Button
+                                variant="contained"
+                                onClick={handleGetQuoteClick}
+                                sx={{
+                                    my: 4,
+                                    borderRadius: "10px",
+                                    fontWeight: "600",
+                                    padding: '10px 20px'
+                                }}
+                            >
+                                Get a Quote
+                            </Button>
+                        </Grid>
+
+                        {/* Form Section */}
+                        <Grid item size={{xs:12, md:5}} sx={{ display: "flex", justifyContent: "center" }}>
+                            <Paper
+                                elevation={3}
+                                sx={{
+                                    p: 4,
+                                    borderRadius: "10px",
+                                    backgroundColor: "white",
+                                    width: "100%"
+                                }}
+                            >
+                                <Typography variant="h6" fontWeight="bold" color="primary.main" gutterBottom>
+                                    Request a Free Consultation
+                                </Typography>
+
+                                <form onSubmit={handleSubmit}>
+                                    <TextField
+                                        inputRef={nameInputRef}
+                                        fullWidth
+                                        label="Name"
+                                        name="name"
+                                        variant="standard"
+                                        required
+                                        value={formData.name}
+                                        onChange={handleChange}
+                                        sx={{ mb: 1 }}
+                                    />
+                                    <TextField
+                                        fullWidth
+                                        label="Email address"
+                                        name="email"
+                                        type="email"
+                                        variant="standard"
+                                        required
+                                        value={formData.email}
+                                        onChange={handleChange}
+                                        sx={{ mb: 1 }}
+                                    />
+                                    <TextField
+                                        fullWidth
+                                        label="Phone"
+                                        name="phone"
+                                        type="number"
+                                        variant="standard"
+                                        required
+                                        value={formData.phone}
+                                        onChange={handleChange}
+                                        error={errors.phone !== ""}
+                                        helperText={errors.phone}
+                                        sx={{ mb: 1 }}
+                                    />
+                                    <TextField
+                                        fullWidth
+                                        label="City Name"
+                                        name="city"
+                                        variant="standard"
+                                        required
+                                        value={formData.city}
+                                        onChange={handleChange}
+                                        sx={{ mb: 1 }}
+                                    />
+                                    <TextField
+                                        fullWidth
+                                        label="Business Name"
+                                        name="businessName"
+                                        variant="standard"
+                                        required
+                                        value={formData.businessName}
+                                        onChange={handleChange}
+                                        sx={{ mb: 1 }}
+                                    />
+                                    <TextField
+                                        fullWidth
+                                        label="Tell us about your requirements"
+                                        name="message"
+                                        multiline
+                                        rows={3}
+                                        variant="standard"
+                                        value={formData.message}
+                                        onChange={handleChange}
+                                        sx={{ mb: 2 }}
+                                    />
+
+                                    <Button
+                                        type="submit"
+                                        variant="contained"
+                                        fullWidth
+                                        sx={{ backgroundColor: "primary.main", color: "white", py: 1 }}
+                                        disabled = {loading}
+                                    >
+                                        {loading ? <CircularProgress/> : "Submit"}
+                                    </Button>
+                                </form>
+                            </Paper>
+                        </Grid>
+                    </Grid>
+                </Container>
+            </Box>
+
+
+            <ToastContainer /> {/* Add ToastContainer to render toast messages */}
+        </Box>
+    );
+};
+
+export default HeroSection;
