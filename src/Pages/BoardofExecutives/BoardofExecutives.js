@@ -52,25 +52,29 @@ const BoardofExecutives = () => {
     const OurExpertsTeam = [
         {
             image: dev,
-            name: "Raghavendra Madhani",
+            // name: "Raghavendra Madhani",
+            name: "Raghavendra M",
             designation: "Full Stack Developer",
            
         },
         {
             image: dev3,
-            name: "Venkataraju Kanakam",
+            // name: "Venkataraju Kanakam",
+            name: "Venkataraju K",
             designation: "MERN Developer",
            
         },
         {
             image: dev2,
-            name: "Vishal Janganapalli",
+            name: "Vishal J",
+            // name: "Vishal Janganapalli",
             designation: "Frontend Developer",
            
         },
         {
             image: dev5,
-            name: "Reshander Padakala",
+            // name: "Reshander Padakala",
+            name: "Reshander P",
             designation: "Jr. Frontend Developer",
           
         },
@@ -163,7 +167,7 @@ const BoardofExecutives = () => {
                     </Box>
                     <Grid container spacing={3}>
                         {OurCEO.map((director, index) => (
-                            <Grid item xs={12} sm={4} key={index} sx={{ border: "1px solid #D9D9D9", padding: "10px", borderRadius: "10px" }}>
+                            <Grid item xs={12} sm={4} key={index} sx={{ padding: "10px", borderRadius: "10px" }}>
                                 <Box>
                                     <img
                                         loading="lazy"
@@ -172,7 +176,7 @@ const BoardofExecutives = () => {
                                         alt={director.name}
                                     />
                                     <Box sx={{ textAlign: "center" }}>
-                                        <Typography variant="h6" component="div">
+                                        <Typography variant="body1" component="div">
                                             {director.name}
                                         </Typography>
                                         <Typography variant="body2" color="text.secondary">
@@ -287,13 +291,13 @@ const BoardofExecutives = () => {
 
                     <Grid container spacing={6}>
                         {OurExpertsTeam.map((director, index) => (
-                            <Grid item xs={12} sm={4} key={index} sx={{ border: "1px solid #D9D9D9", padding: "10px", borderRadius: "10px" }}>
+                            <Grid item xs={12} sm={4} key={index} sx={{  padding: "10px", borderRadius: "10px" }}>
                                 <Box sx={{ textAlign: 'center' }}>
                                     <img loading="lazy" 
                                         height="140"  src={director.image}  alt={director.name}
                                     />
                                     <Box sx={{ textAlign: "center" }}>
-                                        <Typography variant="h6" component="div">  {director.name} </Typography>
+                                        <Typography variant="body1" component="div">  {director.name} </Typography>
                                         <Typography variant="body2" color="text.secondary">  {director.designation}</Typography>
                                         <Typography variant="body2" color="text.secondary"> {director.heading} </Typography>
                                     </Box>
@@ -356,11 +360,11 @@ const BoardofExecutives = () => {
 
                     <Grid container spacing={6}>
                         {BusinessPromoters.map((director, index) => (
-                            <Grid item xs={12} sm={4} key={index} sx={{ border: "1px solid #D9D9D9", padding: "10px", borderRadius: "10px" }}>
+                            <Grid item xs={12} sm={4} key={index} sx={{ padding: "10px", borderRadius: "10px" }}>
                                 <Box>
                                     <img loading="lazy" height="140"  src={director.image} alt={director.name} />
                                     <Box sx={{ textAlign: "center" }}>
-                                        <Typography variant="h6" component="div">  {director.name}  </Typography>
+                                        <Typography variant="body1" component="div">  {director.name}  </Typography>
                                         <Typography variant="body2" color="text.secondary"> {director.designation}</Typography>
                                         <Typography variant="body2" color="text.secondary"> {director.heading} </Typography>
                                     </Box>

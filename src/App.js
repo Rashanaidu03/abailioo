@@ -4,6 +4,7 @@ import React, { useEffect, useState } from "react";
 import PageRoute from "./Routes/PageRoute";
 import { useLocation } from "react-router-dom";
 
+
 const theme = createTheme({
   palette: {
     success: {
