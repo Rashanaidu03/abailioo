@@ -407,7 +407,7 @@ const HeroSection = () => {
                   sx={{
                     position: 'absolute',
                     top: -50,
-                    right: 0,
+                    right: 40,
                     display: isSmallScreen ? 'none' : 'flex',
                     width: isSmallScreen ? 80 : 120,
                     height: isSmallScreen ? 80 : 120,
