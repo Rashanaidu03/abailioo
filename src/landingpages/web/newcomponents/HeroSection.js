@@ -134,18 +134,18 @@ const HeroSection = () => {
                 <Container>
                     <Grid container spacing={3} alignItems="center">
                         {/* Text Section */}
-                        <Grid item size={{xs:12, md:7}} textAlign={'left'}>
+                        <Grid item size={{ xs: 12, md: 7 }} textAlign={'left'}>
                             <Typography
                                 variant="h1"
                                 sx={{
-                                    fontSize: { xs: 40, md: 42 },
+                                    fontSize: { xs: 40, md: 40 },
                                     lineHeight: { xs: "50px", md: "55px" },
-                                    fontWeight: "800",
+                                    fontWeight: "600",
                                     color: "#fff",
                                     mb: 2.5
                                 }}
                             >
-                                Best Website Development Services in Hyderabad
+                                Get Customized, <span style={{ color: '#FFA200' }}>High-Performance Websites</span> at the Best Price.
                             </Typography>
                             <Typography
                                 variant="body2"
@@ -159,14 +159,14 @@ const HeroSection = () => {
                             </Typography>
 
                             {/* Points Section */}
-                            <Grid container spacing={2} sx={{ mt: 2, textAlign:'left' }}>
+                            <Grid container spacing={2} sx={{ mt: 2, textAlign: 'left' }}>
                                 {[
                                     "Custom Web Development", "Digital Marketing Friendly Sites",
                                     "Informative Websites", "Lead Generation Friendly",
                                     "SEO Friendly", "Content & Graphics",
                                     "Monthly Maintenance"
                                 ].map((point, index) => (
-                                    <Grid item size={{xs:12, md:6}} key={index}>
+                                    <Grid item size={{ xs: 12, md: 6 }} key={index}>
                                         <Typography variant="body1" sx={{ color: "#fff", lineHeight: '15px' }}>
                                             ✔  {point}
                                         </Typography>
@@ -189,7 +189,7 @@ const HeroSection = () => {
                         </Grid>
 
                         {/* Form Section */}
-                        <Grid item size={{xs:12, md:5}} sx={{ display: "flex", justifyContent: "center" }}>
+                        <Grid item size={{ xs: 12, md: 5 }} sx={{ display: "flex", justifyContent: "center" }}>
                             <Paper
                                 elevation={3}
                                 sx={{
@@ -276,9 +276,9 @@ const HeroSection = () => {
                                         variant="contained"
                                         fullWidth
                                         sx={{ backgroundColor: "primary.main", color: "white", py: 1 }}
-                                        disabled = {loading}
+                                        disabled={loading}
                                     >
-                                        {loading ? <CircularProgress/> : "Submit"}
+                                        {loading ? <CircularProgress /> : "Submit"}
                                     </Button>
                                 </form>
                             </Paper>

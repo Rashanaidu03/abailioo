@@ -136,17 +136,17 @@ const HeroSection = () => {
                     <Grid container spacing={3} alignItems="center" flexWrap={isSmallScreen ? 'wrap' : 'nowrap'}>
                         {/* Text Section */}
                         <Grid item xs={12} md={7}>
-                            <Typography
-                                variant="h1"
+                        <Typography
+                                variant="h2"
                                 sx={{
-                                    fontSize: { xs: 40, md: 42 },
+                                    fontSize: { xs: 40, md: 40 },
                                     lineHeight: { xs: "50px", md: "55px" },
-                                    fontWeight: "800",
+                                    fontWeight: "600",
                                     color: "#fff",
                                     mb: 2.5
                                 }}
                             >
-                                Leading Mobile App Development Company in Hyderabad
+                               Get customized, <span style={{color:'#FFA200'}}>Android and iOS apps</span> at the best price.
                             </Typography>
                             <Typography
                                 variant="body2"
