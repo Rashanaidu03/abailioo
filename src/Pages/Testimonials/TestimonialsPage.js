@@ -15,6 +15,9 @@ import men from '../../Assets/Images/men.png';
 import girl from '../../Assets/Images/girl.png';
 import women from '../../Assets/Images/women.png';
 import men2 from '../../Assets/Images/men2.png';
+import NavbarInfo from '../../Components/NavbarInfo';
+import Navbar from '../../Components/Navbar';
+import Footer from '../../Components/Footer';
 import { Helmet } from 'react-helmet';
 
 // Testimonials data
@@ -24,21 +27,21 @@ const testimonials = [
     title: "Help us improve our productivity",
     text: "Abilio has changed epargati for the better. Our activities have advanced as a result of their superior IT solutions. Their experience in artificial intelligence, data science, and cybersecurity has strengthened our company's defences.",
     borderColor: "#00C853",
-    image:girl
+    image: girl
   },
   {
     id: 2,
     title: "Transformed our operations",
     text: "Partnering with Abilio helped us streamline key workflows and improved our operational efficiency. The support team is always responsive, and their custom solutions have been a game changer.",
     borderColor: "#FFAB00",
-    image: men 
+    image: men
   },
   {
     id: 3,
     title: "Exceptional service delivery",
     text: "From planning to deployment, Abilio’s team demonstrated professionalism and deep expertise. Their dedication is evident in the quality of their work.",
     borderColor: "#2962FF",
-    image:women
+    image: women
   },
   {
     id: 4,
@@ -50,9 +53,14 @@ const testimonials = [
 ];
 
 const TestimonialsPage = () => {
-  const {isSmallScreen}=useResponsive()
+  const { isSmallScreen } = useResponsive()
   return (
     <>
+
+      <Box sx={{ position: "sticky", top: 0, zIndex: 9999, backgroundColor: "#FFFFFF" }}>
+        <NavbarInfo />
+        <Navbar />
+      </Box>
      <Helmet>
         {/* Google Tag Manager */}
         <script>{`
@@ -85,7 +93,7 @@ const TestimonialsPage = () => {
       <Container sx={{ py: 6 }}>
         <Grid container spacing={4}>
           {testimonials.map((testimonial) => (
-            <Grid item xs={12} size={isSmallScreen?12:6} md={6} lg={4} key={testimonial.id}>
+            <Grid item xs={12} size={isSmallScreen ? 12 : 6} md={6} lg={4} key={testimonial.id}>
               <Card
                 sx={{
                   height: '100%',
@@ -113,6 +121,7 @@ const TestimonialsPage = () => {
           ))}
         </Grid>
       </Container>
+      <Footer />
     </>
   );
 };

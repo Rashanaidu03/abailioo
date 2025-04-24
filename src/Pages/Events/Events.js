@@ -7,6 +7,9 @@ import galleryImg2 from "../../Assets/Images/galleryimage2.png"
 import galleryImg3 from "../../Assets/Images/galleryimage3.png"
 import galleryImg4 from "../../Assets/Images/galleryimage4.png"
 import useResponsive from '../../Hooks/useResponsive'
+import NavbarInfo from '../../Components/NavbarInfo'
+import Navbar from '../../Components/Navbar'
+import Footer from '../../Components/Footer'
 import { Helmet } from 'react-helmet'
 
 const Events = () => {
@@ -16,6 +19,10 @@ const Events = () => {
     const { isSmallScreen, isMediumScreen } = useResponsive()
     return (
         <>
+            <Box sx={{ position: "sticky", top: 0, zIndex: 9999, backgroundColor: "#FFFFFF" }}>
+                <NavbarInfo />
+                <Navbar />
+            </Box>
          <Helmet>
         {/* Google Tag Manager */}
         <script>{`
@@ -40,8 +47,8 @@ const Events = () => {
                 width: "100%"
             }}>
                 <Header
-                    backgroundColor="#2B58D6E5"  backgroundImage={ourevenheadingimg}
-                    title="Our Events"  description="Discover the experiences that bring innovation to life."
+                    backgroundColor="#2B58D6E5" backgroundImage={ourevenheadingimg}
+                    title="Our Events" description="Discover the experiences that bring innovation to life."
                 />
             </Box>
             <Container>
@@ -70,6 +77,7 @@ const Events = () => {
 
                 </Box>
             </Container>
+            <Footer />
         </>
     )
 }

@@ -4,9 +4,11 @@ import axios from "axios";
 import emailjs from 'emailjs-com'
 import { toast } from 'react-toastify'; // Import toast
 import 'react-toastify/dist/ReactToastify.css'; // Import the toast styles
+import { useNavigate } from "react-router-dom";
 
 const ContactForm = () => {
     const nameInputRef = useRef(null);
+    const navigate=useNavigate()
 
     const [formData, setFormData] = useState({
         name: "",
@@ -103,7 +105,8 @@ const ContactForm = () => {
                     service: "Digital Marketing",
                     message: ""
                 });
-                window.location.href = '/thankyou.html';
+                // window.location.href = '/thankyou.html';
+                navigate('/thankyou')
             }
         } catch (error) {
             console.error("Error sending to backend:", error);

@@ -8,6 +8,10 @@ import languages from '../../Assets/Images/launguages.png';
 import visions from '../../Assets/Images/visions.png'
 import values from '../../Assets/Images/values.png'
 import missions from '../../Assets/Images/Missions.png'
+import Footer from '../../Components/Footer';
+import NavbarInfo from '../../Components/NavbarInfo';
+import Navbar from '../../Components/Navbar';
+
 import { Helmet } from 'react-helmet';
 
 const AboutUs = () => {
@@ -110,6 +114,11 @@ const AboutUs = () => {
 
     return (
         <>
+         <Box sx={{ position: "sticky", top: 0, zIndex: 9999, backgroundColor: "#FFFFFF" }}>
+        <NavbarInfo />
+        <Navbar />
+      </Box>
+
          <Helmet>
         {/* Google Tag Manager */}
         <script>{`
@@ -393,6 +402,7 @@ const AboutUs = () => {
                     </Box>
                 </Box >
             </Container >
+            <Footer/>
         </>
     );
 };

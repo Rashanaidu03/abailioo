@@ -31,6 +31,9 @@ import logo24 from '../../Assets/Images/randstad.jpg'
 import logo25 from '../../Assets/Images/exeevo.jpg'
 import logo26 from '../../Assets/Images/Musquare.jpg'
 import logo27 from '../../Assets/Images/datamatics.jpg'
+import NavbarInfo from '../../Components/NavbarInfo';
+import Navbar from '../../Components/Navbar';
+import Footer from '../../Components/Footer';
 import { Helmet } from 'react-helmet';
 
 
@@ -69,6 +72,11 @@ const OurClients = () => {
     const { isSmallScreen } = useResponsive()
     return (
         <>
+         <Box sx={{ position: "sticky", top: 0, zIndex: 9999, backgroundColor: "#FFFFFF" }}>
+                <NavbarInfo />
+                <Navbar />
+              </Box>
+
          <Helmet>
                 {/* Google Tag Manager */}
                 <script>{`
@@ -152,6 +160,7 @@ const OurClients = () => {
                     </Grid>
                 </Box>
             </Container>
+            <Footer/>
         </>
 
 

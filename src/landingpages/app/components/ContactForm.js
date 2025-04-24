@@ -5,10 +5,12 @@ import emailjs from 'emailjs-com'
 import { toast } from 'react-toastify'; // Import toast
 import 'react-toastify/dist/ReactToastify.css'; // Import the toast styles
 import useResponsive from "../../../Hooks/useResponsive";
+import { useNavigate } from "react-router-dom";
 
 const ContactForm = () => {
     const nameInputRef = useRef(null);
 const {isSmallScreen} = useResponsive()
+const navigate=useNavigate()
     const [formData, setFormData] = useState({
         name: "",
         email: "",
@@ -104,7 +106,8 @@ const {isSmallScreen} = useResponsive()
                     service: "App Development",
                     message: ""
                 });
-                window.location.href = '/thankyou.html';
+                // window.location.href = '/thankyou.html';
+                navigate("/thankyou")
             }
         } catch (error) {
             console.error("Error sending to backend:", error);

@@ -47,11 +47,3 @@ html {
 }
 
 
-body {
-  overflow: scroll;
-  scrollbar-width: none !important; /* Firefox */
-}
-
-body::-webkit-scrollbar {
-  display: none !important; /* Chrome, Safari */
-}

@@ -10,6 +10,9 @@ import governament from "../../Assets/Images/governament.png"
 import eCommerers from "../../Assets/Images/e-commers.png"
 import conference from "../../Assets/Images/conference.png"
 import useResponsive from '../../Hooks/useResponsive'
+import NavbarInfo from '../../Components/NavbarInfo'
+import Navbar from '../../Components/Navbar'
+import Footer from '../../Components/Footer'
 import { Helmet } from 'react-helmet'
 
 const DomainExpertise = () => {
@@ -68,6 +71,10 @@ const DomainExpertise = () => {
     const { isSmallScreen, isMediumScreen } = useResponsive()
     return (
         <>
+            <Box sx={{ position: "sticky", top: 0, zIndex: 9999, backgroundColor: "#FFFFFF" }}>
+                <NavbarInfo />
+                <Navbar />
+            </Box>
          <Helmet>
         {/* Google Tag Manager */}
         <script>{`
@@ -151,6 +158,7 @@ const DomainExpertise = () => {
                     </Box>
                 </Box>
             </Container>
+            <Footer />
         </>
     )
 }

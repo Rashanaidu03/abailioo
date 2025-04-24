@@ -10,6 +10,9 @@ import dev3 from "../../Assets/Images/dev3.png"
 import dev4 from "../../Assets/Images/dev4.png"
 import dev5 from "../../Assets/Images/dev5.png"
 import dev6 from "../../Assets/Images/dev6.png"
+import NavbarInfo from '../../Components/NavbarInfo'
+import Navbar from '../../Components/Navbar'
+import Footer from '../../Components/Footer'
 import { Helmet } from 'react-helmet'
 
 const BoardofExecutives = () => {
@@ -148,6 +151,11 @@ const BoardofExecutives = () => {
 
     return (
         <>
+         <Box sx={{ position: "sticky", top: 0, zIndex: 9999, backgroundColor: "#FFFFFF" }}>
+                <NavbarInfo />
+                <Navbar />
+              </Box>
+
          <Helmet>
                 {/* Google Tag Manager */}
                 <script>{`
@@ -439,6 +447,7 @@ const BoardofExecutives = () => {
                     </Grid>
                 </Box> */}
             </Container>
+            <Footer/>
         </>
     )
 }

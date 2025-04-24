@@ -22,12 +22,6 @@ import Thankyou from '../landingpages/Thankyou'
 const PageRoute = () => {
     return (
         <Box>
-            <Box sx={{ position: "sticky", top: 0, zIndex: 9999, backgroundColor: "#FFFFFF" }}>
-                <NavbarInfo />
-                <Navbar />
-            </Box>
-
-
             <Routes>
                 <Route path="/" element={<Home />} />
                 <Route path='/services/ml-ai-services' element={<Service />} />
@@ -51,7 +45,7 @@ const PageRoute = () => {
                 <Route path='/thankyou' element={<Thankyou />} />
 
             </Routes>
-            <Footer />
+            
         </Box>
     )
 }
