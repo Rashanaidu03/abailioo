@@ -95,7 +95,7 @@ const Footer = () => {
       <Container>
         <Grid container spacing={4} alignItems="flex-start">
           {/* Logo & Social Media */}
-          <Grid item xs={12} sm={6} md={3}>
+          <Grid item size={{xs:12, sm:6, md:3}}>
             <a href="https://abilioit.com/">
             <img
               src={footerLogo}
@@ -104,7 +104,7 @@ const Footer = () => {
               
             />
             </a>
-            <Box mt={1} display="flex" gap={1}>
+            <Box mt={1} display="flex" gap={1} justifyContent={'center'}>
               <FacebookIcon sx={{ cursor: "pointer" }} />
               <InstagramIcon sx={{ cursor: "pointer" }} />
               <LinkedInIcon sx={{ cursor: "pointer" }} />
@@ -112,55 +112,55 @@ const Footer = () => {
           </Grid>
 
           {/* Our Company */}
-          <Grid item xs={12} sm={6} md={3}>
-            <Typography variant="h6" fontWeight={400} gutterBottom mb={2}>
+          <Grid item size={{xs:12, sm:6, md:3}} sx={{color: "white", textAlign:'left'}}>
+            <Typography variant="h6" sx={{color: "white"}} fontWeight={400} gutterBottom mb={2}>
               Our Company
             </Typography>
-            <Typography mb={1} fontSize={"13px"}>
+            <Typography mb={1} fontSize={"13px"} sx={{color: "white"}}>
               Services
             </Typography>
-            <Typography mb={1} fontSize={"13px"}>
+            <Typography mb={1} fontSize={"13px"} sx={{color: "white"}}>
               About us
             </Typography>
-            <Typography mb={1} fontSize={"13px"}>
+            <Typography mb={1} fontSize={"13px"} sx={{color: "white"}}>
               Careers
             </Typography>
-            <Typography mb={1} fontSize={"13px"}>
+            <Typography mb={1} fontSize={"13px"} sx={{color: "white"}}>
               Portfolio
             </Typography>
-            <Typography mb={1} fontSize={"13px"}>
+            <Typography mb={1} fontSize={"13px"} sx={{color: "white"}}>
               Customer Stories
             </Typography>
           </Grid>
 
           {/* Services */}
-          <Grid item xs={12} sm={6} md={3}>
-            <Typography variant="h6" fontWeight={400} gutterBottom mb={2}>
+          <Grid item xs={12} sm={6} md={3} sx={{textAlign:'left'}}>
+            <Typography variant="h6" fontWeight={400} gutterBottom mb={2} sx={{color: "white"}}>
               Services
             </Typography>
-            <Typography fontSize={"13px"} mb={1}>
+            <Typography fontSize={"13px"} mb={1} sx={{color: "white"}}>
               Business Website Development
             </Typography>
-            <Typography fontSize={"13px"} mb={1}>
+            <Typography fontSize={"13px"} mb={1} sx={{color: "white"}}>
               Ecommerce Website Development
             </Typography>
-            <Typography fontSize={"13px"} mb={1}>
+            <Typography fontSize={"13px"} mb={1} sx={{color: "white"}}>
               Product Development
             </Typography>
-            <Typography fontSize={"13px"} mb={1}>
+            <Typography fontSize={"13px"} mb={1} sx={{color: "white"}}>
               Educational Website Development
             </Typography>
-            <Typography fontSize={"13px"} mb={1}>
+            <Typography fontSize={"13px"} mb={1} sx={{color: "white"}}>
               Real Estate Website Development
             </Typography>
-            <Typography fontSize={"13px"} mb={1}>
+            <Typography fontSize={"13px"} mb={1} sx={{color: "white"}}>
               Outsourcing Services
             </Typography>
           </Grid>
 
           {/* Certified */}
           <Grid item xs={12} sm={6} md={3}>
-            <Typography variant="h6" fontWeight={400} gutterBottom mb={2}>
+            <Typography variant="h6" fontWeight={400} gutterBottom mb={2} sx={{color: "white"}}>
               Certified
             </Typography>
             <Box display="flex" justifyContent="flex-start" gap={3} flexWrap="wrap">

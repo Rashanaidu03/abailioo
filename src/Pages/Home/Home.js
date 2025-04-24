@@ -113,6 +113,9 @@ import popupImg from '../../Assets/Images/popupbackground.png';
 import Clients from './Clients';
 import ContactForm from '../../Common/ContactForm';
 import useResponsive from '../../Hooks/useResponsive';
+import NavbarInfo from '../../Components/NavbarInfo';
+import Navbar from '../../Components/Navbar';
+import Footer from '../../Components/Footer';
 
 const Home = () => {
     const [open, setOpen] = useState(false);
@@ -134,11 +137,16 @@ const Home = () => {
 
     return (
         <Box>
+             <Box sx={{ position: "sticky", top: 0, zIndex: 9999, backgroundColor: "#FFFFFF" }}>
+                <NavbarInfo />
+                <Navbar />
+            </Box>
             <HeroSection />
             <HoverRotateIcons />
             <WhyChooseUs />
             <Testimonial />
             <Clients />
+            <Footer />
 
             <Modal open={open} onClose={() => setOpen(false)} closeAfterTransition
                 aria-labelledby="popup-modal" aria-describedby="popup-modal-description"

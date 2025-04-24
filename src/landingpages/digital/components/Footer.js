@@ -14,12 +14,12 @@ const Footer = () => {
             <Container>
                 <Grid container spacing={4} alignItems="flex-start">
                     {/* Logo & Social Media */}
-                    <Grid item xs={12} sm={6} md={3}>
+                    <Grid item size={{xs:12, sm:6, md:3}}>
                         <a href='https://abilioit.com'>
                             <img loading="lazy" src={footerLogo}  alt="Company Logo"
                                 style={{ width: "100px", marginBottom: "10px" }}
                             /></a>
-                        <Box mt={1} display="flex" gap={1}>
+                        <Box mt={1} display="flex" gap={1} >
                             <FacebookIcon sx={{ cursor: "pointer" }} />
                             <InstagramIcon sx={{ cursor: "pointer" }} />
                             <LinkedInIcon sx={{ cursor: "pointer" }} />
@@ -27,53 +27,53 @@ const Footer = () => {
                     </Grid>
 
                     {/* Our Company */}
-                    <Grid item xs={12} sm={6} md={3}>
+                    <Grid  item size={{xs:12, sm:6, md:3}}>
                         <Typography variant="h6" fontWeight={400} gutterBottom mb={2}>
                             Our Company
                         </Typography>
-                        <Typography mb={1} fontSize={"13px"}>
+                        <Typography mb={1} fontSize={"13px"} color={'white'}>
                             Services
                         </Typography>
-                        <Typography mb={1} fontSize={"13px"}>
+                        <Typography mb={1} fontSize={"13px"} color={'white'}>
                             About us
                         </Typography>
-                        <Typography mb={1} fontSize={"13px"}>
+                        <Typography mb={1} fontSize={"13px"} color={'white'}>
                             Careers
                         </Typography>
-                        <Typography mb={1} fontSize={"13px"}>
+                        <Typography mb={1} fontSize={"13px"} color={'white'}>
                             Portfolio
                         </Typography>
-                        <Typography mb={1} fontSize={"13px"}>
+                        <Typography mb={1} fontSize={"13px"} color={'white'}>
                             Customer Stories
                         </Typography>
                     </Grid>
 
                     {/* Services */}
-                    <Grid item xs={12} sm={6} md={3}>
+                    <Grid item size={{xs:12, sm:6, md:3}}>
                         <Typography variant="h6" fontWeight={400} gutterBottom mb={2}>
                             Services
                         </Typography>
-                        <Typography fontSize={"13px"} mb={1}>
+                        <Typography fontSize={"13px"} mb={1} color={'white'}>
                             Search Engine Optimization (SEO)
                         </Typography>
-                        <Typography fontSize={"13px"} mb={1}>
+                        <Typography fontSize={"13px"} mb={1} color={'white'}>
                             Technical SEO and Local SEO       </Typography>
-                        <Typography fontSize={"13px"} mb={1}>
+                        <Typography fontSize={"13px"} mb={1} color={'white'}>
                             Google Ads            </Typography>
-                        <Typography fontSize={"13px"} mb={1}>
+                        <Typography fontSize={"13px"} mb={1} color={'white'}>
                             Web Design and Development            </Typography>
-                        <Typography fontSize={"13px"} mb={1}>
+                        <Typography fontSize={"13px"} mb={1} color={'white'}>
                             E-commerce Web Design            </Typography>
-                        <Typography fontSize={"13px"} mb={1}>
+                        <Typography fontSize={"13px"} mb={1} color={'white'}>
                             WhatsApp Marketing            </Typography>
-                        <Typography fontSize={"13px"} mb={1}>
+                        <Typography fontSize={"13px"} mb={1} color={'white'}>
                             Email Marketing            </Typography>
-                        <Typography fontSize={"13px"} mb={1}>
+                        <Typography fontSize={"13px"} mb={1} color={'white'}>
                             Influencer Marketing        </Typography>
                     </Grid>
 
                     {/* Certified */}
-                    <Grid item xs={12} sm={6} md={3}>
+                    <Grid item size={{xs:12, sm:6, md:3}}>
                         <Typography variant="h6" fontWeight={400} gutterBottom mb={2}>
                             Certified
                         </Typography>

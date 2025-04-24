@@ -31,6 +31,9 @@ import logo24 from '../../Assets/Images/randstad.jpg'
 import logo25 from '../../Assets/Images/exeevo.jpg'
 import logo26 from '../../Assets/Images/Musquare.jpg'
 import logo27 from '../../Assets/Images/datamatics.jpg'
+import NavbarInfo from '../../Components/NavbarInfo';
+import Navbar from '../../Components/Navbar';
+import Footer from '../../Components/Footer';
 
 
 
@@ -68,6 +71,10 @@ const OurClients = () => {
     const { isSmallScreen } = useResponsive()
     return (
         <>
+         <Box sx={{ position: "sticky", top: 0, zIndex: 9999, backgroundColor: "#FFFFFF" }}>
+                <NavbarInfo />
+                <Navbar />
+              </Box>
             <Box>
                 <Header
                  backgroundColor='linear-gradient(90deg, rgba(43, 88, 214, 0.9) 0%, rgba(0, 16,20, 0.9) 100%)'
@@ -131,6 +138,7 @@ const OurClients = () => {
                     </Grid>
                 </Box>
             </Container>
+            <Footer/>
         </>
 
 

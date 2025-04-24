@@ -7,6 +7,9 @@ import contactImg from '../../Assets/Images/contactImg.png';
 import Header from '../../Common/Header';
 import useResponsive from '../../Hooks/useResponsive';
 import ContactForm from '../../Common/ContactForm';
+import NavbarInfo from '../../Components/NavbarInfo';
+import Navbar from '../../Components/Navbar';
+import Footer from '../../Components/Footer';
 
 const locationsData = [
     {
@@ -43,65 +46,74 @@ const ContactUs = () => {
     const [selectedId, setSelectedId] = useState(locationsData[0].id);
     const { isSmallScreen } = useResponsive();
     return (
-        <Box sx={{ py: 5 }}>
-            <Header
-                backgroundColor='linear-gradient(90deg, rgba(20, 108, 69, 0.9) 0%, rgba(38, 210, 135, 0.9) 100%)'
-                backgroundImage={contactImg} title="Contact"
-                description="While we're good with our services, there are simpler ways for us to get in touch and answer your questions."
-            />
 
-            <Container>
-                <Typography variant="h3" fontWeight="bold" mb={2} mt={4}>
-                    <span style={{ textDecoration: 'underline', textDecorationColor: '#FF8900' }}>Contact</span> Info
-                </Typography>
+        <>
+            <Box sx={{ position: "sticky", top: 0, zIndex: 9999, backgroundColor: "#FFFFFF" }}>
+                <NavbarInfo />
+                <Navbar />
+            </Box>
 
-                <Box sx={{ display: 'flex', flexDirection: { xs: 'column', md: 'row' }, gap: 4 }}>
-                    <Box sx={{ flex: 2, minHeight: '450px' }}>
-                        <iframe
-                            src={selectedMapUrl}
-                            width="100%"
-                            height={isSmallScreen ? '450px' : '100%'}
-                            style={{ border: 'none' }}
-                            allowFullScreen=""
-                            loading="lazy"
-                            referrerPolicy="no-referrer-when-downgrade"
-                        ></iframe>
+            <Box sx={{ py: 5 }}>
+                <Header
+                    backgroundColor='linear-gradient(90deg, rgba(20, 108, 69, 0.9) 0%, rgba(38, 210, 135, 0.9) 100%)'
+                    backgroundImage={contactImg} title="Contact"
+                    description="While we're good with our services, there are simpler ways for us to get in touch and answer your questions."
+                />
+
+                <Container>
+                    <Typography variant="h3" fontWeight="bold" mb={2} mt={4}>
+                        <span style={{ textDecoration: 'underline', textDecorationColor: '#FF8900' }}>Contact</span> Info
+                    </Typography>
+
+                    <Box sx={{ display: 'flex', flexDirection: { xs: 'column', md: 'row' }, gap: 4 }}>
+                        <Box sx={{ flex: 2, minHeight: '450px' }}>
+                            <iframe
+                                src={selectedMapUrl}
+                                width="100%"
+                                height={isSmallScreen ? '450px' : '100%'}
+                                style={{ border: 'none' }}
+                                allowFullScreen=""
+                                loading="lazy"
+                                referrerPolicy="no-referrer-when-downgrade"
+                            ></iframe>
+                        </Box>
+
+                        <Box sx={{ flex: 1 }}>
+                            {locationsData.map((location) => (
+                                <Box
+                                    key={location.id}
+                                    onClick={() => {
+                                        setSelectedMapUrl(location.mapUrl);
+                                        setSelectedId(location.id);
+                                    }}
+                                    sx={{
+                                        backgroundColor: location.id === selectedId ? '#e0fff5' : '#fff',
+                                        borderRadius: 2, p: 2, mb: 1,
+                                        cursor: 'pointer', border: '1px solid lightgrey', transition: 'background-color 0.3s',
+                                    }}
+                                >
+                                    <Typography variant="h6" fontWeight="bold" gutterBottom>{location.name}</Typography>
+                                    <Box sx={{ display: 'flex', gap: 1, mb: 1 }}>
+                                        <RoomIcon fontSize="small" />
+                                        <Typography>{location.address}</Typography>
+                                    </Box>
+                                    <Box sx={{ display: 'flex', gap: 1, mb: 1 }}>
+                                        <MailOutlineIcon fontSize="small" />
+                                        <Typography>{location.email}</Typography>
+                                    </Box>
+                                    <Box sx={{ display: 'flex', gap: 1 }}>
+                                        <PhoneIcon fontSize="small" />
+                                        <Typography>{location.phone}</Typography>
+                                    </Box>
+                                </Box>
+                            ))}
+                        </Box>
                     </Box>
-
-                    <Box sx={{ flex: 1 }}>
-                        {locationsData.map((location) => (
-                            <Box
-                                key={location.id}
-                                onClick={() => {
-                                    setSelectedMapUrl(location.mapUrl);
-                                    setSelectedId(location.id);
-                                }}
-                                sx={{
-                                    backgroundColor: location.id === selectedId ? '#e0fff5' : '#fff',
-                                    borderRadius: 2, p: 2, mb: 1,
-                                    cursor: 'pointer', border: '1px solid lightgrey', transition: 'background-color 0.3s',
-                                }}
-                            >
-                                <Typography variant="h6" fontWeight="bold" gutterBottom>{location.name}</Typography>
-                                <Box sx={{ display: 'flex', gap: 1, mb: 1 }}>
-                                    <RoomIcon fontSize="small" />
-                                    <Typography>{location.address}</Typography>
-                                </Box>
-                                <Box sx={{ display: 'flex', gap: 1, mb: 1 }}>
-                                    <MailOutlineIcon fontSize="small" />
-                                    <Typography>{location.email}</Typography>
-                                </Box>
-                                <Box sx={{ display: 'flex', gap: 1 }}>
-                                    <PhoneIcon fontSize="small" />
-                                    <Typography>{location.phone}</Typography>
-                                </Box>
-                            </Box>
-                        ))}
-                    </Box>
-                </Box>
-                <ContactForm />
-            </Container>
-        </Box>
+                    <ContactForm />
+                </Container>
+            </Box>
+            <Footer />
+        </>
     );
 };
 
