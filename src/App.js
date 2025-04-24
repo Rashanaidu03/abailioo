@@ -144,8 +144,7 @@ function App() {
   }, [location]);
   return (
     <ThemeProvider theme={theme}>
-      <PageRoute /> 
-     
+      <PageRoute />
     </ThemeProvider>
   )
 }

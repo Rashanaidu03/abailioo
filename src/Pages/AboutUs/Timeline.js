@@ -93,7 +93,7 @@ const Timeline = ({ isSmallScreen }) => {
   };
 
   useEffect(() => {
-    handleScroll(); // Initialize on mount
+    handleScroll(); 
     window.addEventListener('scroll', handleScroll);
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);

@@ -13,6 +13,9 @@ import OurClients from '../Pages/Clients/OurClients'
 import ContactUs from '../Pages/ContactUs/ContactUs'
 import TestimonialsPage from '../Pages/Testimonials/TestimonialsPage'
 import NavbarInfo from '../Components/NavbarInfo'
+import AppMain from '../landingpages/app/AppMain'
+import DigitalMain from '../landingpages/digital/DigitalMain'
+import WebMain from '../landingpages/web/WebMain'
 
 const PageRoute = () => {
     return (
@@ -40,6 +43,10 @@ const PageRoute = () => {
                 <Route path='/our-clients' element={<OurClients />} />
                 <Route path='/contact-us' element={<ContactUs />} />
                 <Route path='/testimonials' element={<TestimonialsPage />} />
+                <Route path='/app' element={<AppMain />} />
+                <Route path='/digital' element={<DigitalMain/>}/>
+                <Route path='/web' element={<WebMain />} />
+
             </Routes>
             <Footer />
         </Box>

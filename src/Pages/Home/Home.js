@@ -142,14 +142,14 @@ const Home = () => {
 
             <Modal open={open} onClose={() => setOpen(false)} closeAfterTransition
                 aria-labelledby="popup-modal" aria-describedby="popup-modal-description"
-                sx={{ display: 'flex', alignItems: 'center', justifyContent: 'center', }}
+                sx={{ display: 'flex', alignItems: 'center', justifyContent: 'center',marginTop:"40px" }}
             >
                 <Box position="relative" bgcolor="transparent" width="95%"
                     maxWidth="800px" maxHeight="85vh" outline="none" p={2}
                 >
                     <IconButton onClick={() => setOpen(false)}
                         sx={{
-                              position: 'absolute', top: showImagePopup ? 8 : 65 , 
+                              position: 'absolute', top: showImagePopup ? "100px" : 65 , 
                                right: showImagePopup ? 8 : isSmallScreen ? '25px': 90,
                             backgroundColor: 'transparent', zIndex: 1,
                             '&:hover': {  backgroundColor: 'transparent',  },

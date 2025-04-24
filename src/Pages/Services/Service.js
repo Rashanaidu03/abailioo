@@ -1,4 +1,4 @@
-import { Box, Typography, Paper, Container, useTheme, IconButton } from '@mui/material';
+import { Box, Typography, Paper, Container, useTheme, IconButton, Grid, Modal } from '@mui/material';
 import React, { useRef, useState, useEffect } from 'react';
 import Data from '../../Json/Data';
 import { useLocation } from 'react-router-dom';
@@ -18,7 +18,7 @@ const Service = () => {
   const [showContactForm, setShowContactForm] = useState(false);
 
   const filterData = Data.filter((val) => val.slugName === location.pathname);
-  console.log(filterData,"filedta")
+  console.log(filterData, "filedta")
   const filteredProcess = process.filter((val) => val.slugName === location.pathname);
 
   const handleScroll = () => {
@@ -40,31 +40,31 @@ const Service = () => {
   useEffect(() => {
     window.addEventListener('scroll', handleScroll);
     handleScroll();
-  
+
     const timer = setTimeout(() => {
       setShowContactForm(true);
     }, 2000);
-  
+
     // Scroll to section ID if hash exists
     if (location.hash) {
       const targetId = location.hash.replace('#', '');
       const targetElement = document.getElementById(targetId);
       if (targetElement) {
         setTimeout(() => {
-          const yOffset = -100; 
+          const yOffset = -100;
           const yPosition = targetElement.getBoundingClientRect().top + window.pageYOffset + yOffset;
           window.scrollTo({ top: yPosition, behavior: 'smooth' });
-        }, 100); 
+        }, 100);
       }
     }
-  
+
     return () => {
       window.removeEventListener('scroll', handleScroll);
       clearTimeout(timer);
     };
   }, [location]);
-  
-  
+
+
 
   // useEffect(() => {
   //   window.addEventListener('scroll', handleScroll);
@@ -111,7 +111,7 @@ const Service = () => {
                   </Box>
                 )}
 
-                <Box  sx={{ flex: 1.1, paddingLeft: isSmallScreen ? 0 : 2, width: { xs: '100%', md: 'auto' } }}>
+                <Box sx={{ flex: 1.1, paddingLeft: isSmallScreen ? 0 : 2, width: { xs: '100%', md: 'auto' } }}>
                   <Typography
                     variant="h5"
                     sx={{
@@ -211,7 +211,7 @@ const Service = () => {
         </Box>
       )}
 
-      {showContactForm && (
+      {/* {showContactForm && (
         <Box
           sx={{
             position: 'fixed',
@@ -226,31 +226,63 @@ const Service = () => {
             // zIndex: 9999,
           }}
         >
-          <Box
-            sx={{
-              // backgroundColor: 'white',
-              // padding: 4,
-              borderRadius: 2,
-              // width: '80%',
-              boxShadow: 'none',
-              position: 'relative',
-            }}
-          >
-            <IconButton
+            <Box
               sx={{
-                position: 'absolute',
-                top: '50px !important',
-                right: 10,
-                color: 'grey.700',
+                // backgroundColor: 'white',
+                // padding: 4,
+                borderRadius: 2,
+                // width: '80%',
+                boxShadow: 'none',
+                position: 'relative',
               }}
-              onClick={closeContactForm}
             >
-              <CloseIcon />
-            </IconButton>
-            <ContactForm />
-          </Box>
+              <IconButton
+                sx={{
+                  position: 'absolute',
+                  top: '50px !important',
+                  right: 10,
+                  color: 'grey.700',
+                }}
+                onClick={closeContactForm}
+              >
+                <CloseIcon />
+              </IconButton>
+              <ContactForm />
+            </Box>
+        
         </Box>
-      )}
+      )} */}
+
+      <Modal open={showContactForm} onClose={() => setShowContactForm(false)} closeAfterTransition
+        aria-labelledby="popup-modal" aria-describedby="popup-modal-description"
+        sx={{ marginTop: '30px' }}
+      >
+        <Grid
+          container
+          justifyContent="center"
+          alignItems="center"
+          sx={{ height: "100vh" }}
+        >
+          <Box position="relative" bgcolor="transparent" width="95%"
+            maxWidth="800px" maxHeight="85vh" outline="none" p={2}
+          >
+            <IconButton onClick={() => setShowContactForm(false)}
+              sx={{
+                position: 'absolute', top: "65px",
+                right:  isSmallScreen ? '25px' : 90,
+             
+                backgroundColor: 'transparent', zIndex: 1,
+                '&:hover': { backgroundColor: 'transparent', },
+              }}   ><CloseIcon sx={{ color: '#000000' }} />
+            </IconButton>
+
+
+            <ContactForm />
+
+          </Box>
+
+        </Grid>
+      </Modal>
     </Container>
   );
 };
