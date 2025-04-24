@@ -320,8 +320,8 @@ const HeroSection = () => {
   return (
     <Box>
       <Box sx={{  display: 'flex', alignItems: 'center',
-        //  height: { md: '100vh', xs: 'auto' },
-        py: { xs: 4, md: 6 }, backgroundColor: "#FFFFFF", borderRadius: "0px 0px 50px 50px", boxShadow: "0px 4px 4px 0px #00000040"
+        py: { xs: 4, md: 6 }, backgroundColor: "#FFFFFF",
+        //  borderRadius: "0px 0px 50px 50px", boxShadow: "0px 4px 4px 0px #00000040"
       }}>
         <Container maxWidth="lg">
           <Box display="flex" justifyContent="space-between" flexWrap="wrap" alignItems="center" >
@@ -374,7 +374,7 @@ const HeroSection = () => {
               </Stack>
 
 
-              <Typography variant="h5" fontWeight="bold"> 7 Years Of Experience </Typography>
+              <Typography variant="h5" fontWeight="bold"> 7+ Years Of Experience </Typography>
             </Box>
 
 
@@ -408,7 +408,7 @@ const HeroSection = () => {
             App Development Company in Hyderabad
           </Typography>
           <Typography variant="h6" sx={{ mb: 4, textAlign: 'center' }}>
-            For over 7 years, we've fueled the growth of our clients and partners by combining strategic insight with cutting-edge technology.                        </Typography>
+            For over 7+ years, we've fueled the growth of our clients and partners by combining strategic insight with cutting-edge technology.                        </Typography>
 
           <Box sx={{ display: 'flex', flexDirection: { xs: 'column', md: 'row' }, alignItems: 'center', justifyContent: 'space-between' }}>
             {/* Left Text Column */}
