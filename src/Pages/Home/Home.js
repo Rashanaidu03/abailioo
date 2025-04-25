@@ -37,7 +37,7 @@ const Home = () => {
         <>
         <Box>
             <Box
-                sx={{ position: "sticky", top: 0, zIndex: showImagePopup ? 1 : open ? 1 : 9999, backgroundColor: "#FFFFFF" }}
+                sx={{ position: "sticky", top: 0, zIndex: showImagePopup ? 1 : open ? 1:isSmallScreen? 9999 : 9999, backgroundColor: "#FFFFFF" }}
             >
                 <NavbarInfo />
                 <Navbar />

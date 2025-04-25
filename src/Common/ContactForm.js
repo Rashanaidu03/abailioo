@@ -233,7 +233,7 @@ const ContactForm = () => {
         if (!formData.email.trim() || !emailRegex.test(formData.email)) tempErrors.email = true;
         if (!formData.phone.trim() || formData.phone.length < 10) tempErrors.phone = true;
         if (!formData.subject.trim()) tempErrors.subject = true;
-        if (!formData.message.trim()) tempErrors.message = true;
+        if (!formData.service.trim()) tempErrors.service = true;
 
         setErrors(tempErrors);
         return Object.keys(tempErrors).length === 0;
