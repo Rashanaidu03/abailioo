@@ -107,7 +107,7 @@ const Testimonals = () => {
                                     border: '1px solid lightgrey'
                                 }}
                             >
-                                <img
+                                <img loading='lazy' 
                                     src={testimonial.logo}
                                     alt={`${testimonial.title} logo`}
                                     style={{

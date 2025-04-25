@@ -51,7 +51,7 @@ const Clients = () => {
             {new Array(10).fill(img1).map((src, index) => (
               <Box
                 key={index}
-                component="img"
+                component="img" loading='lazy' 
                 src={src}
                 alt={`img-${index}`}
                 sx={{ width: "auto", height: 60, objectFit: "cover", mx: 1 }}

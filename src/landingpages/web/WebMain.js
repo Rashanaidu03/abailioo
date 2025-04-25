@@ -76,15 +76,15 @@ function WebMain() {
         {/* Floating Contact Icons */}
         <div className="contact-icons">
           <a href="tel:+918019120404" className="call-float" target="_blank" rel="noopener noreferrer">
-            <img src={call} alt="Call" className="contact-icon" />
+            <img src={call} alt="Call" className="contact-icon" loading='lazy'  />
           </a>
 
           <a href="https://wa.me/918019120404" className="whatsapp-float" target="_blank" rel="noopener noreferrer">
-            <img src={WhatsAppIcon} alt="WhatsApp" className="contact-icon" />
+            <img src={WhatsAppIcon} alt="WhatsApp" className="contact-icon" loading='lazy' />
           </a>
 
           <button className="form-float" onClick={scrollToContact}>
-            <img src={form} alt="Contact Form" className="contact-icon" />
+            <img src={form} alt="Contact Form" className="contact-icon" loading='lazy' />
           </button>
         </div>
       </ThemeProvider>

@@ -125,7 +125,7 @@ function Thankyou() {
       <Container>
         <div className="container">
           <div className="img-logo">
-            <img src={abiliologo} alt="Abilio Logo" />
+            <img loading='lazy' src={abiliologo} alt="Abilio Logo" />
           </div>
           <h1>Thank you for reaching out to us!</h1>
           <p>We’ve received your details, and our team will contact you soon.</p>

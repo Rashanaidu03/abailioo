@@ -108,7 +108,7 @@ const Testimonals = () => {
                                 }}
                             >
                                 <img
-                                    src={testimonial.logo}
+                                    src={testimonial.logo}loading='lazy' 
                                     alt={`${testimonial.title} logo`}
                                     style={{
                                         maxHeight: "50px",

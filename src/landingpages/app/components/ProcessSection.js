@@ -63,7 +63,7 @@ const ProcessSection = () => {
                             justifyContent: "center",
                         }}
                     >
-                        <img
+                        <img loading='lazy' 
                             src={processImage}
                             alt="Process"
                             style={{

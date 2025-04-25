@@ -304,7 +304,7 @@ import useResponsive from '../../../Hooks/useResponsive';
 import bgRight from '../../../Assets/Images/abiliobg.png';
 
 
-const HeaderSection = () => {
+const HeroSection = () => {
     const { isSmallScreen } = useResponsive();
 
     const navItems = [
@@ -437,4 +437,4 @@ const HeaderSection = () => {
     );
 };
 
-export default HeaderSection;
+export default HeroSection;

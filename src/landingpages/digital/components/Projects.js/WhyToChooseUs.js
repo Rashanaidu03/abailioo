@@ -67,7 +67,7 @@ const WhyToChooseUs = () => {
                                 },
                             }
                         }}>
-                            <Typography >
+                            <Typography  >
                                 {feature.icon}
                             </Typography>
                             <Box>
