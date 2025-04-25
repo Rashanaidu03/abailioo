@@ -57,20 +57,20 @@ const WhoAreWe = () => {
                         Who are we
                     </Typography>
                     <Typography variant="body1" sx={{ mt: 2, color: "text.secondary" }}>
-                        In today's fast-paced digital landscape, an <strong>online presence</strong> is
-                        essential for every business to thrive. <strong>Digital marketing</strong> has become
+                        In today's fast-paced digital landscape, an online presence is
+                        essential for every business to thrive. Digital marketing has become
                         the go-to strategy for companies to compete and succeed in the marketplace. At{" "}
-                        <strong>Abilio IT Solutions</strong>, we believe that every business, whether small
-                        or large, must establish a strong <strong>online presence</strong>. That’s why we
-                        offer a comprehensive range of <strong>digital marketing services</strong> designed
+                        Abilio IT Solutions, we believe that every business, whether small
+                        or large, must establish a strong online presence. That’s why we
+                        offer a comprehensive range of digital marketing services designed
                         to empower businesses from all industries to achieve online success.
                     </Typography>
                     <Typography variant="body1" sx={{ mt: 2, color: "text.secondary" }}>
                         Our approach focuses on creating strategies tailored to your unique{" "}
-                        <strong>business goals</strong> and <strong>target audience</strong>. Whether you're
-                        a <strong>startup</strong> or an established organization, our methods ensure your{" "}
-                        <strong>brand</strong> reaches the right audience, stands out boldly, and achieves
-                        measurable <strong>success</strong>.
+                        business goals and target audience. Whether you're
+                        a startup or an established organization, our methods ensure your{" "}
+                        brand reaches the right audience, stands out boldly, and achieves
+                        measurable success.
                     </Typography>
                 </Grid>
             </Grid>
@@ -79,22 +79,22 @@ const WhoAreWe = () => {
             <Grid container spacing={4} alignItems="center" sx={{ mt: 6 }}>
                 <Grid item size={{xs:12, md:7}} data-aos="fade-up" data-aos-duration="2000">
                     <Typography variant="body1" sx={{ color: "text.primary" }}>
-                        <strong>Digital marketing</strong> refers to any promotional activity that leverages
+                        Digital marketing refers to any promotional activity that leverages
                         electronic mediums or the internet. Businesses utilize digital channels to connect
-                        with current or potential customers via <strong>search engines</strong>,{" "}
-                        <strong>social media</strong>, <strong>email</strong>, or their <strong>websites</strong>.
-                        Unlike traditional marketing methods such as <strong>print</strong>,{" "}
-                        <strong>radio</strong>, or <strong>television</strong>, online marketing is{" "}
-                        <strong>targeted</strong>, <strong>measurable</strong>, and <strong>interactive</strong>.
+                        with current or potential customers via search engines,{" "}
+                        social media, email, or their websites.
+                        Unlike traditional marketing methods such as print,{" "}
+                        radio, or television, online marketing is{" "}
+                        targeted, measurable, and interactive.
                     </Typography>
                     <Typography variant="body1" sx={{ mt: 2, color: "text.primary" }}>
-                        At its core, <strong>digital marketing</strong> is about using online tools and
-                        strategies to enhance <strong>brand visibility</strong>, promote{" "}
-                        <strong>products</strong> or <strong>services</strong>, and increase{" "}
-                        <strong>sales</strong>. It enables you to reach customers where they spend their
-                        time: <strong>online</strong>. By providing valuable <strong>content</strong> and{" "}
-                        <strong>experiences</strong>, businesses can foster <strong>engagement</strong> and
-                        build lasting <strong>customer loyalty</strong>. <strong>Abilio IT Solutions</strong>{" "}
+                        At its core, digital marketing is about using online tools and
+                        strategies to enhance brand visibility, promote{" "}
+                        products or services, and increase{" "}
+                        sales. It enables you to reach customers where they spend their
+                        time: online. By providing valuable content and{" "}
+                        experiences, businesses can foster engagement and
+                        build lasting customer loyalty. Abilio IT Solutions{" "}
                         harnesses these strategies to help your business grow and succeed in the digital
                         landscape.
                     </Typography>
