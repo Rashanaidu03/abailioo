@@ -39,13 +39,12 @@ const PageRoute = () => {
                 <Route path='/our-clients' element={<OurClients />} />
                 <Route path='/contact-us' element={<ContactUs />} />
                 <Route path='/testimonials' element={<TestimonialsPage />} />
-                <Route path='/app' element={<AppMain />} />
-                <Route path='/digital' element={<DigitalMain/>}/>
-                <Route path='/web' element={<WebMain />} />
+                <Route path='/application-development-services' element={<AppMain />} />
+                <Route path='/digital-marketing-services' element={<DigitalMain />} />
+                <Route path='/website-development-services' element={<WebMain />} />
                 <Route path='/thankyou' element={<Thankyou />} />
-
             </Routes>
-            
+
         </Box>
     )
 }
