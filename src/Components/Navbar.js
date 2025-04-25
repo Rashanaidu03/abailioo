@@ -27,9 +27,9 @@ const Navbar = () => {
     const closeTimeout = useRef(null);
 
     const toggleDrawer = (open) => () => {
-        if (!drawerOpen) {  
+        if (!drawerOpen) {
             setDrawerOpen(open);
-        }else{
+        } else {
             setDrawerOpen(false)
         }
     };
@@ -205,9 +205,21 @@ const Navbar = () => {
                                         '&:hover': {
                                             color: '#2B58D6E5',
                                         },
+                                        '&:hover .arrow-icon': {
+                                            transform: 'rotate(180deg)',
+                                            color: '#2B58D6E5',
+                                        },
                                     }}
                                 >
-                                    {item.label} {item.subItems && <KeyboardArrowDownIcon fontSize="small" />}
+                                    {item.label} {item.subItems && (
+                                        <KeyboardArrowDownIcon
+                                            fontSize="small"
+                                            className="arrow-icon"
+                                            sx={{
+                                                transition: 'transform 0.1s ease, color 0.1s ease',
+                                            }}
+                                        />
+                                    )}
                                 </Box>
                             ))}
 
@@ -223,7 +235,7 @@ const Navbar = () => {
                                         }, 200);
                                     }}
                                     sx={{
-                                        position: 'absolute', top: '100%', left: '5%',
+                                        position: 'absolute', top: '100%', left: '11%',
                                         mt: 1, zIndex: 999, minWidth: 150,
                                     }}
                                 >
@@ -315,7 +327,7 @@ const Navbar = () => {
                 <Box sx={{ width: '100%' }} role="presentation"
                     onClick={toggleDrawer(false)} onKeyDown={toggleDrawer(false)}
                 >
-                    <List disablePadding sx={{marginTop:"100px"}}>
+                    <List disablePadding sx={{ marginTop: "100px" }}>
                         {deskMenuItems.map((item, index) => (
                             <React.Fragment key={index}>
                                 <ListItemButton disableRipple disableFocusRipple sx={{
