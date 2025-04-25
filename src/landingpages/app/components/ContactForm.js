@@ -9,8 +9,8 @@ import { useNavigate } from "react-router-dom";
 
 const ContactForm = () => {
     const nameInputRef = useRef(null);
-const {isSmallScreen} = useResponsive()
-const navigate=useNavigate()
+    const { isSmallScreen } = useResponsive()
+    const navigate = useNavigate()
     const [formData, setFormData] = useState({
         name: "",
         email: "",
@@ -53,7 +53,6 @@ const navigate=useNavigate()
 
     const handleSubmit = async (e) => {
         e.preventDefault();
-        setLoading(true)
 
         if (errors.phone !== "") {
             toast.error("Please fix the errors before submitting", {
@@ -61,6 +60,9 @@ const navigate=useNavigate()
             });
             return;
         }
+
+        setLoading(true)
+
 
         const templateParams = {
             from_name: formData.name,
@@ -89,7 +91,7 @@ const navigate=useNavigate()
 
         try {
             const response = await axios.post("https://api.abilioit.com/contact", formData);
-            if (response.data.status) {
+            if (response.data.status === true) {
 
                 // Display success toast message
                 toast.success("Your message has been sent successfully!", {
@@ -111,7 +113,7 @@ const navigate=useNavigate()
             }
         } catch (error) {
             console.error("Error sending to backend:", error);
-        }finally{
+        } finally {
             setLoading(false)
         }
     };
@@ -119,9 +121,9 @@ const navigate=useNavigate()
     return (
         <Container sx={{ py: 8 }}>
             <Box sx={{ display: "flex", justifyContent: "space-between" }}>
-                <Grid container sx={{ bgcolor: "#fff", p: 1, borderRadius: 2, display:'flex',justifyContent:'space-evenly', alignItems:'center' }}>
+                <Grid container sx={{ bgcolor: "#fff", p: 1, borderRadius: 2, display: 'flex', justifyContent: 'space-evenly', alignItems: 'center' }}>
                     {/* Left Section */}
-                    <Grid item xs={12} md={5} width={ isSmallScreen ? '100%' : '49%'} >
+                    <Grid item xs={12} md={5} width={isSmallScreen ? '100%' : '49%'} >
                         <Typography variant="h4" fontWeight={600} sx={{ color: 'primary.main' }}>
                             Request a Quote
                         </Typography>
@@ -200,14 +202,14 @@ const navigate=useNavigate()
                                 </Grid>
                                 <Grid item xs={12} width={'100%'}>
                                     <TextField
-                                        fullWidth required multiline rows={4} placeholder="Write Your Message" name="message"
+                                        fullWidth multiline rows={4} placeholder="Write Your Message" name="message"
                                         value={formData.message} onChange={handleChange}
                                         variant="outlined" InputProps={{ style: { backgroundColor: "#fff" } }}
                                     />
                                 </Grid>
                                 <Grid item xs={12}>
                                     <Button type="submit" variant="contained" disabled={loading} sx={{ bgcolor: "primary.main", color: "#ffffff" }}>
-                                        {loading ? <CircularProgress/> : "Get Quote"}
+                                        {loading ? <CircularProgress /> : "Get Quote"}
                                     </Button>
                                 </Grid>
                             </Grid>

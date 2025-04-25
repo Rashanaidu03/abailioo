@@ -8,7 +8,7 @@ import { useNavigate } from "react-router-dom";
 
 const ContactForm = () => {
     const nameInputRef = useRef(null);
-    const navigate=useNavigate()
+    const navigate = useNavigate()
 
     const [formData, setFormData] = useState({
         name: "",
@@ -52,7 +52,6 @@ const ContactForm = () => {
 
     const handleSubmit = async (e) => {
         e.preventDefault();
-        setLoading(true)
 
         if (errors.phone !== "") {
             toast.error("Please fix the errors before submitting", {
@@ -60,6 +59,7 @@ const ContactForm = () => {
             });
             return;
         }
+        setLoading(true)
 
         const templateParams = {
             from_name: formData.name,
@@ -88,7 +88,7 @@ const ContactForm = () => {
 
         try {
             const response = await axios.post("https://api.abilioit.com/contact", formData);
-            if (response.data.status) {
+            if (response.data.status === true) {
 
                 // Display success toast message
                 toast.success("Your message has been sent successfully!", {
@@ -120,7 +120,7 @@ const ContactForm = () => {
             <Box sx={{ display: "flex", justifyContent: "space-between" }}>
                 <Grid container spacing={4} sx={{ bgcolor: "#fff", p: 1, borderRadius: 2 }}>
                     {/* Left Section */}
-                    <Grid item size={{xs:12, md:5}}>
+                    <Grid item size={{ xs: 12, md: 5 }}>
                         <Typography variant="h4" fontWeight={600} sx={{ color: 'primary.main' }}>
                             Request a Quote
                         </Typography>
@@ -157,24 +157,24 @@ const ContactForm = () => {
                         </Typography>
                     </Grid>
                     {/* Right Section */}
-                    <Grid item size={{xs:12, md:7}}>
+                    <Grid item size={{ xs: 12, md: 7 }}>
                         <form onSubmit={handleSubmit}>
                             <Grid container spacing={2} sx={{ bgcolor: '#F7F5F0', p: 2, borderRadius: 2 }}>
-                                <Grid item size={{xs:12, md:6}}>
+                                <Grid item size={{ xs: 12, md: 6 }}>
                                     <TextField
                                         fullWidth required placeholder="Your Name" name="name" value={formData.name}
                                         onChange={handleChange} inputRef={nameInputRef}
                                         variant="outlined" InputProps={{ style: { backgroundColor: "#fff", height: '50px' } }}
                                     />
                                 </Grid>
-                                <Grid item size={{xs:12, md:6}}>
+                                <Grid item size={{ xs: 12, md: 6 }}>
                                     <TextField
                                         fullWidth required placeholder="Email Address" name="email" value={formData.email}
                                         onChange={handleChange} type="email"
                                         variant="outlined" InputProps={{ style: { backgroundColor: "#fff", height: '50px' } }}
                                     />
                                 </Grid>
-                                <Grid item size={{xs:12, md:6}}>
+                                <Grid item size={{ xs: 12, md: 6 }}>
                                     <TextField
                                         fullWidth required placeholder="Mobile Number" name="phone" value={formData.phone}
                                         onChange={handleChange} type="tel"
@@ -183,30 +183,30 @@ const ContactForm = () => {
                                         helperText={errors.phone}
                                     />
                                 </Grid>
-                                <Grid item size={{xs:12, md:6}}>
+                                <Grid item size={{ xs: 12, md: 6 }}>
                                     <TextField
                                         fullWidth required placeholder="Business Name" name="businessName" value={formData.businessName}
                                         onChange={handleChange}
                                         variant="outlined" InputProps={{ style: { backgroundColor: "#fff", height: '50px' } }}
                                     />
                                 </Grid>
-                                <Grid item size={{xs:12, md:6}}>
+                                <Grid item size={{ xs: 12, md: 6 }}>
                                     <TextField
                                         fullWidth required placeholder="City" name="city" value={formData.city}
                                         onChange={handleChange}
                                         variant="outlined" InputProps={{ style: { backgroundColor: "#fff", height: '50px' } }}
                                     />
                                 </Grid>
-                                <Grid item size={{xs:12}}>
+                                <Grid item size={{ xs: 12 }}>
                                     <TextField
-                                        fullWidth required multiline rows={4} placeholder="Write Your Message" name="message"
+                                        fullWidth  multiline rows={4} placeholder="Write Your Message" name="message"
                                         value={formData.message} onChange={handleChange}
                                         variant="outlined" InputProps={{ style: { backgroundColor: "#fff" } }}
                                     />
                                 </Grid>
-                                <Grid item size={{xs:12}}>
+                                <Grid item size={{ xs: 12 }}>
                                     <Button type="submit" variant="contained" disabled={loading} sx={{ bgcolor: "primary.main", color: "#ffffff" }}>
-                                        {loading ? <CircularProgress/> : "Get Quote"}
+                                        {loading ? <CircularProgress /> : "Get Quote"}
                                     </Button>
                                 </Grid>
                             </Grid>
