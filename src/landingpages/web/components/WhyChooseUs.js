@@ -52,9 +52,7 @@ const WhyChooseUs = () => {
                             sx={{ width: { xs: "100%", sm: "100%" } }}
                         >
 
-                            <img
-                                src={chooseus}
-                                alt="Team Collaboration"
+                            <img loading='lazy'  src={chooseus} alt="Team Collaboration"
                                 style={{
                                     width: "100%",
                                     maxWidth: "450px",

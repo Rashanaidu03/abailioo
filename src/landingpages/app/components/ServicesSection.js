@@ -113,7 +113,7 @@ const ServicesSection = () => {
                                 }
                             }}
                         >
-                            <Box component="img" src={service.image} alt={service.name} sx={{ width: 50, height: 50, mb: 2, textAlign: 'left' }} />
+                            <Box component="img" loading='lazy'  src={service.image} alt={service.name} sx={{ width: 50, height: 50, mb: 2, textAlign: 'left' }} />
                             <Typography variant="h6" color="primary.main" width={'100%'} >
                                 {service.title}
                             </Typography>

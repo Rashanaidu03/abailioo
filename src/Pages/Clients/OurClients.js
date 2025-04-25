@@ -45,7 +45,7 @@ const logos = [
     { name: 'Persistent', file: logo4 },
     { name: 'Intelliswift', file: logo5 },
     { name: 'Procorp Systems', file: logo6 },
-    { name: 'Stellargs Global ', file: logo22 },
+    { name: 'Stellargs', file: logo22 },
     { name: 'Sevaki', file: logo7 },
     { name: 'Techniverse Software', file: logo8 },
     { name: 'CVR News', file: logo9 },

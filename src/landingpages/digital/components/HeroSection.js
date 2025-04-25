@@ -325,9 +325,7 @@ const navItems = [
                             position: 'relative'
                         }}
                     >
-                        <Box
-                            component="img"
-                            src={bgRight}
+                        <Box loading='lazy' component="img" src={bgRight}
                             alt="Background Right"
                             sx={{
                                 position: 'absolute',

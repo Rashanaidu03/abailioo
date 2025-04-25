@@ -59,42 +59,37 @@ const Footer = () => {
     const navigate = useNavigate()
     const { isSmallScreen } = useResponsive()
 
-    const [viewCount, setViewCount] = useState(0);
+    // const [viewCount, setViewCount] = useState(0);
 
-    useEffect(() => {
-        // Dynamically add the external script to the document
-        const script = document.createElement("script");
-        script.src = "https://counter.websiteout.com/js/22/0/0/0";
-        script.type = "text/javascript";
-        script.async = true;
-        document.body.appendChild(script);
+    // useEffect(() => {
+    //     const script = document.createElement("script");
+    //     script.src = "https://counter.websiteout.com/js/22/0/0/0";
+    //     script.type = "text/javascript";
+    //     script.async = true;
+    //     document.body.appendChild(script);
 
-        // Once the script is loaded, check for the count in the DOM
-        script.onload = () => {
-            // Attempt to access the counter value from the page
-            const counterElement = document.querySelector("#website-counter");
-            if (counterElement) {
-                const countText = counterElement.textContent || counterElement.innerText;
-                const parsedCount = parseInt(countText.replace(/\D/g, '')); // Extract only the numeric value
-                setViewCount(parsedCount);
-            }
-        };
+    //     script.onload = () => {
+    //         const counterElement = document.querySelector("#website-counter");
+    //         if (counterElement) {
+    //             const countText = counterElement.textContent || counterElement.innerText;
+    //             const parsedCount = parseInt(countText.replace(/\D/g, '')); // Extract only the numeric value
+    //             setViewCount(parsedCount);
+    //         }
+    //     };
 
-        // Cleanup by removing the script when the component unmounts
-        return () => {
-            document.body.removeChild(script);
-        };
-    }, []);
+    //     return () => {
+    //         document.body.removeChild(script);
+    //     };
+    // }, []);
 
-    // Format the count to ensure it’s 6 digits (e.g., 201804 becomes 0201804)
-    const paddedCount = viewCount.toString().padStart(3, "0");
+    // const paddedCount = viewCount.toString().padStart(3, "0");
 
 
     return (
         <>
             <CallbackBanner />
             <FooterContainer>
-                <Grid container spacing={2}>
+                <Grid container spacing={6}>
                     {/* Certifications */}
                     <Grid item xs={12} sm={6} md={2} sx={{ width: { xs: '100%', md: '20%' } }}>
                         <Typography variant="h6" sx={{ fontWeight: 'bold' }} gutterBottom>
@@ -206,9 +201,9 @@ const Footer = () => {
                                 <InstagramIcon sx={{ color: 'white' }} />
                             </IconButton>
 
-                            <IconButton component="a" href="https://www.threads.net/@abilio_it_solutions" target="_blank" rel="noopener noreferrer">
+                            {/* <IconButton component="a" href="https://www.threads.net/@abilio_it_solutions" target="_blank" rel="noopener noreferrer">
                                 <XIcon sx={{ color: 'white' }} />
-                            </IconButton>
+                            </IconButton> */}
 
                             <IconButton component="a" href="https://www.linkedin.com/company/abilioit-solutions/" target="_blank" rel="noopener noreferrer">
                                 <LinkedInIcon sx={{ color: 'white' }} />
@@ -227,15 +222,15 @@ const Footer = () => {
                             <img loading="lazy" src={appstore} alt="App Store" width="30" />
                         </Box>
 
-                        <Typography variant="body1" sx={{ color: '#f5f5f5', mb: 2 }} gutterBottom>VIEWS</Typography>
-                        <Box
+                        {/* <Typography variant="body1" sx={{ color: '#f5f5f5', mb: 2 }} gutterBottom>VIEWS</Typography> */}
+                        {/* <Box
                             display="flex" justifyContent={{ xs: 'flex-start', md: 'flex-start' }}
                             alignItems="center" sx={{ mt: 2 }}
                         >
                             {paddedCount.split("").map((digit, index) => (
                                 <Typography key={index} sx={digitStyle}> {digit} </Typography>
                             ))}
-                        </Box>
+                        </Box> */}
 
 
                     </Grid>

@@ -18,7 +18,7 @@ const Footer = () => {
           <a href="https://abilioit.com/">
             <img
               src={footerLogo}
-              alt="Company Logo"
+              alt="Company Logo" loading='lazy' 
               style={{ width: "100px", marginBottom: "10px" }}
               
             />
@@ -83,9 +83,9 @@ const Footer = () => {
               Certified
             </Typography>
             <Box display="flex" justifyContent="flex-start" gap={3} flexWrap="wrap">
-              <img src={footerLogo1} alt="ISO" style={{ width: "70px" }} />
-              <img src={footerLogo2} alt="Certification" style={{ width: "70px" }} />
-              <img src={footerLogo3} alt="EGAC" style={{ width: "70px" }} />
+              <img loading='lazy'  src={footerLogo1} alt="ISO" style={{ width: "70px" }} />
+              <img loading='lazy'  src={footerLogo2} alt="Certification" style={{ width: "70px" }} />
+              <img loading='lazy'  src={footerLogo3} alt="EGAC" style={{ width: "70px" }} />
             </Box>
           </Grid>
         </Grid>

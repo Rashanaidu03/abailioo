@@ -33,7 +33,7 @@ const Navbar = () => {
       <Toolbar sx={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
         {/* Logo */}
         <a href="https://abilioit.com/" target="_blank">
-          <Box component="img" src={logo} alt="Abilio Logo" sx={{ height: 40 }} />
+          <Box component="img" loading='lazy' src={logo} alt="Abilio Logo" sx={{ height: 40 }} />
 
         </a>
 
@@ -63,7 +63,7 @@ const Navbar = () => {
         {/* Drawer for Mobile Navigation */}
         <Drawer anchor="left" open={drawerOpen} onClose={toggleDrawer(false)}>
           <a href="https://abilioit.com/" target="_blank">
-            <Box component="img" src={logo} alt="Abilio Logo" sx={{ height: 40, margin: "20px 16px" }} />
+            <Box component="img" loading='lazy'  src={logo} alt="Abilio Logo" sx={{ height: 40, margin: "20px 16px" }} />
           </a>
           <Box sx={{ width: 250, padding: "16px" }}>
             <List>

@@ -53,7 +53,7 @@ const Clients = () => {
                 key={index}
                 component="img"
                 src={src}
-                alt={`img-${index}`}
+                alt={`img-${index}`} loading='lazy' 
                 sx={{ width: "auto", height: 60, objectFit: "cover", mx: 1 }}
               />
             ))}

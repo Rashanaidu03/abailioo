@@ -49,7 +49,7 @@ const Clients = () => {
         >
           <Box sx={{ display: "flex", animation: "scroll 115s linear infinite" }}>
             {new Array(10).fill(img1).map((src, index) => (
-              <Box
+              <Box loading='lazy' 
                 key={index}
                 component="img"
                 src={src}

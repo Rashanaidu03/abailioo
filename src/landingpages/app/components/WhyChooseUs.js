@@ -79,7 +79,7 @@ const WhyChooseUs = () => {
                                 "&:hover": { transform: "scale(1.02)", },
                             }}
                         >
-                            <img src={item.icon} width={50} />
+                            <img loading='lazy'  src={item.icon} width={50} />
                             {/* <CardContent sx={{ p: 0 }}> */}
                             <Typography variant="body1" fontWeight="500">
                                 {item.text}

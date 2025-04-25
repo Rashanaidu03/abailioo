@@ -311,7 +311,7 @@ const navItems = [
 ]
 
 
-const HeaderSection = () => {
+const HeroSection = () => {
     const { isSmallScreen } = useResponsive();
 
     return (
@@ -338,8 +338,8 @@ const HeaderSection = () => {
                         }}
                     >
                         <Box
-                            component="img"
-                            src={bgRight}
+                            component="img" 
+                            src={bgRight} loading='lazy' 
                             alt="Background Right"
                             sx={{
                                 position: 'absolute',
@@ -367,7 +367,7 @@ const HeaderSection = () => {
                                 sx={{
                                     fontWeight: 800,
                                     color: '#FFA500',
-                                    mb: 2,
+                                    mb: 2,fontSize:isSmallScreen?'28px':'auto'
                                 }}
                             >
                                 Custom-Built. Optimized.Scalable                            </Typography>
@@ -409,4 +409,4 @@ const HeaderSection = () => {
     );
 };
 
-export default HeaderSection;
+export default HeroSection;

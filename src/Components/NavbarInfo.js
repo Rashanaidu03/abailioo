@@ -17,11 +17,11 @@ const NavbarInfo = () => {
                     alignItems: 'center', paddingY: 1, gap: 4, fontSize: '14px', flexWrap: 'wrap',
                 }} >
                     <Box sx={{ display: 'flex', alignItems: 'center', gap: 1 }}>
-                        <img src={india} height={25} width={35} alt='Indian' />
+                        <img loading='lazy' src={india} height={25} width={35} alt='Indian' />
                         <Typography component="span" color='#4263eb' fontWeight='bold'>040-40261333</Typography>
                     </Box>
                     <Box sx={{ display: 'flex', alignItems: 'center', gap: 1 }}>
-                        <img src={usa} height={25} width={35} alt='USA' />
+                        <img loading='lazy' src={usa} height={25} width={35} alt='USA' />
                         <Typography component="span"  fontWeight='bold' color='#4263eb'>+44-77362092</Typography>
                     </Box>
                 </Box>
