@@ -90,7 +90,7 @@ const Service = () => {
   };
   return (
     <>
-      <Box sx={{ position: "sticky", top: 0, backgroundColor: "#FFFFFF" }}>
+      <Box sx={{ position: "sticky", top: 0,zIndex:isSmallScreen?9999:0, backgroundColor: "#FFFFFF" }}>
         <NavbarInfo />
         <Navbar />
       </Box>
