@@ -19,7 +19,8 @@ const HeroSection = () => {
 
   return (
     <Box>
-      <Box sx={{  display: 'flex', alignItems: 'center',
+      <Box sx={{
+        display: 'flex', alignItems: 'center',
         py: { xs: 4, md: 6 }, backgroundColor: "#FFFFFF",
         //  borderRadius: "0px 0px 50px 50px", boxShadow: "0px 4px 4px 0px #00000040"
       }}>
@@ -48,7 +49,7 @@ const HeroSection = () => {
               <Stack direction={{ xs: 'column', sm: 'row' }}
                 spacing={2} alignItems="center" justifyContent={{ xs: 'center', md: 'flex-start' }} sx={{ mb: 4 }}
               >
-                <img loading='lazy'  src={peoples} alt="people" height={isSmallScreen ? 40 : 60}
+                <img loading='lazy' src={peoples} alt="people" height={isSmallScreen ? 40 : 60}
                   style={{ marginBottom: isSmallScreen ? 8 : 0 }}
                 />
                 <Typography variant="body1" textAlign={{ xs: 'center', sm: 'left' }}>
@@ -67,10 +68,10 @@ const HeroSection = () => {
                 spacing={{ xs: 2, sm: 4 }} justifyContent="flex-start"
                 alignItems={{ xs: 'flex-start', sm: 'center' }} mb={4}
               >
-                <img loading='lazy'  src={iso} alt="cert1" height={80} width={80} />
-                <img loading='lazy'  src={startupind} alt="cert2" height={80} width={80} />
-                <img loading='lazy'  src={msmi} alt="cert3" height={80} width={80} />
-                <img loading='lazy'  src={otabu} alt="cert4" height={80} width={80} />
+                <img loading='lazy' src={iso} alt="cert1" height={80} width={80} />
+                <img loading='lazy' src={startupind} alt="cert2" height={80} width={80} />
+                <img loading='lazy' src={msmi} alt="cert3" height={80} width={80} />
+                <img loading='lazy' src={otabu} alt="cert4" height={80} width={80} />
               </Stack>
 
 
@@ -92,7 +93,7 @@ const HeroSection = () => {
                 backgroundSize: isSmallScreen ? '80px, 80px' : '200px, 200px',
               }}
             >
-              <img loading='lazy'  src={abilioheader} alt="Abilio Header"
+              <img loading='lazy' src={abilioheader} alt="Abilio Header"
                 style={{ height: isSmallScreen ? 280 : 450, width: isSmallScreen ? 280 : 450, }}
               />
             </Box>
@@ -102,9 +103,9 @@ const HeroSection = () => {
           </Box>
         </Container>
       </Box>
-      <Box sx={{ pt: 17, pb: "50px", marginTop: "-50px", zIndex: "1000px" }}>
+      <Box sx={{ pt: isSmallScreen ? 2 : 17, pb: "50px", marginTop: "-50px", zIndex: "1000px" }}>
         <Container>
-          <Typography variant="h2" sx={{ fontWeight: 'bold', mb: 1, textAlign: 'center', fontSize: '40px' }}>
+          <Typography variant="h2" sx={{ fontWeight: 'bold', mb: 1, textAlign: 'center', fontSize: isSmallScreen ? '29px' : '40px' }}>
             App Development Company in Hyderabad
           </Typography>
           <Typography variant="h6" sx={{ mb: 4, textAlign: 'center' }}>
@@ -149,4 +150,3 @@ const HeroSection = () => {
 };
 
 export default HeroSection;
- 
