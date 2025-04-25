@@ -91,7 +91,7 @@ const Service = () => {
   return (
 
     <>
-      <Box sx={{ position: "sticky", top: 0, zIndex: 9999, backgroundColor: "#FFFFFF" }}>
+      <Box sx={{ position: "sticky", top: 0, backgroundColor: "#FFFFFF" }}>
         <NavbarInfo />
         <Navbar />
       </Box>
@@ -263,16 +263,17 @@ const Service = () => {
         </Box>
       )} */}
 
-        <Modal open={showContactForm} onClose={() => setShowContactForm(false)} closeAfterTransition
+        <Modal open={showContactForm} closeAfterTransition
           aria-labelledby="popup-modal" aria-describedby="popup-modal-description"
-          sx={{ marginTop: '30px' }}
+          sx={{ display: 'flex', alignItems: 'center', justifyContent: 'center', }}
+
         >
-          <Grid
+          {/* <Grid
             container
             justifyContent="center"
             alignItems="center"
             sx={{ height: "100vh" }}
-          >
+          > */}
             <Box position="relative" bgcolor="transparent" width="95%"
               maxWidth="800px" maxHeight="85vh" outline="none" p={2}
             >
@@ -291,7 +292,7 @@ const Service = () => {
 
             </Box>
 
-          </Grid>
+          {/* </Grid> */}
         </Modal>
       </Container>
       <Footer />
