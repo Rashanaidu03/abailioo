@@ -64,7 +64,7 @@ const Events = () => {
                     </Box>
 
                 </Box>
-                <Box sx={{ mt: 3, mb: 2 }}>
+                {/* <Box sx={{ mt: 3, mb: 2 }}>
                     <Typography variant="h4" sx={{ fontWeight: 'bold', textDecoration: 'underline', textDecorationColor: '#FF8900', textDecorationThickness: '3px', textUnderlineOffset: '10px' }}>
                         Videos
                     </Typography>
@@ -75,7 +75,7 @@ const Events = () => {
                         ))}
                     </Box>
 
-                </Box>
+                </Box> */}
             </Container>
             <Footer />
         </>

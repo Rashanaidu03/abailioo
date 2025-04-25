@@ -93,10 +93,10 @@ const Footer = () => {
   return (
     <Box sx={{ backgroundColor: "#0B1623", color: "white", py: 5 }}>
       <Container>
-        <Grid container spacing={4} alignItems="flex-start">
+        <Grid container spacing={4} alignItems="flex-start" textAlign={'left'}>
           {/* Logo & Social Media */}
-          <Grid item size={{xs:12, sm:6, md:3}}>
-            <a href="https://abilioit.com/">
+          <Grid item size={{xs:6, sm:6, md:3}}>
+          <a href="https://abilioit.com/">
             <img
               src={footerLogo}
               alt="Company Logo"
@@ -104,7 +104,7 @@ const Footer = () => {
               
             />
             </a>
-            <Box mt={1} display="flex" gap={1} justifyContent={'center'}>
+            <Box mt={1} display="flex" gap={1} justifyContent={''}>
               <FacebookIcon sx={{ cursor: "pointer" }} />
               <InstagramIcon sx={{ cursor: "pointer" }} />
               <LinkedInIcon sx={{ cursor: "pointer" }} />
@@ -112,7 +112,7 @@ const Footer = () => {
           </Grid>
 
           {/* Our Company */}
-          <Grid item size={{xs:12, sm:6, md:3}} sx={{color: "white", textAlign:'left'}}>
+          <Grid item size={{xs:6, sm:6, md:3}} sx={{color: "white", textAlign:'left'}}>
             <Typography variant="h6" sx={{color: "white"}} fontWeight={400} gutterBottom mb={2}>
               Our Company
             </Typography>
@@ -134,7 +134,7 @@ const Footer = () => {
           </Grid>
 
           {/* Services */}
-          <Grid item xs={12} sm={6} md={3} sx={{textAlign:'left'}}>
+          <Grid item size={{xs:12, sm:6, md:3}} sx={{textAlign:'left'}}>
             <Typography variant="h6" fontWeight={400} gutterBottom mb={2} sx={{color: "white"}}>
               Services
             </Typography>
@@ -159,7 +159,7 @@ const Footer = () => {
           </Grid>
 
           {/* Certified */}
-          <Grid item xs={12} sm={6} md={3}>
+          <Grid item size={{xs:12, sm:6, md:3}}>
             <Typography variant="h6" fontWeight={400} gutterBottom mb={2} sx={{color: "white"}}>
               Certified
             </Typography>
