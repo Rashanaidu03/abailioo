@@ -32,7 +32,7 @@ const WhoAreWe = () => {
                         Who are we
                     </Typography>
                     <Typography variant="body1" sx={{ mt: 2, color: "text.secondary" }}>
-                        At <strong>Abilio IT Solution</strong>, our team of expert designers, developers, and strategists collaborate to craft visually engaging and highly functional websites that reflect your brand’s essence and drive measurable results. With <strong>WordPress</strong> at the core of our web development process, we combine creative design and technical expertise to ensure that your website is not only aesthetically pleasing but also easy to manage and built to scale.
+                        At Abilio IT Solution, our team of expert designers, developers, and strategists collaborate to craft visually engaging and highly functional websites that reflect your brand’s essence and drive measurable results. With WordPress at the core of our web development process, we combine creative design and technical expertise to ensure that your website is not only aesthetically pleasing but also easy to manage and built to scale.
                     </Typography>
                     <Typography variant="body1" sx={{ mt: 2, color: "text.secondary" }}>
                         Our mission is to help your business thrive in the competitive digital landscape by delivering fast, secure, and beautifully designed websites that leave a lasting impression.
@@ -44,10 +44,10 @@ const WhoAreWe = () => {
             <Grid container spacing={4} alignItems="center" sx={{ mt: 6, textAlign:'LEFT' }}>
                 <Grid item size={{xs:12, md:7}}>
                     <Typography variant="body1" sx={{ color: "text.primary" }}>
-                        <strong>IT Solution</strong> specializes in creating dynamic <strong>eCommerce platforms</strong>, versatile <strong>WordPress websites</strong>, and custom digital solutions. Our talented developers work closely with you to bring your vision to life with precision and creativity.
+                         Abilio IT Solution specializes in creating dynamic eCommerce platforms, versatile WordPress websites, and custom digital solutions. Our talented developers work closely with you to bring your vision to life with precision and creativity.
                     </Typography>
                     <Typography variant="body1" sx={{ mt: 2, color: "text.primary" }}>
-                        We offer personalized <strong>eCommerce</strong> and <strong>WordPress development services</strong> tailored to meet the unique needs of every client. Trust <strong>Abilio IT Solution</strong> for a seamless digital experience that fosters growth, with <strong>mobile-first</strong>, <strong>responsive</strong>, and <strong>high-performance solutions</strong> that enhance your brand’s <strong>online presence</strong> and deliver tangible results.
+                        We offer personalized eCommerce and WordPress development services tailored to meet the unique needs of every client. Trust Abilio IT Solution for a seamless digital experience that fosters growth, with mobile-first, responsive, and high-performance solutions that enhance your brand’s online presence and deliver tangible results.
                     </Typography>
                 </Grid>
 

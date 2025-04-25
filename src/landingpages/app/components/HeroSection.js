@@ -326,7 +326,7 @@ const HeroSection = () => {
                     <Box
                         sx={{
                             // background: 'linear-gradient(to bottom, #ffffff 0%, #2c64e3 40%, #2c64e3 100%)',
-                            height: '100vh',
+                            height:isSmallScreen?'60vh': '100vh',
                             display: 'flex',
                             flexDirection: 'column',
                             alignItems: 'center',

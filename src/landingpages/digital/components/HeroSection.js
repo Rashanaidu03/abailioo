@@ -314,7 +314,7 @@ const navItems = [
                     <Box
                         sx={{
                             // background: 'linear-gradient(to bottom, #ffffff 0%, #2c64e3 40%, #2c64e3 100%)',
-                            height: '100vh',
+                            height:isSmallScreen?'60vh': '100vh',
                             display: 'flex',
                             flexDirection: 'column',
                             alignItems: 'center',
@@ -350,13 +350,9 @@ const navItems = [
                             >
                                 Grow
                             </Typography>
-                            <Typography
-                                variant={isSmallScreen ? "h4" : "h3"}
-                                component="h2"
+                            <Typography   variant={isSmallScreen ? "h4" : "h3"} component="h2"
                                 sx={{
-                                    fontWeight: 800,
-                                    color: '#FFA500',
-                                    mb: 2,
+                                    fontWeight: 800,  color: '#FFA500',lineHeight:isSmallScreen?'40px':'auto', mb: 2,
                                 }}
                             >
                                 Smarter. Faster. Bigger.

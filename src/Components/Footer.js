@@ -35,7 +35,7 @@ const sites = [
     { label: 'Home', link: "/", log: "Navigated to home" },
     { label: 'About Us', link: "/about-us", log: "Navigated to About Us" },
     { label: 'Clients', link: '/our-clients', log: "Navigated to Clients" },
-    { label: 'Portfolio', link: '/portfolio', log: "Navigated to Portfolio" },
+    // { label: 'Portfolio', link: '/portfolio', log: "Navigated to Portfolio" },
     { label: 'Contact Us', link: '/contact-us', log: "Navigated to Contact Us" },
     { label: "Privacy Policy", link: '/', log: "Navigated to Contact Us" },
     { label: "Terms And Conditions", link: '/', log: "Navigated to Contact Us" },
@@ -215,12 +215,12 @@ const Footer = () => {
 
                         </Box>
 
-
+{/* 
                         <Typography variant="h6" gutterBottom sx={{ color: '#f5f5f5', mb: 2 }}>OUR APPS</Typography>
                         <Box sx={{ display: 'flex', gap: 1, mb: 3, justifyContent: { xs: 'flex-start', md: 'flex-start' } }}>
                             <img loading="lazy" src={playstore} alt="Play Store" width="30" />
                             <img loading="lazy" src={appstore} alt="App Store" width="30" />
-                        </Box>
+                        </Box> */}
 
                         {/* <Typography variant="body1" sx={{ color: '#f5f5f5', mb: 2 }} gutterBottom>VIEWS</Typography> */}
                         {/* <Box
