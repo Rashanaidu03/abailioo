@@ -6,6 +6,7 @@ import useResponsive from '../../Hooks/useResponsive';
 import process from '../../Json/Process';
 import ContactForm from '../../Common/ContactForm';
 import CloseIcon from '@mui/icons-material/Close'; // Import Close Icon
+import { Helmet } from 'react-helmet';
 import NavbarInfo from '../../Components/NavbarInfo';
 import Navbar from '../../Components/Navbar';
 import Footer from '../../Components/Footer';
@@ -87,9 +88,7 @@ const Service = () => {
   const closeContactForm = () => {
     setShowContactForm(false);
   };
-
   return (
-
     <>
       <Box sx={{ position: "sticky", top: 0, backgroundColor: "#FFFFFF" }}>
         <NavbarInfo />
@@ -97,6 +96,26 @@ const Service = () => {
       </Box>
       <Container>
 
+        <Helmet>
+          {/* Google Tag Manager */}
+          <script>{`
+        (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+        new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+        j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+        'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+        })(window,document,'script','dataLayer','GTM-MCHFP96W');
+      `}</script>
+        </Helmet>
+
+        <noscript>
+          <iframe
+            src="https://www.googletagmanager.com/ns.html?id=GTM-MCHFP96W"
+            height="0"
+            width="0"
+            style={{ display: 'none', visibility: 'hidden' }}
+            title="gtm"
+          ></iframe>
+        </noscript>
         <Box sx={{ paddingY: isSmallScreen ? 0 : 3 }}>
           {filterData.length > 0 ? (
             filterData.map((item, index) => {
@@ -222,46 +241,46 @@ const Service = () => {
         )}
 
         {/* {showContactForm && (
-        <Box
-          sx={{
-            position: 'fixed',
-            top: 50,
-            left: 0,
-            width: '100%',
-            height: '100%',
-            backgroundColor: 'transparent',
-            display: 'flex',
-            justifyContent: 'center',
-            alignItems: 'center',
-            // zIndex: 9999,
-          }}
-        >
-            <Box
+      <Box
+        sx={{
+          position: 'fixed',
+          top: 50,
+          left: 0,
+          width: '100%',
+          height: '100%',
+          backgroundColor: 'transparent',
+          display: 'flex',
+          justifyContent: 'center',
+          alignItems: 'center',
+          // zIndex: 9999,
+        }}
+      >
+          <Box
+            sx={{
+              // backgroundColor: 'white',
+              // padding: 4,
+              borderRadius: 2,
+              // width: '80%',
+              boxShadow: 'none',
+              position: 'relative',
+            }}
+          >
+            <IconButton
               sx={{
-                // backgroundColor: 'white',
-                // padding: 4,
-                borderRadius: 2,
-                // width: '80%',
-                boxShadow: 'none',
-                position: 'relative',
+                position: 'absolute',
+                top: '50px !important',
+                right: 10,
+                color: 'grey.700',
               }}
+              onClick={closeContactForm}
             >
-              <IconButton
-                sx={{
-                  position: 'absolute',
-                  top: '50px !important',
-                  right: 10,
-                  color: 'grey.700',
-                }}
-                onClick={closeContactForm}
-              >
-                <CloseIcon />
-              </IconButton>
-              <ContactForm />
-            </Box>
-        
-        </Box>
-      )} */}
+              <CloseIcon />
+            </IconButton>
+            <ContactForm />
+          </Box>
+
+      </Box>
+    )} */}
 
         <Modal open={showContactForm} closeAfterTransition
           aria-labelledby="popup-modal" aria-describedby="popup-modal-description"
@@ -294,9 +313,12 @@ const Service = () => {
 
           {/* </Grid> */}
         </Modal>
+
       </Container>
       <Footer />
+
     </>
+
   );
 };
 
