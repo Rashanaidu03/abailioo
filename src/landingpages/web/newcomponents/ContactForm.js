@@ -52,7 +52,6 @@ const ContactForm = () => {
 
     const handleSubmit = async (e) => {
         e.preventDefault();
-        setLoading(true)
 
         if (errors.phone !== "") {
             toast.error("Please fix the errors before submitting", {
@@ -60,6 +59,7 @@ const ContactForm = () => {
             });
             return;
         }
+        setLoading(true)
 
         const templateParams = {
             from_name: formData.name,
@@ -88,7 +88,7 @@ const ContactForm = () => {
 
         try {
             const response = await axios.post("https://api.abilioit.com/contact", formData);
-            if (response.data.status) {
+            if (response.data.status===true) {
 
                 // Display success toast message
                 toast.success("Your message has been sent successfully!", {
@@ -200,7 +200,7 @@ const ContactForm = () => {
                                 </Grid>
                                 <Grid item size={{xs:12}}>
                                     <TextField
-                                        fullWidth required multiline rows={4} placeholder="Write Your Message" name="message"
+                                        fullWidth  multiline rows={4} placeholder="Write Your Message" name="message"
                                         value={formData.message} onChange={handleChange}
                                         variant="outlined" InputProps={{ style: { backgroundColor: "#fff" } }}
                                     />
