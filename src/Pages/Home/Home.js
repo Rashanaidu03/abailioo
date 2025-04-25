@@ -17,7 +17,7 @@ import { Helmet } from 'react-helmet';
 
 const Home = () => {
     const [open, setOpen] = useState(false);
-    const [showImagePopup, setShowImagePopup] = useState(true);
+    const [showImagePopup, setShowImagePopup] = useState(false);
     const { isSmallScreen } = useResponsive()
 
     useEffect(() => {
@@ -69,7 +69,7 @@ const Home = () => {
             <Clients />
             <Footer />
 
-            <Modal open={open}  closeAfterTransition
+            <Modal open={open}  closeAfterTransition onClose={()=>setOpen(false)}
                 aria-labelledby="popup-modal" aria-describedby="popup-modal-description"
                 sx={{ display: 'flex', alignItems: 'center', justifyContent: 'center', }}
             >
