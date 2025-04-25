@@ -22,7 +22,6 @@ const Service = () => {
   const [showContactForm, setShowContactForm] = useState(false);
 
   const filterData = Data.filter((val) => val.slugName === location.pathname);
-  console.log(filterData, "filedta")
   const filteredProcess = process.filter((val) => val.slugName === location.pathname);
 
   const handleScroll = () => {

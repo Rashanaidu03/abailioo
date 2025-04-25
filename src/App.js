@@ -5,6 +5,7 @@ import PageRoute from "./Routes/PageRoute";
 import { useLocation } from "react-router-dom";
 
 
+
 const theme = createTheme({
   palette: {
     success: {
@@ -145,6 +146,7 @@ function App() {
   return (
     <ThemeProvider theme={theme}>
       <PageRoute />
+    
     </ThemeProvider>
   )
 }

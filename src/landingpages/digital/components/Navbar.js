@@ -32,9 +32,9 @@ const Navbar = () => {
     <AppBar position="sticky" sx={{ backgroundColor: "white", padding: "6px 16px" }}>
       <Toolbar sx={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
         {/* Logo */}
-       <a href='https://abilioit.com'>
+        <a href='https://abilioit.com'>
 
-        <Box component="img"  loading="lazy" src={logo} alt="Abilio Logo" sx={{ height: 40 }}  />
+          <Box component="img" loading="lazy" src={logo} alt="Abilio Logo" sx={{ height: 40 }} />
         </a>
 
         {/* Desktop Navigation */}
@@ -62,8 +62,8 @@ const Navbar = () => {
 
         {/* Drawer for Mobile Navigation */}
         <Drawer anchor="left" open={drawerOpen} onClose={toggleDrawer(false)}>
-        <a href='https://abilioit.com'>
-          <Box component="img"  loading="lazy" src={logo} alt="Abilio Logo" sx={{ height: 40, margin: "20px 16px" }} /> </a>
+          <a href='https://abilioit.com'>
+            <Box component="img" loading="lazy" src={logo} alt="Abilio Logo" sx={{ height: 40, margin: "20px 16px" }} /> </a>
           <Box sx={{ width: 250, padding: "16px" }}>
             <List>
               {navItems.map((item, index) => (
@@ -80,4 +80,3 @@ const Navbar = () => {
 };
 
 export default Navbar;
- 

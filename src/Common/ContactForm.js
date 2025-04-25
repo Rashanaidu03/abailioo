@@ -266,7 +266,6 @@ const ContactForm = () => {
                 "template_vmkkelj",      
                 "VW3s37X5rV6mh-cqz"      
             );
-            console.log("EmailJS Success:", emailResponse.text);
 
             const response = await fetch('https://your-api-endpoint.com/contact', {
                 method: 'POST',

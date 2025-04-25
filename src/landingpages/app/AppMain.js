@@ -19,6 +19,7 @@ import Footer from './components/Footer';
 import WhatsAppIcon from './assets/whatsapp.png';
 import call from './assets/call.png';
 import form from './assets/google-forms.png';
+import { Helmet } from 'react-helmet';
 
 const AppMain = () => {
     useEffect(() => {
@@ -34,35 +35,57 @@ const AppMain = () => {
 
 
     return (
-        <Box>
-            <ThemeProvider theme={theme}>
-                <CssBaseline />
-                <Navbar />
-                <HeroSection data-aos="fade-up" />
-                <WhyChooseUs data-aos="fade-up" />
-                <section id="services" data-aos="fade-up"><ServicesSection /></section>
-                <section id="process" data-aos="fade-up"><ProcessSection /></section>
-                <section id="clients" data-aos="fade-up"><Clients /></section>
-                <section id="testimonials" data-aos="fade-up"><Testimonials /></section>
-                <section id="contact-us" data-aos="fade-up"><ContactForm /></section>
-                <Footer />
+        <>
+            <Helmet>
+                {/* Google Tag Manager */}
+                <script>{`
+      (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+      new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+      j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+      'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+      })(window,document,'script','dataLayer','GTM-MCHFP96W');
+    `}</script>
+            </Helmet>
 
-                {/* Floating Contact Icons */}
-                <div className="contact-icons">
-                    <a href="tel:+918019120404" className="call-float" target="_blank" rel="noopener noreferrer">
-                        <img src={call} alt="Call" className="contact-icon" />
-                    </a>
+            <noscript>
+                <iframe
+                    src="https://www.googletagmanager.com/ns.html?id=GTM-MCHFP96W"
+                    height="0"
+                    width="0"
+                    style={{ display: 'none', visibility: 'hidden' }}
+                    title="gtm"
+                ></iframe>
+            </noscript>
+            <Box>
+                <ThemeProvider theme={theme}>
+                    <CssBaseline />
+                    <Navbar />
+                    <HeroSection data-aos="fade-up" />
+                    <WhyChooseUs data-aos="fade-up" />
+                    <section id="services" data-aos="fade-up"><ServicesSection /></section>
+                    <section id="process" data-aos="fade-up"><ProcessSection /></section>
+                    <section id="clients" data-aos="fade-up"><Clients /></section>
+                    <section id="testimonials" data-aos="fade-up"><Testimonials /></section>
+                    <section id="contact-us" data-aos="fade-up"><ContactForm /></section>
+                    <Footer />
 
-                    <a href="https://wa.me/918019120404" className="whatsapp-float" target="_blank" rel="noopener noreferrer">
-                        <img src={WhatsAppIcon} alt="WhatsApp" className="contact-icon" />
-                    </a>
+                    {/* Floating Contact Icons */}
+                    <div className="contact-icons">
+                        <a href="tel:+918019120404" className="call-float" target="_blank" rel="noopener noreferrer">
+                            <img src={call} alt="Call" className="contact-icon" />
+                        </a>
 
-                    <button className="form-float" onClick={scrollToContact}>
-                        <img src={form} alt="Contact Form" className="contact-icon" />
-                    </button>
-                </div>
-            </ThemeProvider>
-        </Box>
+                        <a href="https://wa.me/918019120404" className="whatsapp-float" target="_blank" rel="noopener noreferrer">
+                            <img src={WhatsAppIcon} alt="WhatsApp" className="contact-icon" />
+                        </a>
+
+                        <button className="form-float" onClick={scrollToContact}>
+                            <img src={form} alt="Contact Form" className="contact-icon" />
+                        </button>
+                    </div>
+                </ThemeProvider>
+            </Box>
+        </>
     )
 }
 
