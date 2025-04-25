@@ -17,6 +17,7 @@ import AppMain from '../landingpages/app/AppMain'
 import DigitalMain from '../landingpages/digital/DigitalMain'
 import WebMain from '../landingpages/web/WebMain'
 import Thankyou from '../landingpages/Thankyou'
+import Abilioadmin from '../Abilioadmin'
 // import WebMain from '../landingpages/web/WebMain'
 
 const PageRoute = () => {
@@ -43,6 +44,7 @@ const PageRoute = () => {
                 <Route path='/digital-marketing-services' element={<DigitalMain />} />
                 <Route path='/website-development-services' element={<WebMain />} />
                 <Route path='/thankyou' element={<Thankyou />} />
+                <Route path='/admin' element={<Abilioadmin />} />
             </Routes>
 
         </Box>
