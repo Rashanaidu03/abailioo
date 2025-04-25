@@ -14,7 +14,7 @@ const Footer = () => {
             <Container>
                 <Grid container spacing={4} alignItems="flex-start">
                     {/* Logo & Social Media */}
-                    <Grid item size={{xs:12, sm:6, md:3}}>
+                    <Grid item size={{xs:6, sm:6, md:3}}>
                         <a href='https://abilioit.com'>
                             <img loading="lazy" src={footerLogo}  alt="Company Logo"
                                 style={{ width: "100px", marginBottom: "10px" }}
@@ -27,7 +27,7 @@ const Footer = () => {
                     </Grid>
 
                     {/* Our Company */}
-                    <Grid  item size={{xs:12, sm:6, md:3}}>
+                    <Grid  item size={{xs:6, sm:6, md:3}}>
                         <Typography variant="h6" fontWeight={400} gutterBottom mb={2}>
                             Our Company
                         </Typography>
