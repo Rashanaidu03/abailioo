@@ -240,78 +240,24 @@ const Service = () => {
           </Box>
         )}
 
-        {/* {showContactForm && (
-      <Box
-        sx={{
-          position: 'fixed',
-          top: 50,
-          left: 0,
-          width: '100%',
-          height: '100%',
-          backgroundColor: 'transparent',
-          display: 'flex',
-          justifyContent: 'center',
-          alignItems: 'center',
-          // zIndex: 9999,
-        }}
-      >
-          <Box
-            sx={{
-              // backgroundColor: 'white',
-              // padding: 4,
-              borderRadius: 2,
-              // width: '80%',
-              boxShadow: 'none',
-              position: 'relative',
-            }}
+        <Modal open={showContactForm} closeAfterTransition onClose={() => setShowContactForm(false)}
+          aria-labelledby="popup-modal" aria-describedby="popup-modal-description"
+          sx={{ display: 'flex', alignItems: 'center', justifyContent: 'center', }}
+        >
+          <Box position="relative" bgcolor="transparent" width="95%"
+            maxWidth="800px" maxHeight="85vh" outline="none" p={2}
           >
-            <IconButton
+            <IconButton onClick={() => setShowContactForm(false)}
               sx={{
-                position: 'absolute',
-                top: '50px !important',
-                right: 10,
-                color: 'grey.700',
-              }}
-              onClick={closeContactForm}
-            >
-              <CloseIcon />
+                position: 'absolute', top: "65px",
+                right: isSmallScreen ? '25px' : 90,
+
+                backgroundColor: 'transparent', zIndex: 1,
+                '&:hover': { backgroundColor: 'transparent', },
+              }}   ><CloseIcon sx={{ color: '#000000' }} />
             </IconButton>
             <ContactForm />
           </Box>
-
-      </Box>
-    )} */}
-
-        <Modal open={showContactForm} closeAfterTransition
-          aria-labelledby="popup-modal" aria-describedby="popup-modal-description"
-          sx={{ display: 'flex', alignItems: 'center', justifyContent: 'center', }}
-
-        >
-          {/* <Grid
-            container
-            justifyContent="center"
-            alignItems="center"
-            sx={{ height: "100vh" }}
-          > */}
-            <Box position="relative" bgcolor="transparent" width="95%"
-              maxWidth="800px" maxHeight="85vh" outline="none" p={2}
-            >
-              <IconButton onClick={() => setShowContactForm(false)}
-                sx={{
-                  position: 'absolute', top: "65px",
-                  right: isSmallScreen ? '25px' : 90,
-
-                  backgroundColor: 'transparent', zIndex: 1,
-                  '&:hover': { backgroundColor: 'transparent', },
-                }}   ><CloseIcon sx={{ color: '#000000' }} />
-              </IconButton>
-
-
-              <ContactForm />
-
-            </Box>
-
-          {/* </Grid> */}
         </Modal>
 
       </Container>
