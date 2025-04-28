@@ -25,7 +25,7 @@ const seo = [
         "description": " Abilio IT Solutions,we offer tailored IT staff augmentation and SAP consulting services, providing top-tier talent for your organization's growth, efficiency, and success. ",
     },
     {
-        "slugName": "/services/ml-ai-services",
+        "slugName": "/services/ai-ml-development-services",
         "title": "AI/ML Development Services in Hyderabad",
         "description": " Unlock the power of innovation with Abilio’s AI ML Development Services — delivering customized, scalable AI and machine learning solutions to transform your business.",
     },

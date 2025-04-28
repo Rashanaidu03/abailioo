@@ -43,7 +43,7 @@ import { useNavigate } from "react-router-dom";
 //         icon: mlicon,
 //         image: mlimage,
 //         content: "Our ML and AI solutions use intelligent algorithms to help automate processes, predict outcomes, improve decision-making, and create smart, efficient digital systems that transform your business operations successfully.",
-//         link: "/services/ml-ai-services"
+//         link: "/services/ai-ml-development-services"
 //     },
 //     {
 //         id: 4,
@@ -59,7 +59,7 @@ import { useNavigate } from "react-router-dom";
 //         icon: digitalicon,
 //         image: digitalimage,
 //         content: "Our digital marketing experts craft custom strategies that increase visibility, drive traffic, engage customers, and grow your brand online through SEO, content, social media, advertising, and performance-based campaigns.",
-//         link: "/services/digital-marketing-and-seo"
+//         link: "/services/digital-marketing-agency-in-hyderabad"
 //     },
 //     {
 //         id: 6,
@@ -102,7 +102,7 @@ const iconData = [
         icon: mlicon,
         image: mlimage,
         content: "Our ML and AI solutions use intelligent algorithms to help automate processes, predict outcomes, improve decision-making, and create smart, efficient digital systems that transform your business operations successfully.",
-        link: "/services/ml-ai-services"
+        link: "/services/ai-ml-development-services"
     },
     {
         id: 4,
@@ -118,7 +118,7 @@ const iconData = [
         icon: digitalicon,
         image: digitalimage,
         content: "Our digital marketing experts craft custom strategies that grow your brand online through SEO, social media, advertising, and performance-based campaigns.",
-        link: "/services/digital-marketing-and-seo"
+        link: "/services/digital-marketing-agency-in-hyderabad"
     },
     {
         id: 6,

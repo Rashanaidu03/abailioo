@@ -62,13 +62,13 @@ const Navbar = () => {
 
     const services = useMemo(() => ({
         'ML & AI Services': {
-            link: "/services/ml-ai-services",
+            link: "/services/ai-ml-development-services",
             items: [
-                { name: 'Machine Learning Development', link: '/services/ml-ai-services#machine-learning' },
-                { name: 'Predictive Analytics', link: '/services/ml-ai-services#predictive-analytics' },
-                { name: 'Natural Language Processing (NLP)', link: '/services/ml-ai-services#natural-language' },
-                { name: 'Computer Vision Solutions', link: '/services/ml-ai-services#computer-vision' },
-                { name: 'Business Intelligence (BI) & Analytics', link: '/services/ml-ai-services#business-intelligence' },
+                { name: 'Machine Learning Development', link: '/services/ai-ml-development-services#machine-learning' },
+                { name: 'Predictive Analytics', link: '/services/ai-ml-development-services#predictive-analytics' },
+                { name: 'Natural Language Processing (NLP)', link: '/services/ai-ml-development-services#natural-language' },
+                { name: 'Computer Vision Solutions', link: '/services/ai-ml-development-services#computer-vision' },
+                { name: 'Business Intelligence (BI) & Analytics', link: '/services/ai-ml-development-services#business-intelligence' },
             ]
         },
         'UX & UI Design': {
@@ -97,20 +97,20 @@ const Navbar = () => {
             ]
         },
         'Digital Marketing': {
-            link: "/services/digital-marketing-and-seo", items: [
-                { name: 'Search Engine Optimization', link: '/services/digital-marketing-and-seo#seo' },
-                { name: 'Social Media Marketing', link: '/services/digital-marketing-and-seo#smm' },
-                { name: 'Social Media Optimization', link: '/services/digital-marketing-and-seo#smo' },
-                { name: 'Search Engine Marketing', link: '/services/digital-marketing-and-seo#sem' },
-                { name: 'Pay per click', link: '/services/digital-marketing-and-seo#ppc' },
+            link: "/services/digital-marketing-agency-in-hyderabad", items: [
+                { name: 'Search Engine Optimization', link: '/services/digital-marketing-agency-in-hyderabad#seo' },
+                { name: 'Social Media Marketing', link: '/services/digital-marketing-agency-in-hyderabad#smm' },
+                { name: 'Social Media Optimization', link: '/services/digital-marketing-agency-in-hyderabad#smo' },
+                { name: 'Search Engine Marketing', link: '/services/digital-marketing-agency-in-hyderabad#sem' },
+                { name: 'Pay per click', link: '/services/digital-marketing-agency-in-hyderabad#ppc' },
             ]
         },
         'SAP Consulting': {
-            link: "/services/sap-consulting", items: [
-                { name: 'ABAP Cloud', link: '/services/sap-consulting' },
-                { name: 'ABAP Development Tools (ADT)', link: '/services/sap-consulting' },
-                { name: 'ABAP Managed Database Procedures (AMDP)', link: '/services/sap-consulting' },
-                { name: 'Application Programming Interface (API)', link: '/services/sap-consulting' },
+            link: "/services/Sap-consulting-company", items: [
+                { name: 'ABAP Cloud', link: '/services/Sap-consulting-company' },
+                { name: 'ABAP Development Tools (ADT)', link: '/services/Sap-consulting-company' },
+                { name: 'ABAP Managed Database Procedures (AMDP)', link: '/services/Sap-consulting-company' },
+                { name: 'Application Programming Interface (API)', link: '/services/Sap-consulting-company' },
             ]
         },
         'IT Resource Expansion': {

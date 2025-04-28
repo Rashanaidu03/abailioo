@@ -239,7 +239,7 @@ const Footer = () => {
                         </Grid>
 
                     </Grid>
-                    <Divider sx={{ borderColor: '#fff', py: 2, px: 1 }} />
+                    <Divider sx={{ borderColor: '#fff', py: 2, px: 1,width:'100%' }} />
                     <Box
                         sx={{
                             display: 'flex', flexDirection: isSmallScreen ? 'column' : 'row',
