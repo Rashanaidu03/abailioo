@@ -48,7 +48,7 @@ const Footer = () => {
             </Typography>
             <Typography mb={1} fontSize={"13px"} sx={{color: "white"}}>
               Portfolio
-            </Typography>
+            </Typography> 
             <Typography mb={1} fontSize={"13px"} sx={{color: "white"}}>
               Customer Stories
             </Typography>
@@ -59,22 +59,22 @@ const Footer = () => {
             <Typography variant="h6" fontWeight={400} gutterBottom mb={2} sx={{color: "white"}}>
               Services
             </Typography>
-            <Typography fontSize={"13px"} mb={1} sx={{color: "white"}}>
+            <Typography fontSize={"13px"} mb={1} sx={{color: "white",cursor:'pointer'}}>
               Business Website Development
             </Typography>
-            <Typography fontSize={"13px"} mb={1} sx={{color: "white"}}>
+            <Typography fontSize={"13px"} mb={1} sx={{color: "white",cursor:'pointer'}}>
               Ecommerce Website Development
             </Typography>
-            <Typography fontSize={"13px"} mb={1} sx={{color: "white"}}>
+            <Typography fontSize={"13px"} mb={1} sx={{color: "white",cursor:'pointer'}}>
               Product Development
             </Typography>
-            <Typography fontSize={"13px"} mb={1} sx={{color: "white"}}>
+            <Typography fontSize={"13px"} mb={1} sx={{color: "white",cursor:'pointer'}}>
               Educational Website Development
             </Typography>
-            <Typography fontSize={"13px"} mb={1} sx={{color: "white"}}>
+            <Typography fontSize={"13px"} mb={1} sx={{color: "white",cursor:'pointer'}}>
               Real Estate Website Development
             </Typography>
-            <Typography fontSize={"13px"} mb={1} sx={{color: "white"}}>
+            <Typography fontSize={"13px"} mb={1} sx={{color: "white",cursor:'pointer'}}>
               Outsourcing Services
             </Typography>
           </Grid>

@@ -4,10 +4,12 @@ import React, { useState, useEffect, useRef } from 'react'
 import useResponsive from '../Hooks/useResponsive';
 import emailjs from 'emailjs-com';
 import axios from 'axios';
+import { useNavigate } from 'react-router-dom';
 
 const ContactForm = () => {
     const { isSmallScreen } = useResponsive();
     const [captcha, setCaptcha] = useState(null);
+    const navigate =useNavigate()
     const [formData, setFormData] = useState({
         name: '',
         email: '',
@@ -88,6 +90,7 @@ const ContactForm = () => {
             const response = await axios.post("https://api.abilioit.com/contact", formData);
             if (response.data.status === true) {
                 setFormData({ name: '', email: '', phone: '', businessName: '', message: '', service: "", city: "" });
+                navigate("/thankyou")
                 setErrors({});
             } else {
             }
@@ -123,8 +126,7 @@ const ContactForm = () => {
                                 InputProps={field.phone && {
                                     startAdornment: (
                                         <InputAdornment position="start">
-                                            <img
-                                                loading="lazy" src="https://flagcdn.com/w40/in.png" alt="India Flag"
+                                            <img  loading="lazy" src="https://flagcdn.com/w40/in.png" alt="India Flag"
                                                 width={20} style={{ borderRadius: '2px' }}
                                             />
                                         </InputAdornment>

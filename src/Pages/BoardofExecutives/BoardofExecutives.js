@@ -76,7 +76,7 @@ const BoardofExecutives = () => {
             designation: "Sr. UI/UX Designer",
 
         },
-       
+
         {
             image: developer05,
             name: "Venkataraju K",
@@ -180,6 +180,9 @@ const BoardofExecutives = () => {
             </Box>
 
             <Helmet>
+                <title>Board Of Executives</title>
+                <meta name="description" content="Our Board of Executives comprises a group of seasoned leaders with diverse expertise, guiding the strategic direction and vision of the company." />
+
                 {/* Google Tag Manager */}
                 <script>{`
                   (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
@@ -365,7 +368,7 @@ const BoardofExecutives = () => {
                     <Box sx={{ mb: 3 }}>
                         <Typography variant="h4" fontWeight="bold" sx={{ position: 'relative', display: 'inline-block' }}>
                             Digital Marketing
-                            <Box  sx={{  height: '4px', width: '40%',  bgcolor: '#f59e0b', position: 'absolute',  bottom: -8, left: 0 }}  />
+                            <Box sx={{ height: '4px', width: '40%', bgcolor: '#f59e0b', position: 'absolute', bottom: -8, left: 0 }} />
                         </Typography>
                     </Box>
 

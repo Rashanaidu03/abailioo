@@ -61,7 +61,10 @@ const TestimonialsPage = () => {
         <NavbarInfo />
         <Navbar />
       </Box>
-     <Helmet>
+      <Helmet>
+        <title>Testimonials</title>
+        <meta name="description" content="A testimonial is a statement, often from a customer or client, expressing positive experiences with a product, service, or company." />
+
         {/* Google Tag Manager */}
         <script>{`
           (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':

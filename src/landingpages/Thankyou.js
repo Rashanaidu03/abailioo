@@ -133,6 +133,9 @@ function Thankyou() {
             <strong><a href="mailto:info@abilioit.com" style={{ color: '#81A6CB', textDecoration: 'none' }}>info@abilioit.com</a></strong>
             <strong><a href="tel:+918019120404" style={{ color: '#81A6CB', textDecoration: 'none' }}>+91 80191 20404</a></strong>
           </div>
+          <div style={{marginTop:'20px'}}>
+            <a href='https://abilioit.com/' style={{ color: '#bcbcbc', borderBottom: '0px solid #000',fontSize:'14px' }}>visit the Website</a>
+          </div>
         </div>
       </Container>
     </>

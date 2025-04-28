@@ -10,6 +10,7 @@ import { Helmet } from 'react-helmet';
 import NavbarInfo from '../../Components/NavbarInfo';
 import Navbar from '../../Components/Navbar';
 import Footer from '../../Components/Footer';
+import seo from '../../Json/Seo';
 
 const Service = () => {
   const { isSmallScreen } = useResponsive();
@@ -23,6 +24,7 @@ const Service = () => {
 
   const filterData = Data.filter((val) => val.slugName === location.pathname);
   const filteredProcess = process.filter((val) => val.slugName === location.pathname);
+  const [filteredSeo] = seo.filter((val) => val.slugName === location.pathname)
 
   const handleScroll = () => {
     const container = containerRef.current;
@@ -67,28 +69,9 @@ const Service = () => {
     };
   }, [location]);
 
-
-
-  // useEffect(() => {
-  //   window.addEventListener('scroll', handleScroll);
-  //   handleScroll();
-
-  //   const timer = setTimeout(() => {
-  //     setShowContactForm(true);
-  //   }, 3000);
-
-  //   return () => {
-  //     window.removeEventListener('scroll', handleScroll);
-  //     clearTimeout(timer);
-  //   };
-  // }, []);
-
-  // Function to close the contact form popup
-  const closeContactForm = () => {
-    setShowContactForm(false);
-  };
   return (
     <>
+
       <Box sx={{ position: "sticky", top: 0, zIndex: isSmallScreen ? 9999 : 1, backgroundColor: "#FFFFFF" }}>
         <NavbarInfo />
         <Navbar />
@@ -96,6 +79,9 @@ const Service = () => {
       <Container>
 
         <Helmet>
+          <title>{filteredSeo?.title}</title>
+          <meta name="description" content={filteredSeo?.description} />
+
           {/* Google Tag Manager */}
           <script>{`
         (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':

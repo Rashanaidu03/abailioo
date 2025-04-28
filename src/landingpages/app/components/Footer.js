@@ -31,23 +31,23 @@ const Footer = () => {
           </Grid>
 
           {/* Our Company */}
-          <Grid item size={{xs:6, sm:6, md:3}}>
+          <Grid item size={{xs:6, sm:6, md:3,}} >
             <Typography variant="h6" fontWeight={400} gutterBottom mb={2}>
               Our Company
             </Typography>
-            <Typography mb={1} fontSize={"13px"}>
+            <Typography mb={1} fontSize={"13px"} sx={{cursor:'pointer'}}>
               Services
             </Typography>
-            <Typography mb={1} fontSize={"13px"}>
+            <Typography mb={1} fontSize={"13px"} sx={{cursor:'pointer'}}>
               About us
             </Typography>
-            <Typography mb={1} fontSize={"13px"}>
+            <Typography mb={1} fontSize={"13px"} sx={{cursor:'pointer'}}>
               Careers
             </Typography>
-            <Typography mb={1} fontSize={"13px"}>
+            <Typography mb={1} fontSize={"13px"} sx={{cursor:'pointer'}}>
               Portfolio
             </Typography>
-            <Typography mb={1} fontSize={"13px"}>
+            <Typography mb={1} fontSize={"13px"} sx={{cursor:'pointer'}}>
               Customer Stories
             </Typography>
           </Grid>

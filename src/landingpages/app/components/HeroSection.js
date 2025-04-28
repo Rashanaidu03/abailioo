@@ -306,7 +306,7 @@ import bgRight from '../../../Assets/Images/abiliobg.png';
 
 
 const navItems = [
-   
+
     { label: "Contact Us", id: "contact-us" },
 ]
 
@@ -326,7 +326,7 @@ const HeroSection = () => {
                     <Box
                         sx={{
                             // background: 'linear-gradient(to bottom, #ffffff 0%, #2c64e3 40%, #2c64e3 100%)',
-                            height:isSmallScreen?'60vh': '100vh',
+                            height: isSmallScreen ? '60vh' : '100vh',
                             display: 'flex',
                             flexDirection: 'column',
                             alignItems: 'center',
@@ -338,8 +338,8 @@ const HeroSection = () => {
                         }}
                     >
                         <Box
-                            component="img" 
-                            src={bgRight} loading='lazy' 
+                            component="img"
+                            src={bgRight} loading='lazy'
                             alt="Background Right"
                             sx={{
                                 position: 'absolute',
@@ -357,34 +357,22 @@ const HeroSection = () => {
 
                             {/* Main Heading */}
                             <Typography
-                                variant={isSmallScreen ? "h5" : "h4"}
+                                variant={isSmallScreen ? "h5" : "h3"}
                                 component="h1"
-                                sx={{ fontWeight: 700, mb: 2 }}
+                                sx={{ fontWeight: 800, mb: 2 }}
                             >
                                 Launch Your Mobile App Today
                             </Typography>
-                            <Typography variant={isSmallScreen ? "h4" : "h3"} component="h2"
-                                sx={{
-                                    fontWeight: 800,
-                                    color: '#FFA500',
-                                    mb: 2,fontSize:isSmallScreen?'28px':'auto'
-                                }}
-                            >
-                                Custom-Built. Optimized.Scalable                            </Typography>
-                            <Typography
-                                variant="subtitle1"
-                                sx={{
-                                    maxWidth: 600,
-                                    mx: 'auto',
-                                    mb: 3,
-                                    fontSize: isSmallScreen ? '0.9rem' : '1rem'
-                                }}
-                            >
-                                Get high-performance mobile apps designed specifically for your business needs — without breaking the bank.
+                            <Typography variant={isSmallScreen ? "h4" : "h3"} component="h3"
+                                sx={{ fontWeight: 800, color: '#FFA500', mb: 2, fontSize: isSmallScreen ? '28px' : 'auto' }} >
+                                Custom-Built. Optimized.Scalable
+                            </Typography>
+                            <Typography variant="subtitle1" sx={{ maxWidth: 600, mx: 'auto', mb: 3, fontSize: isSmallScreen ? '0.9rem' : '1rem' }}>
+                                Get high-performance mobile apps designed specifically for your business needs.
                             </Typography>
 
                             <Button disableFocusRipple variant="contained"
-                               href={`#${navItems[0].id}`}
+                                href={`#${navItems[0].id}`}
                                 sx={{
                                     backgroundColor: '#24D17D',
                                     color: 'white',
@@ -397,9 +385,9 @@ const HeroSection = () => {
                                     textTransform: 'none',
                                 }}
                             >
-                            <a >
-                            Get A Quote
-                                </a>    
+                                <a >
+                                    Get A Quote
+                                </a>
                             </Button>
                         </Container>
                     </Box>

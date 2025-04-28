@@ -386,17 +386,17 @@ const HeroSection = () => {
 
                             {/* Main Heading */}
                             <Typography
-                                variant={isSmallScreen ? "h5" : "h4"}
+                                variant={isSmallScreen ? "h5" : "h3"}
                                 component="h1"
                                 sx={{ fontWeight: 700, mb: 2 }}
                             >
                                 Get Website. 
                             </Typography>
                             <Typography
-                                variant={isSmallScreen ? "h4" : "h3"}
+                                variant={isSmallScreen ? "h4" : "h2"}
                                 component="h2"
                                 sx={{
-                                    fontWeight: 800,
+                                    fontWeight: 900,
                                     color: '#FFA500',
                                     mb: 2,lineHeight:isSmallScreen?'40px':'auto'
                                 }}
