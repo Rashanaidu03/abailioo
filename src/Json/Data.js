@@ -110,7 +110,7 @@ const data = [
 
 
     {
-        "slugName": "/services/ml-ai-services",
+        "slugName": "/services/ai-ml-development-services",
         "title": "Artificial Intelligence & Machine Learning",
         image: mlimg1,
         "paragraphs": [
@@ -120,7 +120,7 @@ const data = [
 
     },
     {
-        "slugName": "/services/ml-ai-services",
+        "slugName": "/services/ai-ml-development-services",
         "title": "Machine Learning Development",
         "id": "machine-learning",
         image: mlimg2,
@@ -129,7 +129,7 @@ const data = [
         ]
     },
     {
-        "slugName": "/services/ml-ai-services",
+        "slugName": "/services/ai-ml-development-services",
         "title": "Predictive Analytics",
         "id": "predictive-analytics",
         image: mlimg3,
@@ -137,7 +137,7 @@ const data = [
             "<p>At Abilio IT Solutions, we understand the power of foresight in today’s data-driven landscape. Our Predictive Analytics services harness historical data and advanced machine learning algorithms to deliver accurate forecasts that drive smarter business decisions. By building robust predictive models, we help companies optimize inventory, reduce customer churn, and personalize marketing strategies based on real-time behavior and trends. From finance and healthcare to retail, our solutions empower industries with actionable insights for risk management, customer engagement, and supply chain optimization. With our expertise, raw data becomes a strategic asset—enabling businesses to stay agile, proactive, and ahead of the curve.</p>"]
     },
     {
-        "slugName": "/services/ml-ai-services",
+        "slugName": "/services/ai-ml-development-services",
         "title": "Natural Language Processing",
         "id": "natural-language",
         image: mlimg4,
@@ -145,7 +145,7 @@ const data = [
             "<p>At Abilio IT Solutions, our Natural Language Processing (NLP) solutions empower businesses to extract actionable insights from text, voice, and language data. NLP enables systems to understand, interpret, and respond to human language, converting unstructured information into meaningful intelligence. We develop advanced NLP applications for sentiment analysis, entity recognition, machine translation, and document classification—helping organizations automate customer service, gauge brand sentiment, and deliver smarter content recommendations. Our goal is to enhance human-computer interaction by making digital experiences more intuitive and personalized. Whether you're looking to build a virtual assistant or deploy a powerful text analysis tool, our NLP services are designed to help businesses better understand and engage with their customers.</p>"]
     },
     {
-        "slugName": "/services/ml-ai-services",
+        "slugName": "/services/ai-ml-development-services",
         "title": "Computer Vision Solutions",
         "id": "computer-vision",
         image: mlimg5,
@@ -334,7 +334,7 @@ const data = [
 
     },
     {
-        "slugName": "/services/digital-marketing-and-seo",
+        "slugName": "/services/digital-marketing-agency-in-hyderabad",
         "title": "Boost Your Online Presence with Our Digital Marketing and SEO Services",
         "image": dgimg1,
         "paragraphs": [
@@ -347,7 +347,7 @@ const data = [
         ]
     },
     {
-        "slugName": "/services/digital-marketing-and-seo",
+        "slugName": "/services/digital-marketing-agency-in-hyderabad",
         "title": "Search Engine Optimization",
         "id": "seo",
         image: dgimg2,
@@ -363,7 +363,7 @@ const data = [
         ]
     },
     {
-        "slugName": "/services/digital-marketing-and-seo",
+        "slugName": "/services/digital-marketing-agency-in-hyderabad",
         "title": "Search Engine Marketing",
         "id": "sem",
         image: dgimg3,
@@ -378,7 +378,7 @@ const data = [
         ]
     },
     {
-        "slugName": "/services/digital-marketing-and-seo",
+        "slugName": "/services/digital-marketing-agency-in-hyderabad",
         "title": "Social Media Optimization",
         "id": "smo",
         image: dgimg4,
@@ -396,7 +396,7 @@ const data = [
         ]
     },
     {
-        "slugName": "/services/digital-marketing-and-seo",
+        "slugName": "/services/digital-marketing-agency-in-hyderabad",
         "title": "Social Media Marketing",
         "id": "smm",
         image: dgimg5,
@@ -414,7 +414,7 @@ const data = [
         ]
     },
     {
-        "slugName": "/services/digital-marketing-and-seo",
+        "slugName": "/services/digital-marketing-agency-in-hyderabad",
         "title": "Pay per click",
         "id": "ppc",
         image: dgimg6,
@@ -429,7 +429,7 @@ const data = [
         ]
     },
     {
-        "slugName": "/services/sap-consulting",
+        "slugName": "/services/Sap-consulting-company",
         "title": "Top-Tier SAP Consulting Services",
         image: sapimg1,
         "paragraphs": [
@@ -437,7 +437,7 @@ const data = [
         ]
     },
     {
-        "slugName": "/services/sap-consulting",
+        "slugName": "/services/Sap-consulting-company",
         "title": "Why Choose Abilio IT Solutions for SAP Consulting?",
         image: sapimg2,
         "paragraphs": [
@@ -448,7 +448,7 @@ const data = [
         ]
     },
     {
-        "slugName": "/services/sap-consulting",
+        "slugName": "/services/Sap-consulting-company",
         "title": "Our SAP Consulting Services:",
         image: sapimg3,
         "paragraphs": [
@@ -459,7 +459,7 @@ const data = [
         ]
     },
     {
-        "slugName": "/services/sap-consulting",
+        "slugName": "/services/Sap-consulting-company",
         "title": "Our Commitment to Your Success:",
         image: sapimg4,
         "paragraphs": [
