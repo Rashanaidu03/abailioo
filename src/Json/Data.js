@@ -39,9 +39,9 @@ import sapimg4 from '../Assets/Images/sapimg4.png'
 
 const data = [
     {
-        "slugName": "/services/ux-ui-design",
+        "slugName": "/services/ui-ux-design-company-in-hyderabad",
         "title": "Award Winning UI/UX Design Company",
-        "id":"award-winning",
+        "id": "award-winning",
         image: uiimg,
         "paragraphs": [
             "<p>At Abilio IT Solutions, we are a market leader within the design and development space. Known for our keen eye towards customer experience and satisfaction, every website we craft has been carefully designed and developed. With a team of over 70 individuals, with experience spanning over 10 years, we have produced some of the leading websites in India.</p>",
@@ -53,8 +53,8 @@ const data = [
     },
     {
         "title": "Prototypes",
-        "slugName": "/services/ux-ui-design",
-        "id":"prototypes",
+        "slugName": "/services/ui-ux-design-company-in-hyderabad",
+        "id": "prototypes",
         image: uiimg2,
         "paragraphs": [
             "<p>Once we’ve finalised on the page layouts, it’s now time to check the UX aspect of it. Within this section, we test design concepts and flows ensuring they are in line with our thoughts and goals.</p>",
@@ -67,9 +67,9 @@ const data = [
         ]
     },
     {
-        "slugName": "/services/ux-ui-design",
+        "slugName": "/services/ui-ux-design-company-in-hyderabad",
         "title": "Wireframes",
-        "id":"wireframes",
+        "id": "wireframes",
         "image": uiimg3,
         "paragraphs": [
             "<p>At Abilio IT Solutions, we aim to be a high-quality agency that solves for the user, addressing every pain point and providing a smooth user experience throughout the entire process.</p>",
@@ -81,9 +81,9 @@ const data = [
         ]
     },
     {
-        "slugName": "/services/ux-ui-design",
+        "slugName": "/services/ui-ux-design-company-in-hyderabad",
         "title": "Mobile Application Design",
-        "id":"application-design",
+        "id": "application-design",
         "image": uiimg4,
         "paragraphs": [
             "<p>Every single person we interact with nowadays has a cellphone, which demonstrates the demand for mobile applications.</p>",
@@ -95,9 +95,9 @@ const data = [
         ]
     },
     {
-        "slugName": "/services/ux-ui-design",
+        "slugName": "/services/ui-ux-design-company-in-hyderabad",
         "title": "Web Application Design",
-        "id":"web-appication-design",
+        "id": "web-appication-design",
         "image": uiimg5,
         "paragraphs": [
             "<p>Website design is a fundamental part of business and a strategic tool you can use to attract, educate, and inform consumers of your offerings. Any traffic on your website can convert into a lead and into a customer – that’s why we believe it is the first and last impression a visitor has.</p>",
@@ -108,7 +108,7 @@ const data = [
     },
 
 
-    
+
     {
         "slugName": "/services/ml-ai-services",
         "title": "Artificial Intelligence & Machine Learning",
@@ -122,7 +122,7 @@ const data = [
     {
         "slugName": "/services/ml-ai-services",
         "title": "Machine Learning Development",
-        "id":"machine-learning",
+        "id": "machine-learning",
         image: mlimg2,
         "paragraphs": [
             "<p>At Abilio IT Solutions, our Machine Learning Development services empower businesses to transform raw data into actionable insights that drive growth and innovation. Our expert team of data scientists and engineers builds tailored machine learning models that uncover patterns, trends, and predictive intelligence to enhance strategic decision-making. We utilize a wide array of machine learning methodologies—including supervised, unsupervised, and reinforcement learning, as well as neural networks—to deliver solutions that anticipate outcomes, personalize user experiences, and streamline operations. From predictive maintenance in manufacturing to intelligent recommendation systems in e-commerce, our machine learning capabilities help businesses increase efficiency, reduce operational costs, and maintain a competitive edge in their industries.</p>"
@@ -131,7 +131,7 @@ const data = [
     {
         "slugName": "/services/ml-ai-services",
         "title": "Predictive Analytics",
-        "id":"predictive-analytics",
+        "id": "predictive-analytics",
         image: mlimg3,
         "paragraphs": [
             "<p>At Abilio IT Solutions, we understand the power of foresight in today’s data-driven landscape. Our Predictive Analytics services harness historical data and advanced machine learning algorithms to deliver accurate forecasts that drive smarter business decisions. By building robust predictive models, we help companies optimize inventory, reduce customer churn, and personalize marketing strategies based on real-time behavior and trends. From finance and healthcare to retail, our solutions empower industries with actionable insights for risk management, customer engagement, and supply chain optimization. With our expertise, raw data becomes a strategic asset—enabling businesses to stay agile, proactive, and ahead of the curve.</p>"]
@@ -139,7 +139,7 @@ const data = [
     {
         "slugName": "/services/ml-ai-services",
         "title": "Natural Language Processing",
-        "id":"natural-language",
+        "id": "natural-language",
         image: mlimg4,
         "paragraphs": [
             "<p>At Abilio IT Solutions, our Natural Language Processing (NLP) solutions empower businesses to extract actionable insights from text, voice, and language data. NLP enables systems to understand, interpret, and respond to human language, converting unstructured information into meaningful intelligence. We develop advanced NLP applications for sentiment analysis, entity recognition, machine translation, and document classification—helping organizations automate customer service, gauge brand sentiment, and deliver smarter content recommendations. Our goal is to enhance human-computer interaction by making digital experiences more intuitive and personalized. Whether you're looking to build a virtual assistant or deploy a powerful text analysis tool, our NLP services are designed to help businesses better understand and engage with their customers.</p>"]
@@ -147,7 +147,7 @@ const data = [
     {
         "slugName": "/services/ml-ai-services",
         "title": "Computer Vision Solutions",
-        "id":"computer-vision",
+        "id": "computer-vision",
         image: mlimg5,
         "paragraphs": [
             "<p>Abilio IT Solutions specializes in Computer Vision, a branch of AI that empowers machines to interpret and process visual data from the surrounding environment. Our Computer Vision solutions utilize deep learning techniques to power applications such as facial recognition, object detection, and image classification—revolutionizing how businesses extract value from visual inputs. In healthcare, we support medical image diagnostics for early disease detection, while in retail, our solutions enhance customer experiences through visual search and automated checkout systems. With our deep expertise, we develop tailored computer vision solutions that automate operations, reduce human error, and unlock new potential from visual data across industries.</p>"]
@@ -155,184 +155,181 @@ const data = [
     {
         "slugName": "/services/ml-ai-services",
         "title": "Business Intelligence (BI) & Analytics",
-        "id":"business-intelligence",
+        "id": "business-intelligence",
         image: mlimg6,
         "paragraphs": [
             "<p>Business Intelligence (BI) plays a vital role in transforming data into actionable insights that support strategic decision-making. At Abilio IT Solutions, our BI & Analytics services equip organizations with advanced tools to visualize data, monitor key performance indicators, and gain comprehensive operational visibility. We develop custom dashboards and reports that deliver real-time insights, enabling businesses to track progress, uncover opportunities, and respond to challenges promptly. Designed to be scalable and secure, our BI solutions are tailored to meet the unique needs of various industries, ensuring informed decision-making at every organizational level. From finance to retail, our BI services empower companies to convert data into strategic assets that drive growth, efficiency, and profitability.</p>"
         ]
     },
     {
-        "slugName": "/services/web-development",
+        "slugName": "/services/web-development-services",
         "title": "Best Leading Web Development Company",
         image: webmain,
         "paragraphs": [
-            "<p>Google is the key platform where businesses can be discovered, making it essential to establish a strong presence there. We specialize in developing web apps that provide operational efficiency and the independence to showcase your product in the best possible way.</p>",
-            "<p>Since our inception, we have partnered with businesses of all sizes to ensure their web apps stand out in the market. Our approach focuses on understanding your unique business needs and tailoring solutions accordingly.</p>",
+            "<p>Google is the key platform where businesses can be discovered, making it essential to establish a strong presence there. We specialize in <b>web design and development services,</b>  developing web apps that provide operational efficiency and the independence to showcase your product in the best possible way.</p>",
+            "<p>Since our inception, we have partnered with businesses of all sizes to ensure their web apps stand out in the market. Our approach focuses on understanding your unique business needs and tailoring solutions accordingly. We have experience building everything from simple content management systems to complex e-commerce websites, always ensuring the highest quality and efficiency in our <b>web design and development services</b> .</p>",
             "<p>We have experience building everything from simple content management systems to complex e-commerce websites, always ensuring the highest quality and efficiency in our web app development.</p>",
-            "<p>We handle both Frontend and Backend Development, delivering visually engaging front-end experiences and robust back-end solutions capable of managing high volumes. Our agile development and DevOps practices are designed to minimize risk and ensure the delivery of reliable applications that satisfy both clients and users.</p>",
-            "<p>Our technology stack includes Python, MongoDB, Angular, React, and Node.js. On the back end, we work with platforms like WordPress, Joomla, Drupal, Magento2, and WooCommerce.</p>",
+            "<p>We handle both Frontend and Backend Development, delivering visually engaging front-end experiences and robust back-end solutions capable of managing high volumes. Our agile development and DevOps practices are designed to minimize risk and ensure the delivery of reliable applications that satisfy both clients and users. Our <b>web design and development services</b> technology stack includes Python, MongoDB, Angular, React, and Node.js. . On the back end, we work with platforms like WordPress, Joomla, Drupal, Magento2, and WooCommerce.</p>",
             "<p>For database management, we utilize SQL and NoSQL databases (MongoDB, Redis, CloudDB), WebSockets, Phantom.js, Cassandra, and Postgres.</p>"
         ]
     },
     {
-        "slugName": "/services/web-development",
+        "slugName": "/services/web-development-services",
         "title": "Angular",
-        "id":"angular",
+        "id": "angular",
         image: angular,
         "paragraphs": [
             "<p>AngularJS is a framework developed and maintained by Google, allowing us to build interactive and dynamic user interfaces for websites and mobile apps. It is primarily used for Single Page Application (SPA) projects, enabling us to build applications using only HTML, CSS, and JavaScript.</p>",
-            "<p>We deliver superior quality designs that are easy to maintain and test across multiple devices.</p>",
+            "<p>We deliver superior quality <b>web design and development services</b> that are easy to maintain and test across multiple devices.</p>",
             "<p>Using AngularJS in conjunction with other popular JavaScript frameworks such as Ember.js, Backbone.js, and Node.js, we create cross-platform apps for both web and mobile.</p>",
             "<p>When building applications with RESTful APIs, AngularJS is the language of choice for various reasons. First, it is ideal for real-time web apps that enable interaction and are useful in marketing and sales. Second, if you're developing an application with numerous I/O requests (e.g., database interactions), Angular scales efficiently.</p>",
             "<p>AngularJS supports two-way data binding, which is particularly advantageous when working with large amounts of code. It efficiently handles the linkages between the DOM and the model on both ends.</p>",
             "<p>Our team of domain experts has built high-quality Angular-based web apps that are scalable, interactive, and dynamic. Using this framework, we ensure our team of programmers, designers, and developers can easily customize requirements and build exactly what you're looking for.</p>",
-            "<p>We are familiar with a variety of tools, including Karma, Djangular, Mocha.js, and WebStorm, to streamline our development process.</p>",
-            "<p>At Abilio, we provide a great experience and assurance of high-quality output in all our Angular projects.</p>"
+            "<p>We specialize in <b>web design and development services</b> and are familiar with a variety of tools, including Karma, Djangular, Mocha.js, and WebStorm, to streamline our development process.</p>",
+            "<p>At Abilio, we provide a great experience and assurance of high-quality output in all our Angular projects, ensuring that our <b>web design and development services</b>  meet the highest standards..</p>"
         ]
 
     },
     {
-        "slugName": "/services/web-development",
+        "slugName": "/services/web-development-services",
         "title": "React JS",
-        "id":"reactjs",
+        "id": "reactjs",
         image: react,
         "paragraphs": [
-            "<p>React JS, a framework initially created by Facebook and now maintained by a vibrant community, stands out as one of the most flexible and powerful technologies for web development. It is specifically designed for developing premier user interfaces that require fast updates, scalability, and simplicity. React uses JSX, a syntax that resembles HTML but operates inside JavaScript, making it unique in its approach.</p>",
+            "<p>React JS, a framework initially created by Facebook and now maintained by a vibrant community, stands out as one of the most flexible and powerful technologies for <b>web design and development services.</b> It is specifically designed for developing premier user interfaces that require fast updates, scalability, and simplicity. React uses JSX, a syntax that resembles HTML but operates inside JavaScript, making it unique in its approach.</p>",
             "<p>React JS follows a structure-based design methodology, where user interface components work together to form pages. This modular approach allows designers and developers the freedom to break down and rebuild parts of the interface, encouraging creativity and experimentation. Each component represents a specific piece of the page, making it easy to manage and reuse.</p>",
-            "<p>This structured approach brings several benefits to design and development teams. Each element or object is uniquely named, making it easier to manage different use cases and understand the purpose of each component.</p>",
+            "<p>This structured approach brings several benefits to <b>web design and development services</b> teams. Each element or object is uniquely named, making it easier to manage different use cases and understand the purpose of each component.</p>",
             "<p>During the development process, React JS is ideal for iterative design and idea building. Thanks to its componentized structure, developers can easily modify, add, or remove individual parts of the application without affecting the entire page, streamlining the development process.</p>",
             "<p>When it comes to testing, React JS offers a linear approach. Since each component is treated as an individual function, it’s easier to test their usability and identify issues without testing the whole system at once. This granular approach makes it simpler to address bugs and resolve them efficiently.</p>",
-            "<p>In our React JS development process, we rely on several tools and modules such as Browserify, Require JS, EcmaScript 6, and Babel to enhance functionality and streamline development.</p>"
+            "<p>In our React JS development process, we rely on several tools and modules such as Browserify, Require JS, EcmaScript 6, and Babel to enhance functionality and streamline development, ensuring high-quality <b>web design and development services.</b></p>"
         ]
 
     },
     {
-        "slugName": "/services/web-development",
+        "slugName": "/services/web-development-services",
         "title": "Node JS",
-        "id":"nodejs",
+        "id": "nodejs",
         image: js,
         "paragraphs": [
-            "<p>Node JS is an open-source, cross-platform technology widely used for executing JavaScript code on the server-side. It empowers businesses to create cross-platform, real-time applications for both web and mobile platforms, ensuring efficient back-ends and user-friendly front-ends.</p>",
+            "<p>Node JS is an open-source, cross-platform technology widely used for executing JavaScript code on the server-side. It empowers businesses to create cross-platform, real-time applications for both web and mobile platforms, ensuring efficient back-ends and user-friendly front-ends. As a key tool in <b>web design and development services, </b>Node JS enables fast and scalable solutions.</p>",
             "<p>Some of the common use cases for Node JS include chat applications, image processing applications, workforce management solutions, content management systems, and more.</p>",
             "<p>Node JS stands out as one of the most advanced technologies, making it the preferred choice for companies dealing with sensitive data, especially in e-commerce.</p>",
             "<p>For startups and scaling businesses, Node JS offers several advantages. First, its speed — thanks to the variety of publicly available modules, Node JS enables highly productive and efficient development processes.</p>",
             "<p>Node JS, built using JavaScript, is highly functional on both the front-end and back-end, minimizing barriers between the two. This allows teams to seamlessly work across the entire stack, improving collaboration and efficiency.</p>",
             "<p>Another key benefit of Node JS is its cost-effectiveness. The scalable model requires fewer resources, which significantly reduces the cost of development and deployment, making it ideal for projects of all sizes, particularly those that handle large loads.</p>",
             "<p>On the server side, we offer technologies like ASP.NET and PHP. For database management, we use SQL and NoSQL databases such as MongoDB, Redis, CloudDB, along with WebSockets, Phantom.js, Cassandra, and Postgres.</p>",
-            "<p>With Abilio and our agile build-to-deploy methodology, we are your trusted partners, delivering innovative and future-ready apps and websites.</p>"
+            "<p>With Abilio and our agile build-to-deploy methodology, we ensure high-quality  <b>web design and development services</b>, delivering innovative and future-ready apps and websites. Our expertise in <b>web design and development services </b> ensures scalable and efficient solutions tailored to business needs</p>"
         ]
 
     },
     {
-        "slugName": "/services/web-development",
+        "slugName": "/services/web-development-services",
         "title": "Mongo DB",
-        "id":"mongodb",
+        "id": "mongodb",
         image: mongo,
         "paragraphs": [
-            "<p>MongoDB, an agile solution created for high performance, is the leading NoSQL database choice for enterprises seeking powerful, scalable web applications. It is the go-to solution for both large and small enterprises with heavy data requirements, including write, read, and location-based data. We’ve used MongoDB as the language of choice for scaling from single server deployments to multiple architectures.</p>",
+            "<p>MongoDB, an agile solution created for high performance, is the leading NoSQL database choice for enterprises seeking powerful, scalable <b>web design and development services.</b> It is the go-to solution for both large and small enterprises with heavy data requirements, including write, read, and location-based data. We’ve used MongoDB as the language of choice for scaling from single server deployments to multiple architectures, ensuring efficiency in <b>web design and development services</b> </p>",
             "<p>The MongoDB architecture provides developers with the full functionalities of RDBMS, such as secondary indexes, strict consistency, and a full query language. It allows for easy sorting, searching, and sectionalizing of data.</p>",
             "<p>When delivering solutions for enterprise database projects, we offer a range of services. Here are two examples:</p>",
-            "<ul><li>Performance Optimization: Using Visual Studio and C#, we collect performance data, analyze it, and leverage our expertise to exceed performance metrics.</li><li>RESTful API Development: For developing API frameworks, servers, and interfaces, we utilize languages like Ruby, Node.JS, Angular, Python, etc., to read and write data from MongoDB. These integrations support detailed data validation, authentication, JSON rendering, and cache control.</li></ul>",
+            "<ul><li><b>Performance Optimization:</b> Using Visual Studio and C#, we collect performance data, analyze it, and leverage our expertise to exceed performance metrics.</li><li>RESTful API Development: For developing API frameworks, servers, and interfaces, we utilize languages like Ruby, Node.JS, Angular, Python, etc., to read and write data from MongoDB. These integrations support detailed data validation, authentication, JSON rendering, and cache control.</li></ul>",
             "<p>As you can see, MongoDB stores data in JSON-like files. The data structures are dynamic and can be changed at any time. Additionally, MongoDB integrates seamlessly with a variety of backend systems like NodeJS, CodeIgniter, AngularJS, Drupal, and Django, making it a strong and flexible choice for database creation and management.</p>",
-            "<p>Its simple and dynamic nature allows for a smooth and fast development process, while including all essential features.</p>"
+            "<p>Its simple and dynamic nature allows for a smooth and fast development process, while including all essential features. By utilizing MongoDB, businesses can optimize their <b>web design and development services</b> to ensure robust and scalable applications.</p>"
         ]
 
     },
     {
-        "slugName": "/services/web-development",
+        "slugName": "/services/web-development-services",
         "title": "PHP",
-        "id":"php",
+        "id": "php",
         image: php,
         "paragraphs": [
             "<p>PHP Development is dynamic programming language used for server-side scripting, primarily designed for website development. As a server-side scripting language, PHP processes on the server before the results are delivered to the user's web browser.</p>",
             "<p>One of the major benefits of PHP is its broad support across various operating systems such as UNIX, Windows, and Linux. Additionally, PHP integrates seamlessly with all major databases like MySQL, dBase, InterBase, FrontBase, ODBC, IBM DB2, PostgreSQL, SQLite, and many others.</p>",
             "<p>Applications built with PHP are scalable and function in a dynamic environment, enabling the development of multifaceted websites. PHP is especially relevant in today’s world of responsive and adaptive websites due to its ease of embedding code directly into HTML.</p>",
             "<p>Two key use cases made with PHP that we find particularly interesting are:</p>",
-            "<ul><li>E-commerce application development: Our team of industry experts excels in creating custom layouts and building secure payment gateways—critical components for maintaining a successful 24/7 e-commerce website. We specialize in developing e-commerce solutions and shopping cart integrations using PHP platforms like Joomla, OS Commerce, Magento, X-Cart, Zen Cart, and more.</li><li>API development and integration: Developing REST APIs—vital for modern web development—is a focus of our team. REST APIs enable seamless communication between different software applications by defining rules for CRUD (Create, Read, Update, Delete) operations. For instance, a Facebook Login API allows users to log into applications using their Facebook credentials. These APIs can output data in formats like CSV, JSON, and RSS.</li></ul>",
-            "<p>At Abilio, we have established ourselves as industry leaders in creating and deploying top-notch e-commerce and API solutions.</p>"
+            "<ul><li>E-commerce application development: Our team of industry experts excels in creating custom layouts and building secure payment gateways—critical components for maintaining a successful 24/7 e-commerce website. We specialize in developing e-commerce solutions and shopping cart integrations using PHP platforms like Joomla, OS Commerce, Magento, X-Cart, Zen Cart, and more.</li><li><b>API development and integration</b>: Developing REST APIs—vital for modern web development—is a focus of our team. REST APIs enable seamless communication between different software applications by defining rules for CRUD (Create, Read, Update, Delete) operations. For instance, a Facebook Login API allows users to log into applications using their Facebook credentials. These APIs can output data in formats like CSV, JSON, and RSS.</li></ul>",
+            "<p>At Abilio, we have established ourselves as industry leaders in creating and deploying top-notch e-commerce and API solutions. Our <b>web design and development services</b> focus on innovation and high-quality output to ensure businesses scale effectively</p>"
         ]
 
     },
     {
-        "slugName": "/services/mobile-app-development",
+        "slugName": "/services/app-development-company-in-hyderabad",
         "title": "Leading Mobile App Development Company",
         image: appdev1,
         "paragraphs": [
-            "<p>With the widespread use of mobile phones, the demand for mobile applications has surged. Mobile apps offer users the convenience of accessing services anytime, anywhere — providing an unmatched level of flexibility.</p>",
+            "<p>Due to the growing popularity of mobile phones, the need for <strong>Mobile App Development</strong> has increased significantly. Mobile apps provide users with the convenience of accessing services at any time and from any location, offering an unparalleled level of flexibility.</p>",
             "<p>In today’s fast-paced world, having a mobile app presence is no longer optional — it's essential. Customers are always on the move, and a mobile app ensures you’re always within reach.</p>",
-            "<p>Our mobile app development journey begins with a thorough understanding of your business goals and target audience. From there, we move into conceptualization, followed by design, development, deployment, and ongoing post-launch support.</p>",
-            "<p>Over the years, we've adopted industry-proven agile methodologies and a strategic DevOps deployment process. This allows us to minimize risks and deliver secure, stable, and high-performing applications consistently.</p>",
+            "<p>As a leading <strong> app development company in Hyderabad,</strong> our journey begins with a thorough understanding of your business goals and target audience. From there, we move into conceptualization, followed by design, development, deployment, and ongoing post-launch support.</p>",
+            "<p>Over the years, we've adopted industry-proven agile methodologies and a strategic DevOps deployment process. This approach minimizes risks and consistently delivers secure, stable, and high-performing applications.</p>",
             "<p>Considering the wide variety of mobile device sizes, we prioritize creating dynamic and responsive apps — a strength we’re proud of. Our team is skilled in a wide range of programming languages, frameworks, and performance optimization strategies.</p>",
-            "<p>We stay updated with the latest industry trends and technological advancements to ensure your app not only meets today’s requirements but is also future-ready. Scalability is a core focus — we build apps that can seamlessly grow from 100 to 10,000+ users.</p>",
-            "<p>Whether you prefer native mobile development for iOS or Android, or you’re looking for cross-platform solutions, we’ve got you covered. Our expertise includes platforms such as Cordova/PhoneGap, Xamarin, and React Native, ensuring flexibility and performance tailored to your needs.</p>"
+            "<p>As an <strong>App development companyin Hyderabad,  </strong>  we stay updated with the latest industry trends and technological advancements to ensure your app not only meets today’s requirements but is also future-ready. Scalability is a core focus — we build apps that can seamlessly grow from 100 to 10,000+ users.</p>",
+            "<p>Whether you prefer native mobile development for iOS or Android, or you’re looking for cross-platform solutions, we specialize in <strong>mobile app development </strong> using platforms such as Cordova/PhoneGap, Xamarin, and React Native, ensuring flexibility and performance tailored to your needs.</p>"
         ]
 
     },
     {
-        "slugName": "/services/mobile-app-development",
+        "slugName": "/services/app-development-company-in-hyderabad",
         "title": "Android Application Development",
-        "id":"android",
+        "id": "android",
         image: appdev2,
         "paragraphs": [
-            "<p>Abilio is a top-tier Android app development company that empowers businesses to build native mobile applications, helping them stay ahead of the competition. We have successfully developed, supported, and maintained close to 50 apps to date.</p>",
-            "<p>Our Android developers are proficient in native programming languages like C, HTML, C++, Kotlin, Java, and CSS. With the use of cutting-edge frameworks and an efficient team, we consistently deliver projects on time — often ahead of schedule. We've assisted both innovative startups and large enterprises in bringing their app ideas to life.</p>",
-            "<p>Our expertise covers Android OS versions from 1.x to 6.x, JSON, Android SDK, mobile payments, NFC integration, geo-fencing, Android security architecture, and API integration.</p>",
-            "<p>We utilize a wide range of tools, including PhoneGap, Appcelerator Titanium, Xamarin, MonoCross, and many more — offering flexibility and versatility in every project.</p>",
-            "<p>Here are some of the types of projects we specialize in:</p>",
+            "<p>Abilio is a top-tier <strong>app development company in Hyderabad</strong> that helps businesses build mobile applications to stay ahead of the competition. With close to 50 successfully developed, supported, and maintained apps, we have proven expertise in delivering excellence.</p>",
+            "<p>Our Android developers specialize in native programming languages like C, HTML, C++, Kotlin, Java, and CSS. By leveraging cutting-edge frameworks, we ensure on-time project delivery — often ahead of schedule. From innovative startups to large enterprises, we have helped bring diverse app ideas to life.</p>",
+            "<p>Our expertise spans Android OS versions from 1.x to 6.x, JSON, Android SDK, mobile payments, NFC integration, geo-fencing, Android security architecture, and API integration. As a leader in <strong> mobile app development,</strong> we use tools like PhoneGap, Appcelerator Titanium, Xamarin, and MonoCross, offering flexibility and versatility for every project.</p>",
+            // "<p>We utilize a wide range of tools, including PhoneGap, Appcelerator Titanium, Xamarin, MonoCross, and many more — offering flexibility and versatility in every project.</p>",
+            "<p><strong>Here are some of the types of projects we specialize in:</strong></p>",
             "<ul>",
-            "<li><strong>Custom apps:</strong> Tailored specifically to your needs, these applications are built from the ground up. This personalized approach helps establish a unique presence in the marketplace.</li>",
-            "<li><strong>Enterprise apps:</strong> Designed for scalability and ease of use, these applications are ideal for growing organizations. Whether it’s attendance tracking or internal communication tools, we develop apps that align with your business operations.</li>",
-            "<li><strong>Game development:</strong> From casual to advanced games for all age groups, our developers craft high-performance gaming apps with optimized front-end and back-end architecture for an engaging experience.</li>",
+            "<li><strong>Custom Apps:</strong> Built from scratch to create a unique market presence.</li>",
+            "<li><strong>Enterprise apps:</strong>  Scalable and easy-to-use solutions that enhance business operations.</li>",
+            "<li><strong>Game development:</strong> High-performance gaming apps with optimized architecture for seamless user experiences</li>",
             "</ul>",
 
-            "<p>Thanks to Android’s flexibility, we can push creative boundaries to develop an app that aligns perfectly with your vision and goals.</p>"
+            "<p>Thanks to Android's flexibility, Abilio consistently pushes creative boundaries to develop apps tailored to your vision and business goals.</p>"
         ]
 
     },
     {
-        "slugName": "/services/mobile-app-development",
+        "slugName": "/services/app-development-company-in-hyderabad",
         "title": "iOS Application Development",
-        "id":"ios",
+        "id": "ios",
         image: appdev3,
         "paragraphs": [
-            "<p>With Apple’s ecosystem ranging from iPhones to iPads, the spectrum of apps we develop is just as diverse and adaptable.</p>",
-            "<p>Abilio is a company dedicated to building seamless iOS applications that are optimized for availability on the App Store. Given Apple’s strict app submission guidelines, we stay consistently up-to-date with every change and requirement.</p>",
+            "<p>Apple's ecosystem, which spans from iPhones to iPads, allows us to develop a wide range of apps that are equally diverse and adaptable.</p>",
+            "<p>At Abilio, a leading <strong>app development company in Hyderabad,</strong>  we are dedicated to building seamless iOS applications optimized for availability on the App Store. Given Apple’s strict app submission guidelines, we stay consistently up-to-date with every change and requirement.</p>",
             "<p>Our applications are crafted to work flawlessly across all Apple mobile devices, incorporating key features such as Touch ID, Apple Pay, and more to enhance the user experience.</p>",
-            "<p>Our specialized iOS development team has empowered both groundbreaking startups and large enterprises with iPhone and iPad applications tailored to their specific needs.</p>",
+            "<p>Our specialized iOS development team has empowered both groundbreaking startups and large enterprises with iPhone and iPad applications tailored to their specific needs. Our <strong>mobile app development </strong>  expertise ensures applications meet industry standards while delivering top-notch functionality.</p>",
             "<p>We follow Apple’s iPhone SDK guidelines meticulously during development, and also manage App Store optimization and marketing strategies — ensuring your app gains visibility, engagement, and user loyalty.</p>",
-            "<p>Publishing an app on the App Store requires rigorous approvals. That’s why, during the development process, we constantly review the latest Apple guidelines to ensure compliance in both design and functionality. This approach helps us deliver a launch-ready app within a week of final handover.</p>",
+            "<p>At Abilio, a trusted <strong>app development company in Hyderabad,</strong> we primarily use Objective-C and Swift, alongside frameworks such as Cocoa Touch, Xcode IDE, and Cocos2D. We’ve successfully developed applications compatible with platforms like macOS Mavericks and Yosemite.</p>",
             "<p>We primarily use Objective-C and Swift, along with powerful frameworks such as Cocoa Touch, Xcode IDE, and Cocos2D. We’ve successfully developed applications compatible with platforms like macOS Mavericks and Yosemite.</p>"
         ]
 
     },
     {
-        "slugName": "/services/mobile-app-development",
+        "slugName": "/services/app-development-company-in-hyderabad",
         "title": "Ionic Application Development",
-        "id":"ionic",
+        "id": "ionic",
         image: appdev4,
         "paragraphs": [
-            "<p>An Ionic app is designed to run seamlessly across multiple mobile operating systems. Since its creation in 2013, Ionic has empowered developers to accelerate development cycles and deliver faster builds. It’s also a cost-effective solution for solo developers, thanks to its cross-platform capabilities.</p>",
-            "<p>Traditionally, Android apps were developed using Java or Kotlin, while iOS apps were created with Swift or Objective-C. With the introduction of Ionic, technologies like HTML5 and AngularJS have become dominant. Ionic enables single codebase development with seamless cross-platform integration, ensuring longevity and robust functionality regardless of whether the app is written in HTML5, JavaScript, or AngularJS.</p>",
-            "<p>This open-source framework significantly reduces the initial workload for developers. It utilizes a compiled-code solution with tools like PhoneGap and Cordova/Capacitor, allowing code to be written once and deployed on both iOS and Android platforms.</p>",
-            "<p>Ionic comes with a wide range of built-in CSS and JavaScript components that support various interactions — from shapes and sliding panels to highlights and micro-interactions. Leveraging CSS as a base, Abilio can craft unique, tailored solutions for your app requirements.</p>",
-            "<p>One of the key benefits of Ionic apps is their reduced time-to-market. Thanks to improved productivity, minimal revisions, and agile methodologies, the transition from design to deployment is remarkably swift.</p>",
-            "<p>At Abilio, the hybrid apps we create are high quality, user-friendly, fast, and reliable — built to perform with minimal glitches and maximum efficiency.</p>"
+            "<p> An Ionic app is designed to run seamlessly across multiple mobile operating systems, making it a cost-effective solution for developers. Since its creation in 2013, Ionic has revolutionized <strong>mobile app development,</strong> enabling single codebase development with seamless cross-platform integration using technologies like HTML5 and AngularJS.</p>",
+            "<p>Traditionally, Android apps relied on Java or Kotlin, while iOS apps were created with Swift or Objective-C. Ionic simplifies this process, allowing developers to deploy apps on both platforms using compiled-code solutions like PhoneGap and Cordova/Capacitor.</p>",
+            "<p>As a trusted <strong>app development company in Hyderabad,</strong>  Abilio leverages Ionics’s open-source framework to reduce workload and deliver robust, future-ready apps. Built-in CSS and JavaScript components support various interactions, allowing for tailored solutions that meet unique app requirements.</p>",
+            "<p>Through improved productivity, minimal revisions, and agile methodologies, the transition from design to deployment is remarkably fast. This efficiency ensures high-quality, user-friendly apps that cater to diverse business needs.</p>",
+            "<p>At Abilio, a leading <strong> app development company in Hyderabad,</strong the hybrid apps we create prioritize performance and reliability. Thanks to Ionics’s flexibility, we develop apps that are intuitive, fast, and aligned with your business goals, ensuring a seamless user experience with minimal glitches.</p>",
+            // "<p>At Abilio, the hybrid apps we create are high quality, user-friendly, fast, and reliable — built to perform with minimal glitches and maximum efficiency.</p>"
         ]
 
     },
     {
-        "slugName": "/services/mobile-app-development",
+        "slugName": "/services/app-development-company-in-hyderabad",
         "title": "Wearable Application Development",
-        "id":"wearable",
+        "id": "wearable",
         image: appdev5,
         "paragraphs": [
-            "<p>Wearable apps represent the most compact form of applications, sitting right on your wrist. We have extensive experience developing apps for smartwatches and fitness bands, providing customized solutions that cater to both enterprise needs and individual use cases.</p>",
-            "<p>Achieving the perfect balance between a simple user interface (UI) and a powerful set of features results in a seamless wearable device user experience (UX).</p>",
-            "<p>Our apps have been successfully delivered on Apple Watch, Android Wear, and other smart devices, ensuring your wearable experience is as efficient as it is innovative.</p>",
-            "<p>iPhone & Android: Just like on your phone, we’ve developed apps that fit comfortably on your wrist for both operating systems. These apps are designed with simplicity in mind, featuring only the most essential and prominent functions. The apps are optimized for accessibility and usability, considering the limited space. Using similar development techniques as mobile apps, wearable apps take the experience a step further.</p>",
-            "<p>One of the main use cases we’ve developed wearable apps for is fitness. These apps are used to track an individual’s health by monitoring metrics such as steps, active hours, and sleep, among others. These apps are designed with a minimalist approach to suit the devices they are built for.</p>",
-            "<p>Another common use case is utility-based apps, including messaging, calling, texting, text-to-speech, and calculators. These apps are designed for speed and accuracy, enabling users to access and process information efficiently.</p>",
-            "<p>Abilio’s team of experts is ready to develop wearable apps for clients worldwide. We thrive on the challenge of customization and are excited to contribute to your business’s growth. With a strong focus on attractive visuals and seamless user interfaces, we aim to deliver exceptional wearable app experiences.</p>"
+            "<p> Wearable apps represent the most compact form of applications, sitting right on your wrist. At Abilio, a leading app development company in Hyderabad, we have extensive experience developing apps for smartwatches and fitness bands, providing customized solutions that cater to both enterprise needs and individual use cases. Achieving the perfect balance between a simple user interface (UI) and a powerful set of features results in a seamless wearable device user experience (UX).</p>",
+            "<p>Our apps have been successfully delivered on Apple Watch, Android Wear, and other smart devices, ensuring your wearable experience is as efficient as it is innovative.p>",
+            "<p>iPhone & Android: Just like on your phone,<strong>our mobile app development</strong>  expertise extends to wearable apps for both operating systems. These apps are designed with simplicity in mind, featuring only the most essential and prominent functions. The apps are optimized for accessibility and usability, considering the limited space. Using similar development techniques as mobile apps, wearable apps take the experience a step further.</p>",
+            "<p>One of the main use cases we’ve developed wearable apps for is fitness. These apps are used to track an individual’s health by monitoring metrics such as steps, active hours, and sleep. These apps are designed with a minimalist approach to suit the devices they are built for. Another common use case is utility-based apps, including messaging, calling, texting, text-to-speech, and calculators.</p>",
+            "<p>Abilio’s team of experts is ready to develop wearable apps for clients worldwide. We thrive on the challenge of customization and are excited to contribute to your business’s growth. With a strong focus on attractive visuals and seamless user interfaces, we aim to deliver exceptional wearable app experiences.</p>",
         ]
 
     },
@@ -341,58 +338,58 @@ const data = [
         "title": "Boost Your Online Presence with Our Digital Marketing and SEO Services",
         "image": dgimg1,
         "paragraphs": [
-            "<p>Every single company in 2019 has a digital marketing strategy – to gain visibility, to gain consumer trust, and finally, to attract customers. Digital marketing strategies and tactics are a long haul game, but they do provide results that will help your business run.</p>",
-            "<p>At Abilio IT Solutions, we help you strategize, find your audience and niche, and finally, implement an omni-channel experience wherever your audience is.</p>",
-            "<p>When companies start Digital Marketing, they need guidance and support to ensure that the targeting and budgeting are right. Two main factors to ensure that you aren’t blowing a hole through your roof!</p>",
+            "<p>Every single company in 2019 has a <strong>digital marketing strategy</strong>—to gain visibility, to gain consumer trust, and finally, to attract customers.<strong>A digital marketing agency in Hyderabad</strong>  can help businesses navigate this long-haul game, ensuring strategies provide results that will keep your business running.</p>",
+            "<p>At Abilio IT Solutions, we help you strategize, find your audience and niche, and finally, implement an omni-channel experience wherever your audience </p>",
+            "<p>When companies start <strong>Digital Marketing,</strong>  they need guidance and support to ensure that the targeting and budgeting are right. Two main factors to ensure that you aren’t blowing a hole through your roof!</p>",
             "<p>When it comes to price points, we offer custom solutions that fit the size of your business and the budget you have. Using a set of insights and tools, our goal is to maximize your ROI per rupee spent on digital marketing.</p>",
-            "<p>With time and by understanding your clientele, we make strategic decisions on platform, creative, and content for you, so you can handle the business.</p>",
+            "<p>With time and by understanding your clientele, we make strategic decisions on platform, creative, and content for you, so you can handle the business.<strong>Partnering with a digital marketing agency in Hyderabad</strong>  allows brands to refine their approach and unlock new opportunities in an ever-evolving digital space.</p>",
             "<p>Let us handle your online presence!</p>",
         ]
     },
     {
         "slugName": "/services/digital-marketing-and-seo",
         "title": "Search Engine Optimization",
-        "id":"seo",
+        "id": "seo",
         image: dgimg2,
         "paragraphs": [
-            "<p>One of the most widely spread digital marketing channels is SEO – Search Engine Optimisation. Getting Google to recognize and rank your website is a task that is ongoing and continuous.</p>",
+            "<p>One of the most widely spread digital marketing channels is SEO – Search Engine Optimisation. Getting Google to recognize and rank your website is a task that is ongoing and continuous.<b>A digital marketing agency in Hyderabad </b> specializes in refining these strategies to improve search rankings and visibility.</p>",
             "<p>SEO is indeed one of the hardest channels to crack since it involves a range of on-site developments as well as content. At Abilio IT Solutions, we can help you with both.</p>",
             "<p>We begin with a site audit that analyses structure, key elements, interlinking, and overall website performance – this helps us identify action items that are needed on your website.</p>",
             "<p>For example, SEO optimized websites have headers in H1, H2, and so forth. At Abilio IT Solutions, with our attention to detail, we are quick to spot and implement changes.</p>",
             "<p>Then, using the tools and expertise we’ve gathered over years, we research, scan, understand, and optimize your keywords that give you a high ROI and a favorable Google ranking.</p>",
             "<p>The most important part of SEO is to provide high quality, high DA, and contextual links to your website via backlinks – these bring authority and importance to your website via Google’s algorithm.</p>",
-            "<p>Over time, we have noticed that our clients’ SEO efforts have shown massive impacts to their business – leading them to make more profits, keep more customers happy, and finally, building a loyal list of supporters.</p>",
+            "<p>Over time, we have noticed that our clients’ SEO efforts have shown massive impacts on their business – leading them to make more profits, keep more customers happy, and finally, build a loyal list of supporters.<b>By partnering with a digital marketing agency in Hyderabad, businesses enhance SEO strategies, ensuring long-term success and brand credibility</b> .</p>",
             "<p>As part of our ongoing efforts, we provide a monthly, detailed analysis of your site ranking, performance, and optimization efforts from our side.</p>"
         ]
     },
     {
         "slugName": "/services/digital-marketing-and-seo",
         "title": "Search Engine Marketing",
-        "id":"sem",
+        "id": "sem",
         image: dgimg3,
         "paragraphs": [
-            "<p>Search Engine Marketing is a strategy to increase the visibility of your website to the target audience. SEM is a paid activity and does encourage more views and traffic to your website on the keywords you’re targeting.</p>",
+            "<p>Search Engine Marketing is a strategy to increase the visibility of your website to the target audience. SEM is a paid activity that encourages more views and traffic based on the keywords you’re targeting. A digital marketing agency in Hyderabad can refine your SEM efforts to maximize visibility and engagement. </p>",
             "<p>With SEM, the results are instant as it is very targeted and works with the algorithm to show relevant results to consumers. The most common places you’d see SEM activities are on Google Ads, Facebook ads, Instagram ads, and more.</p>",
-            "<p>SEM effectively engages your target audience by visual ads as well across various platforms. And visuals help sell more than written words.</p>",
-            "<p>With Google, you get maximum reach, and via the dashboard, there is complete transparency. The ads you put are highly customizable and almost always guarantee a visitor on your site – therefore it has a higher, quicker ROI than SEO.</p>",
+            "<p>SEM effectively engages your target audience by visual ads as well across various platforms. And visuals help sell more than written words. </p>",
+            "<p>With Google, you get maximum reach, and via the dashboard, there is complete transparency. The ads you put are highly customizable and almost always guarantee a visitor on your site – therefore it has a higher, quicker ROI than SEO. </p>",
             "<p>As part of our offering within the SEM bouquet, here are some features we wanted to highlight:</p>",
             "<ul><li><strong>Keyword discovery:</strong> We analyze your business and curate a list of keywords that would match. This helps us get into the customer’s mindset and gain insight into what they’re looking for – then we work backwards to implement that on our end.</li><li><strong>Market analysis:</strong> The market is already bidding on words to gain popularity and search results. Our role here is to analyze what they’re looking for and then help you with a strategy that is cost-effective and high ROI.</li><li><strong>Campaign analysis:</strong> Every business uses a variety of campaign ideas and strategic methods to get ahead of competitors. As part of campaign analysis, we gather keyword searches, user search history, geographical locations, and hardware used.</li><li><strong>Campaign Structure Design:</strong> We design and run ads on all social media networks such as Facebook, Twitter, LinkedIn, Google, and more.</li><li><strong>Reporting:</strong> As part of a regular routine, we offer in-depth insights to our clients on where we stand, benchmarks we’ve set, and progress month over month (MoM).</li></ul>",
-            "<p>Since we are a multi-functional agency, we understand your SEM requirements and integrate those when we develop a new website.</p>"
+            "<p>Partnering with a digital marketing agency in Hyderabad ensures businesses execute SEM strategies effectively, reaching the right audience at the right time.</p>"
         ]
     },
     {
         "slugName": "/services/digital-marketing-and-seo",
         "title": "Social Media Optimization",
-        "id":"smo",
+        "id": "smo",
         image: dgimg4,
         "paragraphs": [
-            "<p>SMO is a strategy to integrate social channels on your website. This is so that Google understands your social feeds standing and your presence.</p>",
-            "<p>SMO (Social Media Optimization) is an important factor in your internet search rankings. This strategy is often overlooked by many companies, even though it can help increase your position within the search rankings.</p>",
-            "<p>Within social media, consumers these days are active and aware, leading you to get direct and indirect benefits from having a presence. For example, blogs that are shareable are indeed those that garner the most spread and reach. This is done by linking social to the website.</p>",
-            "<p>Some of the benefits of social media marketing are promotion, communication, and brand awareness.</p>",
-            "<p>Within promotion, we look at market trends and your competitors – and basically, try to outdo their performance and strategy on social media.</p>",
-            "<p>With communication, we understand that customers are looking on social all the time for ideas, products, or services – so we take that into account and build up a strategy that appeals to them and their needs. This is done to improve the conversion of active leads, which builds credibility and trust towards the product or service.</p>",
-            "<p>With brand awareness, we want to stretch your word far and wide – therefore we build a strategy around impressions and reach where we monitor and check how your brand is doing.</p>",
+            "<p>One of the most widely spread digital marketing channels is SEO – Search Engine Optimisation. Getting Google to recognize and rank your website is a task that is ongoing and continuous. A digital marketing agency in Hyderabad specializes in streamlining this process, ensuring your business gains maximum visibility and ranking efficiency.</p>",
+            "<p>SEO is indeed one of the hardest channels to crack since it involves a range of on-site developments as well as content. At Abilio IT Solutions, we can help you with both.</p>",
+            "<p>We begin with a site audit that analyses structure, key elements, interlinking, and overall website performance – this helps us identify action items that are needed on your website.</p>",
+            "<p>For example, SEO-optimized websites have headers in H1, H2, and so forth. At Abilio IT Solutions, with our attention to detail, we are quick to spot and implement changes.</p>",
+            "<p>The most important part of SEO is to provide high-quality, high DA, and contextual links to your website via backlinks – these bring authority and importance to your website via Google’s algorithm.</p>",
+            "<p>Over time, we have noticed that our clients’ SEO efforts have shown massive impacts on their business – leading them to make more profits, keep more customers happy, and finally, build a loyal list of supporters.<strong> By working with a digital marketing agency in Hyderabad, businesses refine strategies, optimize rankings, and unlock new opportunities in competitive digital spaces.</strong></p>",
+            "<p>As part of our ongoing efforts, we provide a monthly, detailed analysis of your site ranking, performance, and optimization efforts from our side.</p>",
             "<p>Here’s how we carry out SMO:</p>",
             "<ul><li><p>We create unique graphic designs that appeal to your target audience.</p></li><li><p>We strategize and build advertising campaigns.</p></li><li><p>We utilize competitions as a way to garner attention towards our brand.</p></li></ul>",
 
@@ -401,7 +398,7 @@ const data = [
     {
         "slugName": "/services/digital-marketing-and-seo",
         "title": "Social Media Marketing",
-        "id":"smm",
+        "id": "smm",
         image: dgimg5,
         "paragraphs": [
             "<p>Social media marketing or SMM is something we are all familiar with in this day and age! It involves posting, engaging, uploading and reacting to content that drives engagement and customer eyeballs. Over the years we have picked up skills and insights for platforms such as Facebook, Twitter, Instagram and Pinterest.</p>",
@@ -419,7 +416,7 @@ const data = [
     {
         "slugName": "/services/digital-marketing-and-seo",
         "title": "Pay per click",
-        "id":"ppc",
+        "id": "ppc",
         image: dgimg6,
         "paragraphs": [
             "<p>Pay Per Click is a new-age method of marketing wherein we attract customers through paid and sponsored content on search engines. PPC requires a lot of strategic planning in terms of landing pages, content, A/B testing and finally, targeting. All this requires experts to conceptualize, manage and run the campaign.</p>",

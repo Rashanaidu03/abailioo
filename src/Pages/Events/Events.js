@@ -24,6 +24,9 @@ const Events = () => {
                 <Navbar />
             </Box>
          <Helmet>
+         <title>Events & Celebrations at Abilio IT Solutions | Fostering Innovation & Team Spirit</title>
+                <meta name="description" content=" Events & Celebrations at Abilio IT Solutions | Fostering Innovation & Team Spirit" />
+
         {/* Google Tag Manager */}
         <script>{`
           (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':

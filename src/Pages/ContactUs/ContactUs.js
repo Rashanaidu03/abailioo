@@ -50,6 +50,9 @@ const ContactUs = () => {
 
         <>
             <Helmet>
+            <title>Contact Us</title>
+                <meta name="description" content="We’d love to hear from you Get in touch with us for any inquiries, feedback, or support. Our team is here to assist you and provide the information you need." />
+
                 {/* Google Tag Manager */}
                 <script>{`
           (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':

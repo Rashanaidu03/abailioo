@@ -43,6 +43,9 @@ const Home = () => {
                 <Navbar />
             </Box>
         <Helmet>
+        <title>Expert in IT Services – From Web & App Development to Digital Marketing | Abilio</title>
+                <meta name="description" content=" Abilio IT Solutions empowers businesses with expert IT services, web development, mobile app development, digital marketing, AI & ML solutions. Drive growth with Abilio today" />
+
         {/* Google Tag Manager */}
         <script>{`
           (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':

@@ -186,7 +186,7 @@ function Abilioadmin() {
   const [serviceFilter, setServiceFilter] = useState('');
   const [startDate, setStartDate] = useState('');
   const [isLoggedIn, setIsLoggedIn] = useState(localStorage.getItem('isLoggedIn') === 'true');
-const navigate=useNavigate()
+  const navigate = useNavigate()
   useEffect(() => {
     if (isLoggedIn) {
       fetchData();
@@ -262,8 +262,6 @@ const navigate=useNavigate()
       ) : (
         <>
           {/* Exit Button */}
-         
-
           <h4 style={{ textAlign: 'center', marginBottom: '20px' }}>Abilio IT Solutions Entries List</h4>
 
           {/* Filter and Export */}
@@ -283,18 +281,13 @@ const navigate=useNavigate()
               <TextField type="date" size='small' value={startDate} onChange={handleDateFilterChange} label="Start Date" InputLabelProps={{ shrink: true }} />
             </Grid>
             <Grid item>
-              <Button variant="contained" color="primary" onClick={handleExportToExcel} style={{ padding: '10px 20px' }}>Export to Excel</Button>
+              <Button size='small' variant="contained" color="primary" onClick={handleExportToExcel} style={{ padding: '10px 20px' }}>Export to Excel</Button>
             </Grid>
           </Grid>
           <Grid container justifyContent="flex-end" style={{ marginBottom: '20px' }}>
-            <Button 
-              variant="contained" 
-              color="secondary" 
-              startIcon={<ExitToApp />} 
-              onClick={() =>navigate('/') } 
-              style={{ borderRadius: '50px', padding: '10px 20px' }}
-            >
-              Exit
+            <Button  variant="contained" color="secondary" startIcon={<ExitToApp />}
+              onClick={() => navigate('/')} style={{ borderRadius: '50px', padding: '10px 20px' }}
+            > Exit
             </Button>
           </Grid>
 
@@ -341,13 +334,13 @@ const navigate=useNavigate()
           </TableContainer>
 
           {/* Pagination Buttons */}
-          <Grid container justifyContent="center" style={{ marginTop: '20px',gap:10,marginBottom:'20px'}}>
+          <Grid container justifyContent="center" style={{ marginTop: '20px', gap: 10, marginBottom: '20px' }}>
             <Grid item>
-              <Button 
-                variant="contained" 
-                color="primary" 
-                onClick={() => handleChangePage(-1)} 
-                disabled={page === 0} 
+              <Button
+                variant="contained"
+                color="primary"
+                onClick={() => handleChangePage(-1)}
+                disabled={page === 0}
                 startIcon={<ArrowBack />}
                 style={{ padding: '8px 16px' }}
               >
@@ -355,11 +348,11 @@ const navigate=useNavigate()
               </Button>
             </Grid>
             <Grid item>
-              <Button 
-                variant="contained" 
-                color="primary" 
-                onClick={() => handleChangePage(1)} 
-                disabled={page >= Math.ceil(filteredData.length / rowsPerPage) - 1} 
+              <Button
+                variant="contained"
+                color="primary"
+                onClick={() => handleChangePage(1)}
+                disabled={page >= Math.ceil(filteredData.length / rowsPerPage) - 1}
                 endIcon={<ArrowForward />}
                 style={{ padding: '8px 16px' }}
               >

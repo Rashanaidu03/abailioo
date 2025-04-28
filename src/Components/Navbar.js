@@ -72,28 +72,28 @@ const Navbar = () => {
             ]
         },
         'UX & UI Design': {
-            link: "/services/ux-ui-design", items: [
-                { name: 'Prototypes', link: '/services/ux-ui-design#prototypes' },
-                { name: 'Wireframe Design', link: '/services/ux-ui-design#wireframes' },
-                { name: 'Application Design', link: '/services/ux-ui-design#application-design' },
-                { name: 'Web Design', link: '/services/ux-ui-design#web-appication-design' },
+            link: "/services/ui-ux-design-company-in-hyderabad", items: [
+                { name: 'Prototypes', link: '/services/ui-ux-design-company-in-hyderabad#prototypes' },
+                { name: 'Wireframe Design', link: '/services/ui-ux-design-company-in-hyderabad#wireframes' },
+                { name: 'Application Design', link: '/services/ui-ux-design-company-in-hyderabad#application-design' },
+                { name: 'Web Design', link: '/services/ui-ux-design-company-in-hyderabad#web-appication-design' },
             ]
         },
         'Web Design & Development': {
             link: "/services/web-development", items: [
-                { name: 'Angular Development', link: '/services/web-development#angular' },
-                { name: 'React JS Development', link: '/services/web-development#reactjs' },
-                { name: 'Node JS Development', link: '/services/web-development#nodejs' },
-                { name: 'MongoDB Development', link: '/services/web-development#mongodb' },
-                { name: 'PHP Development', link: '/services/web-development#php' },
+                { name: 'Angular Development', link: '/services/web-development-services#angular' },
+                { name: 'React JS Development', link: '/services/web-development-services#reactjs' },
+                { name: 'Node JS Development', link: '/services/web-development-services#nodejs' },
+                { name: 'MongoDB Development', link: '/services/web-development-services#mongodb' },
+                { name: 'PHP Development', link: '/services/web-development-services#php' },
             ]
         },
         'Mobile Application Development': {
-            link: "/services/mobile-app-development", items: [
-                { name: 'Android Apps Development', link: '/services/mobile-app-development#android' },
-                { name: 'IOS Apps Development', link: '/services/mobile-app-development#ios' },
-                { name: 'Ionic Apps Development', link: '/services/mobile-app-development#ionic' },
-                { name: 'Wearable Apps Development', link: '/services/mobile-app-development#wearable' },
+            link: "/services/app-development-company-in-hyderabad", items: [
+                { name: 'Android Apps Development', link: '/services/app-development-company-in-hyderabad#android' },
+                { name: 'IOS Apps Development', link: '/services/app-development-company-in-hyderabad#ios' },
+                { name: 'Ionic Apps Development', link: '/services/app-development-company-in-hyderabad#ionic' },
+                { name: 'Wearable Apps Development', link: '/services/app-development-company-in-hyderabad#wearable' },
             ]
         },
         'Digital Marketing': {

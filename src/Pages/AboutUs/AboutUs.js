@@ -114,35 +114,38 @@ const AboutUs = () => {
 
     return (
         <>
-         <Box sx={{ position: "sticky", top: 0, zIndex: 9999, backgroundColor: "#FFFFFF" }}>
-        <NavbarInfo />
-        <Navbar />
-      </Box>
+            <Box sx={{ position: "sticky", top: 0, zIndex: 9999, backgroundColor: "#FFFFFF" }}>
+                <NavbarInfo />
+                <Navbar />
+            </Box>
 
-         <Helmet>
-        {/* Google Tag Manager */}
-        <script>{`
+            <Helmet>
+                <title>What is the Vision Behind Abilio | About Us</title>
+                <meta name="description" content="Abilio vision is to create smart,user-friendly solutions that everyday challenges.We believe in innovation with purpose at the centre of everything we build" />
+
+                {/* Google Tag Manager */}
+                <script>{`
           (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
           new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
           j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
           'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
           })(window,document,'script','dataLayer','GTM-MCHFP96W');
         `}</script>
-      </Helmet>
+            </Helmet>
 
-      <noscript>
-        <iframe
-          src="https://www.googletagmanager.com/ns.html?id=GTM-MCHFP96W"
-          height="0"
-          width="0"
-          style={{ display: 'none', visibility: 'hidden' }}
-          title="gtm"
-        ></iframe>
-      </noscript>
+            <noscript>
+                <iframe
+                    src="https://www.googletagmanager.com/ns.html?id=GTM-MCHFP96W"
+                    height="0"
+                    width="0"
+                    style={{ display: 'none', visibility: 'hidden' }}
+                    title="gtm"
+                ></iframe>
+            </noscript>
             <Box>
                 <Header
                     // backgroundColor="#26D287E5"
-                    backgroundColor= 'linear-gradient(90deg, rgba(20, 108, 69, 0.9) 0%, rgba(38, 210, 135, 0.9) 100%)'
+                    backgroundColor='linear-gradient(90deg, rgba(20, 108, 69, 0.9) 0%, rgba(38, 210, 135, 0.9) 100%)'
 
                     backgroundImage={aboutus} title="About Us" description="Empowering businesses with strategic, cutting-edge IT solutions globally."
                 />
@@ -167,10 +170,10 @@ const AboutUs = () => {
                                 <Typography variant="body1" gutterBottom>
                                     {aboutUsContent.companyName}
                                 </Typography>
-                                <Typography variant="body1"  sx={{ width: '95%' }}>
+                                <Typography variant="body1" sx={{ width: '95%' }}>
                                     {aboutUsContent.intro}
                                 </Typography>
-                                <Typography  variant="body1" sx={{  mt: 2, mb: 4 }} >
+                                <Typography variant="body1" sx={{ mt: 2, mb: 4 }} >
                                     {aboutUsContent.highlight}
                                 </Typography>
                             </Box>
@@ -179,9 +182,10 @@ const AboutUs = () => {
                             <Box sx={{ flex: 1 }}>
                                 <Stack direction={{ xs: 'column', sm: 'row' }} spacing={2}>
                                     {aboutUsContent.cards.slice(0, 2).map((card, index) => (
-                                        <Paper  key={index} elevation={3}
-                                            sx={{ backgroundColor: card.bgColor,   p: 2,
-                                                borderRadius: 3, position: 'relative',  flex: 1,
+                                        <Paper key={index} elevation={3}
+                                            sx={{
+                                                backgroundColor: card.bgColor, p: 2,
+                                                borderRadius: 3, position: 'relative', flex: 1,
                                             }}
                                         >
                                             <Typography variant="h6" fontWeight="bold" gutterBottom>
@@ -193,10 +197,10 @@ const AboutUs = () => {
                                             <Typography variant="body2" sx={{ mt: 1 }}>
                                                 {card.description}
                                             </Typography>
-                                            <Avatar  src={card.icon} alt={`${card.title} Icon`}
+                                            <Avatar src={card.icon} alt={`${card.title} Icon`}
                                                 sx={{
                                                     width: 48, height: 48, position: 'absolute',
-                                                    top: 16,  right: 16,
+                                                    top: 16, right: 16,
                                                 }}
                                             />
                                         </Paper>
@@ -206,8 +210,8 @@ const AboutUs = () => {
                                 {/* Card 3: Values */}
                                 <Paper elevation={3}
                                     sx={{
-                                        backgroundColor: aboutUsContent.cards[2].bgColor,  p: 2,
-                                        borderRadius: 3,mt: 2,   position: 'relative',
+                                        backgroundColor: aboutUsContent.cards[2].bgColor, p: 2,
+                                        borderRadius: 3, mt: 2, position: 'relative',
                                     }}
                                 >
                                     <Typography variant="h6" fontWeight="bold" gutterBottom>
@@ -402,7 +406,7 @@ const AboutUs = () => {
                     </Box>
                 </Box >
             </Container >
-            <Footer/>
+            <Footer />
         </>
     );
 };

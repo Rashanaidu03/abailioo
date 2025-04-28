@@ -30,8 +30,7 @@ const Clients = () => {
             <Container>
                 <Box sx={{ textAlign: 'center' }}>
                     <Typography variant="h3" sx={{ fontWeight: 'bold', mb: 1, fontSize: '40px' }}>
-                        <span style={{
-                            textDecoration: 'underline', textDecorationColor: '#FF8900', textDecorationThickness: '3px',
+                        <span style={{ textDecoration: 'underline', textDecorationColor: '#FF8900', textDecorationThickness: '3px',
                             textUnderlineOffset: '5px'
                         }}>Our</span> Clients
                     </Typography>
@@ -48,7 +47,7 @@ const Clients = () => {
                 <Box className="scroll-container"
                     sx={{
                         display: 'flex', alignItems: 'center',
-                        animation: 'scroll 10s linear infinite', // faster scroll
+                        animation: 'scroll 10s linear infinite',
                         '&:hover': {  animationPlayState: 'paused', },
                     }}
                 >

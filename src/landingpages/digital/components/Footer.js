@@ -31,19 +31,19 @@ const Footer = () => {
                         <Typography variant="h6" fontWeight={400} gutterBottom mb={2}>
                             Our Company
                         </Typography>
-                        <Typography mb={1} fontSize={"13px"} color={'white'}>
+                        <Typography mb={1} fontSize={"13px"} color={'white'} sx={{cursor:'pointer'}}>
                             Services
                         </Typography>
-                        <Typography mb={1} fontSize={"13px"} color={'white'}>
+                        <Typography mb={1} fontSize={"13px"} color={'white'} sx={{cursor:'pointer'}}>
                             About us
                         </Typography>
-                        <Typography mb={1} fontSize={"13px"} color={'white'}>
+                        <Typography mb={1} fontSize={"13px"} color={'white'} sx={{cursor:'pointer'}}>
                             Careers
                         </Typography>
-                        <Typography mb={1} fontSize={"13px"} color={'white'}>
+                        <Typography mb={1} fontSize={"13px"} color={'white'} sx={{cursor:'pointer'}}>
                             Portfolio
                         </Typography>
-                        <Typography mb={1} fontSize={"13px"} color={'white'}>
+                        <Typography mb={1} fontSize={"13px"} color={'white'} sx={{cursor:'pointer'}}>
                             Customer Stories
                         </Typography>
                     </Grid>

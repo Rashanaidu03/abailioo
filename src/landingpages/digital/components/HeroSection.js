@@ -360,7 +360,7 @@ const navItems = [
                             <Typography
                                 variant="subtitle1"
                                 sx={{
-                                    maxWidth: 600,
+                                    maxWidth: 800,
                                     mx: 'auto',
                                     mb: 3,
                                     fontSize: isSmallScreen ? '0.9rem' : '1rem'
