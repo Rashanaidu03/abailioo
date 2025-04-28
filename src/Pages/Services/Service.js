@@ -89,7 +89,7 @@ const Service = () => {
   };
   return (
     <>
-      <Box sx={{ position: "sticky", top: 0,zIndex:isSmallScreen?9999:0, backgroundColor: "#FFFFFF" }}>
+      <Box sx={{ position: "sticky", top: 0, zIndex: isSmallScreen ? 9999 : 1, backgroundColor: "#FFFFFF" }}>
         <NavbarInfo />
         <Navbar />
       </Box>
@@ -212,7 +212,7 @@ const Service = () => {
                       ref={(el) => (dotRefs.current[index] = el)}
                       sx={{
                         position: 'absolute',
-                        zIndex: 0,
+                        // zIndex: -1,
                         top: 0,
                         left: isSmallScreen ? '-5px' : 'calc(50% - 10px)',
                         width: 24,

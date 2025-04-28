@@ -9,7 +9,7 @@ const CallbackBanner = () => {
   const { isSmallScreen } = useResponsive();
 
   return (
-    <Box sx={{  bgcolor: '#FFA500',  py: { xs: 2, sm: 2.5 }, px: { xs: 1.5, sm: 2.5 }, }} >
+    <Box sx={{  bgcolor: '#FFA500',  py: { xs: 2, sm: 2.5 }, px: { xs: 1.5, sm: 2.5 },zIndex:-1 }} >
       <Container maxWidth="lg">
         <Stack direction={{ xs: 'column', sm: 'row' }} spacing={2} justifyContent="space-between"
           alignItems="center" textAlign={{ xs: 'center', sm: 'left' }} >
@@ -27,6 +27,7 @@ const CallbackBanner = () => {
               fontSize: { xs: '0.85rem', sm: '1rem' },
               '&:hover': { backgroundColor: '#0040cc' },
               alignSelf: { xs: 'center', sm: 'auto' },
+           
             }}
           >
             Request Now
