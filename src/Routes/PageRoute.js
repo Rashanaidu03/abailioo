@@ -25,14 +25,14 @@ const PageRoute = () => {
         <Box>
             <Routes>
                 <Route path="/" element={<Home />} />
-                <Route path='/services/ml-ai-services' element={<Service />} />
+                <Route path='/services/ai-ml-development-services' element={<Service />} />
                 <Route path='/services/ui-ux-design-company-in-hyderabad' element={<Service />} />
                 <Route path='/services/app-development-company-in-hyderabad' element={<Service />} />
                 <Route path='/services/digital-marketing-and-seo' element={<Service />} />
-                <Route path='/services/sap-consulting' element={<Service />} />
+                <Route path='/services/Sap-consulting-company' element={<Service />} />
                 <Route path='/services/web-development-services' element={<Service />} />
                 <Route path='/services/staff-augmentation' element={<Service />} />
-                <Route path='/services/staffing' element={<Service />} />
+                <Route path='/services/it-staff-augmentation-services' element={<Service />} />
                 <Route path='/about-us' element={<AboutUs />} />
                 <Route path='/board-of-executives' element={<BoardofExecutives />} />
                 <Route path='/domain-expertise' element={<DomainExpertise />} />
