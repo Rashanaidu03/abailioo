@@ -1,16 +1,19 @@
-import { Box, Typography, Paper, Container, useTheme, IconButton, Grid, Modal } from '@mui/material';
+import { Box, Typography, Paper, Container, useTheme, IconButton, Grid, Modal, Collapse } from '@mui/material';
 import React, { useRef, useState, useEffect } from 'react';
 import Data from '../../Json/Data';
 import { useLocation } from 'react-router-dom';
 import useResponsive from '../../Hooks/useResponsive';
 import process from '../../Json/Process';
 import ContactForm from '../../Common/ContactForm';
-import CloseIcon from '@mui/icons-material/Close'; // Import Close Icon
+import CloseIcon from '@mui/icons-material/Close';
 import { Helmet } from 'react-helmet';
 import NavbarInfo from '../../Components/NavbarInfo';
 import Navbar from '../../Components/Navbar';
 import Footer from '../../Components/Footer';
 import seo from '../../Json/Seo';
+import faq from '../../Json/Faq'
+import AddIcon from '@mui/icons-material/Add';
+import RemoveIcon from '@mui/icons-material/Remove';
 
 const Service = () => {
   const { isSmallScreen } = useResponsive();
@@ -21,10 +24,31 @@ const Service = () => {
 
   const [fillHeight, setFillHeight] = useState(0);
   const [showContactForm, setShowContactForm] = useState(false);
+  const [expandedFAQIndex, setExpandedFAQIndex] = useState(null);
+
 
   const filterData = Data.filter((val) => val.slugName === location.pathname);
   const filteredProcess = process.filter((val) => val.slugName === location.pathname);
   const [filteredSeo] = seo.filter((val) => val.slugName === location.pathname)
+  
+
+  const filteredfaq = faq.filter((val) => val.slugName === location.pathname);
+
+// Use a map to ensure uniqueness of records based on `slugName`
+const uniqueFAQ = Array.from(new Set(filteredfaq.map((a) => a.slugName)))
+  .map((slugName) => {
+    return filteredfaq.find((faq) => faq.slugName === slugName);
+  });
+ // Filter FAQs for the current page
+//  const filteredfaq = faq[location.pathname] || [];
+
+  console.log(filteredfaq,"filteredfaq")
+  // console.log(location.pathname,"location.pathname");
+
+  const handleToggle = (index) => {
+    setExpandedFAQIndex(prevIndex => (prevIndex === index ? null : index));
+  };
+
 
   const handleScroll = () => {
     const container = containerRef.current;
@@ -50,7 +74,7 @@ const Service = () => {
       setShowContactForm(true);
     }, 2000);
 
-    // Scroll to section ID if hash exists
+
     if (location.hash) {
       const targetId = location.hash.replace('#', '');
       const targetElement = document.getElementById(targetId);
@@ -164,13 +188,12 @@ const Service = () => {
           <Box>
             <Box ref={containerRef} sx={{ px: isSmallScreen ? 2 : 6, py: 6, position: 'relative', minHeight: '200px' }}>
               <Typography variant="h4" sx={{ fontWeight: 'bold', mb: 6, fontSize: isSmallScreen ? '24px' : '36px' }}>
-                <span
-                  style={{
-                    textDecoration: 'underline',
-                    textDecorationColor: '#FF8900',
-                    textDecorationThickness: '3px',
-                    textUnderlineOffset: '7px',
-                  }}
+                <span style={{
+                  textDecoration: 'underline',
+                  textDecorationColor: '#FF8900',
+                  textDecorationThickness: '3px',
+                  textUnderlineOffset: '7px',
+                }}
                 >
                   Our
                 </span>{' '}
@@ -199,8 +222,7 @@ const Service = () => {
                       sx={{
                         position: 'absolute',
                         // zIndex: -1,
-                        top: 0,
-                        left: isSmallScreen ? '-5px' : 'calc(50% - 10px)',
+                        top: 0, left: isSmallScreen ? '-5px' : 'calc(50% - 10px)',
                         width: 24,
                         height: 24,
                         borderRadius: '50%',
@@ -224,6 +246,40 @@ const Service = () => {
             </Box>
           </Box>
         )}
+
+
+        <Box sx={{ paddingY: isSmallScreen ? 0 : 1, mb: 3 }}>
+  {console.log(uniqueFAQ, "filteredfaq inside body")}
+  {uniqueFAQ.length > 0 ? (
+    uniqueFAQ.map((faq, index) => (
+      <Box key={faq.slugName} mt={2}
+        sx={{ border: '1px solid #EAECF0', padding: '8px 16px 8px 16px', borderRadius: '8px', cursor: 'pointer', }} >
+        <Box display="flex" alignItems="center" justifyContent="space-between" onClick={() => handleToggle(index)}  >
+          <Typography variant="h6" sx={{ fontWeight: 'bold' }}>
+            {faq.Inquiries}
+          </Typography>
+          {expandedFAQIndex === index ? (
+            <RemoveIcon fontSize="small" sx={{ color: '#000', borderRadius: '50%' }} />
+          ) : (
+            <AddIcon fontSize="small" sx={{ color: '#000', borderRadius: '50%' }} />
+          )}
+        </Box>
+
+        <Collapse in={expandedFAQIndex === index} timeout="auto" unmountOnExit>
+          <Box mt={1}>
+            <Typography variant="h6" sx={{ color: '#667085' }} component="div" dangerouslySetInnerHTML={{ __html: faq.Responses }}
+            />
+          </Box>
+        </Collapse>
+      </Box>
+    ))
+  ) : (
+    <Typography variant="h6" color="textSecondary">
+      No FAQs found for this service.
+    </Typography>
+  )}
+</Box>
+
 
         <Modal open={showContactForm} closeAfterTransition onClose={() => setShowContactForm(false)}
           aria-labelledby="popup-modal" aria-describedby="popup-modal-description"

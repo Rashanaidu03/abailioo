@@ -73,7 +73,7 @@ const BoardofExecutives = () => {
         {
             image: developer06,
             name: "Yugendar",
-            designation: "Sr. UI/UX Designer",
+            designation: "UI/UX Designer",
 
         },
 
@@ -422,7 +422,7 @@ const BoardofExecutives = () => {
                 <Box sx={{ marginTop: "30px" }}>
                     <Box sx={{ mb: 3 }}>
                         <Typography variant="h4" fontWeight="bold" sx={{ position: 'relative', display: 'inline-block' }}>
-                            Business Promoters
+                            Business Team
                             <Box
                                 sx={{
                                     height: '4px',
