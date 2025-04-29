@@ -80,7 +80,7 @@ const Navbar = () => {
             ]
         },
         'Web Design & Development': {
-            link: "/services/web-development", items: [
+            link: "/services/web-development-services", items: [
                 { name: 'Angular Development', link: '/services/web-development-services#angular' },
                 { name: 'React JS Development', link: '/services/web-development-services#reactjs' },
                 { name: 'Node JS Development', link: '/services/web-development-services#nodejs' },
