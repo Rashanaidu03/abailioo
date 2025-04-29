@@ -28,7 +28,7 @@ const PageRoute = () => {
                 <Route path='/services/ai-ml-development-services' element={<Service />} />
                 <Route path='/services/ui-ux-design-company-in-hyderabad' element={<Service />} />
                 <Route path='/services/app-development-company-in-hyderabad' element={<Service />} />
-                <Route path='/services/digital-marketing-and-seo' element={<Service />} />
+                <Route path='/services/digital-marketing-agency-in-hyderabad' element={<Service />} />
                 <Route path='/services/Sap-consulting-company' element={<Service />} />
                 <Route path='/services/web-development-services' element={<Service />} />
                 <Route path='/services/staff-augmentation' element={<Service />} />

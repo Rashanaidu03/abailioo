@@ -91,7 +91,7 @@ const BoardofExecutives = () => {
         },
         {
             image: developer03,
-            name: "Reshander ",
+            name: "Reshander",
             designation: "Jr. Frontend Developer",
 
         },
@@ -159,13 +159,13 @@ const BoardofExecutives = () => {
         {
             image: employe1,
             name: "Anusha",
-            designation: "Project Co-ordinater"
+            designation: "Project Co-ordinator"
 
         },
         {
             image: employe8,
             name: "Moulika",
-            designation: "Finance",
+            designation: "Financial Operations",
         },
 
 
