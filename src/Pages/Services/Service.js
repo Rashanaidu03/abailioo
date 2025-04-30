@@ -30,20 +30,17 @@ const Service = () => {
   const filterData = Data.filter((val) => val.slugName === location.pathname);
   const filteredProcess = process.filter((val) => val.slugName === location.pathname);
   const [filteredSeo] = seo.filter((val) => val.slugName === location.pathname)
-  
 
-  const filteredfaq = faq.filter((val) => val.slugName === location.pathname);
 
-// Use a map to ensure uniqueness of records based on `slugName`
-const uniqueFAQ = Array.from(new Set(filteredfaq.map((a) => a.slugName)))
-  .map((slugName) => {
-    return filteredfaq.find((faq) => faq.slugName === slugName);
-  });
- // Filter FAQs for the current page
-//  const filteredfaq = faq[location.pathname] || [];
+  // const filteredfaq = faq.filter((val) => val.slugName === location.pathname);
 
-  console.log(filteredfaq,"filteredfaq")
-  // console.log(location.pathname,"location.pathname");
+  // // Use a map to ensure uniqueness of records based on `slugName`
+  // const uniqueFAQ = Array.from(new Set(filteredfaq.map((a) => a.slugName)))
+  //   .map((slugName) => {
+  //     return filteredfaq.find((faq) => faq.slugName === slugName);
+  //   });
+  // Filter FAQs for the current page
+   const filteredfaq = faq[location.pathname] || [];
 
   const handleToggle = (index) => {
     setExpandedFAQIndex(prevIndex => (prevIndex === index ? null : index));
@@ -249,36 +246,31 @@ const uniqueFAQ = Array.from(new Set(filteredfaq.map((a) => a.slugName)))
 
 
         <Box sx={{ paddingY: isSmallScreen ? 0 : 1, mb: 3 }}>
-  {console.log(uniqueFAQ, "filteredfaq inside body")}
-  {uniqueFAQ.length > 0 ? (
-    uniqueFAQ.map((faq, index) => (
-      <Box key={faq.slugName} mt={2}
-        sx={{ border: '1px solid #EAECF0', padding: '8px 16px 8px 16px', borderRadius: '8px', cursor: 'pointer', }} >
-        <Box display="flex" alignItems="center" justifyContent="space-between" onClick={() => handleToggle(index)}  >
-          <Typography variant="h6" sx={{ fontWeight: 'bold' }}>
-            {faq.Inquiries}
-          </Typography>
-          {expandedFAQIndex === index ? (
-            <RemoveIcon fontSize="small" sx={{ color: '#000', borderRadius: '50%' }} />
-          ) : (
-            <AddIcon fontSize="small" sx={{ color: '#000', borderRadius: '50%' }} />
+          {filteredfaq.length > 0 && (
+            filteredfaq.map((faq, index) => (
+              <Box key={faq.slugName} mt={2}
+                sx={{ border: '1px solid #EAECF0', padding: '8px 16px 8px 16px', borderRadius: '8px', cursor: 'pointer', }} >
+                <Box display="flex" alignItems="center" justifyContent="space-between" onClick={() => handleToggle(index)}  >
+                  <Typography variant="h6" sx={{ fontWeight: 'bold' }}>
+                    {faq.Inquiries}
+                  </Typography>
+                  {expandedFAQIndex === index ? (
+                    <RemoveIcon fontSize="small" sx={{ color: '#000', borderRadius: '50%' }} />
+                  ) : (
+                    <AddIcon fontSize="small" sx={{ color: '#000', borderRadius: '50%' }} />
+                  )}
+                </Box>
+
+                <Collapse in={expandedFAQIndex === index} timeout="auto" unmountOnExit>
+                  <Box mt={1}>
+                    <Typography variant="h6" sx={{ color: '#667085' }} component="div" dangerouslySetInnerHTML={{ __html: faq.Responses }}
+                    />
+                  </Box>
+                </Collapse>
+              </Box>
+            ))
           )}
         </Box>
-
-        <Collapse in={expandedFAQIndex === index} timeout="auto" unmountOnExit>
-          <Box mt={1}>
-            <Typography variant="h6" sx={{ color: '#667085' }} component="div" dangerouslySetInnerHTML={{ __html: faq.Responses }}
-            />
-          </Box>
-        </Collapse>
-      </Box>
-    ))
-  ) : (
-    <Typography variant="h6" color="textSecondary">
-      No FAQs found for this service.
-    </Typography>
-  )}
-</Box>
 
 
         <Modal open={showContactForm} closeAfterTransition onClose={() => setShowContactForm(false)}
