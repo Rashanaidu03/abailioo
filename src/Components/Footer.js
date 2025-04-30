@@ -40,7 +40,7 @@ const sites = [
     { label: 'Contact Us', link: '/contact-us', log: "Navigated to Contact Us" },
     // { label: "Privacy Policy", link: '/', log: "Navigated to Contact Us" },
     // { label: "Terms And Conditions", link: '/', log: "Navigated to Contact Us" },
-    { label: "Download Brochure", link: '/', log: "Navigated to Contact Us" },
+    // { label: "Download Brochure", link: '/', log: "Navigated to Contact Us" },
 ];
 
 const digitStyle = {
@@ -243,14 +243,14 @@ const Footer = () => {
                     <Box
                         sx={{
                             display: 'flex', flexDirection: isSmallScreen ? 'column' : 'row',
-                            alignItems: 'center', justifyContent: 'space-between', py: 2, px: 1,
+                            alignItems: 'center', justifyContent: 'center', py: 2, px: 1,
                         }}
                     >
                         <Typography variant="body2" sx={{ color: '#f5f5f5', textAlign: isSmallScreen ? 'center' : 'center' }}>
                             Copyright © 2018-2025  Abilio IT Solutions Pvt. Ltd. All Rights Reserved
                         </Typography>
 
-                        <Box sx={{
+                        {/* <Box sx={{
                             display: 'flex', justifyContent: isSmallScreen ? 'center' : 'space-around', textAlign: 'center',
                             gap: isSmallScreen ? '12px' : '16px', cursor: 'pointer', flexWrap: isSmallScreen ? 'wrap' : 'nowrap',
 
@@ -258,7 +258,7 @@ const Footer = () => {
                             <Typography variant="body2" sx={{ color: '#f5f5f5' }}  > Privacy Policy </Typography>
                             <Typography variant="body2" sx={{ color: '#f5f5f5' }}  > Terms and Conditions</Typography>
                             <Typography variant="body2" sx={{ color: '#f5f5f5' }} onClick={() => navigate('/contact-us')} >Contact Us  </Typography>
-                        </Box>
+                        </Box> */}
                     </Box>
                 </Container>
 
