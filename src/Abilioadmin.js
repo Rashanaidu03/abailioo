@@ -94,18 +94,15 @@ function Abilioadmin() {
 
   const handleUpdateTheStatus = async (updatedRow) => {
     try {
-      const res = await axios.put(
-        `https://api.abilioit.com/contact/${updatedRow.id}`,
-        updatedRow
-      );
+      const res = await axios.put(`https://api.abilioit.com/contact/${updatedRow.id}`, updatedRow);
       if (res.data.status === true) {
-        fetchData(); // reload table
+        fetchData();
       }
     } catch (error) {
       console.error('Error updating isResolved status:', error);
     }
   };
-console.log(filteredData)
+
   return (
     <Container maxWidth="lg">
       {!isLoggedIn ? (
