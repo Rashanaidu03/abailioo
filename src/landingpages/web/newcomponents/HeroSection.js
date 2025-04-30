@@ -299,7 +299,6 @@
 
 import { Container, Box, Typography, Button } from '@mui/material';
 import React from 'react';
-import logo from '../../../Assets/Images/brand-logo.svg';
 import useResponsive from '../../../Hooks/useResponsive';
 import bgRight from '../../../Assets/Images/abiliobg.png';
 
@@ -324,7 +323,7 @@ const HeroSection = () => {
                     <Box
                         sx={{
                             // background: 'linear-gradient(to bottom, #ffffff 0%, #2c64e3 40%, #2c64e3 100%)',
-                            height:isSmallScreen?'60vh': '100vh',
+                            height: isSmallScreen ? '60vh' : '100vh',
                             display: 'flex',
                             flexDirection: 'column',
                             alignItems: 'center',
@@ -386,11 +385,11 @@ const HeroSection = () => {
 
                             {/* Main Heading */}
                             <Typography
-                                variant={isSmallScreen ? "h5" : "h3"}
+                                variant={isSmallScreen ? "h5" : "h2"}
                                 component="h1"
-                                sx={{ fontWeight: 700, mb: 2 }}
+                                sx={{ fontWeight: 800, mb: 2 }}
                             >
-                                Get Website. 
+                                Get Website.
                             </Typography>
                             <Typography
                                 variant={isSmallScreen ? "h4" : "h2"}
@@ -398,7 +397,7 @@ const HeroSection = () => {
                                 sx={{
                                     fontWeight: 900,
                                     color: '#FFA500',
-                                    mb: 2,lineHeight:isSmallScreen?'40px':'auto'
+                                    mb: 2, lineHeight: isSmallScreen ? '40px' : 'auto'
                                 }}
                             >
                                 Custom. Fast. Affordable.

@@ -16,14 +16,14 @@ import ContactForm from './components/ContactForm';
 import Footer from './components/Footer';
 
 // Import Floating Icons
-import WhatsAppIcon from './assets/whatsapp.png';
-import call from './assets/call.png';
-import form from './assets/google-forms.png';
+import WhatsAppIcon from '../assets/whatsapp.png';
+import call from '../assets/call.png';
+import form from '../assets/google-forms.png';
 import { Helmet } from 'react-helmet';
 
 const AppMain = () => {
     useEffect(() => {
-        AOS.init({ duration: 1000, once: true }); // Initialize AOS with duration and only run once per load
+        AOS.init({ duration: 1000, once: true }); 
     }, []);
 
     const scrollToContact = () => {

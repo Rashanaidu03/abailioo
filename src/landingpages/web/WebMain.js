@@ -19,14 +19,14 @@ import Process from './newcomponents/Process';
 import Portfolio from './newcomponents/Portfolio';
 
 // Import Floating Icons
-import WhatsAppIcon from './assets/whatsapp.png';
-import call from './assets/call.png';
-import form from './assets/google-forms.png';
+import WhatsAppIcon from '../assets/whatsapp.png';
+import call from '../assets/call.png';
+import form from '../assets/google-forms.png';
 import { Helmet } from 'react-helmet';
 
 function WebMain() {
   useEffect(() => {
-    AOS.init({ duration: 2000, once: true }); // Initializes AOS with duration and runs only once
+    AOS.init({ duration: 2000, once: true }); 
   }, []);
 
   const scrollToContact = () => {

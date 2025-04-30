@@ -1,9 +1,9 @@
 import React from "react";
 import { Box, Typography } from "@mui/material";
-import img1 from "../assets/client1.svg";
-import img2 from "../assets/client2.svg";
-import img3 from "../assets/client3.svg";
-import img4 from "../assets/client4.svg";
+import img1 from "../../assets/client1.png";
+import img2 from "../../assets/client2.png";
+import img3 from "../../assets/client3.png";
+import img4 from "../../assets/client4.png";
 
 const Clients = () => {
   return (

@@ -300,7 +300,7 @@
 
 import { Container, Box, Typography, Button } from '@mui/material';
 import React from 'react';
-import logo from '../../../Assets/Images/brand-logo.svg';
+// import logo from '../../../Assets/Images/brand-logo.png';
 import useResponsive from '../../../Hooks/useResponsive';
 import bgRight from '../../../Assets/Images/abiliobg.png';
 

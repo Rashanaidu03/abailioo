@@ -18,6 +18,8 @@ import DigitalMain from '../landingpages/digital/DigitalMain'
 import WebMain from '../landingpages/web/WebMain'
 import Thankyou from '../landingpages/Thankyou'
 import Abilioadmin from '../Abilioadmin'
+import PrivacyPolicy from '../Pages/Policies/PrivacyPolicy'
+import TermsandConditons from '../Pages/Policies/TermsandConditons'
 // import WebMain from '../landingpages/web/WebMain'
 
 const PageRoute = () => {
@@ -39,6 +41,8 @@ const PageRoute = () => {
                 <Route path='/our-events' element={<Events />} />
                 <Route path='/our-clients' element={<OurClients />} />
                 <Route path='/contact-us' element={<ContactUs />} />
+                <Route path='/termsandconditions' element={<TermsandConditons />} />
+                {/* <Route path='/privacypolicy' element={<PrivacyPolicy />} /> */}
                 <Route path='/testimonials' element={<TestimonialsPage />} />
                 <Route path='/application-development-services' element={<AppMain />} />
                 <Route path='/digital-marketing-services' element={<DigitalMain />} />

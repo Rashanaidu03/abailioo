@@ -30,8 +30,7 @@ const Service = () => {
   const filterData = Data.filter((val) => val.slugName === location.pathname);
   const filteredProcess = process.filter((val) => val.slugName === location.pathname);
   const [filteredSeo] = seo.filter((val) => val.slugName === location.pathname)
-
-
+  const filteredfaq = faq.filter((val) => val.slugName === location.pathname)
   // const filteredfaq = faq.filter((val) => val.slugName === location.pathname);
 
   // // Use a map to ensure uniqueness of records based on `slugName`
@@ -40,7 +39,10 @@ const Service = () => {
   //     return filteredfaq.find((faq) => faq.slugName === slugName);
   //   });
   // Filter FAQs for the current page
-   const filteredfaq = faq[location.pathname] || [];
+  //  const filteredfaq = faq[location.pathname] || [];
+
+  // console.log(filteredfaq, "filteredfaq")
+  // console.log(location.pathname,"location.pathname");
 
   const handleToggle = (index) => {
     setExpandedFAQIndex(prevIndex => (prevIndex === index ? null : index));
@@ -244,11 +246,10 @@ const Service = () => {
           </Box>
         )}
 
-
         <Box sx={{ paddingY: isSmallScreen ? 0 : 1, mb: 3 }}>
           {filteredfaq.length > 0 && (
             filteredfaq.map((faq, index) => (
-              <Box key={faq.slugName} mt={2}
+              <Box key={index} mt={2}
                 sx={{ border: '1px solid #EAECF0', padding: '8px 16px 8px 16px', borderRadius: '8px', cursor: 'pointer', }} >
                 <Box display="flex" alignItems="center" justifyContent="space-between" onClick={() => handleToggle(index)}  >
                   <Typography variant="h6" sx={{ fontWeight: 'bold' }}>
@@ -271,7 +272,6 @@ const Service = () => {
             ))
           )}
         </Box>
-
 
         <Modal open={showContactForm} closeAfterTransition onClose={() => setShowContactForm(false)}
           aria-labelledby="popup-modal" aria-describedby="popup-modal-description"

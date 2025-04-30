@@ -289,7 +289,6 @@
 
 import { Container, Box, Typography, Button } from '@mui/material';
 import React from 'react';
-import logo from '../../../Assets/Images/brand-logo.svg';
 import useResponsive from '../../../Hooks/useResponsive';
 import bgRight from '../../../Assets/Images/abiliobg.png';
 
@@ -343,7 +342,7 @@ const HeaderSection = () => {
                         <Container>
 
                             {/* Main Heading */}
-                            <Typography variant={isSmallScreen ? "h5" : "h2"}  component="h2"  sx={{ fontWeight: 800, mb: 2 }}
+                            <Typography variant={isSmallScreen ? "h5" : "h2"}  component="h2"  sx={{ fontWeight: 900, mb: 2,fontSize: isSmallScreen ? 'auto' : '60px' }}
                             >
                                 Grow
                             </Typography>

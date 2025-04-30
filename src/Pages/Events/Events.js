@@ -1,7 +1,7 @@
 import React from 'react'
 import ourevenheadingimg from "../../Assets/Images/ourevenheadingimg.png"
 import Header from '../../Common/Header'
-import { Box, Container, Grid, Typography } from '@mui/material'
+import { Box, Container, Typography } from '@mui/material'
 import galleryImg1 from "../../Assets/Images/GalleryImg.png"
 import galleryImg2 from "../../Assets/Images/galleryimage2.png"
 import galleryImg3 from "../../Assets/Images/galleryimage3.png"

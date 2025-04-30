@@ -4,7 +4,6 @@ import AdsClickIcon from '@mui/icons-material/AdsClick';
 import InsightsIcon from '@mui/icons-material/Insights';
 import TipsAndUpdatesIcon from '@mui/icons-material/TipsAndUpdates';
 import WorkspacePremiumIcon from '@mui/icons-material/WorkspacePremium';
-import seo from "../../assets/digservices/seo.jpg"
 import partner from '../../assets/partner image.jpg'
 
 const features = [

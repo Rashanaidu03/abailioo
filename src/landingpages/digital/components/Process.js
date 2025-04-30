@@ -4,7 +4,6 @@ import research from '../assets/process/research.jpg'
 import strategy from '../assets/process/strategy.jpg'
 import analysis from '../assets/process/analysis.jpg'
 import execution from '../assets/process/execution.jpg'
-import designprototype from '../assets/process/designprototype.jpg'
 import monitoring from '../assets/process/monitoring.jpg'
 import reporting from '../assets/process/reporting.jpg'
 
