@@ -162,7 +162,7 @@ const data = [
         ]
     },
     {
-        "slugName": "/services/web-development-services",
+        "slugName": "/services/web-design-development-services",
         "title": "Best Leading Web Development Company",
         image: webmain,
         "paragraphs": [
@@ -174,7 +174,7 @@ const data = [
         ]
     },
     {
-        "slugName": "/services/web-development-services",
+        "slugName": "/services/web-design-development-services",
         "title": "Angular",
         "id": "angular",
         image: angular,
@@ -191,7 +191,7 @@ const data = [
 
     },
     {
-        "slugName": "/services/web-development-services",
+        "slugName": "/services/web-design-development-services",
         "title": "React JS",
         "id": "reactjs",
         image: react,
@@ -204,7 +204,7 @@ const data = [
 
     },
     {
-        "slugName": "/services/web-development-services",
+        "slugName": "/services/web-design-development-services",
         "title": "Node JS",
         "id": "nodejs",
         image: js,
@@ -219,7 +219,7 @@ const data = [
 
     },
     {
-        "slugName": "/services/web-development-services",
+        "slugName": "/services/web-design-development-services",
         "title": "Mongo DB",
         "id": "mongodb",
         image: mongo,
@@ -234,7 +234,7 @@ const data = [
 
     },
     {
-        "slugName": "/services/web-development-services",
+        "slugName": "/services/web-design-development-services",
         "title": "PHP",
         "id": "php",
         image: php,

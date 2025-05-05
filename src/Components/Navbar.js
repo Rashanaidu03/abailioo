@@ -80,12 +80,12 @@ const Navbar = () => {
             ]
         },
         'Web Design & Development': {
-            link: "/services/web-development-services", items: [
-                { name: 'Angular Development', link: '/services/web-development-services#angular' },
-                { name: 'React JS Development', link: '/services/web-development-services#reactjs' },
-                { name: 'Node JS Development', link: '/services/web-development-services#nodejs' },
-                { name: 'MongoDB Development', link: '/services/web-development-services#mongodb' },
-                { name: 'PHP Development', link: '/services/web-development-services#php' },
+            link: "/services/web-design-development-services", items: [
+                { name: 'Angular Development', link: '/services/web-design-development-services#angular' },
+                { name: 'React JS Development', link: '/services/web-design-development-services#reactjs' },
+                { name: 'Node JS Development', link: '/services/web-design-development-services#nodejs' },
+                { name: 'MongoDB Development', link: '/services/web-design-development-services#mongodb' },
+                { name: 'PHP Development', link: '/services/web-design-development-services#php' },
             ]
         },
         'Mobile Application Development': {
