@@ -2,11 +2,8 @@
 
 import React, { useState, useRef, useMemo } from 'react';
 import {
-    AppBar, Toolbar, IconButton, Drawer,
-    List, ListItemText, ListItemButton, Box, useTheme, useMediaQuery, Typography,
-    Collapse, Container, Paper,
-
-} from '@mui/material';
+    AppBar, Toolbar, IconButton, Drawer, Collapse, Container, Paper,
+    List, ListItemText, ListItemButton, Box, useTheme, useMediaQuery, Typography,} from '@mui/material';
 import MenuIcon from '@mui/icons-material/Menu';
 import KeyboardArrowDownIcon from '@mui/icons-material/KeyboardArrowDown';
 import logo from '../Assets/Images/brand-logo.png';

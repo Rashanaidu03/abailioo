@@ -6,15 +6,15 @@ const seo = [
 
   // },
   {
-    slugName: "/services/web-design-development-services",
-    title: "Website Development Company in Hyderabad",
-    description: "Abilio provides top-notch web design and development services in Hyderabad, building customized, SEO-friendly, and user-friendly websites to enhance your online presence.",
+    slugName: "/services/app-development-company-in-hyderabad",
+    title: "Top iOS & Android App Development Company in Hyderabad | Abilio",
+    description: "Abilio is the leading app development company in Hyderabad, specializing in custom, scalable mobile app development for iOS and Android platforms.",
     productSchema: {
       "@context": "https://schema.org",
       "@type": "Product",
-      "name": "Website Development Service",
-      "image": "https://abilioit.com/assets/images/web-dev-service-banner.jpg",
-      "description": "Abilio provides top-notch web design and development services in Hyderabad, building customized, SEO-friendly, and user-friendly websites to enhance your online presence.",
+      "name": "Mobile App Development Service",
+      "image": "https://abilioit.com/assets/images/app-dev-service-banner.jpg",
+      "description": "Abilio IT Solutions offers top-notch mobile app development services in Hyderabad, specializing in iOS, Android, and cross-platform apps to drive business growth through innovation.",
       "brand": {
         "@type": "Organization",
         "name": "Abilio IT Solutions Pvt. Ltd."
@@ -27,9 +27,9 @@ const seo = [
       "offers": {
         "@type": "Offer",
         "priceCurrency": "INR",
-        "price": "19999",
+        "price": 29999,
         "availability": "https://schema.org/InStock",
-        "url": "https://abilioit.com/services/web-design-development-services"
+        "url": "https://abilioit.com/services/app-development-company-in-hyderabad"
       }
     },
     breadcrumbSchema: {
@@ -51,8 +51,8 @@ const seo = [
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "Web Design & Development Services",
-          "item": "https://abilioit.com/services/web-design-development-services"
+          "name": "App Development Company in Hyderabad",
+          "item": "https://abilioit.com/services/app-development-company-in-hyderabad"
         }
       ]
     },
@@ -62,26 +62,26 @@ const seo = [
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "What services are included in web design and development?",
+          "name": "Which platforms do you develop apps for?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Our website development service includes frontend and backend development, responsive UI/UX design, SEO optimization, CMS or eCommerce integration, and performance tuning."
+            "text": "We develop native apps for iOS and Android, as well as cross-platform apps using Flutter and React Native."
           }
         },
         {
           "@type": "Question",
-          "name": "Do you provide custom websites?",
+          "name": "Do you offer UI/UX design along with app development?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes, we create fully customized websites tailored to your business needs and brand identity."
+            "text": "Yes, we offer end-to-end solutions including UI/UX design, app development, testing, and deployment."
           }
         },
         {
           "@type": "Question",
-          "name": "How long does it take to build a website?",
+          "name": "How long does it take to develop a mobile app?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The development timeline depends on the complexity, but a standard website takes around 2-4 weeks."
+            "text": "The timeline varies depending on features and complexity, but generally takes between 4 to 8 weeks."
           }
         }
       ]
@@ -90,7 +90,7 @@ const seo = [
       "@context": "https://schema.org",
       "@type": "LocalBusiness",
       "name": "Abilio IT Solutions Pvt. Ltd.",
-      "image": "https://abilioit.com/logo.png",
+      "image": "https://abilioit.com/static/media/brand-logo.24d25d2db4a8ea86bb915fffdb866e13.svg",
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "Jain Sadguru Images Capital Park, 102A, Capital Pk Rd, VIP Hills, Jaihind Enclave",
@@ -101,7 +101,14 @@ const seo = [
       },
       "telephone": "+91-9000133018",
       "url": "https://abilioit.com",
-      "openingHours": "Mo-Sa 10:00-18:00",
+      "openingHours": [
+        "Monday 10:00-18:00",
+        "Tuesday 10:00-18:00",
+        "Wednesday 10:00-18:00",
+        "Thursday 10:00-18:00",
+        "Friday 10:00-18:00",
+        "Saturday 10:00-18:00"
+      ],
       "aggregateRating": {
         "@type": "AggregateRating",
         "ratingValue": "4.9",
@@ -113,7 +120,7 @@ const seo = [
       "@type": "Organization",
       "name": "Abilio IT Solutions Pvt. Ltd.",
       "url": "https://abilioit.com",
-      "logo": "https://abilioit.com/logo.png",
+      "logo": "https://abilioit.com/static/media/brand-logo.24d25d2db4a8ea86bb915fffdb866e13.svg",
       "contactPoint": {
         "@type": "ContactPoint",
         "telephone": "+91-9000133018",
