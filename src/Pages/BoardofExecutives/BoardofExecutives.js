@@ -398,7 +398,7 @@ const BoardofExecutives = () => {
                 <Box sx={{ marginY: "30px" }}>
                     <Box sx={{ mb: 3 }}>
                         <Typography variant="h4" fontWeight="bold" sx={{ position: 'relative', display: 'inline-block' }}>
-                            Operational Team
+                            Operation's Team
                             <Box sx={{ height: '4px', width: '40%', bgcolor: '#f59e0b', position: 'absolute', bottom: -8, left: 0, }}
                             />
                         </Typography>
