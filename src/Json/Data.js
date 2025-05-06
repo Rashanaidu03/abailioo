@@ -162,74 +162,70 @@ const data = [
         ]
     },
     {
-        "slugName": "/services/web-development-services",
+        "slugName": "/services/web-design-development-services",
         "title": "Best Leading Web Development Company",
         image: webmain,
         "paragraphs": [
-            "<p>Google is the key platform where businesses can be discovered, making it essential to establish a strong presence there. We specialize in <b>web design and development services,</b>  developing web apps that provide operational efficiency and the independence to showcase your product in the best possible way.</p>",
-            "<p>Since our inception, we have partnered with businesses of all sizes to ensure their web apps stand out in the market. Our approach focuses on understanding your unique business needs and tailoring solutions accordingly. We have experience building everything from simple content management systems to complex e-commerce websites, always ensuring the highest quality and efficiency in our <b>web design and development services</b> .</p>",
+            "<p>Google is the key platform where businesses can be discovered, making it essential to establish a strong presence there. We specialize in web design and development services, developing web apps that provide operational efficiency and the independence to showcase your product in the best possible way.</p>",
+            "<p>Since our inception, we have partnered with businesses of all sizes to ensure their web apps stand out in the market. Our approach focuses on understanding your unique business needs and tailoring solutions accordingly. We have experience building everything from simple content management systems to complex e-commerce websites, always ensuring the highest quality and efficiency in our web design and development services .</p>",
             "<p>We have experience building everything from simple content management systems to complex e-commerce websites, always ensuring the highest quality and efficiency in our web app development.</p>",
-            "<p>We handle both Frontend and Backend Development, delivering visually engaging front-end experiences and robust back-end solutions capable of managing high volumes. Our agile development and DevOps practices are designed to minimize risk and ensure the delivery of reliable applications that satisfy both clients and users. Our <b>web design and development services</b> technology stack includes Python, MongoDB, Angular, React, and Node.js. . On the back end, we work with platforms like WordPress, Joomla, Drupal, Magento2, and WooCommerce.</p>",
+            "<p>We handle both Frontend and Backend Development, delivering visually engaging front-end experiences and robust back-end solutions capable of managing high volumes. Our agile development and DevOps practices are designed to minimize risk and ensure the delivery of reliable applications that satisfy both clients and users. Our web design and development services technology stack includes <b>Python, MongoDB, Angular, React, and Node.js</b>. On the back-end, we work with platforms like WordPress, Joomla, Drupal, Magento2, and WooCommerce.</p>",
             "<p>For database management, we utilize SQL and NoSQL databases (MongoDB, Redis, CloudDB), WebSockets, Phantom.js, Cassandra, and Postgres.</p>"
         ]
     },
     {
-        "slugName": "/services/web-development-services",
+        "slugName": "/services/web-design-development-services",
         "title": "Angular",
         "id": "angular",
         image: angular,
         "paragraphs": [
-            "<p>AngularJS is a framework developed and maintained by Google, allowing us to build interactive and dynamic user interfaces for websites and mobile apps. It is primarily used for Single Page Application (SPA) projects, enabling us to build applications using only HTML, CSS, and JavaScript.</p>",
-            "<p>We deliver superior quality <b>web design and development services</b> that are easy to maintain and test across multiple devices.</p>",
-            "<p>Using AngularJS in conjunction with other popular JavaScript frameworks such as Ember.js, Backbone.js, and Node.js, we create cross-platform apps for both web and mobile.</p>",
+            "<p>AngularJS is a framework developed and maintained by Google, allowing us to build interactive and dynamic user interfaces for websites and mobile apps. It is primarily used for <b>Single Page Application (SPA)</b> projects, enabling us to build applications using only HTML, CSS, and JavaScript.</p>",
+            "<p>We deliver superior quality web design and development services that are easy to maintain and test across multiple devices.</p>",
+            "<p>We leverage Angular for dynamic front-end development, React for interactive user experiences, and Node.js with Express for efficient back-end services, creating cross-platform apps for both web and mobile. Angular’s tools, like two-way data binding and RxJS, integrate seamlessly with <b>Ionic CLI</b> to build hybrid mobile apps with a single codebase for iOS and Android. React’s modular UI components and Node.js’s event-driven architecture ensure fast, scalable, and real-time performance. Whether it’s a mobile app with Ionic CLI or a PWA, our solutions provide optimal user experiences across platforms.</p>",
             "<p>When building applications with RESTful APIs, AngularJS is the language of choice for various reasons. First, it is ideal for real-time web apps that enable interaction and are useful in marketing and sales. Second, if you're developing an application with numerous I/O requests (e.g., database interactions), Angular scales efficiently.</p>",
             "<p>AngularJS supports two-way data binding, which is particularly advantageous when working with large amounts of code. It efficiently handles the linkages between the DOM and the model on both ends.</p>",
             "<p>Our team of domain experts has built high-quality Angular-based web apps that are scalable, interactive, and dynamic. Using this framework, we ensure our team of programmers, designers, and developers can easily customize requirements and build exactly what you're looking for.</p>",
-            "<p>We specialize in <b>web design and development services</b> and are familiar with a variety of tools, including Karma, Djangular, Mocha.js, and WebStorm, to streamline our development process.</p>",
-            "<p>At Abilio, we provide a great experience and assurance of high-quality output in all our Angular projects, ensuring that our <b>web design and development services</b>  meet the highest standards..</p>"
+            "<p>We specialize in web design and development services and are familiar with a variety of tools, including Karma, Djangular, Mocha.js, and WebStorm, to streamline our development process.</p>",
+            "<p>At Abilio, we provide a great experience and assurance of high-quality output in all our Angular projects, ensuring that our web design and development services  meet the highest standards..</p>"
         ]
 
     },
     {
-        "slugName": "/services/web-development-services",
+        "slugName": "/services/web-design-development-services",
         "title": "React JS",
         "id": "reactjs",
         image: react,
         "paragraphs": [
-            "<p>React JS, a framework initially created by Facebook and now maintained by a vibrant community, stands out as one of the most flexible and powerful technologies for <b>web design and development services.</b> It is specifically designed for developing premier user interfaces that require fast updates, scalability, and simplicity. React uses JSX, a syntax that resembles HTML but operates inside JavaScript, making it unique in its approach.</p>",
-            "<p>React JS follows a structure-based design methodology, where user interface components work together to form pages. This modular approach allows designers and developers the freedom to break down and rebuild parts of the interface, encouraging creativity and experimentation. Each component represents a specific piece of the page, making it easy to manage and reuse.</p>",
-            "<p>This structured approach brings several benefits to <b>web design and development services</b> teams. Each element or object is uniquely named, making it easier to manage different use cases and understand the purpose of each component.</p>",
-            "<p>During the development process, React JS is ideal for iterative design and idea building. Thanks to its componentized structure, developers can easily modify, add, or remove individual parts of the application without affecting the entire page, streamlining the development process.</p>",
+            "<p>React JS, a library initially created by Facebook and now maintained by a vibrant community, stands out as one of the most flexible and powerful technologies for web development. It is specifically designed for building dynamic user interfaces that require fast updates, scalability, and simplicity. React uses <b>JSX</b>, a syntax that resembles HTML but operates within JavaScript, making it unique in its approach.</p>",
+            "<p>React JS follows a component-based design methodology, where user interface components work together to form pages. This modular approach allows designers and developers the freedom to break down and rebuild parts of the interface, encouraging creativity and experimentation. Each component represents a specific piece of the page, making it easy to manage and reuse.</p>",
+            "<p>This component-based approach brings several benefits to web design and development services teams. Each element or object is uniquely named, making it easier to manage different use cases and understand the purpose of each component.</p>", "<p>During the development process, React JS is ideal for iterative design and idea building. Thanks to its componentized structure, developers can easily modify, add, or remove individual parts of the application without affecting the entire page, streamlining the development process.</p>",
             "<p>When it comes to testing, React JS offers a linear approach. Since each component is treated as an individual function, it’s easier to test their usability and identify issues without testing the whole system at once. This granular approach makes it simpler to address bugs and resolve them efficiently.</p>",
-            "<p>In our React JS development process, we rely on several tools and modules such as Browserify, Require JS, EcmaScript 6, and Babel to enhance functionality and streamline development, ensuring high-quality <b>web design and development services.</b></p>"
-        ]
+            "<p>In our React JS development process, we rely on several tools and modules such as Webpack, Require JS, ECMAScript 6, and Babel to enhance functionality and streamline development, ensuring high-quality web design and development services</p>",]
 
     },
     {
-        "slugName": "/services/web-development-services",
+        "slugName": "/services/web-design-development-services",
         "title": "Node JS",
         "id": "nodejs",
         image: js,
         "paragraphs": [
-            "<p>Node JS is an open-source, cross-platform technology widely used for executing JavaScript code on the server-side. It empowers businesses to create cross-platform, real-time applications for both web and mobile platforms, ensuring efficient back-ends and user-friendly front-ends. As a key tool in <b>web design and development services, </b>Node JS enables fast and scalable solutions.</p>",
+            "<p>Node.js is an <b>open-source</b>, cross-platform technology widely used for executing JavaScript code on the <b>server-side</b>. It empowers businesses to build real-time, cross-platform applications for web and mobile platforms, supporting efficient back-end development. As a key tool in web design and development services, Node.js enables <b>fast</b> and <b>scalable</b> solutions.</p>",
             "<p>Some of the common use cases for Node JS include chat applications, image processing applications, workforce management solutions, content management systems, and more.</p>",
-            "<p>Node JS stands out as one of the most advanced technologies, making it the preferred choice for companies dealing with sensitive data, especially in e-commerce.</p>",
+            "<p>Node JS is recognized as one of the most powerful technologies, making it the preferred choice for companies handling sensitive data, particularly in e-commerce.</p>",
             "<p>For startups and scaling businesses, Node JS offers several advantages. First, its speed — thanks to the variety of publicly available modules, Node JS enables highly productive and efficient development processes.</p>",
-            "<p>Node JS, built using JavaScript, is highly functional on both the front-end and back-end, minimizing barriers between the two. This allows teams to seamlessly work across the entire stack, improving collaboration and efficiency.</p>",
-            "<p>Another key benefit of Node JS is its cost-effectiveness. The scalable model requires fewer resources, which significantly reduces the cost of development and deployment, making it ideal for projects of all sizes, particularly those that handle large loads.</p>",
-            "<p>On the server side, we offer technologies like ASP.NET and PHP. For database management, we use SQL and NoSQL databases such as MongoDB, Redis, CloudDB, along with WebSockets, Phantom.js, Cassandra, and Postgres.</p>",
-            "<p>With Abilio and our agile build-to-deploy methodology, we ensure high-quality  <b>web design and development services</b>, delivering innovative and future-ready apps and websites. Our expertise in <b>web design and development services </b> ensures scalable and efficient solutions tailored to business needs</p>"
-        ]
+            "<p>Node JS, built on JavaScript, is highly functional on both the front-end and back-end, minimizing the barriers between the two. This enables teams to work seamlessly across the entire stack, enhancing collaboration and efficiency.</p>", "<p>Another key benefit of Node JS is its cost-effectiveness. The scalable model requires fewer resources, which significantly reduces the cost of development and deployment, making it ideal for projects of all sizes, particularly those that handle large loads.</p>",
+            "<p>On the server side, we offer technologies like ASP.NET and PHP. For database management, we use SQL and NoSQL databases such as MongoDB, Redis, Cassandra, and PostgreSQL, along with tools and protocols like WebSockets for real-time communication and Phantom.js for headless browser automation.</p>",
+            "<p>With Abilio and our agile build-to-deploy methodology, we ensure high-quality web design and development services, delivering innovative and future-ready apps and websites. Our expertise in web design and development ensures scalable and efficient solutions tailored to business needs.</p>",]
 
     },
     {
-        "slugName": "/services/web-development-services",
+        "slugName": "/services/web-design-development-services",
         "title": "Mongo DB",
         "id": "mongodb",
         image: mongo,
         "paragraphs": [
-            "<p>MongoDB, an agile solution created for high performance, is the leading NoSQL database choice for enterprises seeking powerful, scalable <b>web design and development services.</b> It is the go-to solution for both large and small enterprises with heavy data requirements, including write, read, and location-based data. We’ve used MongoDB as the language of choice for scaling from single server deployments to multiple architectures, ensuring efficiency in <b>web design and development services</b> </p>",
-            "<p>The MongoDB architecture provides developers with the full functionalities of RDBMS, such as secondary indexes, strict consistency, and a full query language. It allows for easy sorting, searching, and sectionalizing of data.</p>",
+            "<p>MongoDB is a <b>scalable NoSQL database</b> widely used in web and software development. Its flexible data model and <b>indexing</b> capabilities make it well-suited for applications with heavy read/write demands or location-based data. MongoDB scales efficiently from single server deployments to <b>distributed</b> architectures, making it a strong choice for projects requiring agility and growth.</p>",
+            "<p>MongoDB offers many features similar to relational databases, such as secondary indexes, a powerful query language, and support for transactions and consistency. It allows developers to efficiently sort, search, and manage data. However, as a NoSQL database, it differs from traditional RDBMSs in how it handles schemas, relationships, and consistency guarantees.</p>",
             "<p>When delivering solutions for enterprise database projects, we offer a range of services. Here are two examples:</p>",
             "<ul><li><b>Performance Optimization:</b> Using Visual Studio and C#, we collect performance data, analyze it, and leverage our expertise to exceed performance metrics.</li><li><b>RESTful API Development:</b> For developing API frameworks, servers, and interfaces, we utilize languages like Ruby, Node.JS, Angular, Python, etc., to read and write data from MongoDB. These integrations support detailed data validation, authentication, JSON rendering, and cache control.</li></ul>",
             "<p>As you can see, MongoDB stores data in JSON-like files. The data structures are dynamic and can be changed at any time. Additionally, MongoDB integrates seamlessly with a variety of backend systems like NodeJS, CodeIgniter, AngularJS, Drupal, and Django, making it a strong and flexible choice for database creation and management.</p>",
@@ -238,7 +234,7 @@ const data = [
 
     },
     {
-        "slugName": "/services/web-development-services",
+        "slugName": "/services/web-design-development-services",
         "title": "PHP",
         "id": "php",
         image: php,
@@ -248,7 +244,7 @@ const data = [
             "<p>Applications built with PHP are scalable and function in a dynamic environment, enabling the development of multifaceted websites. PHP is especially relevant in today’s world of responsive and adaptive websites due to its ease of embedding code directly into HTML.</p>",
             "<p>Two key use cases made with PHP that we find particularly interesting are:</p>",
             "<ul><li><b>E-commerce application development:</b> Our team of industry experts excels in creating custom layouts and building secure payment gateways—critical components for maintaining a successful 24/7 e-commerce website. We specialize in developing e-commerce solutions and shopping cart integrations using PHP platforms like Joomla, OS Commerce, Magento, X-Cart, Zen Cart, and more.</li><li><b>API development and integration</b>: Developing REST APIs—vital for modern web development—is a focus of our team. REST APIs enable seamless communication between different software applications by defining rules for CRUD (Create, Read, Update, Delete) operations. For instance, a Facebook Login API allows users to log into applications using their Facebook credentials. These APIs can output data in formats like CSV, JSON, and RSS.</li></ul>",
-            "<p>At Abilio, we have established ourselves as industry leaders in creating and deploying top-notch e-commerce and API solutions. Our <b>web design and development services</b> focus on innovation and high-quality output to ensure businesses scale effectively</p>"
+            "<p>At Abilio, we have established ourselves as industry leaders in creating and deploying top-notch e-commerce and API solutions. Our  web design and development services focus on innovation and high-quality output to ensure businesses scale effectively</p>"
         ]
 
     },
@@ -257,12 +253,12 @@ const data = [
         "title": "Leading Mobile App Development Company",
         image: appdev1,
         "paragraphs": [
-            "<p>Due to the growing popularity of mobile phones, the need for <strong>Mobile App Development</strong> has increased significantly. Mobile apps provide users with the convenience of accessing services at any time and from any location, offering an unparalleled level of flexibility.</p>",
+            "<p>Due to the growing popularity of mobile phones, the need for Mobile App Development has increased significantly. Mobile apps provide users with the convenience of accessing services at any time and from any location, offering an unparalleled level of flexibility.</p>",
             "<p>In today’s fast-paced world, having a mobile app presence is no longer optional — it's essential. Customers are always on the move, and a mobile app ensures you’re always within reach.</p>",
-            "<p>As a leading <strong> app development company in Hyderabad,</strong> our journey begins with a thorough understanding of your business goals and target audience. From there, we move into conceptualization, followed by design, development, deployment, and ongoing post-launch support.</p>",
+            "<p>As a leading app development company in Hyderabad, our journey begins with a thorough understanding of your business goals and target audience. From there, we move into conceptualization, followed by design, development, deployment, and ongoing post-launch support.</p>",
             "<p>Over the years, we've adopted industry-proven agile methodologies and a strategic DevOps deployment process. This approach minimizes risks and consistently delivers secure, stable, and high-performing applications.</p>",
             "<p>Considering the wide variety of mobile device sizes, we prioritize creating dynamic and responsive apps — a strength we’re proud of. Our team is skilled in a wide range of programming languages, frameworks, and performance optimization strategies.</p>",
-            "<p>As an <strong>App development company  in Hyderabad,  </strong>  we stay updated with the latest industry trends and technological advancements to ensure your app not only meets today’s requirements but is also future-ready. Scalability is a core focus — we build apps that can seamlessly grow from 100 to 10,000+ users.</p>",
+            "<p>As an App development company  in Hyderabad,    we stay updated with the latest industry trends and technological advancements to ensure your app not only meets today’s requirements but is also future-ready. Scalability is a core focus — we build apps that can seamlessly grow from 100 to 10,000+ users.</p>",
             "<p>Whether you prefer native mobile development for iOS or Android, or you’re looking for cross-platform solutions, we specialize in <strong>mobile app development </strong> using platforms such as Cordova/PhoneGap, Xamarin, and React Native, ensuring flexibility and performance tailored to your needs.</p>"
         ]
 
@@ -295,11 +291,11 @@ const data = [
         image: appdev3,
         "paragraphs": [
             "<p>Apple's ecosystem, which spans from iPhones to iPads, allows us to develop a wide range of apps that are equally diverse and adaptable.</p>",
-            "<p>At Abilio, a leading <strong>app development company in Hyderabad,</strong>  we are dedicated to building seamless iOS applications optimized for availability on the App Store. Given Apple’s strict app submission guidelines, we stay consistently up-to-date with every change and requirement.</p>",
+            "<p>At Abilio, a leading app development company in Hyderabad,  we are dedicated to building seamless iOS applications optimized for availability on the App Store. Given Apple’s strict app submission guidelines, we stay consistently up-to-date with every change and requirement.</p>",
             "<p>Our applications are crafted to work flawlessly across all Apple mobile devices, incorporating key features such as Touch ID, Apple Pay, and more to enhance the user experience.</p>",
-            "<p>Our specialized iOS development team has empowered both groundbreaking startups and large enterprises with iPhone and iPad applications tailored to their specific needs. Our <strong>mobile app development </strong>  expertise ensures applications meet industry standards while delivering top-notch functionality.</p>",
+            "<p>Our specialized iOS development team has empowered both groundbreaking startups and large enterprises with iPhone and iPad applications tailored to their specific needs. Our mobile app development expertise ensures applications meet industry standards while delivering top-notch functionality.</p>",
             "<p>We follow Apple’s iPhone SDK guidelines meticulously during development, and also manage App Store optimization and marketing strategies — ensuring your app gains visibility, engagement, and user loyalty.</p>",
-            "<p>At Abilio, a trusted <strong>app development company in Hyderabad,</strong> we primarily use Objective-C and Swift, alongside frameworks such as Cocoa Touch, Xcode IDE, and Cocos2D. We’ve successfully developed applications compatible with platforms like macOS Mavericks and Yosemite.</p>",
+            "<p>At Abilio, a trusted app development company in Hyderabad, we primarily use Objective-C and Swift, alongside frameworks such as Cocoa Touch, Xcode IDE, and Cocos2D. We’ve successfully developed applications compatible with platforms like macOS Mavericks and Yosemite.</p>",
             "<p>We primarily use Objective-C and Swift, along with powerful frameworks such as Cocoa Touch, Xcode IDE, and Cocos2D. We’ve successfully developed applications compatible with platforms like macOS Mavericks and Yosemite.</p>"
         ]
 
@@ -310,11 +306,11 @@ const data = [
         "id": "ionic",
         image: appdev4,
         "paragraphs": [
-            "<p> An Ionic app is designed to run seamlessly across multiple mobile operating systems, making it a cost-effective solution for developers. Since its creation in 2013, Ionic has revolutionized <strong>mobile app development,</strong> enabling single codebase development with seamless cross-platform integration using technologies like HTML5 and AngularJS.</p>",
+            "<p> An Ionic app is designed to run seamlessly across multiple mobile operating systems, making it a cost-effective solution for developers. Since its creation in 2013, Ionic has revolutionized mobile app development, enabling single codebase development with seamless cross-platform integration using technologies like HTML5 and AngularJS.</p>",
             "<p>Traditionally, Android apps relied on Java or Kotlin, while iOS apps were created with Swift or Objective-C. Ionic simplifies this process, allowing developers to deploy apps on both platforms using compiled-code solutions like PhoneGap and Cordova/Capacitor.</p>",
-            "<p>As a trusted <strong>app development company in Hyderabad,</strong>  Abilio leverages Ionics’s open-source framework to reduce workload and deliver robust, future-ready apps. Built-in CSS and JavaScript components support various interactions, allowing for tailored solutions that meet unique app requirements.</p>",
+            "<p>As a trustedapp development company in Hyderabad, Abilio leverages Ionics’s open-source framework to reduce workload and deliver robust, future-ready apps. Built-in CSS and JavaScript components support various interactions, allowing for tailored solutions that meet unique app requirements.</p>",
             "<p>Through improved productivity, minimal revisions, and agile methodologies, the transition from design to deployment is remarkably fast. This efficiency ensures high-quality, user-friendly apps that cater to diverse business needs.</p>",
-            "<p>At Abilio, a leading <strong> app development company in Hyderabad,</strong the hybrid apps we create prioritize performance and reliability. Thanks to Ionics’s flexibility, we develop apps that are intuitive, fast, and aligned with your business goals, ensuring a seamless user experience with minimal glitches.</p>",
+            "<p>At Abilio, a leading  app development company in Hyderabad, the hybrid apps we create prioritize performance and reliability. Thanks to Ionics’s flexibility, we develop apps that are intuitive, fast, and aligned with your business goals, ensuring a seamless user experience with minimal glitches.</p>",
             // "<p>At Abilio, the hybrid apps we create are high quality, user-friendly, fast, and reliable — built to perform with minimal glitches and maximum efficiency.</p>"
         ]
 

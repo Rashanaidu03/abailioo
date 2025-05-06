@@ -2,7 +2,7 @@ import React, { useEffect } from "react";
 import { Box, Typography, Grid, Card, CardMedia, Container } from "@mui/material";
 import AOS from "aos";
 import "aos/dist/aos.css"; // Import AOS styles
-import brandLogo from "../assets/brand-logo.svg";
+import brandLogo from "../../assets/brand-logo.png";
 import whoweare from "../assets/process/consultation.jpg";
 import useResponsive from "../../../Hooks/useResponsive";
 

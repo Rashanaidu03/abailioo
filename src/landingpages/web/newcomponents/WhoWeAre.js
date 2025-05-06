@@ -1,7 +1,7 @@
 import React from "react";
 import { Box, Typography, Grid, Card, CardMedia, Container } from "@mui/material";
-import brandLogo from '../assets/brand-logo.svg'
-import whoweare from '../assets/whoweare.jpg'
+import logobrand from '../../assets/brand-logo.png'
+import whoweare from '../assets/whoweare.png'
 
 const WhoAreWe = () => {
     return (
@@ -53,7 +53,7 @@ const WhoAreWe = () => {
 
                 {/* Branding Logo Section */}
                 <Grid item size={{xs:12, md:5}} sx={{ textAlign: "center" }}>
-                    <img src={brandLogo} width={300} />
+                    <img src={logobrand} width={300} />
                 </Grid>
             </Grid>
         </Container>

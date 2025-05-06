@@ -18,6 +18,8 @@ import DigitalMain from '../landingpages/digital/DigitalMain'
 import WebMain from '../landingpages/web/WebMain'
 import Thankyou from '../landingpages/Thankyou'
 import Abilioadmin from '../Abilioadmin'
+import PrivacyPolicy from '../Pages/Policies/PrivacyPolicy'
+import TermsandConditons from '../Pages/Policies/TermsandConditons'
 // import WebMain from '../landingpages/web/WebMain'
 
 const PageRoute = () => {
@@ -30,7 +32,7 @@ const PageRoute = () => {
                 <Route path='/services/app-development-company-in-hyderabad' element={<Service />} />
                 <Route path='/services/digital-marketing-agency-in-hyderabad' element={<Service />} />
                 <Route path='/services/Sap-consulting-company' element={<Service />} />
-                <Route path='/services/web-development-services' element={<Service />} />
+                <Route path='/services/web-design-development-services' element={<Service />} />
                 <Route path='/services/staff-augmentation' element={<Service />} />
                 <Route path='/services/it-staff-augmentation-services' element={<Service />} />
                 <Route path='/about-us' element={<AboutUs />} />
@@ -39,6 +41,8 @@ const PageRoute = () => {
                 <Route path='/our-events' element={<Events />} />
                 <Route path='/our-clients' element={<OurClients />} />
                 <Route path='/contact-us' element={<ContactUs />} />
+                <Route path='/termsandconditions' element={<TermsandConditons />} />
+                {/* <Route path='/privacypolicy' element={<PrivacyPolicy />} /> */}
                 <Route path='/testimonials' element={<TestimonialsPage />} />
                 <Route path='/application-development-services' element={<AppMain />} />
                 <Route path='/digital-marketing-services' element={<DigitalMain />} />

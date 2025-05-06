@@ -14,6 +14,7 @@ import seo from '../../Json/Seo';
 import faq from '../../Json/Faq'
 import AddIcon from '@mui/icons-material/Add';
 import RemoveIcon from '@mui/icons-material/Remove';
+import SEOData from '../../Json/Seo';
 
 const Service = () => {
   const { isSmallScreen } = useResponsive();
@@ -21,6 +22,8 @@ const Service = () => {
   const dotRefs = useRef([]);
   const theme = useTheme();
   const location = useLocation();
+  const seoData = SEOData();
+
 
   const [fillHeight, setFillHeight] = useState(0);
   const [showContactForm, setShowContactForm] = useState(false);
@@ -30,17 +33,8 @@ const Service = () => {
   const filterData = Data.filter((val) => val.slugName === location.pathname);
   const filteredProcess = process.filter((val) => val.slugName === location.pathname);
   const [filteredSeo] = seo.filter((val) => val.slugName === location.pathname)
+  const filteredfaq = faq.filter((val) => val.slugName === location.pathname)
 
-
-  // const filteredfaq = faq.filter((val) => val.slugName === location.pathname);
-
-  // // Use a map to ensure uniqueness of records based on `slugName`
-  // const uniqueFAQ = Array.from(new Set(filteredfaq.map((a) => a.slugName)))
-  //   .map((slugName) => {
-  //     return filteredfaq.find((faq) => faq.slugName === slugName);
-  //   });
-  // Filter FAQs for the current page
-   const filteredfaq = faq[location.pathname] || [];
 
   const handleToggle = (index) => {
     setExpandedFAQIndex(prevIndex => (prevIndex === index ? null : index));
@@ -103,7 +97,6 @@ const Service = () => {
           <title>{filteredSeo?.title}</title>
           <meta name="description" content={filteredSeo?.description} />
 
-          {/* Google Tag Manager */}
           <script>{`
         (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
         new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
@@ -111,6 +104,22 @@ const Service = () => {
         'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
         })(window,document,'script','dataLayer','GTM-MCHFP96W');
       `}</script>
+
+          <script type="application/ld+json">
+            {JSON.stringify(seoData.productSchema)}
+          </script>
+          <script type="application/ld+json">
+            {JSON.stringify(seoData.breadcrumbSchema)}
+          </script>
+          <script type="application/ld+json">
+            {JSON.stringify(seoData.faqSchema)}
+          </script>
+          <script type="application/ld+json">
+            {JSON.stringify(seoData.localBusinessSchema)}
+          </script>
+          <script type="application/ld+json">
+            {JSON.stringify(seoData.organizationSchema)}
+          </script>
         </Helmet>
 
         <noscript>
@@ -244,11 +253,10 @@ const Service = () => {
           </Box>
         )}
 
-
         <Box sx={{ paddingY: isSmallScreen ? 0 : 1, mb: 3 }}>
           {filteredfaq.length > 0 && (
             filteredfaq.map((faq, index) => (
-              <Box key={faq.slugName} mt={2}
+              <Box key={index} mt={2}
                 sx={{ border: '1px solid #EAECF0', padding: '8px 16px 8px 16px', borderRadius: '8px', cursor: 'pointer', }} >
                 <Box display="flex" alignItems="center" justifyContent="space-between" onClick={() => handleToggle(index)}  >
                   <Typography variant="h6" sx={{ fontWeight: 'bold' }}>
@@ -271,7 +279,6 @@ const Service = () => {
             ))
           )}
         </Box>
-
 
         <Modal open={showContactForm} closeAfterTransition onClose={() => setShowContactForm(false)}
           aria-labelledby="popup-modal" aria-describedby="popup-modal-description"

@@ -12,12 +12,12 @@ import Footerlogoone from '../Assets/Images/Footerlogoone.png';
 import Footerlogotwo from '../Assets/Images/footerlogotwo.png';
 import Footerlogothree from '../Assets/Images/footerlogothree.png';
 import Footerlogofive from '../Assets/Images/footerlogofive.png';
-import playstore from '../Assets/Images/playstore.png';
-import appstore from '../Assets/Images/appstore.png';
+// import playstore from '../Assets/Images/playstore.png';
+// import appstore from '../Assets/Images/appstore.png';
 import email from '../Assets/Images/mail.png';
 import location from '../Assets/Images/location_on.png';
 import call from '../Assets/Images/call.png';
-import msme from '../Assets/Images/msme.png'
+import msme from '../Assets/Images/msmi.png'
 import useResponsive from "../Hooks/useResponsive";
 import { useNavigate } from "react-router-dom";
 import CallbackBanner from "../Common/CallbackBanner";
@@ -40,7 +40,7 @@ const sites = [
     { label: 'Contact Us', link: '/contact-us', log: "Navigated to Contact Us" },
     // { label: "Privacy Policy", link: '/', log: "Navigated to Contact Us" },
     // { label: "Terms And Conditions", link: '/', log: "Navigated to Contact Us" },
-    { label: "Download Brochure", link: '/', log: "Navigated to Contact Us" },
+    // { label: "Download Brochure", link: '/', log: "Navigated to Contact Us" },
 ];
 
 const digitStyle = {
@@ -60,32 +60,6 @@ const Footer = () => {
     const navigate = useNavigate()
     const { isSmallScreen } = useResponsive()
 
-    // const [viewCount, setViewCount] = useState(0);
-
-    // useEffect(() => {
-    //     const script = document.createElement("script");
-    //     script.src = "https://counter.websiteout.com/js/22/0/0/0";
-    //     script.type = "text/javascript";
-    //     script.async = true;
-    //     document.body.appendChild(script);
-
-    //     script.onload = () => {
-    //         const counterElement = document.querySelector("#website-counter");
-    //         if (counterElement) {
-    //             const countText = counterElement.textContent || counterElement.innerText;
-    //             const parsedCount = parseInt(countText.replace(/\D/g, '')); // Extract only the numeric value
-    //             setViewCount(parsedCount);
-    //         }
-    //     };
-
-    //     return () => {
-    //         document.body.removeChild(script);
-    //     };
-    // }, []);
-
-    // const paddedCount = viewCount.toString().padStart(3, "0");
-
-
     return (
         <>
             <CallbackBanner />
@@ -98,8 +72,7 @@ const Footer = () => {
                             <Typography variant="h6" sx={{ fontWeight: 'bold' }} gutterBottom>
                                 OUR CERTIFICATION
                             </Typography>
-                            <Box
-                                sx={{
+                            <Box sx={{
                                     display: 'flex', justifyContent: "space-between",
                                     alignItems: 'center', gap: 2, mt: 4,
                                 }}
@@ -108,29 +81,25 @@ const Footer = () => {
                                 <img loading="lazy" src={Footerlogotwo} alt="Otabu" width="70" height='70' />
                                 <img loading="lazy" src={Footerlogothree} alt="EGAC" width="70" height='70' />
                             </Box>
-                            <Box
-                                sx={{
-                                    display: 'flex',
-                                    justifyContent: "space-evenly",
-                                    alignItems: 'center',
-                                    gap: 2,
-                                    mt: 3
-                                }}
-                            >
+                            <Box sx={{ display: 'flex', justifyContent: "space-evenly", alignItems: 'center', gap: 2, mt: 3 }}     >
                                 <img loading="lazy" src={msme} alt="Otabu" width="70" height='70' />
                                 <img loading="lazy" src={Footerlogofive} alt="EGAC" width="70" height='70' />
                             </Box>
                         </Grid>
 
-                        <Grid item xs={12} sm={6} md={2} sx={{ width: { xs: '100%', md: '20%' } }}>
+                        <Grid item xs={12} sm={6} md={2} sx={{ width: { xs: '100%', md: '20%' }, }}>
                             <Typography variant="h6" sx={{ fontWeight: 'bold' }} gutterBottom>
                                 DISCOVER MORE
                             </Typography>
                             {sites.map((item, index) => (
-                                <Typography variant="body1" sx={{ color: '#f5f5f5', cursor: "pointer" }} key={index} mt={1} onClick={() => navigate(item.link)}>
-                                    {item.label}
+                                <Typography variant="body1" key={index} mt={1}  sx={{
+                                        color: '#f5f5f5', cursor: 'pointer', transition: 'all 0.3s ease-in-out',
+                                        '&:hover': { color: '#fff', textShadow: '0 0 6px #ffffff', },
+                                    }} onClick={() => navigate(item.link)}
+                                > {item.label}
                                 </Typography>
                             ))}
+
 
                         </Grid>
 
@@ -191,11 +160,7 @@ const Footer = () => {
                             <Typography variant="h6" gutterBottom sx={{ color: '#f5f5f5', fontWeight: 'bold' }}>
                                 FOLLOW US ON
                             </Typography>
-                            <Box sx={{
-                                display: 'flex', flexWrap: 'wrap',
-                                justifyContent: { xs: 'center', md: 'flex-start' },
-                            }}
-                            >
+                            <Box sx={{ display: 'flex', flexWrap: 'wrap',justifyContent: { xs: 'center', md: 'flex-start' }, }}>
                                 <IconButton component="a" href="https://www.facebook.com/abilioitsolutions/" target="_blank" rel="noopener noreferrer">
                                     <FacebookIcon sx={{ color: 'white' }} />
                                 </IconButton>
@@ -239,25 +204,44 @@ const Footer = () => {
                         </Grid>
 
                     </Grid>
-                    <Divider sx={{ borderColor: '#fff', py: 2, px: 1,width:'100%' }} />
-                    <Box
-                        sx={{
-                            display: 'flex', flexDirection: isSmallScreen ? 'column' : 'row',
-                            alignItems: 'center', justifyContent: 'space-between', py: 2, px: 1,
-                        }}
+                    <Divider sx={{ borderColor: '#fff', py: 2, px: 1, width: '100%' }} />
+                    <Box sx={{
+                        display: 'flex', flexDirection: isSmallScreen ? 'column' : 'row',
+                        alignItems: 'center', justifyContent: 'space-between', py: 2, px: 1,
+                    }}
                     >
-                        <Typography variant="body2" sx={{ color: '#f5f5f5', textAlign: isSmallScreen ? 'center' : 'center' }}>
-                            Copyright © 2018-2025  Abilio IT Solutions Pvt. Ltd. All Rights Reserved
+                        <Typography variant="body2"
+                            sx={{ color: '#f5f5f5', textAlign: isSmallScreen ? 'center' : 'center' }} >
+                            Copyright © 2018-2025&nbsp;
+                            <Box component="span" onClick={() => navigate('/')} sx={{
+                                '&:hover': {
+                                    textDecoration: 'underline', cursor: 'pointer',
+                                },
+                            }}
+                            > Abilio IT Solutions Pvt. Ltd.
+                            </Box>
+                            &nbsp;All Rights Reserved
                         </Typography>
+
 
                         <Box sx={{
                             display: 'flex', justifyContent: isSmallScreen ? 'center' : 'space-around', textAlign: 'center',
                             gap: isSmallScreen ? '12px' : '16px', cursor: 'pointer', flexWrap: isSmallScreen ? 'wrap' : 'nowrap',
 
                         }} >
-                            <Typography variant="body2" sx={{ color: '#f5f5f5' }}  > Privacy Policy </Typography>
-                            <Typography variant="body2" sx={{ color: '#f5f5f5' }}  > Terms and Conditions</Typography>
-                            <Typography variant="body2" sx={{ color: '#f5f5f5' }} onClick={() => navigate('/contact-us')} >Contact Us  </Typography>
+                           
+                            <Typography variant="body2" sx={{
+                                color: '#f5f5f5', cursor: 'pointer', transition: 'all 0.3s ease-in-out',
+                                '&:hover': {
+                                    color: '#fff', textShadow: '0 0 8px rgba(255, 255, 255, 1)',
+                                }
+                            }} onClick={() => navigate('/termsandconditions')} > Terms and Conditions</Typography>
+                            <Typography variant="body2" sx={{
+                                color: '#f5f5f5', cursor: 'pointer', transition: 'all 0.3s ease-in-out',
+                                '&:hover': {
+                                    color: '#fff', textShadow: '0 0 6px #ffffff',
+                                }
+                            }} onClick={() => navigate('/contact-us')} >Contact Us  </Typography>
                         </Box>
                     </Box>
                 </Container>

@@ -102,7 +102,6 @@ function Abilioadmin() {
       console.error('Error updating isResolved status:', error);
     }
   };
-
   return (
     <Container maxWidth="lg">
       {!isLoggedIn ? (

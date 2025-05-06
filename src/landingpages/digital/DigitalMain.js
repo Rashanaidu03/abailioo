@@ -15,10 +15,10 @@ import WhoAreWe from './components/WhoWeAre';
 import theme from './theme';
 import Clients from './components/Clients';
 
-import call from './assets/call.png'
-import whatsapp from './assets/whatsapp.png'
+import call from '../assets/call.png'
+import whatsapp from '../assets/whatsapp.png'
+import form from '../assets/google-forms.png'
 
-import form from './assets/google-forms.png'
 import { useEffect } from 'react';
 import { Helmet } from 'react-helmet';
 // import Testimonals from './components/Testimonals';

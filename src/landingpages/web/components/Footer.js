@@ -5,10 +5,10 @@ import { Container, Grid, Typography, Box } from "@mui/material";
 import FacebookIcon from "@mui/icons-material/Facebook";
 import InstagramIcon from "@mui/icons-material/Instagram";
 import LinkedInIcon from "@mui/icons-material/LinkedIn";
-import footerLogo1 from "../assets/footer-logo-1.svg";
-import footerLogo2 from "../assets/footer-logo-2.svg";
-import footerLogo3 from "../assets/footer-logo-3.svg";
-import footerLogo from "../assets/footer-logo.svg";
+import footerLogo1 from "../../assets/footer-logo-1.png";
+import footerLogo2 from "../../assets/footer-logo-2.png";
+import footerLogo3 from "../../assets/footer-logo-3.png";
+import footerLogo from "../../assets/footer-logo.png";
 
 const Footer = () => {
   return (

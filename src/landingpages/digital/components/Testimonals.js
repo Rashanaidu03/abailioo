@@ -6,12 +6,12 @@ import "swiper/css/pagination";
 import { Pagination } from "swiper/modules";
 import "swiper/css/autoplay";
 import { Autoplay } from "swiper/modules";
-import Kanerika from "../assets/clients logos/kanerika.png";
-import Puresoftware from "../assets/clients logos/puresoftware.png";
-import Epragati from "../assets/clients logos/epragati.png";
-import Infini from "../assets/clients logos/infini.png";
-import Sportniq from "../assets/clients logos/sportniq.png";
-import Gac from "../assets/clients logos/gac.png";
+import Kanerika from "../assets/clientslogos/kanerika.png";
+import Puresoftware from "../assets/clientslogos/puresoftware.png";
+import Epragati from "../assets/clientslogos/epragati.png";
+import Infini from "../assets/clientslogos/infini.png";
+import Sportniq from "../assets/clientslogos/sportniq.png";
+import Gac from "../assets/clientslogos/gac.png";
 
 const testimonials = [
     {

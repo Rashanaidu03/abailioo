@@ -72,13 +72,13 @@ const OurClients = () => {
     const { isSmallScreen } = useResponsive()
     return (
         <>
-         <Box sx={{ position: "sticky", top: 0, zIndex: 9999, backgroundColor: "#FFFFFF" }}>
+            <Box sx={{ position: "sticky", top: 0, zIndex: 9999, backgroundColor: "#FFFFFF" }}>
                 <NavbarInfo />
                 <Navbar />
-              </Box>
+            </Box>
 
-         <Helmet>
-         <title>Our Valued Clients | Abilio IT Solutions | Empowering Leading Businesses</title>
+            <Helmet>
+                <title>Our Valued Clients | Abilio IT Solutions | Empowering Leading Businesses</title>
                 <meta name="description" content=" 
  	
 At Abilio IT Solutions,our clients range from startups and small businesses to large enterprises across various industries.Join our list of satisfied clients today" />
@@ -91,20 +91,20 @@ At Abilio IT Solutions,our clients range from startups and small businesses to l
                   'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
                   })(window,document,'script','dataLayer','GTM-MCHFP96W');
                 `}</script>
-              </Helmet>
-        
-              <noscript>
+            </Helmet>
+
+            <noscript>
                 <iframe
-                  src="https://www.googletagmanager.com/ns.html?id=GTM-MCHFP96W"
-                  height="0"
-                  width="0"
-                  style={{ display: 'none', visibility: 'hidden' }}
-                  title="gtm"
+                    src="https://www.googletagmanager.com/ns.html?id=GTM-MCHFP96W"
+                    height="0"
+                    width="0"
+                    style={{ display: 'none', visibility: 'hidden' }}
+                    title="gtm"
                 ></iframe>
-              </noscript>
+            </noscript>
             <Box>
                 <Header
-                 backgroundColor='linear-gradient(90deg, rgba(43, 88, 214, 0.9) 0%, rgba(0, 16,20, 0.9) 100%)'
+                    backgroundColor='linear-gradient(90deg, rgba(43, 88, 214, 0.9) 0%, rgba(0, 16,20, 0.9) 100%)'
 
                     backgroundImage={clientbg}
                     title="Our Clients"
@@ -126,8 +126,8 @@ At Abilio IT Solutions,our clients range from startups and small businesses to l
                         {logos.map((logo, index) => (
                             <Grid item xs={12} sm={6} md={3} key={index} >
                                 <Box sx={{
-                                    position: 'relative', borderRadius: 2, overflow: 'hidden', 
-                                    boxShadow: 2, backgroundColor: '#fff',  transition: '0.3s',
+                                    position: 'relative', borderRadius: 2, overflow: 'hidden',
+                                    boxShadow: 2, backgroundColor: '#fff', transition: '0.3s',
                                     '&:hover .overlay': {
                                         opacity: 1, transform: 'translateY(0)',
                                     }, display: 'flex', justifyContent: 'space-around !important'
@@ -151,9 +151,9 @@ At Abilio IT Solutions,our clients range from startups and small businesses to l
                                     </Box>
                                     <Box className="overlay"
                                         sx={{
-                                            position: 'absolute', bottom: 0,   right: 0,  width: '50%',textAlign: 'center',
-                                            backgroundColor: '#003f88', color: 'white', py: 1, fontWeight:'bold', opacity: 0,
-                                            transition: 'all 0.3s ease',transform: 'translateX(100%)',
+                                            position: 'absolute', bottom: 0, right: 0, width: '50%', textAlign: 'center',
+                                            backgroundColor: '#003f88', color: 'white', py: 1, fontWeight: 'bold', opacity: 0,
+                                            transition: 'all 0.3s ease', transform: 'translateX(100%)',
                                         }}
                                     >
                                         {logo.name}
@@ -165,7 +165,7 @@ At Abilio IT Solutions,our clients range from startups and small businesses to l
                     </Grid>
                 </Box>
             </Container>
-            <Footer/>
+            <Footer />
         </>
 
 

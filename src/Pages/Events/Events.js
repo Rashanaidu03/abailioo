@@ -1,7 +1,7 @@
 import React from 'react'
 import ourevenheadingimg from "../../Assets/Images/ourevenheadingimg.png"
 import Header from '../../Common/Header'
-import { Box, Container, Grid, Typography } from '@mui/material'
+import { Box, Container, Typography } from '@mui/material'
 import galleryImg1 from "../../Assets/Images/GalleryImg.png"
 import galleryImg2 from "../../Assets/Images/galleryimage2.png"
 import galleryImg3 from "../../Assets/Images/galleryimage3.png"
@@ -25,7 +25,7 @@ const Events = () => {
             </Box>
          <Helmet>
          <title>Events & Celebrations at Abilio IT Solutions | Fostering Innovation & Team Spirit</title>
-                <meta name="description" content=" Events & Celebrations at Abilio IT Solutions | Fostering Innovation & Team Spirit" />
+                <meta name="description" content=" Discover the vibrant events and celebrations at Abilio IT Solutions, where we celebrate achievements, foster innovation, and strengthen our team culture." />
 
         {/* Google Tag Manager */}
         <script>{`

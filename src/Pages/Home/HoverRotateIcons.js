@@ -7,9 +7,7 @@ import appicon from '../../Assets/Images/app-icon.png';
 import mlicon from '../../Assets/Images/ml-icon.png';
 import uiuxicon from '../../Assets/Images/uiux-icon.png';
 import digitalicon from '../../Assets/Images/digital-icon.png';
-import sassicon from '../../Assets/Images/saas-icon.png';
-import staffingicon from '../../Assets/Images/staffing-icon.png';
-
+import sassicon from '../../Assets/Images/staffing-icon.png';
 import webimage from '../../Assets/Images/web-image.png';
 import appimage from '../../Assets/Images/app-image.png';
 import mlimage from '../../Assets/Images/ml-image.png';
@@ -131,7 +129,7 @@ const iconData = [
     {
         id: 7,
         label: "IT Resource Expansion",
-        icon: staffingicon,
+        icon: sassicon,
         image: staffingimage,
         content: "We offer flexible IT resource expansion services that provide skilled professionals quickly, ensuring seamless team scaling, efficient delivery, and cost-effective execution of your business initiatives.",
         link: "/services/staff-augmentation"

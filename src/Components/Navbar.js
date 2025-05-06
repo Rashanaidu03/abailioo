@@ -2,14 +2,11 @@
 
 import React, { useState, useRef, useMemo } from 'react';
 import {
-    AppBar, Toolbar, IconButton, Drawer,
-    List, ListItemText, ListItemButton, Box, useTheme, useMediaQuery, Typography,
-    Collapse, Container, Paper,
-
-} from '@mui/material';
+    AppBar, Toolbar, IconButton, Drawer, Collapse, Container, Paper,
+    List, ListItemText, ListItemButton, Box, useTheme, useMediaQuery, Typography,} from '@mui/material';
 import MenuIcon from '@mui/icons-material/Menu';
 import KeyboardArrowDownIcon from '@mui/icons-material/KeyboardArrowDown';
-import logo from '../Assets/Images/brand-logo.svg';
+import logo from '../Assets/Images/brand-logo.png';
 import { useNavigate } from 'react-router-dom';
 import AddIcon from '@mui/icons-material/Add';
 import RemoveIcon from '@mui/icons-material/Remove';
@@ -80,12 +77,12 @@ const Navbar = () => {
             ]
         },
         'Web Design & Development': {
-            link: "/services/web-development-services", items: [
-                { name: 'Angular Development', link: '/services/web-development-services#angular' },
-                { name: 'React JS Development', link: '/services/web-development-services#reactjs' },
-                { name: 'Node JS Development', link: '/services/web-development-services#nodejs' },
-                { name: 'MongoDB Development', link: '/services/web-development-services#mongodb' },
-                { name: 'PHP Development', link: '/services/web-development-services#php' },
+            link: "/services/web-design-development-services", items: [
+                { name: 'Angular Development', link: '/services/web-design-development-services#angular' },
+                { name: 'React JS Development', link: '/services/web-design-development-services#reactjs' },
+                { name: 'Node JS Development', link: '/services/web-design-development-services#nodejs' },
+                { name: 'MongoDB Development', link: '/services/web-design-development-services#mongodb' },
+                { name: 'PHP Development', link: '/services/web-design-development-services#php' },
             ]
         },
         'Mobile Application Development': {
@@ -212,11 +209,9 @@ const Navbar = () => {
                                     }}
                                 >
                                     {item.label} {item.subItems && (
-                                        <KeyboardArrowDownIcon
-                                            fontSize="small"
+                                        <KeyboardArrowDownIcon fontSize="small"
                                             className="arrow-icon"
-                                            sx={{
-                                                transition: 'transform 0.1s ease, color 0.1s ease',
+                                            sx={{ transition: 'transform 0.1s ease, color 0.1s ease',
                                             }}
                                         />
                                     )}
@@ -234,15 +229,12 @@ const Navbar = () => {
                                             setSelectedMenu('');
                                         }, 200);
                                     }}
-                                    sx={{
-                                        position: 'absolute', top: '100%', left: '11%',
-                                        mt: 1, zIndex: 999, minWidth: 150,
+                                    sx={{ position: 'absolute', top: '100%', left: '11%',  mt: 1, zIndex: 999, minWidth: 150,
                                     }}
                                 >
                                     {companySubItems.map((item, idx) => (
                                         <Typography key={idx} onClick={() => handleCloseMenus(item.link)}
-                                            sx={{
-                                                py: 0.5, px: 0.5, cursor: 'pointer', display: 'block', width: 'auto', paddingX: '10px',
+                                            sx={{  py: 0.5, px: 0.5, cursor: 'pointer', display: 'block', width: 'auto', paddingX: '10px',
                                                 '&:hover': { color: '#2B58D6E5', backgroundColor: '#f9f9f9', },
                                             }} > {item.name}
                                         </Typography>
@@ -260,8 +252,7 @@ const Navbar = () => {
                                             setSelectedMenu('');
                                         }, 200);
                                     }}
-                                    sx={{
-                                        position: 'absolute', top: '30px', left: '-113%', mt: 1, p: 2,
+                                    sx={{  position: 'absolute', top: '30px', left: '-113%', mt: 1, p: 2,
                                         // zIndex: 999, // maxWidth: '90%', 
                                         width: '210%', display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)',
                                         gap: 3, overflow: 'auto', maxHeight: '80vh',
@@ -269,7 +260,6 @@ const Navbar = () => {
                                 >
                                     {Object.keys(services).map((category, idx) => (
                                         <Box key={idx}>
-                                            {console.log(category.item, "category")}
                                             <Typography
                                                 variant="body2" fontSize="14px"
                                                 fontWeight="500" gutterBottom
