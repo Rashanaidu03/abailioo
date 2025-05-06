@@ -168,14 +168,7 @@ const Home = () => {
       </Helmet>
 
       <Box>
-        <Box
-          sx={{
-            position: 'sticky',
-            top: 0,
-            zIndex: 9999,
-            backgroundColor: '#FFFFFF'
-          }}
-        >
+        <Box sx={{ position: 'sticky', top: 0, zIndex: 9999, backgroundColor: '#FFFFFF' }}  >
           <NavbarInfo />
           <Navbar />
         </Box>

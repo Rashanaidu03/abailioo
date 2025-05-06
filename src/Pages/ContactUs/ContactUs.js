@@ -50,7 +50,7 @@ const ContactUs = () => {
 
         <>
             <Helmet>
-            <title>Contact Us</title>
+                <title>Contact Us</title>
                 <meta name="description" content="We’d love to hear from you Get in touch with us for any inquiries, feedback, or support. Our team is here to assist you and provide the information you need." />
 
                 {/* Google Tag Manager */}
@@ -64,12 +64,8 @@ const ContactUs = () => {
             </Helmet>
 
             <noscript>
-                <iframe
-                    src="https://www.googletagmanager.com/ns.html?id=GTM-MCHFP96W"
-                    height="0"
-                    width="0"
-                    style={{ display: 'none', visibility: 'hidden' }}
-                    title="gtm"
+                <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MCHFP96W"
+                    height="0"  width="0" style={{ display: 'none', visibility: 'hidden' }}  title="gtm"
                 ></iframe>
             </noscript>
 
@@ -94,21 +90,16 @@ const ContactUs = () => {
 
                         <Box sx={{ display: 'flex', flexDirection: { xs: 'column', md: 'row' }, gap: 4 }}>
                             <Box sx={{ flex: 2, minHeight: '450px' }}>
-                                <iframe
-                                    src={selectedMapUrl}
-                                    width="100%"
-                                    height={isSmallScreen ? '450px' : '100%'}
-                                    style={{ border: 'none' }}
-                                    allowFullScreen=""
-                                    loading="lazy"
-                                    referrerPolicy="no-referrer-when-downgrade"
+                                <iframe src={selectedMapUrl}
+                                    width="100%" height={isSmallScreen ? '450px' : '100%'}
+                                    style={{ border: 'none' }} allowFullScreen=""
+                                    loading="lazy" referrerPolicy="no-referrer-when-downgrade"
                                 ></iframe>
                             </Box>
 
                             <Box sx={{ flex: 1 }}>
                                 {locationsData.map((location) => (
-                                    <Box
-                                        key={location.id}
+                                    <Box key={location.id}
                                         onClick={() => {
                                             setSelectedMapUrl(location.mapUrl);
                                             setSelectedId(location.id);
