@@ -156,8 +156,7 @@ const Home = () => {
     <>
       <Helmet>
         <title>Expert in IT Services – From Web & App Development to Digital Marketing | Abilio</title>
-        <meta
-          name="description"
+        <meta name="description"
           content="Abilio IT Solutions empowers businesses with expert IT services, web development, mobile app development, digital marketing, AI & ML solutions. Drive growth with Abilio today"
         />
         <link rel="canonical" href="https://abilioit.com/" />
@@ -213,16 +212,11 @@ const Home = () => {
             </IconButton>
 
             {showImagePopup ? (
-              <img
-                loading="lazy"
-                src={popupImg}
-                alt="Popup"
+              <img  loading="lazy"
+                src={popupImg}   alt="Popup"
                 style={{
-                  width: '100%',
-                  height: 'auto',
-                  maxHeight: '500px',
-                  display: 'block',
-                  borderRadius: '8px'
+                  width: '100%',  height: 'auto',  maxHeight: '500px',
+                  display: 'block', borderRadius: '8px'
                 }}
               />
             ) : (
