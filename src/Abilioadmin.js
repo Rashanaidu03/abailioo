@@ -118,7 +118,7 @@ function Abilioadmin() {
       ) : (
         <>
           {/* Exit Button */}
-          <h4 style={{ textAlign: 'center', marginBottom: '20px' }}>Abilio IT Solutions Entries List</h4>
+          <h3 style={{ textAlign: 'center', marginBottom: '20px' }}>Abilio IT Solutions Entries List</h3>
 
           {/* Filter and Export */}
           <Grid container spacing={2} justifyContent="center" style={{ marginBottom: '20px' }}>
@@ -137,7 +137,7 @@ function Abilioadmin() {
               <TextField type="date" size='small' value={startDate} onChange={handleDateFilterChange} label="Start Date" InputLabelProps={{ shrink: true }} />
             </Grid>
             <Grid item>
-              <Button size='small' variant="contained" color="primary" onClick={handleExportToExcel} style={{ padding: '10px 20px' }}>Export to Excel</Button>
+              <Button size='small' variant="contained" color="primary" onClick={handleExportToExcel} style={{ padding: '6px 10px' }}>Export to Excel</Button>
             </Grid>
           </Grid>
           <Grid container justifyContent="flex-end" style={{ marginBottom: '20px' }}>
@@ -175,7 +175,7 @@ function Abilioadmin() {
                 ) : (
                   filteredData.slice(page * rowsPerPage, page * rowsPerPage + rowsPerPage).map((row, index) => (
                     <TableRow key={index}>
-                      <TableCell>{index + 1}</TableCell>
+                      <TableCell>{page * rowsPerPage + index + 1}</TableCell>
                       <TableCell>{row.name}</TableCell>
                       <TableCell>{row.email}</TableCell>
                       <TableCell>{row.phone}</TableCell>
@@ -189,7 +189,7 @@ function Abilioadmin() {
                           onChange={(e) =>
                             handleUpdateTheStatus({
                               ...row,
-                              isResolved: e.target.value === 'Yes' // converts to true/false
+                              isResolved: e.target.value === 'Yes'
                             })
                           }
                           size="small"
