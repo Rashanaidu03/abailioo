@@ -22,7 +22,6 @@ const Service = () => {
   const dotRefs = useRef([]);
   const theme = useTheme();
   const location = useLocation();
-  const seoData = SEOData();
 
 
   const [fillHeight, setFillHeight] = useState(0);
@@ -34,7 +33,7 @@ const Service = () => {
   const filteredProcess = process.filter((val) => val.slugName === location.pathname);
   const [filteredSeo] = seo.filter((val) => val.slugName === location.pathname)
   const filteredfaq = faq.filter((val) => val.slugName === location.pathname)
-
+  const filteredSEOData = SEOData.filter((val) => val.slugName === location.pathname)
 
   const handleToggle = (index) => {
     setExpandedFAQIndex(prevIndex => (prevIndex === index ? null : index));
@@ -106,19 +105,19 @@ const Service = () => {
       `}</script>
 
           <script type="application/ld+json">
-            {JSON.stringify(seoData.productSchema)}
+            {JSON.stringify(filteredSEOData[0].productSchema)}
           </script>
           <script type="application/ld+json">
-            {JSON.stringify(seoData.breadcrumbSchema)}
+            {JSON.stringify(filteredSEOData[0].breadcrumbSchema)}
           </script>
           <script type="application/ld+json">
-            {JSON.stringify(seoData.faqSchema)}
+            {JSON.stringify(filteredSEOData[0].faqSchema)}
           </script>
           <script type="application/ld+json">
-            {JSON.stringify(seoData.localBusinessSchema)}
+            {JSON.stringify(filteredSEOData[0].localBusinessSchema)}
           </script>
           <script type="application/ld+json">
-            {JSON.stringify(seoData.organizationSchema)}
+            {JSON.stringify(filteredSEOData[0].organizationSchema)}
           </script>
         </Helmet>
 

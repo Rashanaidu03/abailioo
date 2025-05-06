@@ -213,7 +213,7 @@ const Home = () => {
 
             {showImagePopup ? (
               <img  loading="lazy"
-                src={popupImg}   alt="Popup"
+                src={popupImg}  alt="Popup"
                 style={{
                   width: '100%',  height: 'auto',  maxHeight: '500px',
                   display: 'block', borderRadius: '8px'
