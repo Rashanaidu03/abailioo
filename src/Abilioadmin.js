@@ -25,6 +25,10 @@ function Abilioadmin() {
   const fetchData = async () => {
     try {
       const response = await axios.get('https://api.abilioit.com/contact');
+    
+     const sortedData =response.data.contacts.sort(
+      (a,b) =>new Date(b.createdAt) -new Date(a.createdAt)
+     )
       setData(response.data.contacts);
       setFilteredData(response.data.contacts);
     } catch (error) {
