@@ -48,13 +48,8 @@ function DigitalMain() {
       </Helmet>
 
       <noscript>
-        <iframe
-          src="https://www.googletagmanager.com/ns.html?id=GTM-MCHFP96W"
-          height="0"
-          width="0"
-          style={{ display: 'none', visibility: 'hidden' }}
-          title="gtm"
-        ></iframe>
+        <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MCHFP96W"
+          height="0" width="0" style={{ display: 'none', visibility: 'hidden' }} title="gtm"></iframe>
       </noscript>
       <ThemeProvider theme={theme}>
         <CssBaseline />
@@ -72,7 +67,7 @@ function DigitalMain() {
 
         <div className="contact-icons">
           <a
-            href="tel:+918019120404" // Call link
+            href="tel:+918019120404"
             className="call-float"
             target="_blank"
             rel="noopener noreferrer"
@@ -80,12 +75,7 @@ function DigitalMain() {
             <img src={call} alt="Call" loading="lazy" className="contact-icon" />
           </a>
 
-          <a
-            href="https://wa.me/918019120404" // WhatsApp link
-            className="whatsapp-float"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
+          <a href="https://wa.me/918019120404" className="whatsapp-float" target="_blank" rel="noopener noreferrer"  >
             <img src={whatsapp} alt="WhatsApp" loading="lazy" className="contact-icon" />
           </a>
           <button className="form-float" onClick={scrollToContact}>

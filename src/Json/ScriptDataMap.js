@@ -20,7 +20,7 @@
 //     "priceCurrency": "INR",
 //     "price": "29999",
 //     "availability": "https://schema.org/InStock",
-//     "url": "https://abilioit.com/services/app-development-company-in-hyderabad"
+//     "url": "https://abilioit.com/app-development-company-in-hyderabad"
 //   }
 // }
 // </script>
@@ -41,13 +41,13 @@
 //       "@type": "ListItem",
 //       "position": 2,
 //       "name": "Services",
-//       "item": "https://abilioit.com/services"
+//       "item": "https://abilioit.com"
 //     },
 //     {
 //       "@type": "ListItem",
 //       "position": 3,
 //       "name": "App Development Company in Hyderabad",
-//       "item": "https://abilioit.com/services/app-development-company-in-hyderabad"
+//       "item": "https://abilioit.com/app-development-company-in-hyderabad"
 //     }
 //   ]
 // }
@@ -166,7 +166,7 @@
 //     "priceCurrency": "INR",
 //     "price": "19999",
 //     "availability": "https://schema.org/InStock",
-//     "url": "https://abilioit.com/services/digital-marketing-agency-in-hyderabad"
+//     "url": "https://abilioit.com/digital-marketing-agency-in-hyderabad"
 //   }
 // }
 // </script>
@@ -187,13 +187,13 @@
 //       "@type": "ListItem",
 //       "position": 2,
 //       "name": "Services",
-//       "item": "https://abilioit.com/services"
+//       "item": "https://abilioit.com"
 //     },
 //     {
 //       "@type": "ListItem",
 //       "position": 3,
 //       "name": "Digital Marketing Company in Hyderabad",
-//       "item": "https://abilioit.com/services/digital-marketing-company-in-hyderabad"
+//       "item": "https://abilioit.com/digital-marketing-company-in-hyderabad"
 //     }
 //   ]
 // }
@@ -263,7 +263,7 @@ var scriptDataMap = {
           "priceCurrency": "INR",
           "price": "29999",
           "availability": "https://schema.org/InStock",
-          "url": "https://abilioit.com/services/app-development-company-in-hyderabad"
+          "url": "https://abilioit.com/app-development-company-in-hyderabad"
         }
       },
       {
@@ -286,7 +286,7 @@ var scriptDataMap = {
           "priceCurrency": "INR",
           "price": "19999",
           "availability": "https://schema.org/InStock",
-          "url": "https://abilioit.com/services/digital-marketing-agency-in-hyderabad"
+          "url": "https://abilioit.com/digital-marketing-agency-in-hyderabad"
         }
       }
     ],
@@ -305,13 +305,13 @@ var scriptDataMap = {
             "@type": "ListItem",
             "position": 2,
             "name": "Services",
-            "item": "https://abilioit.com/services"
+            "item": "https://abilioit.com"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "App Development Company in Hyderabad",
-            "item": "https://abilioit.com/services/app-development-company-in-hyderabad"
+            "item": "https://abilioit.com/app-development-company-in-hyderabad"
           }
         ]
       },
@@ -329,13 +329,13 @@ var scriptDataMap = {
             "@type": "ListItem",
             "position": 2,
             "name": "Services",
-            "item": "https://abilioit.com/services"
+            "item": "https://abilioit.com"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Digital Marketing Company in Hyderabad",
-            "item": "https://abilioit.com/services/digital-marketing-company-in-hyderabad"
+            "item": "https://abilioit.com/digital-marketing-company-in-hyderabad"
           }
         ]
       }
