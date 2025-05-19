@@ -64,8 +64,7 @@ const Portfolio = () => {
 
             <Header
                 backgroundColor='linear-gradient(90deg, rgba(43, 88, 214, 0.9) 0%, rgba(255, 162, 0, 0.9) 100%)'
-                backgroundImage={PortfolioImg}
-                title="Portfolio"
+                backgroundImage={PortfolioImg} title="Portfolio"
                 description="Explore the diverse projects we've successfully completed, from innovative startups to enterprise solutions."
             />
 
@@ -73,8 +72,7 @@ const Portfolio = () => {
                 <Grid container spacing={5}>
                     {portfolio.map((item, index) => (
                         <Grid item size={{ xs: 12, md: 6 }} key={index}>
-                            <Box
-                                data-aos="fade-right"
+                            <Box data-aos="fade-right"
                                 sx={{
                                     height: { xs: 'auto', md: '65vh' },
                                     display: 'flex', p: isSmallScreen ? '10px 0 10px 0' : "auto",
@@ -93,32 +91,22 @@ const Portfolio = () => {
                                     },
                                 }}
                             >
-                                <Typography variant="h6" sx={{ mb: 2 }}>{item.name}</Typography>
-                                <Box
-                                    component="img"
-                                    src={item.appPreview} // Correct usage of appPreview image
-                                    alt="Preview"
-                                    className="zoom-in-img"
+                                <Typography variant="h5" sx={{ mb: 2 }}>{item.name}</Typography>
+                                <Box component="img"
+                                    src={item.appPreview} alt="Preview"  className="zoom-in-img"
                                     sx={{
                                         height: { xs: '200px', md: '250px' },
-                                        width: '50%',
-                                        boxShadow: 4,
-                                        borderRadius: 2,
-                                        mb: 1,
+                                        width: '50%', boxShadow: 4,
+                                        borderRadius: 2, mb: 1,
                                         transition: 'transform 0.5s ease',
                                     }}
                                 />
-                                <Button
-                                    variant="outlined"
+                                <Button variant="outlined"
                                     onClick={() => handleViewMore(item)}
                                     sx={{
-                                        mt: 4,
-                                        backgroundColor: 'transparent',
-                                        color: '#fff',
-                                        border: '1px solid #fff',
-                                        px: 4,
-                                        borderRadius: 3,
-                                        textTransform: 'none',
+                                        mt: 4, backgroundColor: 'transparent',color: '#fff',
+                                        border: '1px solid #fff',   px: 4,
+                                        borderRadius: 3, textTransform: 'none',
                                     }}
                                 >
                                     View More

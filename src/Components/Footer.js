@@ -73,7 +73,7 @@ const Footer = () => {
                                 OUR CERTIFICATION
                             </Typography>
                             <Box sx={{
-                                display: 'flex', justifyContent:isSmallScreen?"space-around": "space-between",
+                                display: 'flex', justifyContent: isSmallScreen ? "space-around" : "space-between",
                                 alignItems: 'center', gap: 2, mt: 4,
                             }}
                             >
@@ -87,8 +87,8 @@ const Footer = () => {
                             </Box>
                         </Grid>
 
-                        <Grid item xs={12} sm={6} md={2} sx={{ width: { xs: '100%', md: '14%' },}}>
-                            <Typography variant="h6" sx={{ fontWeight: 'bold',mb:3 }} gutterBottom>
+                        <Grid item xs={12} sm={6} md={2} sx={{ width: { xs: '100%', md: '14%' }, }}>
+                            <Typography variant="h6" sx={{ fontWeight: 'bold', mb: 3 }} gutterBottom>
                                 DISCOVER MORE
                             </Typography>
                             {sites.map((item, index) => (
@@ -116,9 +116,9 @@ const Footer = () => {
                                     justifyContent: 'space-between',
                                     gap: 4,
                                     mt: 2,
-                                    width: isSmallScreen ? 'auto' : '650px',       
-                                    maxWidth: '1000px',    
-                                    flexWrap: 'wrap',     
+                                    width: isSmallScreen ? 'auto' : '650px',
+                                    maxWidth: '1000px',
+                                    flexWrap: 'wrap',
                                 }}
                             >
                                 {/* Hyderabad */}
@@ -155,7 +155,7 @@ const Footer = () => {
                                             Abilio IT Solutions Pvt Ltd, #C113, Ramagondanahalli, Whitefield - 560037
                                         </Typography>
                                     </Box>
-                                    <Box display="flex" alignItems="center" flexWrap="wrap" mt={1} sx={{width:'350px'}}>
+                                    <Box display="flex" alignItems="center" flexWrap="wrap" mt={1} sx={{ width: '350px' }}>
                                         <Box component="img" src={email} alt="email" sx={{ width: 20, height: 20 }} />
                                         <Typography ml={1} variant="body2" sx={{ color: '#f5f5f5' }}>
                                             info.bangalore@abilioit.com
@@ -167,10 +167,6 @@ const Footer = () => {
                                     </Box>
                                 </Box>
                             </Box>
-
-
-
-
                             {/* UK */}
                             <Box>
                                 <Typography variant="subtitle1" fontWeight="bold" mt={2}>United Kingdom</Typography>
@@ -193,7 +189,7 @@ const Footer = () => {
 
 
                     </Grid>
-                    <Grid item xs={12} sm={6} md={2} sx={{mt:isSmallScreen?4:0 }} >
+                    <Grid item xs={12} sm={6} md={2} sx={{ mt: isSmallScreen ? 4 : 0 }} >
                         <Typography variant="h6" gutterBottom sx={{ color: '#f5f5f5', fontWeight: 'bold' }}>
                             FOLLOW US ON
                         </Typography>

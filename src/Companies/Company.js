@@ -37,11 +37,7 @@ const Company = () => {
 
     const renderHTMLContent = (htmlContent) => {
         return htmlContent.map((content, index) => (
-            <Typography
-                key={index}
-                variant="body1"
-                component="div"
-                sx={{ mb: 2 }}
+            <Typography key={index} variant="body1" component="div" sx={{ mb: 2 }}
                 dangerouslySetInnerHTML={{ __html: content }}
             />
         ));
@@ -63,9 +59,13 @@ const Company = () => {
             </Box>
 
             <Container style={{ padding: '20px' }}>
-                <Typography
-                    variant="h4"
-                    sx={{ fontWeight: 'bold', mb: 6, fontSize: isSmallScreen ? '24px' : '36px', mt: 3 }}
+                <Typography variant="h4"
+                    sx={{
+                        fontWeight: 'bold',
+                        mb: 6,
+                        fontSize: isSmallScreen ? '24px' : '36px',
+                        mt: 3
+                    }}
                 >
                     <span
                         style={{
@@ -76,45 +76,35 @@ const Company = () => {
                         }}
                     >
                         About
-                    </span>{' '}
-                    Company
+                    </span>
+                    <span style={{ marginLeft: '8px' }}>{name}</span>
                 </Typography>
 
                 <div>{renderHTMLContent(overview)}</div>
             </Container>
 
+
             <Box>
-                <img src={bgwebsites} width="100%" alt="Background" />
+                <img loading='lazy' src={bgwebsites} width="100%" alt="Background" />
             </Box>
 
             {/* Navigation buttons */}
             <Box sx={{ display: 'flex', justifyContent: 'center', mt: 3, gap: 3 }}>
-                <Button
-                    variant="contained"
+                <Button variant="contained"
                     sx={{
-                        backgroundColor: '#FF8900',
-                        color: '#fff',
-                        '&:hover': {
-                            backgroundColor: '#e67e00',
-                        },
-                    }}
-                    onClick={() => handleNavigation('previous')}
-                >
-                    Previous
+                        backgroundColor: '#FF8900', color: '#fff',
+                        '&:hover': { backgroundColor: '#e67e00', },
+                    }} onClick={() => handleNavigation('previous')}
+                > Previous
                 </Button>
 
-                <Button
-                    variant="contained"
+                <Button variant="contained"
                     sx={{
-                        backgroundColor: '#FF8900',
-                        color: '#fff',
-                        '&:hover': {
-                            backgroundColor: '#e67e00',
-                        },
+                        backgroundColor: '#FF8900', color: '#fff',
+                        '&:hover': { backgroundColor: '#e67e00', },
                     }}
                     onClick={() => handleNavigation('next')}
-                >
-                    Next
+                >  Next
                 </Button>
             </Box>
 

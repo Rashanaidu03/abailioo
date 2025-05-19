@@ -34,7 +34,7 @@ const HeaderPortfolio = ({ data }) => {
                 >
                     {/* Left Section: Text */}
                     <Box sx={{ flex: 1, color: '#fff' }}>
-                        <Typography variant='h3' fontWeight={700} mb={2}>
+                        <Typography variant='h3' fontWeight={700} mb={2}mt={1}>
                             {data.name}
                         </Typography>
                         <Typography variant='subtitle1' fontWeight={400}>
@@ -44,7 +44,7 @@ const HeaderPortfolio = ({ data }) => {
 
                     {/* Right Section: Image */}
                     <Box sx={{ flex: 1, textAlign: 'center', p: 4, mt: { xs: 4, md: 0 } }}>
-                        <img src={data.innerlaptopimg} style={{ width: '100%', maxWidth: 400 }} />
+                        <img loading='lazy' src={data.innerlaptopimg} style={{ width: 'auto', maxWidth: 400 }} />
                     </Box>
                 </Box>
             </Container>
