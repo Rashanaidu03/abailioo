@@ -7,9 +7,7 @@ import Header from '../../Common/Header';
 import AOS from 'aos';
 import 'aos/dist/aos.css';
 
-
 import PortfolioImg from '../../Assets/Images/Maskgroup.png';
-
 
 import Footer from '../../Components/Footer';
 import useResponsive from '../../Hooks/useResponsive';
@@ -21,9 +19,13 @@ const Portfolio = () => {
     const [selectedCompany, setSelectedCompany] = useState(null);
     const { isSmallScreen } = useResponsive();
     const navigate = useNavigate()
-    useEffect(() => {
-        AOS.init({ duration: 1000, once: true });
-    }, []);
+  useEffect(() => {
+    AOS.init({ duration: 1000, once: true });
+    setTimeout(() => {
+        AOS.refresh();
+    }, 500);
+}, []);
+
 
     const handleViewMore = (item) => {
         navigate(`/portfolios/${item.name}`, { state: item })
@@ -78,10 +80,8 @@ const Portfolio = () => {
                                     display: 'flex', p: isSmallScreen ? '10px 0 10px 0' : "20px 15px 30px 15px",
                                     justifyContent: 'center', alignItems: 'center',
                                     flexDirection: 'column', textAlign: 'center', borderRadius: 3,
-                                    boxShadow: 1, color: '#fff',
-                                    backgroundImage: `url(${item.backgroundImage})`,
-                                    backgroundSize: 'cover', backgroundPosition: 'center',
-                                    position: 'relative', overflow: 'hidden',
+                                    boxShadow: 1, color: '#fff', backgroundImage: `url(${item.backgroundImage})`,
+                                    backgroundSize: 'cover', backgroundPosition: 'center', position: 'relative', overflow: 'hidden',
                                     transition: 'transform 0.5s ease',
                                     '&:hover': {
                                         backgroundSize: '110%',
@@ -92,25 +92,17 @@ const Portfolio = () => {
                                 }}
                             >
                                 <Typography variant="h5" sx={{ mb: 2 }}>{item.name}</Typography>
-                                <Box component="img"
-                                    src={item.appPreview} alt="Preview" className="zoom-in-img"
-                                    sx={{
-                                        height: { xs: '200px', md: '250px' },
-                                        // width: '50%',
-                                         boxShadow: 4,
-                                        borderRadius: 2, mb: 1,
-                                        transition: 'transform 0.5s ease',
+                                <Box component="img" src={item.appPreview} alt="Preview" className="zoom-in-img"
+                                    sx={{  height: { xs: '200px', md: '250px' },// width: '50%',
+                                         boxShadow: 4, borderRadius: 2, mb: 1,  transition: 'transform 0.5s ease',
                                     }}
                                 />
-                                <Button variant="outlined"
-                                    onClick={() => handleViewMore(item)}
+                                <Button variant="outlined"  onClick={() => handleViewMore(item)}
                                     sx={{
                                         mt: 4, backgroundColor: 'transparent', color: '#fff',
-                                        border: '1px solid #fff', px: 4,
-                                        borderRadius: 3, textTransform: 'none',
+                                        border: '1px solid #fff', px: 4, borderRadius: 3, textTransform: 'none',
                                     }}
-                                >
-                                    View More
+                                > View More
                                 </Button>
                             </Box>
                         </Grid>

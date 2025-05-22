@@ -202,13 +202,10 @@ const BoardofExecutives = () => {
                     title="gtm"
                 ></iframe>
             </noscript>
-            <Box sx={{
-                width: "100%"
-            }}>
+            <Box sx={{ width: "100%" }}>
                 <Header
                     backgroundColor="linear-gradient(90deg, rgba(43, 88, 214, 0.9) 0%, rgba(255, 162, 0, 0.9) 100%)"
-                    backgroundImage={boardOfexecutiveHeading} title="Board of Executives"
-                    description="The magic team behind the wheels."
+                    backgroundImage={boardOfexecutiveHeading} title="Board of Executives" description="The magic team behind the wheels."
                 />
             </Box>
             <Container>
@@ -359,7 +356,7 @@ const BoardofExecutives = () => {
                     <Box sx={{ mb: 3 }}>
                         <Typography variant="h4" fontWeight="bold" sx={{ position: 'relative', display: 'inline-block' }}>
                             Business Team
-                            <Box sx={{ height: '4px', width: '40%', bgcolor: '#f59e0b',  position: 'absolute',  bottom: -8, left: 0, }}/>
+                            <Box sx={{ height: '4px', width: '40%', bgcolor: '#f59e0b', position: 'absolute', bottom: -8, left: 0, }} />
                         </Typography>
                     </Box>
 
