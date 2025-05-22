@@ -68,14 +68,14 @@ const Portfolio = () => {
                 description="Explore the diverse projects we've successfully completed, from innovative startups to enterprise solutions."
             />
 
-            <Container sx={{ mt: 6 }}>
-                <Grid container spacing={5}>
+            <Container sx={{ mt: 4 }}>
+                <Grid container spacing={2}>
                     {portfolio.map((item, index) => (
                         <Grid item size={{ xs: 12, md: 6 }} key={index}>
                             <Box data-aos="fade-right"
                                 sx={{
                                     height: { xs: 'auto', md: '65vh' },
-                                    display: 'flex', p: isSmallScreen ? '10px 0 10px 0' : "auto",
+                                    display: 'flex', p: isSmallScreen ? '10px 0 10px 0' : "20px 15px 30px 15px",
                                     justifyContent: 'center', alignItems: 'center',
                                     flexDirection: 'column', textAlign: 'center', borderRadius: 3,
                                     boxShadow: 1, color: '#fff',
@@ -93,10 +93,11 @@ const Portfolio = () => {
                             >
                                 <Typography variant="h5" sx={{ mb: 2 }}>{item.name}</Typography>
                                 <Box component="img"
-                                    src={item.appPreview} alt="Preview"  className="zoom-in-img"
+                                    src={item.appPreview} alt="Preview" className="zoom-in-img"
                                     sx={{
                                         height: { xs: '200px', md: '250px' },
-                                        width: '50%', boxShadow: 4,
+                                        // width: '50%',
+                                         boxShadow: 4,
                                         borderRadius: 2, mb: 1,
                                         transition: 'transform 0.5s ease',
                                     }}
@@ -104,8 +105,8 @@ const Portfolio = () => {
                                 <Button variant="outlined"
                                     onClick={() => handleViewMore(item)}
                                     sx={{
-                                        mt: 4, backgroundColor: 'transparent',color: '#fff',
-                                        border: '1px solid #fff',   px: 4,
+                                        mt: 4, backgroundColor: 'transparent', color: '#fff',
+                                        border: '1px solid #fff', px: 4,
                                         borderRadius: 3, textTransform: 'none',
                                     }}
                                 >

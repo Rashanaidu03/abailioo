@@ -77,7 +77,7 @@ const Company = () => {
                     >
                         About
                     </span>
-                    <span style={{ marginLeft: '8px' }}>{name}</span>
+                    <span style={{ marginLeft: '8px' }}>{name}</span> 
                 </Typography>
 
                 <div>{renderHTMLContent(overview)}</div>
@@ -85,7 +85,7 @@ const Company = () => {
 
 
             <Box>
-                <img loading='lazy' src={bgwebsites} width="100%" alt="Background" />
+                <img loading='lazy' src={bgwebsites} width="100%" height="700px" alt="Background" />
             </Box>
 
             {/* Navigation buttons */}

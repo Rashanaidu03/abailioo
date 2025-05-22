@@ -36,10 +36,26 @@ import sevakimobile from '../Assets/Images/sevakisevak.png'
 
 
 import vedicintlaptop from '../Assets/Images/vedicarchlaptop.png'
+import vedicbgportfilio from '../Assets/Images/vedicbgportfilio.png'
 import vediclaptopimge from '../Assets/Images/vediclaptopimge.png'
 import vedicarchbg from '../Assets/Images/vedicArcteclaptopimg.png'
 import vedicwebbackground from '../Assets/Images/vedicwebbgcolor.png'
 
+import cinivaultmobile from '../Assets/Images/cinivaultmobile.png'
+import cinivaultlgbg from '../Assets/Images/cinivaultlgbg.png'
+import cinivaultbg from '../Assets/Images/cinevaultbg.png'
+import cinivaultwhite from '../Assets/Images/cinevaultwhite.png'
+
+import meatXpressbackgroundlg from '../Assets/Images/meatexpresslgbg.png'
+import meatXpressbg from '../Assets/Images/meatexpress.png'
+import meatXpressmobile from '../Assets/Images/meatxpressphone.png'
+import meatXpresswhite from '../Assets/Images/meatxpresswhite.png'
+
+
+import mangalyammobile from '../Assets/Images/mangalyamwhite.png'
+import mangalyammobilebg from '../Assets/Images/mangalyammobile.png'
+import mangalyambglg from '../Assets/Images/maangalyaambglg.png'
+import mangalyambg from '../Assets/Images/mangalyambg.png'
 
 const portfolio = [
     {
@@ -95,6 +111,8 @@ const portfolio = [
             "<b>Results Delivered:</b><ul><li>Stunning, responsive website tailored for the education sector</li><li>High-quality leads generated at a lower cost</li><li>Stronger brand awareness through influencer campaigns</li><li>Remarkable improvement in student inquiries and enrollments</li></ul>"
         ]
     },
+
+
     {
         name: "SevakiMobile",
         InnerbgImg: yuzihubbg,
@@ -123,6 +141,34 @@ const portfolio = [
 
             "<b>Results Delivered:</b><ul><li>Launched a web platform for Users & Professionals with smooth interactions</li><li>Enabled real-time bookings with a verified maid database</li><li>Automated scheduling and notifications to reduce no-shows</li><li>Secure, traceable payments to build user trust</li><li>Boosted platform visits and user engagement after launch</li></ul>"
         ]
+    },
+    {
+        name: "Maangalyaam",
+        InnerbgImg: yuzihubbg,
+        backgroundImage: mangalyambg,
+        backgroundColor: '#FFB000 ',
+        appPreview: mangalyammobile,
+        bgwebsites: mangalyambglg,
+        innerlaptopimg: mangalyammobilebg,
+        description: "Find your perfect match with Mangalyam —trusted, verified, and for meaningful connections.",
+        "overview": [
+            "<p>Mangalyam Matrimony is a trusted online platform designed to help individuals and families find compatible life partners through a secure, verified, and culturally mindful experience. With user-friendly features and a robust verification process, Mangalyam Matrimony simplifies the journey of finding a meaningful, lifelong relationship.</p>",
+
+            "<p>We combine tradition with technology—offering a modern interface for profiles, advanced search filters, and personalized match suggestions based on community, interests, and values. Whether you're searching for a match within your region or across the globe, Mangalyam Matrimony offers seamless browsing and connection options.</p>",
+
+            "<b>User Features:</b><ul><li>Simple Profile Setup with Photo and Bio</li><li>Community, Profession, and Interest-Based Filters</li><li>Verified Profiles for Safer Interactions</li><li>Instant Messaging and Connection Requests</li><li>Match Suggestions Based on Preferences</li><li>Privacy Controls and Profile Visibility Settings</li></ul>",
+
+            "<p>Mangalyam Matrimony focuses on trust and personalization. Each profile undergoes verification, and users are guided with tools that encourage meaningful conversations, not just casual swipes.</p>",
+
+            "<b>Services Provided:</b><p>Website Design & Development | User Flow Optimization | Matchmaking Algorithm | Security Integration</p>",
+
+            "<b>Overview:</b><p>Mangalyam Matrimony partnered with us to build a culturally sensitive and easy-to-use platform where families and individuals can search and connect with confidence. They needed a solution that supports both tradition and tech-savvy users.</p>",
+
+            "<b>Our Contribution:</b><p>We developed a clean, responsive web platform focused on matchmaking, profile security, and personalized user experiences. The system includes powerful search tools, compatibility suggestions, and in-built messaging to foster genuine connections.</p>",
+
+            "<b>Results Delivered:</b><ul><li>Launched a secure, scalable matchmaking platform</li><li>Enabled community-based filtering and privacy control features</li><li>Improved user engagement through intuitive design and onboarding</li><li>Integrated user analytics for better match accuracy</li><li>Increased sign-ups and matches within the first quarter post-launch</li></ul>"
+        ]
+
     },
 
 
@@ -155,6 +201,7 @@ const portfolio = [
         ]
 
     },
+
     {
         name: "Stellargisc",
         InnerbgImg: yuzihubbg,
@@ -176,6 +223,7 @@ const portfolio = [
             "<h3>Results Delivered:</h3><ul><li>Optimized, user-friendly platform for both employers and job seekers</li><li>Increased engagement with candidates from diverse backgrounds</li><li>Improved talent matching, reducing hiring time and increasing success rates</li><li>Strong brand awareness and a larger pool of employers and job seekers</li></ul>"
         ]
     },
+
     {
         name: "YuziHub",
         InnerbgImg: yuzihubbg,
@@ -196,11 +244,12 @@ const portfolio = [
             "<p>By combining high-quality office space with a collaborative and supportive ecosystem, YuziHub is empowering businesses to scale faster and more efficiently. Whether you’re in the early stages of development or looking to expand, YuziHub provides a dynamic environment where ideas flourish and businesses grow.</p>"
         ]
     },
+
     {
         name: "vedicArchitects",
         InnerbgImg: yuzihubbg,
-        backgroundImage: yuzihubbgcolor,
-        backgroundColor: '#8F87F1',
+        backgroundImage: vedicbgportfilio,
+        backgroundColor: '#E4177C',
         bgwebsites: vedicwebbackground,
         appPreview: vedicarchbg,
         innerlaptopimg: vedicintlaptop,
@@ -215,7 +264,50 @@ const portfolio = [
 
             "<p>With a strong focus on sustainability, we integrate eco-friendly materials and energy-efficient practices into our work, helping businesses reduce their environmental footprint while enhancing workplace wellness. Our mission is to design environments that are not only beautiful but also foster long-term success for our clients.</p>"
         ]
-    }
+    },
+    {
+        name: "MeatXpress",
+        InnerbgImg: yuzihubbg,
+        backgroundImage: meatXpressbg,
+        backgroundColor: '#cc0000',
+        bgwebsites: meatXpressbackgroundlg,
+        appPreview: meatXpresswhite,
+        innerlaptopimg: meatXpressmobile,
+
+        description: "Fresh, high-quality meat delivered fast and hassle-free with MeatXpress.",
+        "overview": [
+            "<p>MeatXpress is a cutting-edge meat delivery platform committed to transforming how people access fresh, high-quality meat through a seamless, tech-enabled experience. We specialize in offering a wide range of meats—carefully sourced, hygienically processed, and delivered quickly to preserve freshness and flavor.</p>",
+
+            "<p>We believe that convenience and quality should go hand in hand. That’s why our team blends modern logistics, user-friendly technology, and strict quality control to create a service that is both efficient and trustworthy. From sourcing to doorstep delivery, we ensure every step of the process meets the highest standards for our customers.</p>",
+
+            "<p>At MeatXpress, every decision is guided by a deep understanding of what our customers value: freshness, transparency, and reliability. We collaborate closely with trusted farms, suppliers, and logistics partners to ensure every order reflects our commitment to quality. Our services include home delivery, custom meat cuts, and subscription-based plans for households and businesses.</p>",
+
+            "<p>With a strong focus on sustainability and ethical sourcing, we integrate eco-friendly packaging, energy-efficient cold storage, and waste-reduction practices into our operations. Our mission is to make fresh meat more accessible, more dependable, and more sustainable—empowering customers to make better choices for their health and the planet.</p>"
+        ]
+
+    },
+    {
+        name: "CineVault",
+        InnerbgImg: yuzihubbg,
+        backgroundImage: cinivaultbg,
+        backgroundColor: '#3a3437',
+        bgwebsites: cinivaultlgbg,
+        appPreview: cinivaultwhite,
+        innerlaptopimg: cinivaultmobile,
+
+        description: "Stream movies, series, and originals anytime, anywhere with CineVault—the next-gen OTT platform.",
+        "overview": [
+            "<p>CineVault is a cutting-edge OTT streaming platform designed to bring world-class entertainment to viewers anytime, anywhere. Our platform offers a diverse library of films, series, documentaries, and original content across multiple genres and languages—curated to deliver a cinematic experience at your fingertips.</p>",
+
+            "<p>We believe that storytelling connects people. That’s why CineVault is built with user-centric technology, personalized recommendations, and high-quality streaming—ensuring every viewer finds something that resonates. Whether you're into gripping thrillers, heartfelt dramas, or groundbreaking indie films, CineVault brings it all under one digital roof.</p>",
+
+            "<p>At CineVault, content curation is driven by passion and purpose. We partner with independent filmmakers, global studios, and visionary creators to deliver fresh, bold, and meaningful stories to our audiences. Our platform supports multiple devices, offers offline viewing, and is designed with intuitive navigation for a seamless user experience.</p>",
+
+            "<p>With a focus on accessibility and innovation, CineVault empowers users to explore cinema like never before. Our mission is to build a digital home for film lovers—where creativity thrives, diverse voices are celebrated, and entertainment knows no borders.</p>"
+        ]
+
+
+    },
 ];
 
 

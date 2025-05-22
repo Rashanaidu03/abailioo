@@ -134,17 +134,14 @@ const AboutUs = () => {
             </Helmet>
 
             <noscript>
-                <iframe
-                    src="https://www.googletagmanager.com/ns.html?id=GTM-MCHFP96W"  title="gtm"
+                <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MCHFP96W" title="gtm"
                     height="0" width="0" style={{ display: 'none', visibility: 'hidden' }}
-                   
                 ></iframe>
             </noscript>
-            <Box>
+            <Box> 
                 <Header
                     // backgroundColor="#26D287E5"
                     backgroundColor='linear-gradient(90deg, rgba(20, 108, 69, 0.9) 0%, rgba(38, 210, 135, 0.9) 100%)'
-
                     backgroundImage={aboutus} title="About Us" description="Empowering businesses with strategic, cutting-edge IT solutions globally."
                 />
             </Box>
@@ -225,15 +222,9 @@ const AboutUs = () => {
                                             </Typography>
                                         ))}
                                     </Box>
-                                    <Avatar
-                                        src={aboutUsContent.cards[2].icon}
-                                        alt="Values Icon"
+                                    <Avatar src={aboutUsContent.cards[2].icon} alt="Values Icon"
                                         sx={{
-                                            width: 48,
-                                            height: 48,
-                                            position: 'absolute',
-                                            bottom: 45,
-                                            right: 16,
+                                            width: 48, height: 48, position: 'absolute', bottom: 45, right: 16,
                                         }}
                                     />
                                 </Paper>
@@ -247,8 +238,7 @@ const AboutUs = () => {
                                 fontWeight: 'bold', mb: 6, fontSize: isSmallScreen ? '24px' : '36px',
                             }}>
                                 <span style={{
-                                    textDecoration: 'underline',
-                                    textDecorationColor: '#FF8900',
+                                    textDecoration: 'underline', textDecorationColor: '#FF8900',
                                     textDecorationThickness: '3px',
                                     textUnderlineOffset: '7px',
                                 }}  > Our  </span>  History
@@ -295,11 +285,8 @@ const AboutUs = () => {
                                         <Box ref={(el) => (dotRefs.current[index] = el)}
                                             sx={{
                                                 position: 'absolute', top: 0, left: isSmallScreen ? '-5px' : 'calc(50% - 10px)',
-                                                width: 24, height: 24, borderRadius: '50%',
-                                                backgroundColor: isDotFilled
-                                                    ? theme.palette.primary.main
-                                                    : theme.palette.grey[500],
-                                                zIndex: 0,
+                                                width: 24, height: 24, borderRadius: '50%', zIndex: 0,
+                                                backgroundColor: isDotFilled ? theme.palette.primary.main : theme.palette.grey[500],
                                             }}
                                         />
 
@@ -311,8 +298,7 @@ const AboutUs = () => {
                                             <Typography variant="h5" sx={{
                                                 mb: 1, marginLeft: item.year === '2023–2024' ? '15px' : '0px',
                                                 marginRight: item.year === '2023–2024' ? '0px' : '15px',
-                                            }}
-                                            >  {item.year}
+                                            }}  >  {item.year}
                                             </Typography>
                                         </Box>
 
@@ -336,43 +322,31 @@ const AboutUs = () => {
                             <Box flex="1">
                                 <img loading="lazy"
                                     src={aboutUsContent.technologies.image} alt="Technologies"
-                                    style={{
-                                        width: '100%', height: 'auto', borderRadius: '8px',
-                                    }}
+                                    style={{ width: '100%', height: 'auto', borderRadius: '8px', }}
                                 />
                             </Box>
 
-                            <Box
-                                flex="1"
+                            <Box flex="1"
                                 sx={{
-                                    display: 'flex',
-                                    flexDirection: 'column',
+                                    display: 'flex', flexDirection: 'column',
                                     justifyContent: 'center',
                                     alignItems: isSmallScreen ? 'center' : 'flex-start',
                                     textAlign: isSmallScreen ? 'center' : 'left',
-                                    px: { xs: 0, md: 4 },
-                                    pt: { xs: 4, md: 0 },
+                                    px: { xs: 0, md: 4 }, pt: { xs: 4, md: 0 },
                                 }}
                             >
-                                <Typography
-                                    variant="h4"
+                                <Typography variant="h4"
                                     sx={{
-                                        fontWeight: 'bold',
-                                        mb: 3,
-                                        fontSize: isSmallScreen ? '24px' : '36px',
-                                        width: '100%',
+                                        fontWeight: 'bold', mb: 3,
+                                        fontSize: isSmallScreen ? '24px' : '36px', width: '100%',
                                         textAlign: isSmallScreen ? 'center' : 'left',
                                     }}
                                 >
-                                    <span
-                                        style={{
-                                            textDecoration: 'underline',
-                                            textDecorationColor: '#FF8900',
-                                            textDecorationThickness: '3px',
-                                            textUnderlineOffset: '5px',
-                                        }}
-                                    >
-                                        Our
+                                    <span style={{
+                                        textDecoration: 'underline', textDecorationColor: '#FF8900',
+                                        textDecorationThickness: '3px', textUnderlineOffset: '5px',
+                                    }}
+                                    >  Our
                                     </span>{' '}
                                     Technologies
                                 </Typography>
@@ -386,9 +360,7 @@ const AboutUs = () => {
                                             {
                                                 isStartsWithCompany ? (
                                                     <>
-                                                        <Box component="span" sx={{ fontWeight: 'bold' }}>
-                                                            {companyName}
-                                                        </Box>
+                                                        <Box component="span" sx={{ fontWeight: 'bold' }}> {companyName}</Box>
                                                         {para.slice(companyName.length)}
                                                     </>
                                                 ) : (

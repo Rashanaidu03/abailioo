@@ -252,9 +252,9 @@ const Navbar = () => {
                                             setSelectedMenu('');
                                         }, 200);
                                     }}
-                                    sx={{  position: 'absolute', top: '30px', left: '-113%', mt: 1, p: 2,
+                                    sx={{  position: 'absolute', top: '30px', left: '-76%', mt: 1, p: 2,
                                         // zIndex: 999, // maxWidth: '90%', 
-                                        width: '210%', display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)',
+                                        width: '175%', display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)',
                                         gap: 3, overflow: 'auto', maxHeight: '80vh',
                                     }}
                                 >
