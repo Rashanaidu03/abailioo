@@ -25,7 +25,7 @@ import { useNavigate } from "react-router-dom";
 //         icon: webicon,
 //         image: webimage,
 //         content: "We create innovative web applications tailored to meet business goals, using cutting-edge technologies, expert strategy, and a client-focused approach that ensures scalable, secure, and seamless user experiences online.",
-//         link: "/services/web-development"
+//         link: "/web-development"
 //     },
 //     {
 //         id: 2,
@@ -33,7 +33,7 @@ import { useNavigate } from "react-router-dom";
 //         icon: appicon,
 //         image: appimage,
 //         content: "We design and develop high-performance mobile applications for Android and iOS, delivering user-friendly, scalable, and efficient digital products that enhance productivity, engagement, and brand visibility across all platforms.",
-//         link: "/services/mobile-app-development"
+//         link: "/mobile-app-development"
 //     },
 //     {
 //         id: 3,
@@ -41,7 +41,7 @@ import { useNavigate } from "react-router-dom";
 //         icon: mlicon,
 //         image: mlimage,
 //         content: "Our ML and AI solutions use intelligent algorithms to help automate processes, predict outcomes, improve decision-making, and create smart, efficient digital systems that transform your business operations successfully.",
-//         link: "/services/ai-ml-development-services"
+//         link: "/ai-ml-development-services"
 //     },
 //     {
 //         id: 4,
@@ -49,7 +49,7 @@ import { useNavigate } from "react-router-dom";
 //         icon: uiuxicon,
 //         image: uiuximage,
 //         content: "We deliver compelling UX and UI design experiences that combine visual storytelling, intuitive navigation, and thoughtful branding to create digital products users love and businesses rely on for success.",
-//         link: "/services/ux-ui-design"
+//         link: "/ux-ui-design"
 //     },
 //     {
 //         id: 5,
@@ -57,7 +57,7 @@ import { useNavigate } from "react-router-dom";
 //         icon: digitalicon,
 //         image: digitalimage,
 //         content: "Our digital marketing experts craft custom strategies that increase visibility, drive traffic, engage customers, and grow your brand online through SEO, content, social media, advertising, and performance-based campaigns.",
-//         link: "/services/digital-marketing-agency-in-hyderabad"
+//         link: "/digital-marketing-agency-in-hyderabad"
 //     },
 //     {
 //         id: 6,
@@ -65,7 +65,7 @@ import { useNavigate } from "react-router-dom";
 //         icon: sassicon,
 //         image: sassimage,
 //         content: "We support seamless SAP implementations from start to finish, offering consultation, system integration, optimization, and continuous improvement that drive operational efficiency and digital transformation within your enterprise ecosystem.",
-//         link: "/services/sap-consulting"
+//         link: "/sap-consulting"
 //     },
 //     {
 //         id: 7,
@@ -73,7 +73,7 @@ import { useNavigate } from "react-router-dom";
 //         icon: staffingicon,
 //         image: staffingimage,
 //         content: "Our flexible IT staffing solutions help scale your team quickly, ensuring the right talent is in place to meet project needs while staying agile, cost-effective, and focused on delivery excellence.",
-//         link: "/services/staff-augmentation"
+//         link: "/staff-augmentation"
 //     },
 // ];
 
@@ -84,7 +84,7 @@ const iconData = [
         icon: webicon,
         image: webimage,
         content: "We create innovative web applications tailored to meet business goals, using cutting-edge technologies, expert strategy, and a client-focused approach that ensures scalable, secure, and seamless user experiences online.",
-        link: "/services/web-development"
+        link: "/web-development"
     },
     {
         id: 2,
@@ -92,7 +92,7 @@ const iconData = [
         icon: appicon,
         image: appimage,
         content: "We design and develop high-performance mobile applications for Android and iOS, delivering user-friendly, scalable, and efficient digital products that enhance productivity, engagement, and brand visibility across all platforms.",
-        link: "/services/mobile-app-development"
+        link: "/mobile-app-development"
     },
     {
         id: 3,
@@ -100,7 +100,7 @@ const iconData = [
         icon: mlicon,
         image: mlimage,
         content: "Our ML and AI solutions use intelligent algorithms to help automate processes, predict outcomes, improve decision-making, and create smart, efficient digital systems that transform your business operations successfully.",
-        link: "/services/ai-ml-development-services"
+        link: "/ai-ml-development-services"
     },
     {
         id: 4,
@@ -108,7 +108,7 @@ const iconData = [
         icon: uiuxicon,
         image: uiuximage,
         content: "We deliver compelling UX and UI design experiences that combine visual storytelling, intuitive navigation, and thoughtful branding to create digital products users love and businesses rely on for success.",
-        link: "/services/ux-ui-design"
+        link: "/ux-ui-design"
     },
     {
         id: 5,
@@ -116,7 +116,7 @@ const iconData = [
         icon: digitalicon,
         image: digitalimage,
         content: "Our digital marketing experts craft custom strategies that grow your brand online through SEO, social media, advertising, and performance-based campaigns.",
-        link: "/services/digital-marketing-agency-in-hyderabad"
+        link: "/digital-marketing-agency-in-hyderabad"
     },
     {
         id: 6,
@@ -124,7 +124,7 @@ const iconData = [
         icon: sassicon,
         image: sassimage,
         content: "We offer end-to-end SAP solutions including , seamless at implementation, optimization, and improvement efficiency and drive enterprise-wide digital transformation.",
-        link: "/services/sap-consulting"
+        link: "/sap-consulting"
     },
     {
         id: 7,
@@ -132,7 +132,7 @@ const iconData = [
         icon: sassicon,
         image: staffingimage,
         content: "We offer flexible IT resource expansion services that provide skilled professionals quickly, ensuring seamless team scaling, efficient delivery, and cost-effective execution of your business initiatives.",
-        link: "/services/staff-augmentation"
+        link: "/staff-augmentation"
     }
 
 ];

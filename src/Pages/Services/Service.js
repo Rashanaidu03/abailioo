@@ -31,9 +31,10 @@ const Service = () => {
 
   const filterData = Data.filter((val) => val.slugName === location.pathname);
   const filteredProcess = process.filter((val) => val.slugName === location.pathname);
-  const [filteredSeo] = seo.filter((val) => val.slugName === location.pathname)
-  const filteredfaq = faq.filter((val) => val.slugName === location.pathname)
+  const [filteredSeo] = seo?.filter((val) => val.slugName === location.pathname)
+  const filteredfaq = faq?.filter((val) => val.slugName === location.pathname)
   const filteredSEOData = SEOData.filter((val) => val.slugName === location.pathname)
+
 
   const handleToggle = (index) => {
     setExpandedFAQIndex(prevIndex => (prevIndex === index ? null : index));
@@ -95,7 +96,10 @@ const Service = () => {
         <Helmet>
           <title>{filteredSeo?.title}</title>
           <meta name="description" content={filteredSeo?.description} />
-
+          <meta property="og:title" content={filteredSeo?.title || 'Default Title'} />
+          <meta property="og:description" content={filteredSeo?.description || 'Default description'} />
+          <meta property="og:url" content={`https://abilioit.com${location.pathname}`} />
+          <link rel="canonical" href={`https://abilioit.com${location.pathname}`} />
           <script>{`
         (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
         new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
@@ -105,19 +109,19 @@ const Service = () => {
       `}</script>
 
           <script type="application/ld+json">
-            {JSON.stringify(filteredSEOData[0].productSchema)}
+            {JSON.stringify(filteredSEOData[0]?.productSchema)}
           </script>
           <script type="application/ld+json">
-            {JSON.stringify(filteredSEOData[0].breadcrumbSchema)}
+            {JSON.stringify(filteredSEOData[0]?.breadcrumbSchema)}
           </script>
           <script type="application/ld+json">
-            {JSON.stringify(filteredSEOData[0].faqSchema)}
+            {JSON.stringify(filteredSEOData[0]?.faqSchema)}
           </script>
           <script type="application/ld+json">
-            {JSON.stringify(filteredSEOData[0].localBusinessSchema)}
+            {JSON.stringify(filteredSEOData[0]?.localBusinessSchema)}
           </script>
           <script type="application/ld+json">
-            {JSON.stringify(filteredSEOData[0].organizationSchema)}
+            {JSON.stringify(filteredSEOData[0]?.organizationSchema)}
           </script>
         </Helmet>
 
@@ -136,16 +140,11 @@ const Service = () => {
               const isOdd = (index + 1) % 2 !== 0;
 
               return (
-                <Paper
-                  key={index}
-                  id={item.id}
+                <Paper key={index} id={item.id}
                   sx={{
-                    padding: isSmallScreen ? 2 : 2,
-                    marginBottom: 3,
-                    display: 'flex',
+                    padding: isSmallScreen ? 2 : 2, marginBottom: 3, display: 'flex',
                     flexDirection: { xs: 'column', md: isOdd ? 'row-reverse' : 'row' },
-                    justifyContent: 'space-between',
-                    alignItems: 'center',
+                    justifyContent: 'space-between', alignItems: 'center',
                   }}
                 >
                   {item.image && (
@@ -155,13 +154,10 @@ const Service = () => {
                   )}
 
                   <Box sx={{ flex: 1.1, paddingLeft: isSmallScreen ? 0 : 2, width: { xs: '100%', md: 'auto' } }}>
-                    <Typography
-                      variant="h5"
+                    <Typography variant="h5"
                       sx={{
-                        fontWeight: 'bold',
-                        lineHeight: 1.5,
-                        fontSize: '27px',
-                        mb: 1,
+                        fontWeight: 'bold', lineHeight: 1.5,
+                        fontSize: '27px', mb: 1,
                         '&::after': {
                           content: '""',
                           display: 'block',

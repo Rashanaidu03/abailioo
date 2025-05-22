@@ -91,7 +91,7 @@ const Home = () => {
         "@type": "ListItem",
         "position": 2,
         "name": "Services",
-        "item": "https://abilioit.com/services"
+        "item": "https://abilioit.com"
       }
     ]
   };

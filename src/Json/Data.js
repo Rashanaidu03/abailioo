@@ -39,7 +39,7 @@ import sapimg4 from '../Assets/Images/sapimg4.png'
 
 const data = [
     {
-        "slugName": "/services/ui-ux-design-company-in-hyderabad",
+        "slugName": "/ui-ux-design-company-in-hyderabad",
         "title": "Award Winning UI/UX Design Company",
         "id": "award-winning",
         image: uiimg,
@@ -53,7 +53,7 @@ const data = [
     },
     {
         "title": "Prototypes",
-        "slugName": "/services/ui-ux-design-company-in-hyderabad",
+        "slugName": "/ui-ux-design-company-in-hyderabad",
         "id": "prototypes",
         image: uiimg2,
         "paragraphs": [
@@ -67,7 +67,7 @@ const data = [
         ]
     },
     {
-        "slugName": "/services/ui-ux-design-company-in-hyderabad",
+        "slugName": "/ui-ux-design-company-in-hyderabad",
         "title": "Wireframes",
         "id": "wireframes",
         "image": uiimg3,
@@ -81,7 +81,7 @@ const data = [
         ]
     },
     {
-        "slugName": "/services/ui-ux-design-company-in-hyderabad",
+        "slugName": "/ui-ux-design-company-in-hyderabad",
         "title": "Mobile Application Design",
         "id": "application-design",
         "image": uiimg4,
@@ -95,7 +95,7 @@ const data = [
         ]
     },
     {
-        "slugName": "/services/ui-ux-design-company-in-hyderabad",
+        "slugName": "/ui-ux-design-company-in-hyderabad",
         "title": "Web Application Design",
         "id": "web-appication-design",
         "image": uiimg5,
@@ -110,7 +110,7 @@ const data = [
 
 
     {
-        "slugName": "/services/ai-ml-development-services",
+        "slugName": "/ai-ml-development-services",
         "title": "Artificial Intelligence & Machine Learning",
         image: mlimg1,
         "paragraphs": [
@@ -120,7 +120,7 @@ const data = [
 
     },
     {
-        "slugName": "/services/ai-ml-development-services",
+        "slugName": "/ai-ml-development-services",
         "title": "Machine Learning Development",
         "id": "machine-learning",
         image: mlimg2,
@@ -129,7 +129,7 @@ const data = [
         ]
     },
     {
-        "slugName": "/services/ai-ml-development-services",
+        "slugName": "/ai-ml-development-services",
         "title": "Predictive Analytics",
         "id": "predictive-analytics",
         image: mlimg3,
@@ -137,7 +137,7 @@ const data = [
             "<p>At Abilio IT Solutions, we understand the power of foresight in today’s data-driven landscape. Our Predictive Analytics services harness historical data and advanced machine learning algorithms to deliver accurate forecasts that drive smarter business decisions. By building robust predictive models, we help companies optimize inventory, reduce customer churn, and personalize marketing strategies based on real-time behavior and trends. From finance and healthcare to retail, our solutions empower industries with actionable insights for risk management, customer engagement, and supply chain optimization. With our expertise, raw data becomes a strategic asset—enabling businesses to stay agile, proactive, and ahead of the curve.</p>"]
     },
     {
-        "slugName": "/services/ai-ml-development-services",
+        "slugName": "/ai-ml-development-services",
         "title": "Natural Language Processing",
         "id": "natural-language",
         image: mlimg4,
@@ -145,7 +145,7 @@ const data = [
             "<p>At Abilio IT Solutions, our Natural Language Processing (NLP) solutions empower businesses to extract actionable insights from text, voice, and language data. NLP enables systems to understand, interpret, and respond to human language, converting unstructured information into meaningful intelligence. We develop advanced NLP applications for sentiment analysis, entity recognition, machine translation, and document classification—helping organizations automate customer service, gauge brand sentiment, and deliver smarter content recommendations. Our goal is to enhance human-computer interaction by making digital experiences more intuitive and personalized. Whether you're looking to build a virtual assistant or deploy a powerful text analysis tool, our NLP services are designed to help businesses better understand and engage with their customers.</p>"]
     },
     {
-        "slugName": "/services/ai-ml-development-services",
+        "slugName": "/ai-ml-development-services",
         "title": "Computer Vision Solutions",
         "id": "computer-vision",
         image: mlimg5,
@@ -153,7 +153,7 @@ const data = [
             "<p>Abilio IT Solutions specializes in Computer Vision, a branch of AI that empowers machines to interpret and process visual data from the surrounding environment. Our Computer Vision solutions utilize deep learning techniques to power applications such as facial recognition, object detection, and image classification—revolutionizing how businesses extract value from visual inputs. In healthcare, we support medical image diagnostics for early disease detection, while in retail, our solutions enhance customer experiences through visual search and automated checkout systems. With our deep expertise, we develop tailored computer vision solutions that automate operations, reduce human error, and unlock new potential from visual data across industries.</p>"]
     },
     {
-        "slugName": "/services/ai-ml-development-services",
+        "slugName": "/ai-ml-development-services",
         "title": "Business Intelligence (BI) & Analytics",
         "id": "business-intelligence",
         image: mlimg6,
@@ -162,7 +162,7 @@ const data = [
         ]
     },
     {
-        "slugName": "/services/web-design-development-services",
+        "slugName": "/web-design-development-services",
         "title": "Best Leading Web Development Company",
         image: webmain,
         "paragraphs": [
@@ -174,7 +174,7 @@ const data = [
         ]
     },
     {
-        "slugName": "/services/web-design-development-services",
+        "slugName": "/web-design-development-services",
         "title": "Angular",
         "id": "angular",
         image: angular,
@@ -191,7 +191,7 @@ const data = [
 
     },
     {
-        "slugName": "/services/web-design-development-services",
+        "slugName": "/web-design-development-services",
         "title": "React JS",
         "id": "reactjs",
         image: react,
@@ -204,7 +204,7 @@ const data = [
 
     },
     {
-        "slugName": "/services/web-design-development-services",
+        "slugName": "/web-design-development-services",
         "title": "Node JS",
         "id": "nodejs",
         image: js,
@@ -219,7 +219,7 @@ const data = [
 
     },
     {
-        "slugName": "/services/web-design-development-services",
+        "slugName": "/web-design-development-services",
         "title": "Mongo DB",
         "id": "mongodb",
         image: mongo,
@@ -234,7 +234,7 @@ const data = [
 
     },
     {
-        "slugName": "/services/web-design-development-services",
+        "slugName": "/web-design-development-services",
         "title": "PHP",
         "id": "php",
         image: php,
@@ -249,7 +249,7 @@ const data = [
 
     },
     {
-        "slugName": "/services/app-development-company-in-hyderabad",
+        "slugName": "/app-development-company-in-hyderabad",
         "title": "Leading Mobile App Development Company",
         image: appdev1,
         "paragraphs": [
@@ -264,7 +264,7 @@ const data = [
 
     },
     {
-        "slugName": "/services/app-development-company-in-hyderabad",
+        "slugName": "/app-development-company-in-hyderabad",
         "title": "Android Application Development",
         "id": "android",
         image: appdev2,
@@ -285,7 +285,7 @@ const data = [
 
     },
     {
-        "slugName": "/services/app-development-company-in-hyderabad",
+        "slugName": "/app-development-company-in-hyderabad",
         "title": "iOS Application Development",
         "id": "ios",
         image: appdev3,
@@ -301,7 +301,7 @@ const data = [
 
     },
     {
-        "slugName": "/services/app-development-company-in-hyderabad",
+        "slugName": "/app-development-company-in-hyderabad",
         "title": "Ionic Application Development",
         "id": "ionic",
         image: appdev4,
@@ -316,7 +316,7 @@ const data = [
 
     },
     {
-        "slugName": "/services/app-development-company-in-hyderabad",
+        "slugName": "/app-development-company-in-hyderabad",
         "title": "Wearable Application Development",
         "id": "wearable",
         image: appdev5,
@@ -330,7 +330,7 @@ const data = [
 
     },
     {
-        "slugName": "/services/digital-marketing-agency-in-hyderabad",
+        "slugName": "/digital-marketing-agency-in-hyderabad",
         "title": "Boost Your Online Presence with Our Digital Marketing and SEO Services",
         "image": dgimg1,
         "paragraphs": [
@@ -343,7 +343,7 @@ const data = [
         ]
     },
     {
-        "slugName": "/services/digital-marketing-agency-in-hyderabad",
+        "slugName": "/digital-marketing-agency-in-hyderabad",
         "title": "Search Engine Optimization",
         "id": "seo",
         image: dgimg2,
@@ -359,7 +359,7 @@ const data = [
         ]
     },
     {
-        "slugName": "/services/digital-marketing-agency-in-hyderabad",
+        "slugName": "/digital-marketing-agency-in-hyderabad",
         "title": "Search Engine Marketing",
         "id": "sem",
         image: dgimg3,
@@ -374,7 +374,7 @@ const data = [
         ]
     },
     {
-        "slugName": "/services/digital-marketing-agency-in-hyderabad",
+        "slugName": "/digital-marketing-agency-in-hyderabad",
         "title": "Social Media Optimization",
         "id": "smo",
         image: dgimg4,
@@ -392,7 +392,7 @@ const data = [
         ]
     },
     {
-        "slugName": "/services/digital-marketing-agency-in-hyderabad",
+        "slugName": "/digital-marketing-agency-in-hyderabad",
         "title": "Social Media Marketing",
         "id": "smm",
         image: dgimg5,
@@ -410,7 +410,7 @@ const data = [
         ]
     },
     {
-        "slugName": "/services/digital-marketing-agency-in-hyderabad",
+        "slugName": "/digital-marketing-agency-in-hyderabad",
         "title": "Pay per click",
         "id": "ppc",
         image: dgimg6,
@@ -425,7 +425,7 @@ const data = [
         ]
     },
     {
-        "slugName": "/services/Sap-consulting-company",
+        "slugName": "/Sap-consulting-company",
         "title": "Top-Tier SAP Consulting Services",
         image: sapimg1,
         "paragraphs": [
@@ -433,7 +433,7 @@ const data = [
         ]
     },
     {
-        "slugName": "/services/Sap-consulting-company",
+        "slugName": "/Sap-consulting-company",
         "title": "Why Choose Abilio IT Solutions for SAP Consulting?",
         image: sapimg2,
         "paragraphs": [
@@ -444,7 +444,7 @@ const data = [
         ]
     },
     {
-        "slugName": "/services/Sap-consulting-company",
+        "slugName": "/Sap-consulting-company",
         "title": "Our SAP Consulting Services:",
         image: sapimg3,
         "paragraphs": [
@@ -455,7 +455,7 @@ const data = [
         ]
     },
     {
-        "slugName": "/services/Sap-consulting-company",
+        "slugName": "/Sap-consulting-company",
         "title": "Our Commitment to Your Success:",
         image: sapimg4,
         "paragraphs": [
@@ -465,7 +465,7 @@ const data = [
         ]
     },
     {
-        "slugName": "/services/staff-augmentation",
+        "slugName": "/staff-augmentation",
         "title": "Top Workforce Enhancement Staffing Services Providing Company",
         // image: prototypeImg,
         "paragraphs": [
@@ -475,7 +475,7 @@ const data = [
     },
 
     {
-        "slugName": "/services/staff-augmentation",
+        "slugName": "/staff-augmentation",
         "title": "Tailored Solutions for Your Unique Needs",
         // image: prototypeImg,
         "paragraphs": [
@@ -483,7 +483,7 @@ const data = [
         ]
     },
     {
-        "slugName": "/services/staff-augmentation",
+        "slugName": "/staff-augmentation",
         "title": "Quality Assurance Guaranteed",
         // image: prototypeImg,
         "paragraphs": [
@@ -491,7 +491,7 @@ const data = [
         ]
     },
     {
-        "slugName": "/services/staff-augmentation",
+        "slugName": "/staff-augmentation",
         "title": "Seamless Integration with Your Team",
         // image: prototypeImg,
         "paragraphs": [
@@ -499,7 +499,7 @@ const data = [
         ]
     },
     {
-        "slugName": "/services/staff-augmentation",
+        "slugName": "/staff-augmentation",
         "title": "Scalability to Meet Your Evolving Needs",
         // image: prototypeImg,
         "paragraphs": [
@@ -507,7 +507,7 @@ const data = [
         ]
     },
     {
-        "slugName": "/services/staff-augmentation",
+        "slugName": "/staff-augmentation",
         "title": "Continuous Support for Sustainable Success",
         // image: prototypeImg,
         "paragraphs": [
@@ -515,7 +515,7 @@ const data = [
         ]
     },
     {
-        "slugName": "/services/staff-augmentation",
+        "slugName": "/staff-augmentation",
         "title": "Partner with Abilio IT Solutions",
         // image: prototypeImg,
         "paragraphs": [

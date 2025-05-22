@@ -214,34 +214,19 @@ const BoardofExecutives = () => {
             <Container>
                 <Box sx={{ marginTop: "30px" }}>
                     <Box sx={{ mb: 3 }}>
-                        <Typography variant="h4" fontWeight="bold" sx={{ position: 'relative', display: 'inline-block' }}>
-                            Our CEO
-                            <Box sx={{
-                                height: '4px', width: '40%', bgcolor: '#f59e0b', position: 'absolute', bottom: -8, left: 0,
-                            }}
-                            />
+                        <Typography variant="h4" fontWeight="bold" sx={{ position: 'relative', display: 'inline-block' }}> Our CEO
+                            <Box sx={{ height: '4px', width: '40%', bgcolor: '#f59e0b', position: 'absolute', bottom: -8, left: 0, }} />
                         </Typography>
                     </Box>
                     <Grid container spacing={3}>
                         {OurCEO.map((director, index) => (
                             <Grid item xs={12} sm={4} key={index} sx={{ padding: "10px", borderRadius: "10px" }}>
                                 <Box>
-                                    <img
-                                        loading="lazy"
-                                        height="140"
-                                        src={director.image}
-                                        alt={director.name}
-                                    />
+                                    <img loading="lazy" height="140" src={director.image} alt={director.name} />
                                     <Box sx={{ textAlign: "center" }}>
-                                        <Typography variant="body1" component="div">
-                                            {director.name}
-                                        </Typography>
-                                        <Typography variant="body2" color="text.secondary">
-                                            {director.designation}
-                                        </Typography>
-                                        <Typography variant="body2" color="text.secondary">
-                                            {director.heading}
-                                        </Typography>
+                                        <Typography variant="body1" component="div"> {director.name}  </Typography>
+                                        <Typography variant="body2" color="text.secondary">{director.designation}  </Typography>
+                                        <Typography variant="body2" color="text.secondary">{director.heading} </Typography>
                                     </Box>
                                 </Box>
                             </Grid>
@@ -252,17 +237,7 @@ const BoardofExecutives = () => {
                     {/* <Box sx={{ mb: 3, marginTop: "30px" }}>
                         <Typography variant="h4" fontWeight="bold" sx={{ position: 'relative', display: 'inline-block' }}>
                             Our Directors
-                            <Box
-                                sx={{
-                                    height: '4px',
-                                    width: '40%',
-                                    bgcolor: '#f59e0b',
-                                    position: 'absolute',
-                                    bottom: -8,
-                                    left: 0,
-
-                                }}
-                            />
+                            <Box sx={{  height: '4px',  width: '40%', bgcolor: '#f59e0b',  position: 'absolute',bottom: -8, left: 0,  }}/>
                         </Typography>
                     </Box>
 
@@ -270,12 +245,7 @@ const BoardofExecutives = () => {
                         {OurDirectors.map((director, index) => (
                             <Grid item xs={12} sm={4} key={index} sx={{ border: "1px solid #D9D9D9", padding: "10px", borderRadius: "10px" }}>
                                 <Box>
-                                    <img
-                                        loading="lazy"
-                                        height="140"
-                                        src={director.image}
-                                        alt={director.name}
-                                    />
+                                    <img loading="lazy"  height="140"  src={director.image}  alt={director.name}  />
                                     <Box sx={{ textAlign: "center" }}>
                                         <Typography variant="h6" component="div">
                                             {director.name}
@@ -297,16 +267,7 @@ const BoardofExecutives = () => {
                     <Box sx={{ mb: 3 }}>
                         <Typography variant="h4" fontWeight="bold" sx={{ position: 'relative', display: 'inline-block' }}>
                             Associate Partners
-                            <Box sx={{
-                                    height: '4px',
-                                    width: '40%',
-                                    bgcolor: '#f59e0b',
-                                    position: 'absolute',
-                                    bottom: -8,
-                                    left: 0,
-
-                                }}
-                            />
+                            <Box sx={{  height: '4px',  width: '40%',    bgcolor: '#f59e0b', position: 'absolute', bottom: -8, left: 0,}}  />
                         </Typography>
                     </Box>
 
@@ -314,22 +275,11 @@ const BoardofExecutives = () => {
                         {AssociatePartners.map((director, index) => (
                             <Grid item xs={12} sm={4} key={index} sx={{ border: "1px solid #D9D9D9", padding: "10px", borderRadius: "10px" }}>
                                 <Box>
-                                    <img loading="lazy"
-
-                                        height="140"
-                                        src={director.image}
-                                        alt={director.name}
-                                    />
+                                    <img loading="lazy"   height="140" src={director.image} alt={director.name}  />
                                     <Box sx={{ textAlign: "center" }}>
-                                        <Typography variant="h6" component="div">
-                                            {director.name}
-                                        </Typography>
-                                        <Typography variant="body2" color="text.secondary">
-                                            {director.designation}
-                                        </Typography>
-                                        <Typography variant="body2" color="text.secondary">
-                                            {director.heading}
-                                        </Typography>
+                                        <Typography variant="h6" component="div">  {director.name} </Typography>
+                                        <Typography variant="body2" color="text.secondary">   {director.designation} </Typography>
+                                        <Typography variant="body2" color="text.secondary">   {director.heading} </Typography>
                                     </Box>
                                 </Box>
                             </Grid>
@@ -340,10 +290,7 @@ const BoardofExecutives = () => {
                     <Box sx={{ mb: 3 }}>
                         <Typography variant="h4" fontWeight="bold" sx={{ position: 'relative', display: 'inline-block' }}>
                             Our Experts Team
-                            <Box sx={{
-                                height: '4px', width: '40%', bgcolor: '#f59e0b', position: 'absolute', bottom: -8, left: 0,
-                            }}
-                            />
+                            <Box sx={{ height: '4px', width: '40%', bgcolor: '#f59e0b', position: 'absolute', bottom: -8, left: 0, }} />
                         </Typography>
                     </Box>
 
@@ -351,9 +298,7 @@ const BoardofExecutives = () => {
                         {OurExpertsTeam.map((director, index) => (
                             <Grid item xs={12} sm={4} key={index} sx={{ padding: "10px", borderRadius: "10px" }}>
                                 <Box sx={{ textAlign: 'center' }}>
-                                    <img loading="lazy"
-                                        height="140" src={director.image} alt={director.name}
-                                    />
+                                    <img loading="lazy" height="140" src={director.image} alt={director.name} />
                                     <Box sx={{ textAlign: "center" }}>
                                         <Typography variant="body1" component="div">  {director.name} </Typography>
                                         <Typography variant="body2" color="text.secondary">  {director.designation}</Typography>
@@ -376,19 +321,10 @@ const BoardofExecutives = () => {
                         {digitalmarketing.map((director, index) => (
                             <Grid item xs={12} sm={4} key={index} sx={{ padding: "10px", borderRadius: "10px" }}>
                                 <Box>
-                                    <img loading="lazy"
-                                        height="140"
-                                        src={director.image}
-                                        alt={director.name}
-                                    />
+                                    <img loading="lazy" height="140" src={director.image} alt={director.name} />
                                     <Box sx={{ textAlign: "center" }}>
-                                        <Typography variant="h6" component="div">
-                                            {director.name}
-                                        </Typography>
+                                        <Typography variant="h6" component="div">  {director.name} </Typography>
                                         <Typography variant="body2" color="text.secondary"> {director.designation}</Typography>
-
-
-
                                     </Box>
                                 </Box>
                             </Grid>
@@ -423,17 +359,7 @@ const BoardofExecutives = () => {
                     <Box sx={{ mb: 3 }}>
                         <Typography variant="h4" fontWeight="bold" sx={{ position: 'relative', display: 'inline-block' }}>
                             Business Team
-                            <Box
-                                sx={{
-                                    height: '4px',
-                                    width: '40%',
-                                    bgcolor: '#f59e0b',
-                                    position: 'absolute',
-                                    bottom: -8,
-                                    left: 0,
-
-                                }}
-                            />
+                            <Box sx={{ height: '4px', width: '40%', bgcolor: '#f59e0b',  position: 'absolute',  bottom: -8, left: 0, }}/>
                         </Typography>
                     </Box>
 
@@ -441,18 +367,11 @@ const BoardofExecutives = () => {
                         {BusinessPromoters.map((director, index) => (
                             <Grid item xs={12} sm={4} key={index} sx={{ padding: "10px", borderRadius: "10px" }}>
                                 <Box>
-                                    <img loading="lazy" height="140" src={director.image} alt={director.name}
-                                    />
+                                    <img loading="lazy" height="140" src={director.image} alt={director.name} />
                                     <Box sx={{ textAlign: "center" }}>
-                                        <Typography variant="h6" component="div">
-                                            {director.name}
-                                        </Typography>
-                                        <Typography variant="body2" color="text.secondary">
-                                            {director.designation}
-                                        </Typography>
-                                        <Typography variant="body2" color="text.secondary">
-                                            {director.heading}
-                                        </Typography>
+                                        <Typography variant="h6" component="div">{director.name} </Typography>
+                                        <Typography variant="body2" color="text.secondary"> {director.designation}</Typography>
+                                        <Typography variant="body2" color="text.secondary">  {director.heading} </Typography>
                                     </Box>
                                 </Box>
                             </Grid>

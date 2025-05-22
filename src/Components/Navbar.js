@@ -52,71 +52,71 @@ const Navbar = () => {
         { label: 'OUR COMPANY', subItems: ["About Us"] },
         { label: 'SERVICES', subItems: ['ML & AI Services'] },
         { label: 'CLIENTS', link: '/our-clients' },
-        // { label: 'PORTFOLIO', link: '/portfolio' },
+        { label: 'PORTFOLIO', link: '/portfolio' },
         // { label: 'BLOG', link: '/blog' },
         { label: 'CONTACT US', link: '/contact-us' },
     ];
 
     const services = useMemo(() => ({
         'ML & AI Services': {
-            link: "/services/ai-ml-development-services",
+            link: "/ai-ml-development-services",
             items: [
-                { name: 'Machine Learning Development', link: '/services/ai-ml-development-services#machine-learning' },
-                { name: 'Predictive Analytics', link: '/services/ai-ml-development-services#predictive-analytics' },
-                { name: 'Natural Language Processing (NLP)', link: '/services/ai-ml-development-services#natural-language' },
-                { name: 'Computer Vision Solutions', link: '/services/ai-ml-development-services#computer-vision' },
-                { name: 'Business Intelligence (BI) & Analytics', link: '/services/ai-ml-development-services#business-intelligence' },
+                { name: 'Machine Learning Development', link: '/ai-ml-development-services#machine-learning' },
+                { name: 'Predictive Analytics', link: '/ai-ml-development-services#predictive-analytics' },
+                { name: 'Natural Language Processing (NLP)', link: '/ai-ml-development-services#natural-language' },
+                { name: 'Computer Vision Solutions', link: '/ai-ml-development-services#computer-vision' },
+                { name: 'Business Intelligence (BI) & Analytics', link: '/ai-ml-development-services#business-intelligence' },
             ]
         },
         'UX & UI Design': {
-            link: "/services/ui-ux-design-company-in-hyderabad", items: [
-                { name: 'Prototypes', link: '/services/ui-ux-design-company-in-hyderabad#prototypes' },
-                { name: 'Wireframe Design', link: '/services/ui-ux-design-company-in-hyderabad#wireframes' },
-                { name: 'Application Design', link: '/services/ui-ux-design-company-in-hyderabad#application-design' },
-                { name: 'Web Design', link: '/services/ui-ux-design-company-in-hyderabad#web-appication-design' },
+            link: "/ui-ux-design-company-in-hyderabad", items: [
+                { name: 'Prototypes', link: '/ui-ux-design-company-in-hyderabad#prototypes' },
+                { name: 'Wireframe Design', link: '/ui-ux-design-company-in-hyderabad#wireframes' },
+                { name: 'Application Design', link: '/ui-ux-design-company-in-hyderabad#application-design' },
+                { name: 'Web Design', link: '/ui-ux-design-company-in-hyderabad#web-appication-design' },
             ]
         },
         'Web Design & Development': {
-            link: "/services/web-design-development-services", items: [
-                { name: 'Angular Development', link: '/services/web-design-development-services#angular' },
-                { name: 'React JS Development', link: '/services/web-design-development-services#reactjs' },
-                { name: 'Node JS Development', link: '/services/web-design-development-services#nodejs' },
-                { name: 'MongoDB Development', link: '/services/web-design-development-services#mongodb' },
-                { name: 'PHP Development', link: '/services/web-design-development-services#php' },
+            link: "/web-design-development-services", items: [
+                { name: 'Angular Development', link: '/web-design-development-services#angular' },
+                { name: 'React JS Development', link: '/web-design-development-services#reactjs' },
+                { name: 'Node JS Development', link: '/web-design-development-services#nodejs' },
+                { name: 'MongoDB Development', link: '/web-design-development-services#mongodb' },
+                { name: 'PHP Development', link: '/web-design-development-services#php' },
             ]
         },
         'Mobile Application Development': {
-            link: "/services/app-development-company-in-hyderabad", items: [
-                { name: 'Android Apps Development', link: '/services/app-development-company-in-hyderabad#android' },
-                { name: 'IOS Apps Development', link: '/services/app-development-company-in-hyderabad#ios' },
-                { name: 'Ionic Apps Development', link: '/services/app-development-company-in-hyderabad#ionic' },
-                { name: 'Wearable Apps Development', link: '/services/app-development-company-in-hyderabad#wearable' },
+            link: "/app-development-company-in-hyderabad", items: [
+                { name: 'Android Apps Development', link: '/app-development-company-in-hyderabad#android' },
+                { name: 'IOS Apps Development', link: '/app-development-company-in-hyderabad#ios' },
+                { name: 'Ionic Apps Development', link: '/app-development-company-in-hyderabad#ionic' },
+                { name: 'Wearable Apps Development', link: '/app-development-company-in-hyderabad#wearable' },
             ]
         },
         'Digital Marketing': {
-            link: "/services/digital-marketing-agency-in-hyderabad", items: [
-                { name: 'Search Engine Optimization', link: '/services/digital-marketing-agency-in-hyderabad#seo' },
-                { name: 'Social Media Marketing', link: '/services/digital-marketing-agency-in-hyderabad#smm' },
-                { name: 'Social Media Optimization', link: '/services/digital-marketing-agency-in-hyderabad#smo' },
-                { name: 'Search Engine Marketing', link: '/services/digital-marketing-agency-in-hyderabad#sem' },
-                { name: 'Pay per click', link: '/services/digital-marketing-agency-in-hyderabad#ppc' },
+            link: "/digital-marketing-agency-in-hyderabad", items: [
+                { name: 'Search Engine Optimization', link: '/digital-marketing-agency-in-hyderabad#seo' },
+                { name: 'Social Media Marketing', link: '/digital-marketing-agency-in-hyderabad#smm' },
+                { name: 'Social Media Optimization', link: '/digital-marketing-agency-in-hyderabad#smo' },
+                { name: 'Search Engine Marketing', link: '/digital-marketing-agency-in-hyderabad#sem' },
+                { name: 'Pay per click', link: '/digital-marketing-agency-in-hyderabad#ppc' },
             ]
         },
         'SAP Consulting': {
-            link: "/services/Sap-consulting-company", items: [
-                { name: 'ABAP Cloud', link: '/services/Sap-consulting-company' },
-                { name: 'ABAP Development Tools (ADT)', link: '/services/Sap-consulting-company' },
-                { name: 'ABAP Managed Database Procedures (AMDP)', link: '/services/Sap-consulting-company' },
-                { name: 'Application Programming Interface (API)', link: '/services/Sap-consulting-company' },
+            link: "/Sap-consulting-company", items: [
+                { name: 'ABAP Cloud', link: '/Sap-consulting-company' },
+                { name: 'ABAP Development Tools (ADT)', link: '/Sap-consulting-company' },
+                { name: 'ABAP Managed Database Procedures (AMDP)', link: '/Sap-consulting-company' },
+                { name: 'Application Programming Interface (API)', link: '/Sap-consulting-company' },
             ]
         },
         'IT Resource Expansion': {
-            link: "/services/staff-augmentation", items: [
-                { name: 'Tailored Solutions', link: '/services/staff-augmentation' },
-                { name: 'Quality Assurance', link: '/services/staff-augmentation' },
-                { name: 'Seamless Integration', link: '/services/staff-augmentation' },
-                { name: 'Scalability', link: '/services/staff-augmentation' },
-                { name: 'Continuous Support', link: '/services/staff-augmentation' },
+            link: "/staff-augmentation", items: [
+                { name: 'Tailored Solutions', link: '/staff-augmentation' },
+                { name: 'Quality Assurance', link: '/staff-augmentation' },
+                { name: 'Seamless Integration', link: '/staff-augmentation' },
+                { name: 'Scalability', link: '/staff-augmentation' },
+                { name: 'Continuous Support', link: '/staff-augmentation' },
             ]
         }
 
@@ -252,9 +252,9 @@ const Navbar = () => {
                                             setSelectedMenu('');
                                         }, 200);
                                     }}
-                                    sx={{  position: 'absolute', top: '30px', left: '-113%', mt: 1, p: 2,
+                                    sx={{  position: 'absolute', top: '30px', left: '-76%', mt: 1, p: 2,
                                         // zIndex: 999, // maxWidth: '90%', 
-                                        width: '210%', display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)',
+                                        width: '175%', display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)',
                                         gap: 3, overflow: 'auto', maxHeight: '80vh',
                                     }}
                                 >
