@@ -321,7 +321,7 @@ const Navbar = () => {
                         {deskMenuItems.map((item, index) => (
                             <React.Fragment key={index}>
                                 <ListItemButton disableRipple disableFocusRipple sx={{
-                                    '&:hover': { color: '#fff', backgroundColor: '#2B58D6E5', },
+                                    '&:hover': { color: '#fff', backgroundColor: '#00d58e', },
                                 }} onClick={(e) => {
                                     e.stopPropagation();
                                     if (item.label === 'OUR COMPANY' || item.label === 'SERVICES') {

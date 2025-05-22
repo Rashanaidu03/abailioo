@@ -100,8 +100,8 @@ const ContactForm = () => {
     };
 
     return (
-        <Box sx={{ display: 'flex', justifyContent: 'center', my: 6, zIndex: 9999 }}>
-            <Paper elevation={3} sx={{ p: 3, width: { xs: '90%', md: '600px' }, borderRadius: 2, backgroundColor: '#f5f5f5' }}>
+        <Box sx={{ display: 'flex', justifyContent: 'center', zIndex: 9999,mt:isSmallScreen?'50px':'10px' }}>
+            <Paper elevation={3} sx={{ p: 3, width: { xs: '85%', md: '600px' }, borderRadius: 2, backgroundColor: '#f5f5f5' ,maxHeight:isSmallScreen?'100vh':'auto', height:isSmallScreen?"500px":"auto", overflow:"scroll"}}>
                 <Grid ref={formRef} container spacing={2} component="form" onSubmit={handleSubmit}>
                     {[
                         { label: 'Name*', name: 'name', placeholder: 'Enter Your Name' },

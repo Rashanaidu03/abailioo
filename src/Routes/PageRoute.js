@@ -67,7 +67,6 @@ import React, { lazy, Suspense } from 'react';
 import { Box, CircularProgress } from '@mui/material';
 import { Routes, Route } from 'react-router-dom';
 
-// ✅ Lazy-loaded components
 const Home = lazy(() => import('../Pages/Home/Home'));
 const Service = lazy(() => import('../Pages/Services/Service'));
 const AboutUs = lazy(() => import('../Pages/AboutUs/AboutUs'));

@@ -25,7 +25,7 @@ import CallbackBanner from "../Common/CallbackBanner";
 const FooterContainer = styled(Box)(({ theme }) => ({
     backgroundColor: '#25292C',
     color: 'white',
-    padding: theme.spacing(2),
+    // padding: theme.spacing(2),
     [theme.breakpoints.up('md')]: {
         padding: '45px 10px 10px 0',
     },

@@ -65,13 +65,13 @@ const HeroSection = () => {
               <img src={otabu} alt="cert4" height={80} width={80} />
             </Stack> */}
               <Stack direction={{ xs: 'row', sm: 'row' }}
-                spacing={{ xs: 2, sm: 4 }} justifyContent="flex-start"
+                spacing={{ xs: 2, sm: 4 }} justifyContent="flex-start" 
                 alignItems={{ xs: 'flex-start', sm: 'center' }} mb={4}
               >
-                <img loading='lazy' src={iso} alt="cert1" height={80} width={80} />
-                <img loading='lazy' src={startupind} alt="cert2" height={80} width={80} />
-                <img loading='lazy' src={msmi} alt="cert3" height={80} width={80} />
-                <img loading='lazy' src={otabu} alt="cert4" height={80} width={80} />
+                <img loading='lazy' src={iso} alt="cert1" height={70} width={70} />
+                <img loading='lazy' src={startupind} alt="cert2" height={70} width={70} />
+                <img loading='lazy' src={msmi} alt="cert3" height={70} width={70} />
+                <img loading='lazy' src={otabu} alt="cert4" height={70} width={70} />
               </Stack>
 
 
