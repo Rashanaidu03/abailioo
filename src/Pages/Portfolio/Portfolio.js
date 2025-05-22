@@ -91,7 +91,7 @@ const Portfolio = () => {
                                     },
                                 }}
                             >
-                                <Typography variant="h5" sx={{ mb: 2 }}>{item.name}</Typography>
+                                <Typography variant="h5" sx={{ mb: 2 ,}}>{item.name}</Typography>
                                 <Box component="img" src={item.appPreview} alt="Preview" className="zoom-in-img"
                                     sx={{  height: { xs: '200px', md: '250px' },// width: '50%',
                                          boxShadow: 4, borderRadius: 2, mb: 1,  transition: 'transform 0.5s ease',

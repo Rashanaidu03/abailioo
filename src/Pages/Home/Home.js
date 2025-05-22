@@ -182,29 +182,19 @@ const Home = () => {
         <Modal
           open={open || showImagePopup}
           onClose={() => (showImagePopup ? handleClosePopup() : setOpen(false))}
-          closeAfterTransition
-          aria-labelledby="popup-modal"
+          closeAfterTransition aria-labelledby="popup-modal"
           aria-describedby="popup-modal-description"
           sx={{ display: 'flex', alignItems: 'center', justifyContent: 'center' }}
         >
           <Box
-            position="relative"
-            bgcolor="transparent"
-            width="95%"
-            maxWidth="800px"
-            maxHeight="85vh"
-            outline="none"
-            p={2}
-            sx={{ marginTop: '40px' }}
+            position="relative" bgcolor="transparent" width="95%"  maxWidth="800px" maxHeight="85vh" outline="none" p={2} sx={{ marginTop: '40px' }}
           >
             <IconButton
               onClick={() => (showImagePopup ? handleClosePopup() : setOpen(false))}
               sx={{
-                position: 'absolute',
-                top: showImagePopup ? '18px' : '65px',
+                position: 'absolute',  top: showImagePopup ? '18px' : '65px',
                 right: showImagePopup ? '20px' : isSmallScreen ? '25px' : 90,
-                backgroundColor: 'transparent',
-                zIndex: 1,
+                backgroundColor: 'transparent', zIndex: 1,
                 '&:hover': { backgroundColor: 'transparent' }
               }}
             >
@@ -212,8 +202,7 @@ const Home = () => {
             </IconButton>
 
             {showImagePopup ? (
-              <img  loading="lazy"
-                src={popupImg}  alt="Popup"
+              <img    src={popupImg}  alt="Popup"
                 style={{
                   width: '100%',  height: 'auto',  maxHeight: '500px',
                   display: 'block', borderRadius: '8px'
