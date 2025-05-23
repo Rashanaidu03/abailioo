@@ -23,6 +23,7 @@
     "react-scripts": "5.0.1",
     "react-snap": "^1.23.0",
     "react-toastify": "^11.0.5",
+    "sitemap": "^8.0.0",
     "swiper": "^11.2.6",
     "web-vitals": "^2.1.4",
     "xlsx": "^0.18.5"

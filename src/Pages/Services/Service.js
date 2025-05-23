@@ -275,28 +275,7 @@ const Service = () => {
           )}
         </Box>
 
-        <Modal open={showContactForm} closeAfterTransition onClose={() => setShowContactForm(false)}
-          aria-labelledby="popup-modal" aria-describedby="popup-modal-description"
-          sx={{ display: 'flex', alignItems: 'center', justifyContent: 'center', }}
-        >
-          <Box position="relative" bgcolor="transparent" width="95%"
-            maxWidth="800px" maxHeight="85vh" outline="none" p={2}
-          >
-            <IconButton onClick={() => setShowContactForm(false)}
-              sx={{
-                position: 'absolute', top: isSmallScreen ? "56px" : '22px',
-                right: isSmallScreen ? '20px' : 100, backgroundColor: isSmallScreen ? 'rgba(255, 255, 255, 0.2)' : 'auto',mt:isSmallScreen?"3px":"0px",
-
-                backgroundColor: 'transparent', zIndex: 1,
-                '&:hover': { backgroundColor: 'transparent', },
-              }}   ><CloseIcon sx={{ color: '#000000' }} />
-            </IconButton>
-            <Box sx={{mt:isSmallScreen?"50px":"0px"}}>
-
-            <ContactForm />
-            </Box>
-          </Box>
-        </Modal>
+        {showContactForm && <ContactForm open={showContactForm} onClose={()=>setShowContactForm(false)} mt="50px"/>}
 
       </Container>
       <Footer />
