@@ -1,4 +1,4 @@
-const { createSitemap } = require('sitemap');
+const { SitemapStream, streamToPromise } = require('sitemap');
 const { createWriteStream } = require('fs');
 
 const siteUrl = 'https://abilioit.com';
@@ -21,25 +21,22 @@ const links = [
   '/contact-us',
   '/termsandconditions',
   '/testimonials',
-].map(path => ({
-  url: path,
-  changefreq: 'monthly',
-  priority: 0.8
-}));
+];
 
 (async () => {
-  const sitemap = createSitemap({
-    hostname: siteUrl,
-    urls: links,
-  });
-
+  const stream = new SitemapStream({ hostname: siteUrl });
   const writeStream = createWriteStream('./public/sitemap.xml');
-  sitemap.toXML((err, xml) => {
-    if (err) {
-      console.error(err);
-    } else {
-      writeStream.write(xml);
-      console.log('✅ Sitemap generated at /public/sitemap.xml');
-    }
-  });
+  stream.pipe(writeStream);
+
+  for (const url of links) {
+    stream.write({
+      url,
+      changefreq: 'monthly',
+      priority: 0.8
+    });
+  }
+
+  stream.end();
+
+  await streamToPromise(stream);
 })();
