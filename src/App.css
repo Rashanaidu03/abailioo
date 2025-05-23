@@ -45,6 +45,15 @@
 html {
   scroll-behavior: smooth;
 }
+@media (max-width: 768px) {
+  .css-l4027-MuiButtonBase-root-MuiIconButton-root {
+    padding: 0 !important;
+  }
+  .css-5ticw7-MuiSvgIcon-root{
+    padding: 0 !important;
+
+  }
+}
 
 /* 
 #visitor-counter {

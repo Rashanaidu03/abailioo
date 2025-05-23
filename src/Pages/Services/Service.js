@@ -284,14 +284,17 @@ const Service = () => {
           >
             <IconButton onClick={() => setShowContactForm(false)}
               sx={{
-                position: 'absolute', top: "65px",
-                right: isSmallScreen ? '25px' : 90,
+                position: 'absolute', top: isSmallScreen ? "56px" : '22px',
+                right: isSmallScreen ? '20px' : 100, backgroundColor: isSmallScreen ? 'rgba(255, 255, 255, 0.2)' : 'auto',mt:isSmallScreen?"3px":"0px",
 
                 backgroundColor: 'transparent', zIndex: 1,
                 '&:hover': { backgroundColor: 'transparent', },
               }}   ><CloseIcon sx={{ color: '#000000' }} />
             </IconButton>
+            <Box sx={{mt:isSmallScreen?"50px":"0px"}}>
+
             <ContactForm />
+            </Box>
           </Box>
         </Modal>
 

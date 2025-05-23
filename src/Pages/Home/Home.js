@@ -182,38 +182,27 @@ const Home = () => {
         <Modal
           open={open || showImagePopup}
           onClose={() => (showImagePopup ? handleClosePopup() : setOpen(false))}
-          closeAfterTransition
-          aria-labelledby="popup-modal"
+          closeAfterTransition aria-labelledby="popup-modal"
           aria-describedby="popup-modal-description"
           sx={{ display: 'flex', alignItems: 'center', justifyContent: 'center' }}
         >
           <Box
-            position="relative"
-            bgcolor="transparent"
-            width="95%"
-            maxWidth="800px"
-            maxHeight="85vh"
-            outline="none"
-            p={2}
-            sx={{ marginTop: '40px' }}
+            position="relative" bgcolor="transparent" width="95%"  maxWidth="800px" maxHeight="90vh" outline="none"  sx={{ marginTop: '40px',p:isSmallScreen?0:2 }}
           >
             <IconButton
               onClick={() => (showImagePopup ? handleClosePopup() : setOpen(false))}
               sx={{
-                position: 'absolute',
-                top: showImagePopup ? '18px' : '65px',
-                right: showImagePopup ? '20px' : isSmallScreen ? '25px' : 90,
-                backgroundColor: 'transparent',
-                zIndex: 1,
+                position: 'absolute',  top: isSmallScreen ? "20px": showImagePopup ?'18px' : '22px',
+                right: showImagePopup ? '20px' : isSmallScreen  ?'20px' : 100,
+                backgroundColor: isSmallScreen?'rgba(255, 255, 255, 0.2)':'auto', zIndex: 1,
                 '&:hover': { backgroundColor: 'transparent' }
               }}
             >
-              <CloseIcon sx={{ color: showImagePopup ? '#ffffff' : '#000000' }} />
+              <CloseIcon fontSize='12px' sx={{ color: showImagePopup ? '#ffffff' : isSmallScreen?"black":"#000000" }} />
             </IconButton>
 
             {showImagePopup ? (
-              <img  loading="lazy"
-                src={popupImg}  alt="Popup"
+              <img    src={popupImg}  alt="Popup"
                 style={{
                   width: '100%',  height: 'auto',  maxHeight: '500px',
                   display: 'block', borderRadius: '8px'
