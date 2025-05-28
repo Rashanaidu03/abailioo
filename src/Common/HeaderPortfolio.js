@@ -14,21 +14,17 @@ const HeaderPortfolio = ({ data }) => {
 
     return (
         <Box
-            sx={{
-                background: data.InnerbgImg
+            sx={{  background: data.InnerbgImg
                     ? `linear-gradient(${data.backgroundColor}, ${data.backgroundColor}), url(${data.InnerbgImg})`
                     : '#8F87F1',
-                backgroundSize: 'cover',
-                backgroundPosition: 'center',
+                backgroundSize: 'cover', backgroundPosition: 'center',
                 backgroundBlendMode: data.InnerbgImg ? 'overlay' : 'initial',
             }}
         >
             <Container>
                 <Box data-aos="fade-right"
                     sx={{
-                        display: 'flex',
-                        justifyContent: 'space-between',
-                        alignItems: 'center',
+                        display: 'flex', justifyContent: 'space-between', alignItems: 'center',
                         flexDirection: { xs: 'column', md: 'row' },
                     }}
                 >
@@ -37,14 +33,12 @@ const HeaderPortfolio = ({ data }) => {
                         <Typography variant='h3' fontWeight={700} mb={2}mt={1}>
                             {data.name}
                         </Typography>
-                        <Typography variant='subtitle1' fontWeight={400}>
-                            {data.description}
-                        </Typography>
+                        <Typography variant='subtitle1' fontWeight={400}>{data.description}  </Typography>
                     </Box>
 
                     {/* Right Section: Image */}
                     <Box sx={{ flex: 1, textAlign: 'center', p: 4, mt: { xs: 4, md: 0 } }}>
-                        <img loading='lazy' src={data.innerlaptopimg} style={{ width: 'auto', maxWidth: 400 }} />
+                        <img alt='laptopImg' loading='lazy' src={data.innerlaptopimg} style={{ width: 'auto', maxWidth: 400 }} />
                     </Box>
                 </Box>
             </Container>
