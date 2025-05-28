@@ -104,10 +104,9 @@ At Abilio IT Solutions,our clients range from startups and small businesses to l
             <noscript>
                 <iframe
                     src="https://www.googletagmanager.com/ns.html?id=GTM-MCHFP96W"
-                    height="0"
-                    width="0"
+                    height="0"  width="0"  title="gtm"
                     style={{ display: 'none', visibility: 'hidden' }}
-                    title="gtm"
+                   
                 ></iframe>
             </noscript>
             <Box>
@@ -143,12 +142,9 @@ At Abilio IT Solutions,our clients range from startups and small businesses to l
                                 >
                                     <Box elevation={0}
                                         sx={{
-                                            height: 130,
-                                            width: isSmallScreen ? 150 : 200,
-                                            display: 'flex',
-                                            alignItems: 'center',
-                                            justifyContent: 'center',
-                                            p: 2,
+                                            height: 130,  width: isSmallScreen ? 150 : 200,
+                                            display: 'flex',alignItems: 'center',
+                                            justifyContent: 'center', p: 2,
                                         }}
                                     >
                                         <img loading="lazy" src={logo.file}
@@ -162,9 +158,7 @@ At Abilio IT Solutions,our clients range from startups and small businesses to l
                                             position: 'absolute', bottom: 0, right: 0, width: '50%', textAlign: 'center',
                                             backgroundColor: '#0059d5', color: 'white', py: 1, fontWeight: 'bold', opacity: 0,
                                             transition: 'all 0.3s ease', transform: 'translateX(100%)',borderRadius:'3px'
-                                        }}
-                                    >
-                                        {logo.name}
+                                        }} > {logo.name}
                                     </Box>
 
                                 </Box>

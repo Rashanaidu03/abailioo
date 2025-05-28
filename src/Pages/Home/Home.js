@@ -170,14 +170,14 @@ const Home = () => {
           content="Abilio IT Solutions empowers businesses with expert IT services, web development, mobile app development, digital marketing, AI & ML solutions. Drive growth with Abilio today"
         />
         <link rel="canonical" href="https://abilioit.com/" />
-        <script type="application/ld+json">{JSON.stringify(orgSchema)}</script>
-        <script type="application/ld+json">
+        <script type="application/ld+json" defer>{JSON.stringify(orgSchema)}</script>
+        <script type="application/ld+json" defer>
           {JSON.stringify(breadcrumbSchema)}
         </script>
-        <script type="application/ld+json">
+        <script type="application/ld+json" defer>
           {JSON.stringify(localBusinessSchema)}
         </script>
-        <script type="application/ld+json">
+        <script type="application/ld+json" defer>
           {JSON.stringify(websiteSchema)}
         </script>
       </Helmet>
@@ -186,8 +186,7 @@ const Home = () => {
         <Box
           sx={{
             position: "sticky",
-            top: 0,
-            zIndex: 9999,
+            top: 0,  zIndex: 9999,
             backgroundColor: "#FFFFFF",
           }}
         >
