@@ -12,6 +12,10 @@ import logo8 from '../../Assets/Images/clilogo8.png';
 import logo9 from '../../Assets/Images/clilogo9.png';
 import logo10 from '../../Assets/Images/clilogo10.png';
 import logo11 from '../../Assets/Images/clilogo11.png';
+import logo22 from '../../Assets/Images/clilogo22.png';
+import logo23a from '../../Assets/Images/clilogo23.1.png';
+import logo23 from '../../Assets/Images/clilogo23.png';
+import logo24 from '../../Assets/Images/clilogo24.png';
 import { useNavigate } from 'react-router-dom';
 
 const Clients = () => {
@@ -20,7 +24,7 @@ const Clients = () => {
 
     const logoArray = [
         logo1, logo2, logo3, logo4, logo5, logo6,
-        logo7, logo8, logo9, logo10, logo11,
+        logo7, logo8, logo9, logo10, logo11, logo22,logo23a,logo23,logo24
     ];
 
     const infiniteLogos = [...logoArray, ...logoArray, ...logoArray, ...logoArray, ...logoArray,];
@@ -30,7 +34,8 @@ const Clients = () => {
             <Container>
                 <Box sx={{ textAlign: 'center' }}>
                     <Typography variant="h3" sx={{ fontWeight: 'bold', mb: 1, fontSize: '40px' }}>
-                        <span style={{ textDecoration: 'underline', textDecorationColor: '#FF8900', textDecorationThickness: '3px',
+                        <span style={{
+                            textDecoration: 'underline', textDecorationColor: '#FF8900', textDecorationThickness: '3px',
                             textUnderlineOffset: '5px'
                         }}>Our</span> Clients
                     </Typography>
@@ -42,13 +47,13 @@ const Clients = () => {
                 </Box>
             </Container>
 
-            <Box sx={{  overflow: 'hidden',  mt: 5,width: '100%', py: 2, }}
+            <Box sx={{ overflow: 'hidden', mt: 5, width: '100%', py: 2, }}
             >
                 <Box className="scroll-container"
                     sx={{
                         display: 'flex', alignItems: 'center',
-                        animation: 'scroll 10s linear infinite',
-                        '&:hover': {  animationPlayState: 'paused', },
+                        animation: 'scroll 10s linear infinite', 
+                        '&:hover': { animationPlayState: 'paused', },
                     }}
                 >
                     {infiniteLogos.map((logo, index) => (
@@ -70,7 +75,7 @@ const Clients = () => {
 
             <Box sx={{ display: 'flex', justifyContent: 'center' }}>
                 <Button disableRipple disableFocusRipples variant="contained" color="primary" style={{
-                    padding: '8px 30px', borderRadius: '20px',   fontWeight: 'bold',
+                    padding: '8px 30px', borderRadius: '20px', fontWeight: 'bold',
 
                 }} onClick={() => navigate('/our-clients')}>
                     View All
@@ -85,7 +90,7 @@ const Clients = () => {
               transform: translateX(0);
             }
             100% {
-              transform: translateX(-100%);
+              transform: translateX(-200%);
             }
           }
         `}
