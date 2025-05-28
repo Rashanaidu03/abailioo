@@ -31,6 +31,11 @@ import logo24 from '../../Assets/Images/randstad.jpg'
 import logo25 from '../../Assets/Images/exeevo.jpg'
 import logo26 from '../../Assets/Images/Musquare.jpg'
 import logo27 from '../../Assets/Images/datamatics.jpg'
+import logo28 from '../../Assets/Images/clilogo22.png';
+import logo29a from '../../Assets/Images/clilogo23.1.png';
+import logo29 from '../../Assets/Images/clilogo23.png';
+import logo30 from '../../Assets/Images/clilogo24.png';
+
 import NavbarInfo from '../../Components/NavbarInfo';
 import Navbar from '../../Components/Navbar';
 import Footer from '../../Components/Footer';
@@ -66,6 +71,9 @@ const logos = [
     { name: 'Exeevo', file: logo25 },
     { name: 'Musquare', file: logo26 },
     { name: 'Datamatics', file: logo27 },
+    { name: 'Waffle House', file: logo28 },
+    { name: 'Tea World', file: logo29a },
+    { name: 'CNC Technics', file: logo30 },
 ];
 
 const OurClients = () => {
@@ -135,7 +143,7 @@ At Abilio IT Solutions,our clients range from startups and small businesses to l
                                 >
                                     <Box elevation={0}
                                         sx={{
-                                            height: 120,
+                                            height: 130,
                                             width: isSmallScreen ? 150 : 200,
                                             display: 'flex',
                                             alignItems: 'center',
@@ -152,8 +160,8 @@ At Abilio IT Solutions,our clients range from startups and small businesses to l
                                     <Box className="overlay"
                                         sx={{
                                             position: 'absolute', bottom: 0, right: 0, width: '50%', textAlign: 'center',
-                                            backgroundColor: '#003f88', color: 'white', py: 1, fontWeight: 'bold', opacity: 0,
-                                            transition: 'all 0.3s ease', transform: 'translateX(100%)',
+                                            backgroundColor: '#0059d5', color: 'white', py: 1, fontWeight: 'bold', opacity: 0,
+                                            transition: 'all 0.3s ease', transform: 'translateX(100%)',borderRadius:'3px'
                                         }}
                                     >
                                         {logo.name}
