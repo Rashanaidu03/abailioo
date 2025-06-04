@@ -77,12 +77,12 @@ const Navbar = () => {
             ]
         },
         'Web Design & Development': {
-            link: "/web-design-development-services", items: [
-                { name: 'Angular Development', link: '/web-design-development-services#angular' },
-                { name: 'React JS Development', link: '/web-design-development-services#reactjs' },
-                { name: 'Node JS Development', link: '/web-design-development-services#nodejs' },
-                { name: 'MongoDB Development', link: '/web-design-development-services#mongodb' },
-                { name: 'PHP Development', link: '/web-design-development-services#php' },
+            link: "/website-development-company-in-hyderabad", items: [
+                { name: 'Angular Development', link: '/website-development-company-in-hyderabad#angular' },
+                { name: 'React JS Development', link: '/website-development-company-in-hyderabad#reactjs' },
+                { name: 'Node JS Development', link: '/website-development-company-in-hyderabad#nodejs' },
+                { name: 'MongoDB Development', link: '/website-development-company-in-hyderabad#mongodb' },
+                { name: 'PHP Development', link: '/website-development-company-in-hyderabad#php' },
             ]
         },
         'Mobile Application Development': {
@@ -123,8 +123,7 @@ const Navbar = () => {
     }), []);
 
 
-    const [openMain, setOpenMain] = useState(null); // 'OUR COMPANY' | 'SERVICES' | null
-    // only one service category open at a time
+    const [openMain, setOpenMain] = useState(null); 
 
     const handleMainToggle = (label) => {
         setOpenMain(prev => (prev === label ? null : label));

@@ -238,7 +238,7 @@ const Service = () => {
                     <Box sx={{ flex: 1, 
                       whiteSpace: 'pre-line',
                        px: isSmallScreen ? 2 : 6 }}>
-                      <Typography variant="h1" sx={{ mb: 1 }}>
+                      <Typography variant="h4" sx={{ mb: 1 }}>
                         {item.title}
                       </Typography>
                       <Box dangerouslySetInnerHTML={{ __html: item.content }} sx={{ fontSize: '15px', color: '#444' }} />
