@@ -138,14 +138,14 @@ const seo = [
   },
 
   // {
-  //   "slugName": "/web-design-development-services",
+  //   "slugName": "/website-development-company-in-hyderabad",
   //   "title": "Best Web Design and Web Development Services in Hyderabad",
   //   "description": "Abilio provides top-notch web design and development services, building customized, SEO-friendly, and user-friendly websites to enhance your online presence.",
   // },
   {
-    "slugName": "/web-design-development-services",
-    "title": "Best Web Design and Web Development Services in Hyderabad",
-    "description": "Abilio provides top-notch web design and development services, building customized, SEO-friendly, and user-friendly websites to enhance your online presence.",
+    "slugName": "/website-development-company-in-hyderabad",
+    "title": "Top Website Development Company in Hyderabad | Abilio",
+    "description": "Abilio is a top website development company in Hyderabad offering dynamic, SEO-friendly, and cost-effective websites tailored to your business needs.",
     "organizationSchema": {
       "@context": "https://schema.org",
       "@type": "Organization",

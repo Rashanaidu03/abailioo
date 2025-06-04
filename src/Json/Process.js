@@ -50,49 +50,49 @@ const process = [
 
 
     {
-        "slugName": "/web-design-development-services",
+        "slugName": "/website-development-company-in-hyderabad",
         "title": "Information Gathering",
         "highlight": true,
         "content": "<ul><li>Define website objectives clearly</li><li>Identify and understand the target audience</li></ul>",
         "icon": imageone
     },
     {
-        "slugName": "/web-design-development-services",
+        "slugName": "/website-development-company-in-hyderabad",
         "title": "Planning",
         "highlight": true,
         "content": "<ul><li>Develop a clear sitemap structure</li><li>Create initial wireframes or mock-ups</li></ul>",
         "icon": imagetwo
     },
     {
-        "slugName": "/web-design-development-services",
+        "slugName": "/website-development-company-in-hyderabad",
         "title": "Design",
         "highlight": true,
         "content": "<ul><li>Create visually appealing page layouts</li><li>Review and refine designs</li><li>Collect client feedback on designs</li><li>Adjust layouts based on feedback</li></ul>",
         "icon": imagethree
     },
     {
-        "slugName": "/web-design-development-services",
+        "slugName": "/website-development-company-in-hyderabad",
         "title": "Content Writing and Assembly",
         "highlight": true,
         "content": "<ul><li>Generate engaging new content</li><li>Prepare content for seamless migration</li></ul>",
         "icon": imagefour
     },
     {
-        "slugName": "/web-design-development-services",
+        "slugName": "/website-development-company-in-hyderabad",
         "title": "Coding",
         "highlight": true,
         "content": "<ul><li>Build and Deploy Website</li><li>Add Special Features and Interactivity</li><li>SEO for the website</li></ul>",
         "icon": imagefive
     },
     {
-        "slugName": "/web-design-development-services",
+        "slugName": "/website-development-company-in-hyderabad",
         "title": "Testing, Review & Launch",
         "highlight": true,
         "content": "<ul><li>Thoroughly test the website to identify and document any bugs</li><li>Perform final regression testing to ensure everything works seamlessly</li><li>Launch the website by uploading it to the live server</li></ul>",
         "icon": imagesix
     },
     {
-        "slugName": "/web-design-development-services",
+        "slugName": "/website-development-company-in-hyderabad",
         "title": "Maintenance & Regular Updates",
         "highlight": true,
         "content": "<ul><li>Integrate a user feedback and reporting system</li><li>Quickly resolve bugs and technical issues</li><li>Keep your website updated, secure, and running smoothly</li></ul>",

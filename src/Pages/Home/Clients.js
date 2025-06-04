@@ -14,7 +14,6 @@ import logo10 from '../../Assets/Images/clilogo10.png';
 import logo11 from '../../Assets/Images/clilogo11.png';
 import logo22 from '../../Assets/Images/clilogo22.png';
 import logo23a from '../../Assets/Images/clilogo23.1.png';
-import logo23 from '../../Assets/Images/clilogo23.png';
 import logo24 from '../../Assets/Images/clilogo24.png';
 import { useNavigate } from 'react-router-dom';
 
@@ -24,7 +23,7 @@ const Clients = () => {
 
     const logoArray = [
         logo1, logo2, logo3, logo4, logo5, logo6,
-        logo7, logo8, logo9, logo10, logo11, logo22,logo23a,logo23,logo24
+        logo7, logo8, logo9, logo10, logo11, logo22,logo23a,logo24
     ];
 
     const infiniteLogos = [...logoArray, ...logoArray, ...logoArray, ...logoArray, ...logoArray,];

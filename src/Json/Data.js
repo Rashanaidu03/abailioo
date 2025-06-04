@@ -162,7 +162,7 @@ const data = [
         ]
     },
     {
-        "slugName": "/web-design-development-services",
+        "slugName": "/website-development-company-in-hyderabad",
         "title": "Best Leading Web Development Company",
         image: webmain,
         "paragraphs": [
@@ -174,7 +174,7 @@ const data = [
         ]
     },
     {
-        "slugName": "/web-design-development-services",
+        "slugName": "/website-development-company-in-hyderabad",
         "title": "Angular",
         "id": "angular",
         image: angular,
@@ -191,7 +191,7 @@ const data = [
 
     },
     {
-        "slugName": "/web-design-development-services",
+        "slugName": "/website-development-company-in-hyderabad",
         "title": "React JS",
         "id": "reactjs",
         image: react,
@@ -204,7 +204,7 @@ const data = [
 
     },
     {
-        "slugName": "/web-design-development-services",
+        "slugName": "/website-development-company-in-hyderabad",
         "title": "Node JS",
         "id": "nodejs",
         image: js,
@@ -219,7 +219,7 @@ const data = [
 
     },
     {
-        "slugName": "/web-design-development-services",
+        "slugName": "/website-development-company-in-hyderabad",
         "title": "Mongo DB",
         "id": "mongodb",
         image: mongo,
@@ -234,7 +234,7 @@ const data = [
 
     },
     {
-        "slugName": "/web-design-development-services",
+        "slugName": "/website-development-company-in-hyderabad",
         "title": "PHP",
         "id": "php",
         image: php,
@@ -331,7 +331,7 @@ const data = [
     },
     {
         "slugName": "/digital-marketing-agency-in-hyderabad",
-        "title": "Boost Your Online Presence with Our Digital Marketing and SEO Services",
+        "title": "Boost Your Brand with the Best Digital Marketing Agency in Hyderabad",
         "image": dgimg1,
         "paragraphs": [
             "<p>Every single company in 2019 has a <strong>digital marketing strategy</strong>—to gain visibility, to gain consumer trust, and finally, to attract customers.<strong>A digital marketing agency in Hyderabad</strong>  can help businesses navigate this long-haul game, ensuring strategies provide results that will keep your business running.</p>",

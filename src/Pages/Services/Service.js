@@ -108,19 +108,19 @@ const Service = () => {
         })(window,document,'script','dataLayer','GTM-MCHFP96W');
       `}</script>
 
-          <script type="application/ld+json">
+          <script type="application/ld+json" defer>
             {JSON.stringify(filteredSEOData[0]?.productSchema)}
           </script>
-          <script type="application/ld+json">
+          <script type="application/ld+json" defer>
             {JSON.stringify(filteredSEOData[0]?.breadcrumbSchema)}
           </script>
-          <script type="application/ld+json">
+          <script type="application/ld+json" defer>
             {JSON.stringify(filteredSEOData[0]?.faqSchema)}
           </script>
-          <script type="application/ld+json">
+          <script type="application/ld+json" defer>
             {JSON.stringify(filteredSEOData[0]?.localBusinessSchema)}
           </script>
-          <script type="application/ld+json">
+          <script type="application/ld+json" defer>
             {JSON.stringify(filteredSEOData[0]?.organizationSchema)}
           </script>
         </Helmet>
@@ -235,8 +235,10 @@ const Service = () => {
                       <img loading="lazy" src={item.icon} height={100} width={100} alt="icon" />
                     </Box>
 
-                    <Box sx={{ flex: 1, whiteSpace: 'pre-line', px: isSmallScreen ? 2 : 6 }}>
-                      <Typography variant="h5" sx={{ mb: 1 }}>
+                    <Box sx={{ flex: 1, 
+                      whiteSpace: 'pre-line',
+                       px: isSmallScreen ? 2 : 6 }}>
+                      <Typography variant="h4" sx={{ mb: 1 }}>
                         {item.title}
                       </Typography>
                       <Box dangerouslySetInnerHTML={{ __html: item.content }} sx={{ fontSize: '15px', color: '#444' }} />

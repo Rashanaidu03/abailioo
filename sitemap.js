@@ -1,4 +1,4 @@
-const { SitemapStream, streamToPromise } = require('sitemap');
+const { SitemapStream, streamToPromise } = require('sitemap'); 
 const { createWriteStream } = require('fs');
 
 const siteUrl = 'https://abilioit.com';
@@ -10,7 +10,7 @@ const links = [
   '/app-development-company-in-hyderabad',
   '/digital-marketing-agency-in-hyderabad',
   '/Sap-consulting-company',
-  '/web-design-development-services',
+  '/website-development-company-in-hyderabad',
   '/staff-augmentation',
   '/it-staff-augmentation-services',
   '/about-us',
@@ -24,7 +24,8 @@ const links = [
 ];
 
 (async () => {
-  const stream = new SitemapStream({ hostname: siteUrl });
+  // Note: 'new' keyword is no longer used in v6
+  const stream = new SitemapStream({ hostname: siteUrl }); 
   const writeStream = createWriteStream('./public/sitemap.xml');
   stream.pipe(writeStream);
 
@@ -38,5 +39,6 @@ const links = [
 
   stream.end();
 
+  // Wait until the stream is finished and promise resolves
   await streamToPromise(stream);
 })();
