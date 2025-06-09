@@ -154,7 +154,7 @@ const Service = () => {
                   )}
 
                   <Box sx={{ flex: 1.1, paddingLeft: isSmallScreen ? 0 : 2, width: { xs: '100%', md: 'auto' } }}>
-                    <Typography variant="h5"
+                    <Typography variant="h1"
                       sx={{
                         fontWeight: 'bold', lineHeight: 1.5,
                         fontSize: '27px', mb: 1,
@@ -218,26 +218,19 @@ const Service = () => {
 
                 return (
                   <Box key={index} sx={{ display: 'flex', flexDirection: isSmallScreen ? 'column' : isLeft ? 'row-reverse' : 'row', alignItems: 'flex-start', justifyContent: 'center', mb: 10, position: 'relative', paddingLeft: isSmallScreen ? '25px' : '0px', zIndex: 0 }}>
-                    <Box
-                      ref={(el) => (dotRefs.current[index] = el)}
-                      sx={{
+                    <Box ref={(el) => (dotRefs.current[index] = el)} sx={{
                         position: 'absolute',
                         // zIndex: -1,
                         top: 0, left: isSmallScreen ? '-5px' : 'calc(50% - 10px)',
-                        width: 24,
-                        height: 24,
-                        borderRadius: '50%',
+                        width: 24, height: 24,  borderRadius: '50%',
                         backgroundColor: isDotFilled ? theme.palette.primary.main : theme.palette.grey[500],
-                      }}
-                    />
+                      }}  />
 
                     <Box sx={{ textAlign: isLeft ? 'left' : 'right', px: isSmallScreen ? 2 : 6, pt: 1, flex: 1 }}>
                       <img loading="lazy" src={item.icon} height={100} width={100} alt="icon" />
                     </Box>
 
-                    <Box sx={{ flex: 1, 
-                      whiteSpace: 'pre-line',
-                       px: isSmallScreen ? 2 : 6 }}>
+                    <Box sx={{ flex: 1,  whiteSpace: 'pre-line', px: isSmallScreen ? 2 : 6 }}>
                       <Typography variant="h4" sx={{ mb: 1 }}>
                         {item.title}
                       </Typography>
