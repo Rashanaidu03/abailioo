@@ -154,14 +154,13 @@ const Service = () => {
                   )}
 
                   <Box sx={{ flex: 1.1, paddingLeft: isSmallScreen ? 0 : 2, width: { xs: '100%', md: 'auto' } }}>
-                    <Typography variant="h1"
+                    <Typography variant={index === 0 ? "h1" : "h2"}
                       sx={{
                         fontWeight: 'bold', lineHeight: 1.5,
                         fontSize: '27px', mb: 1,
                         '&::after': {
                           content: '""',
-                          display: 'block',
-                          width: '100px',
+                          display: 'block',   width: '100px',
                           borderBottom: '3px solid #FF8900',
                           marginBottom: '-3px',
                         },

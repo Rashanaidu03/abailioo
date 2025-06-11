@@ -65,7 +65,7 @@ const HeroSection = () => {
               <img src={otabu} alt="cert4" height={80} width={80} />
             </Stack> */}
               <Stack direction={{ xs: 'row', sm: 'row' }}
-                spacing={{ xs: 2, sm: 4 }} justifyContent="flex-start" 
+                spacing={{ xs: 2, sm: 4 }} justifyContent="flex-start"
                 alignItems={{ xs: 'flex-start', sm: 'center' }} mb={4}
               >
                 <img loading='lazy' src={iso} alt="cert1" height={70} width={70} />
@@ -105,11 +105,12 @@ const HeroSection = () => {
       </Box>
       <Box sx={{ pt: isSmallScreen ? 2 : 17, pb: "50px", marginTop: "-50px", zIndex: "1000px" }}>
         <Container>
-          <Typography variant="h2" sx={{ fontWeight: 'bold', mb: 1, textAlign: 'center', fontSize: isSmallScreen ? '29px' : '40px' }}>
+          <Typography variant="h1" sx={{ fontWeight: 'bold', mb: 1, textAlign: 'center', fontSize: isSmallScreen ? '29px' : '40px' }}>
             App Development Company in Hyderabad
           </Typography>
           <Typography variant="h6" sx={{ mb: 4, textAlign: 'center' }}>
-            For over 7+ years, we've fueled the growth of our clients and partners by combining strategic insight with cutting-edge technology.                        </Typography>
+            For over 7+ years, we've fueled the growth of our clients and partners by combining strategic insight with cutting-edge technology.
+          </Typography>
 
           <Box sx={{ display: 'flex', flexDirection: { xs: 'column', md: 'row' }, alignItems: 'center', justifyContent: 'space-between' }}>
             {/* Left Text Column */}

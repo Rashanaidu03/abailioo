@@ -79,11 +79,6 @@ function Abilioadmin() {
     }
   };
 
-  // const handleLogout = () => {
-  //   localStorage.removeItem('isLoggedIn');
-  //   setIsLoggedIn(false);
-  //   navigate('/')
-  // };
 
   const handleDelete = async (id) => {
     try {

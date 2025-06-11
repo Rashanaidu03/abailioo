@@ -31,28 +31,28 @@ const faq = [
   },
   {
     "slugName": "/website-development-company-in-hyderabad",
-    "Inquiries": "What technologies do you use for web design and development services ?",
-    "Responses": "Abilio offers professional web design and development services using advanced technologies like HTML, CSS, JavaScript, and modern frameworks. We create responsive, user-friendly, and customized websites tailored to your business needs, ensuring performance, scalability, and SEO optimization"
+    "Inquiries": "What technologies do you use for website development company ?",
+    "Responses": "Abilio offers professional website development company using advanced technologies like HTML, CSS, JavaScript, and modern frameworks. We create responsive, user-friendly, and customized websites tailored to your business needs, ensuring performance, scalability, and SEO optimization"
   },
   {
     "slugName": "/website-development-company-in-hyderabad",
     "Inquiries": "What services do you offer in web design and development at Abilio?",
-    "Responses": "At Abilio, we offer end-to-end web design and development services, including custom website design, responsive layouts, e-commerce development, CMS integration (like WordPress), UI/UX design, website maintenance, and SEO optimization. We build a wide range of websites such as business websites, educational portals, real estate websites, news and media platforms, and more — all tailored to your brand and goals."
+    "Responses": "At Abilio, we offer end-to-end website development company, including custom website design, responsive layouts, e-commerce development, CMS integration (like WordPress), UI/UX design, website maintenance, and SEO optimization. We build a wide range of websites such as business websites, educational portals, real estate websites, news and media platforms, and more — all tailored to your brand and goals."
   },
   {
     "slugName": "/website-development-company-in-hyderabad",
-    "Inquiries": "How long does it take to complete web design and development services at Abilio?",
+    "Inquiries": "How long does it take to complete website development company at Abilio?",
     "Responses": "The timeline for website development depends on the complexity of the project. A simple website might take a few weeks, while more complex sites with custom features may take a few months. "
   },
   {
     "slugName": "/website-development-company-in-hyderabad",
-    "Inquiries": "Do you provide custom web applications along with your web design and development services?",
+    "Inquiries": "Do you provide custom web applications along with your website development company?",
     "Responses": "Yes, at Abilio, we specialize in building custom web applications tailored to your specific business needs. Along with responsive web design and development, we deliver scalable, secure, and feature-rich web apps whether it’s for e-commerce, education, real estate, or internal business tools. Our goal is to provide powerful digital solutions that enhance user experience and drive results."
   },
   {
     "slugName": "/website-development-company-in-hyderabad",
-    "Inquiries": "What types of web design and development services does Abilio's specialize in developing?",
-    "Responses": "At Abilio, we specialize in a web design and development services and varieties of website, including business websites, e-commerce stores, portfolio websites, blogs, custom web applications, landing pages and more."
+    "Inquiries": "What types of website development company does Abilio's specialize in developing?",
+    "Responses": "At Abilio, we specialize in a website development company and varieties of website, including business websites, e-commerce stores, portfolio websites, blogs, custom web applications, landing pages and more."
   },
   {
     "slugName": "/app-development-company-in-hyderabad",
