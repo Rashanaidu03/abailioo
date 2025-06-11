@@ -26,7 +26,7 @@ const iconData = [
         icon: webicon,
         image: webimage,
         content: "We create innovative web applications tailored to meet business goals, using cutting-edge technologies, expert strategy, and a client-focused approach that ensures scalable, secure, and seamless user experiences online.",
-        link: "/web-development"
+        link: "/website-development-company-in-hyderabad"
     },
     {
         id: 2,
@@ -34,7 +34,7 @@ const iconData = [
         icon: appicon,
         image: appimage,
         content: "We design and develop high-performance mobile applications for Android and iOS, delivering user-friendly, scalable, and efficient digital products that enhance productivity, engagement, and brand visibility across all platforms.",
-        link: "/mobile-app-development"
+        link: "/app-development-company-in-hyderabad"
     },
     {
         id: 3,
@@ -50,7 +50,7 @@ const iconData = [
         icon: uiuxicon,
         image: uiuximage,
         content: "We deliver compelling UX and UI design experiences that combine visual storytelling, intuitive navigation, and thoughtful branding to create digital products users love and businesses rely on for success.",
-        link: "/ux-ui-design"
+        link: "/ui-ux-design-company-in-hyderabad"
     },
     {
         id: 5,
@@ -66,7 +66,7 @@ const iconData = [
         icon: sassicon,
         image: sassimage,
         content: "We offer end-to-end SAP solutions including , seamless at implementation, optimization, and improvement efficiency and drive enterprise-wide digital transformation.",
-        link: "/sap-consulting"
+        link: "/Sap-consulting-company"
     },
     {
         id: 7,
