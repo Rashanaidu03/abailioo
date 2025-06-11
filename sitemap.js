@@ -24,7 +24,6 @@ const links = [
 ];
 
 (async () => {
-  // Note: 'new' keyword is no longer used in v6
   const stream = new SitemapStream({ hostname: siteUrl }); 
   const writeStream = createWriteStream('./public/sitemap.xml');
   stream.pipe(writeStream);
