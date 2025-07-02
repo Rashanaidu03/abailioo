@@ -2,6 +2,7 @@ import { Box, Card, CardContent, CardMedia, Container, Grid, Typography } from '
 import React from 'react'
 import Header from '../../Common/Header'
 import boardOfexecutiveHeading from "../../Assets/Images/boadofExecutive.png"
+import srdesigner from '../../Assets/Images/employedesigner.webp'
 import boardMember from "../../Assets/Images/boardmenber.png"
 import developer01 from "../../Assets/Images/developer01.png"
 import developer02 from "../../Assets/Images/developer02.png"
@@ -15,11 +16,12 @@ import bdm from "../../Assets/Images/bdm.png"
 import bdm1 from "../../Assets/Images/bdm1.png"
 import employe1 from "../../Assets/Images/employe1.png"
 import employe2 from "../../Assets/Images/employe2.png"
-import employe3 from "../../Assets/Images/employe3.png"
+import employe3 from "../../Assets/Images/employe3.webp"
 import employe8 from "../../Assets/Images/employe08.png"
 import digitalmarket01 from "../../Assets/Images/digmarket01.png"
 import opmanager from "../../Assets/Images/oparationalmanager.png"
 import employe4 from "../../Assets/Images/employe4.png"
+import employe001 from "../../Assets/Images/employeetrainee.webp"
 
 import bda from '../../Assets/Images/bda.webp'
 import flutterdeveloper from '../../Assets/Images/flutterdeveloper.webp'
@@ -71,6 +73,11 @@ const BoardofExecutives = () => {
             designation: "Flutter Developer",
         },
         {
+            image: developer05,
+            name: "Venkatraju k",
+            designation: "Frontend Developer",
+        },
+        {
             image: developer01,
             name: "Vishal J",
             designation: "Frontend Developer",
@@ -85,6 +92,11 @@ const BoardofExecutives = () => {
             name: "Manjunath ",
             designation: "Jr. Data Scientist",
         },
+        // {
+        //     image: employe001,
+        //     name: "Rasha Naidu ",
+        //     designation: "",
+        // },
 
     ];
     const softwareTest = [
@@ -107,11 +119,17 @@ const BoardofExecutives = () => {
     ]
 
     const DesignTeam = [
+         {
+            image: srdesigner,
+            name: "Mahesh",
+            designation: "Sr. UI/UX Designer",
+        },
         {
             image: developer06,
             name: "Yugendar",
             designation: "UI/UX Designer",
         },
+       
         {
             image: developer07,
             name: "D.S Bhanu Prakash",
@@ -283,7 +301,7 @@ const BoardofExecutives = () => {
                                         height={180}
                                         style={{
                                             width: '100%',
-                                            objectFit: "cover", // maintain aspect ratio and crop if needed
+                                            objectFit: "cover", 
 
                                         }}
                                     />
@@ -375,11 +393,7 @@ const BoardofExecutives = () => {
                                         src={director.image}
                                         alt={director.name}
                                         height={180}
-                                        style={{
-                                            width: '100%',
-                                            objectFit: "cover", // maintain aspect ratio and crop if needed
-
-                                        }}
+                                        style={{  width: '100%', objectFit: "cover",  }}
                                     />
                                     <Typography variant="body1" component="div" sx={{ marginTop: 1 }}>
                                         {director.name}
@@ -398,7 +412,7 @@ const BoardofExecutives = () => {
                 <Box sx={{ marginTop: "30px" }}>
                     <Box sx={{ mb: 3 }}>
                         <Typography variant="h4" fontWeight="bold" sx={{ position: 'relative', display: 'inline-block' }}>
-                            Software Tester Team
+                            Software Testing Team
                             <Box sx={{ height: '4px', width: '40%', bgcolor: '#f59e0b', position: 'absolute', bottom: -8, left: 0, }} />
                         </Typography>
                     </Box>

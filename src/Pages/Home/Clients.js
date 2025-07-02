@@ -15,6 +15,7 @@ import logo11 from '../../Assets/Images/clilogo11.png';
 import logo22 from '../../Assets/Images/clilogo22.png';
 import logo23a from '../../Assets/Images/clilogo23.1.png';
 import logo24 from '../../Assets/Images/clilogo24.png';
+import logo25 from '../../Assets/Images/IndianBookHouse.png';
 import { useNavigate } from 'react-router-dom';
 
 const Clients = () => {
@@ -22,8 +23,7 @@ const Clients = () => {
     const navigate = useNavigate()
 
     const logoArray = [
-        logo1, logo2, logo3, logo4, logo5, logo6,
-        logo7, logo8, logo9, logo10, logo11, logo22,logo23a,logo24
+        logo1, logo2, logo3, logo4, logo5, logo6, logo7, logo8, logo9, logo10, logo11, logo22, logo23a, logo24, logo25
     ];
 
     const infiniteLogos = [...logoArray, ...logoArray, ...logoArray, ...logoArray, ...logoArray,];
@@ -51,7 +51,7 @@ const Clients = () => {
                 <Box className="scroll-container"
                     sx={{
                         display: 'flex', alignItems: 'center',
-                        animation: 'scroll 10s linear infinite', 
+                        animation: 'scroll 10s linear infinite',
                         '&:hover': { animationPlayState: 'paused', },
                     }}
                 >
@@ -59,7 +59,7 @@ const Clients = () => {
                         <Box loading="lazy" key={index} component="img"
                             src={logo} alt={`client-logo-${index}`}
                             sx={{
-                                height: { xs: 40, sm: 60, md: 80 }, // Responsive image height
+                                height: { xs: 40, sm: 60, md: 80 },
                                 width: 'auto', mx: { xs: 2, sm: 3, md: 5 },
                                 paddingBottom: '40px', filter: 'grayscale(100%)',
                                 transition: 'filter 0.1s ease',
