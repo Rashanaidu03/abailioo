@@ -65,7 +65,7 @@ const BoardofExecutives = () => {
         {
             image: flutterdeveloper01,
             name: "Anil kumar",
-            designation: "Flutter Developer",
+            designation: "Sr. Flutter Developer",
         },
         {
             image: flutterdeveloper,

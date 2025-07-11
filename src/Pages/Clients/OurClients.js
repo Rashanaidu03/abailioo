@@ -36,6 +36,7 @@ import logo29a from '../../Assets/Images/clilogo23.1.png';
 import logo29 from '../../Assets/Images/clilogo23.png';
 import logo30 from '../../Assets/Images/clilogo24.png';
 import logo31 from '../../Assets/Images/IndianBookHouse.png';
+import logo32 from '../../Assets/Images/logo32.webp';
 import NavbarInfo from '../../Components/NavbarInfo';
 import Navbar from '../../Components/Navbar';
 import Footer from '../../Components/Footer';
@@ -75,6 +76,7 @@ const logos = [
     { name: 'Tea World', file: logo29a },
     { name: 'CNC Technics', file: logo30 },
     { name: 'Indian Book House', file: logo31 },
+    { name: 'Vibrant PropMart', file: logo32 },
 ];
 
 const OurClients = () => {
