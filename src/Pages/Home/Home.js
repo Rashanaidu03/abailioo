@@ -13,6 +13,7 @@ import NavbarInfo from "../../Components/NavbarInfo";
 import Navbar from "../../Components/Navbar";
 import Footer from "../../Components/Footer";
 import { Helmet } from "react-helmet";
+import Faqs from "./Faqs";
 
 const Home = () => {
   const [open, setOpen] = useState(false);
@@ -199,6 +200,7 @@ const Home = () => {
         <WhyChooseUs />
         <Testimonial />
         <Clients />
+        <Faqs/>
         <Footer />
 
         {showImagePopup ? (
