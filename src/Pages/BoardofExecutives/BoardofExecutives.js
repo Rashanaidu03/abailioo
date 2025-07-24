@@ -2,6 +2,7 @@ import { Box, Card, CardContent, CardMedia, Container, Grid, Typography } from '
 import React from 'react'
 import Header from '../../Common/Header'
 import boardOfexecutiveHeading from "../../Assets/Images/boadofExecutive.png"
+import srdesigner from '../../Assets/Images/employedesigner.webp'
 import boardMember from "../../Assets/Images/boardmenber.png"
 import developer01 from "../../Assets/Images/developer01.png"
 import developer02 from "../../Assets/Images/developer02.png"
@@ -15,15 +16,30 @@ import bdm from "../../Assets/Images/bdm.png"
 import bdm1 from "../../Assets/Images/bdm1.png"
 import employe1 from "../../Assets/Images/employe1.png"
 import employe2 from "../../Assets/Images/employe2.png"
-import employe3 from "../../Assets/Images/employe3.png"
+import employe3 from "../../Assets/Images/employe3.webp"
 import employe8 from "../../Assets/Images/employe08.png"
 import digitalmarket01 from "../../Assets/Images/digmarket01.png"
 import opmanager from "../../Assets/Images/oparationalmanager.png"
 import employe4 from "../../Assets/Images/employe4.png"
+import employe001 from "../../Assets/Images/employeetrainee.webp"
+
+import bda from '../../Assets/Images/bda.webp'
+import flutterdeveloper from '../../Assets/Images/flutterdeveloper.webp'
+import flutterdeveloper01 from '../../Assets/Images/flutterdeveloper01.webp'
+import itrecruiter from '../../Assets/Images/itrecruiter.webp'
+import jritrecruiter from '../../Assets/Images/jritrecruiter.webp'
+import digitalmarketingemploye from '../../Assets/Images/digitalmarketingemploye.webp'
+import graphicdesigner from '../../Assets/Images/grahicesDesign.webp'
+import tester from '../../Assets/Images/tester.webp'
+import phpdeveloper from '../../Assets/Images/phpdeveloper.webp'
+import tester1 from '../../Assets/Images/tester1.webp'
+import bda1 from '../../Assets/Images/bda1.jpg'
+
 import NavbarInfo from '../../Components/NavbarInfo'
 import Navbar from '../../Components/Navbar'
 import Footer from '../../Components/Footer'
 import { Helmet } from 'react-helmet'
+import useResponsive from '../../Hooks/useResponsive'
 
 const BoardofExecutives = () => {
     const OurCEO = [
@@ -34,53 +50,97 @@ const BoardofExecutives = () => {
         }
     ];
 
-   
     const OurExpertsTeam = [
         {
             image: developer02,
             name: "Raghavendra M",
             designation: "Full Stack Developer",
+        },
 
+        {
+            image: phpdeveloper,
+            name: "Shankar P",
+            designation: "Sr. PHP Developer",
         },
         {
-            image: developer06,
-            name: "Yugendar",
-            designation: "UI/UX Designer",
-
+            image: flutterdeveloper01,
+            name: "Anil kumar",
+            designation: "Sr. Flutter Developer",
         },
-
+        {
+            image: flutterdeveloper,
+            name: "Susil Kumar",
+            designation: "Flutter Developer",
+        },
         {
             image: developer05,
-            name: "Venkataraju K",
-            designation: "MERN Developer",
-
+            name: "Venkatraju k",
+            designation: "Frontend Developer",
         },
         {
             image: developer01,
             name: "Vishal J",
             designation: "Frontend Developer",
-
         },
         {
             image: developer03,
             name: "Reshander",
             designation: "Jr. Frontend Developer",
-
         },
         {
             image: developer04,
             name: "Manjunath ",
             designation: "Jr. Data Scientist",
-
         },
+        // {
+        //     image: employe001,
+        //     name: "Rasha Naidu ",
+        //     designation: "",
+        // },
+
+    ];
+    const softwareTest = [
+        {
+            image: tester,
+            name: "SivaPrasad",
+            designation: "Sr. Tester",
+        },
+        {
+            image: tester1,
+            name: "Khajabee",
+            designation: "Jr. Tester",
+        },
+        // {
+        //     image: bdm,
+        //     name: "Shantosh",
+        //     designation: "Jr. Tester",
+        // },
+
+    ]
+
+    const DesignTeam = [
+         {
+            image: srdesigner,
+            name: "Mahesh",
+            designation: "Sr. UI/UX Designer",
+        },
+        {
+            image: developer06,
+            name: "Yugendar",
+            designation: "UI/UX Designer",
+        },
+       
         {
             image: developer07,
             name: "D.S Bhanu Prakash",
             designation: "Jr. UI/UX Designer",
-
         },
-    ];
-
+        {
+            image: graphicdesigner,
+            name: "AliPriya Das ",
+            designation: "Graphic Designing",
+        },
+    ]
 
     const digitalmarketing = [
         {
@@ -98,6 +158,11 @@ const BoardofExecutives = () => {
             name: "Hima Bindu",
             designation: "Jr.Digital Marketing",
         },
+        {
+            image: digitalmarketingemploye,
+            name: "Suraj C",
+            designation: "Jr.Digital Marketing",
+        },
     ];
 
     const BusinessPromoters = [
@@ -105,12 +170,11 @@ const BoardofExecutives = () => {
             image: bdm,
             name: "Shiva Krishna",
             designation: "Tech Consultant",
-
         },
         {
             image: employe2,
             name: "Shalini",
-            designation: "Jr. Tech Consultant",
+            designation: "Sr. Tech Consultant",
 
         },
         {
@@ -119,14 +183,31 @@ const BoardofExecutives = () => {
             designation: " Jr. Tech Consultant",
 
         },
+        // {
+        //     image: bdm1,
+        //     name: "Venkatesh",
+        //     designation: " Jr. Tech Consultant",
+
+        // },
 
     ];
     const OperationalTeam = [
+
         {
             image: opmanager,
             name: "Rahul Kumar P",
             designation: "Operational Manager"
 
+        },
+        {
+            image: bda,
+            name: "Sai Charan",
+            designation: "Business Development Manager"
+        },
+        {
+            image: bda1,
+            name: "Swamy",
+            designation: "Business Development Analyst",
         },
         {
             image: employe1,
@@ -141,9 +222,24 @@ const BoardofExecutives = () => {
         },
 
 
+
+    ];
+    const HumanresourcesTeam = [
+
+        {
+            image: itrecruiter,
+            name: "Mamta.M",
+            designation: "Sr. IT Recruiter"
+        },
+        {
+            image: jritrecruiter,
+            name: "Vaishnavi mishra",
+            designation: "Jr. IT Recruiter"
+        },
     ];
 
 
+    const { isSmallScreen } = useResponsive()
     return (
         <>
             <Box sx={{ position: "sticky", top: 0, zIndex: 9999, backgroundColor: "#FFFFFF" }}>
@@ -166,12 +262,9 @@ const BoardofExecutives = () => {
             </Helmet>
 
             <noscript>
-                <iframe
-                    src="https://www.googletagmanager.com/ns.html?id=GTM-MCHFP96W"
-                    height="0"
-                    width="0"
+                <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MCHFP96W"
+                    height="0" width="0" title="gtm"
                     style={{ display: 'none', visibility: 'hidden' }}
-                    title="gtm"
                 ></iframe>
             </noscript>
             <Box sx={{ width: "100%" }}>
@@ -187,27 +280,46 @@ const BoardofExecutives = () => {
                             <Box sx={{ height: '4px', width: '40%', bgcolor: '#f59e0b', position: 'absolute', bottom: -8, left: 0, }} />
                         </Typography>
                     </Box>
-                    <Grid container spacing={3}>
+                    <Grid container spacing={isSmallScreen ? 3 : 4} justifyContent="start">
                         {OurCEO.map((director, index) => (
-                            <Grid item xs={12} sm={4} key={index} sx={{ padding: "10px", borderRadius: "10px" }}>
+                            <Grid
+                                item
+                                key={index}
+                                sx={{
+                                    width: isSmallScreen ? 130 : 160,
+                                    padding: "10px",
+
+                                    boxSizing: "border-box",
+                                    textAlign: "center",
+                                }}
+                            >
                                 <Box>
-                                    <img loading="lazy" height="140" src={director.image} alt={director.name} />
-                                    <Box sx={{ textAlign: "center" }}>
-                                        <Typography variant="body1" component="div"> {director.name}  </Typography>
-                                        <Typography variant="body2" color="text.secondary">{director.designation}  </Typography>
-                                        <Typography variant="body2" color="text.secondary">{director.heading} </Typography>
-                                    </Box>
+                                    <img
+                                        loading="lazy"
+                                        src={director.image}
+                                        alt={director.name}
+                                        height={180}
+                                        style={{
+                                            width: '100%',
+                                            objectFit: "cover", 
+
+                                        }}
+                                    />
+                                    <Typography variant="body1" component="div" sx={{ marginTop: 1 }}>
+                                        {director.name}
+                                    </Typography>
+                                    <Typography variant="body2" color="text.secondary">
+                                        {director.designation}
+                                    </Typography>
+                                    <Typography variant="body2" color="text.secondary">
+                                        {director.heading}
+                                    </Typography>
                                 </Box>
                             </Grid>
                         ))}
                     </Grid>
-
-
-                 
-
                 </Box>
-           
-           
+
                 <Box sx={{ marginTop: "30px" }}>
                     <Box sx={{ mb: 3 }}>
                         <Typography variant="h4" fontWeight="bold" sx={{ position: 'relative', display: 'inline-block' }}>
@@ -216,16 +328,39 @@ const BoardofExecutives = () => {
                         </Typography>
                     </Box>
 
-                    <Grid container spacing={6}>
+                    <Grid container spacing={isSmallScreen ? 3 : 4} justifyContent="start">
                         {OurExpertsTeam.map((director, index) => (
-                            <Grid item xs={12} sm={4} key={index} sx={{ padding: "10px", borderRadius: "10px" }}>
-                                <Box sx={{ textAlign: 'center' }}>
-                                    <img loading="lazy" height="140" src={director.image} alt={director.name} />
-                                    <Box sx={{ textAlign: "center" }}>
-                                        <Typography variant="body1" component="div">  {director.name} </Typography>
-                                        <Typography variant="body2" color="text.secondary">  {director.designation}</Typography>
-                                        <Typography variant="body2" color="text.secondary"> {director.heading} </Typography>
-                                    </Box>
+                            <Grid
+                                item
+                                key={index}
+                                sx={{
+                                    width: isSmallScreen ? 130 : 160,
+                                    padding: "10px",
+
+                                    boxSizing: "border-box",
+                                    textAlign: "center",
+                                }}
+                            >
+                                <Box>
+                                    <img
+                                        loading="lazy"
+                                        src={director.image}
+                                        alt={director.name}
+                                        height={180}
+                                        style={{
+                                            width: '100%',
+                                            objectFit: "cover",
+                                        }}
+                                    />
+                                    <Typography variant="body1" component="div" sx={{ marginTop: 1 }}>
+                                        {director.name}
+                                    </Typography>
+                                    <Typography variant="body2" color="text.secondary">
+                                        {director.designation}
+                                    </Typography>
+                                    <Typography variant="body2" color="text.secondary">
+                                        {director.heading}
+                                    </Typography>
                                 </Box>
                             </Grid>
                         ))}
@@ -234,20 +369,135 @@ const BoardofExecutives = () => {
                 <Box sx={{ marginTop: "30px" }}>
                     <Box sx={{ mb: 3 }}>
                         <Typography variant="h4" fontWeight="bold" sx={{ position: 'relative', display: 'inline-block' }}>
-                            Digital Marketing
+                            Designing Team
+                            <Box sx={{ height: '4px', width: '40%', bgcolor: '#f59e0b', position: 'absolute', bottom: -8, left: 0, }} />
+                        </Typography>
+                    </Box>
+
+                    <Grid container spacing={isSmallScreen ? 3 : 4} justifyContent="start">
+                        {DesignTeam.map((director, index) => (
+                            <Grid
+                                item
+                                key={index}
+                                sx={{
+                                    width: isSmallScreen ? 130 : 160,
+                                    padding: "10px",
+
+                                    boxSizing: "border-box",
+                                    textAlign: "center",
+                                }}
+                            >
+                                <Box>
+                                    <img
+                                        loading="lazy"
+                                        src={director.image}
+                                        alt={director.name}
+                                        height={180}
+                                        style={{  width: '100%', objectFit: "cover",  }}
+                                    />
+                                    <Typography variant="body1" component="div" sx={{ marginTop: 1 }}>
+                                        {director.name}
+                                    </Typography>
+                                    <Typography variant="body2" color="text.secondary">
+                                        {director.designation}
+                                    </Typography>
+                                    <Typography variant="body2" color="text.secondary">
+                                        {director.heading}
+                                    </Typography>
+                                </Box>
+                            </Grid>
+                        ))}
+                    </Grid>
+                </Box>
+                <Box sx={{ marginTop: "30px" }}>
+                    <Box sx={{ mb: 3 }}>
+                        <Typography variant="h4" fontWeight="bold" sx={{ position: 'relative', display: 'inline-block' }}>
+                            Software Testing Team
+                            <Box sx={{ height: '4px', width: '40%', bgcolor: '#f59e0b', position: 'absolute', bottom: -8, left: 0, }} />
+                        </Typography>
+                    </Box>
+
+                    <Grid container spacing={isSmallScreen ? 3 : 4} justifyContent="start">
+                        {softwareTest.map((director, index) => (
+                            <Grid
+                                item
+                                key={index}
+                                sx={{
+                                    width: isSmallScreen ? 130 : 160,
+                                    padding: "10px",
+
+                                    boxSizing: "border-box",
+                                    textAlign: "center",
+                                }}
+                            >
+                                <Box>
+                                    <img
+                                        loading="lazy"
+                                        src={director.image}
+                                        alt={director.name}
+                                        height={180}
+                                        style={{
+                                            width: '100%',
+                                            objectFit: "cover", // maintain aspect ratio and crop if needed
+
+                                        }}
+                                    />
+                                    <Typography variant="body1" component="div" sx={{ marginTop: 1 }}>
+                                        {director.name}
+                                    </Typography>
+                                    <Typography variant="body2" color="text.secondary">
+                                        {director.designation}
+                                    </Typography>
+                                    <Typography variant="body2" color="text.secondary">
+                                        {director.heading}
+                                    </Typography>
+                                </Box>
+                            </Grid>
+                        ))}
+                    </Grid>
+                </Box>
+                <Box sx={{ marginTop: "30px" }}>
+                    <Box sx={{ mb: 3 }}>
+                        <Typography variant="h4" fontWeight="bold" sx={{ position: 'relative', display: 'inline-block' }}>
+                            Digital Marketing Team
                             <Box sx={{ height: '4px', width: '40%', bgcolor: '#f59e0b', position: 'absolute', bottom: -8, left: 0 }} />
                         </Typography>
                     </Box>
 
-                    <Grid container spacing={4}>
+                    <Grid container spacing={isSmallScreen ? 3 : 4} justifyContent="start">
                         {digitalmarketing.map((director, index) => (
-                            <Grid item xs={12} sm={4} key={index} sx={{ padding: "10px", borderRadius: "10px" }}>
+                            <Grid
+                                item
+                                key={index}
+                                sx={{
+                                    width: isSmallScreen ? 130 : 160,
+                                    padding: "10px",
+
+                                    boxSizing: "border-box",
+                                    textAlign: "center",
+                                }}
+                            >
                                 <Box>
-                                    <img loading="lazy" height="140" src={director.image} alt={director.name} />
-                                    <Box sx={{ textAlign: "center" }}>
-                                        <Typography variant="h6" component="div">  {director.name} </Typography>
-                                        <Typography variant="body2" color="text.secondary"> {director.designation}</Typography>
-                                    </Box>
+                                    <img
+                                        loading="lazy"
+                                        src={director.image}
+                                        alt={director.name}
+                                        height={180}
+                                        style={{
+                                            width: '100%',
+                                            objectFit: "cover", // maintain aspect ratio and crop if needed
+
+                                        }}
+                                    />
+                                    <Typography variant="body1" component="div" sx={{ marginTop: 1 }}>
+                                        {director.name}
+                                    </Typography>
+                                    <Typography variant="body2" color="text.secondary">
+                                        {director.designation}
+                                    </Typography>
+                                    <Typography variant="body2" color="text.secondary">
+                                        {director.heading}
+                                    </Typography>
                                 </Box>
                             </Grid>
                         ))}
@@ -262,10 +512,10 @@ const BoardofExecutives = () => {
                         </Typography>
                     </Box>
 
-                    <Grid container spacing={6}>
+                    {/* <Grid container spacing={isSmallScreen ? 3 : 4}>
                         {OperationalTeam.map((director, index) => (
-                            <Grid item xs={12} sm={4} key={index} sx={{ padding: "10px", borderRadius: "10px" }}>
-                                <Box>
+                            <Grid item xs={12} sm={4}  key={index} sx={{ padding: "10px", width: "30%" }}>
+                                <Box sx={{ width: "100%" }}>
                                     <img loading="lazy" height="140" src={director.image} alt={director.name} />
                                     <Box sx={{ textAlign: "center" }}>
                                         <Typography variant="body1" component="div">  {director.name}  </Typography>
@@ -275,7 +525,47 @@ const BoardofExecutives = () => {
                                 </Box>
                             </Grid>
                         ))}
+                    </Grid> */}
+
+                    <Grid container spacing={isSmallScreen ? 3 : 4} justifyContent="start">
+                        {OperationalTeam.map((director, index) => (
+                            <Grid
+                                item
+                                key={index}
+                                sx={{
+                                    width: isSmallScreen ? 165 : 160,
+                                    padding: "10px",
+
+                                    boxSizing: "border-box",
+                                    textAlign: "center",
+                                }}
+                            >
+                                <Box>
+                                    <img
+                                        loading="lazy"
+                                        src={director.image}
+                                        alt={director.name}
+                                        height={180}
+                                        style={{
+                                            width: isSmallScreen ? '100%' : '100%',
+                                            objectFit: "cover", // maintain aspect ratio and crop if needed
+
+                                        }}
+                                    />
+                                    <Typography variant="body1" component="div" sx={{ marginTop: 1 }}>
+                                        {director.name}
+                                    </Typography>
+                                    <Typography variant="body2" color="text.secondary">
+                                        {director.designation}
+                                    </Typography>
+                                    <Typography variant="body2" color="text.secondary">
+                                        {director.heading}
+                                    </Typography>
+                                </Box>
+                            </Grid>
+                        ))}
                     </Grid>
+
                 </Box>
                 <Box sx={{ marginTop: "30px" }}>
                     <Box sx={{ mb: 3 }}>
@@ -284,17 +574,71 @@ const BoardofExecutives = () => {
                             <Box sx={{ height: '4px', width: '40%', bgcolor: '#f59e0b', position: 'absolute', bottom: -8, left: 0, }} />
                         </Typography>
                     </Box>
-
-                    <Grid container spacing={4} mb={2}>
+                    <Grid container spacing={isSmallScreen ? 3 : 4} justifyContent="start">
                         {BusinessPromoters.map((director, index) => (
-                            <Grid item xs={12} sm={4} key={index} sx={{ padding: "10px", borderRadius: "10px" }}>
+                            <Grid
+                                item
+                                key={index}
+                                sx={{
+                                    width: isSmallScreen ? 130 : 160,
+                                    padding: "10px",
+
+                                    boxSizing: "border-box",
+                                    textAlign: "center",
+                                }}
+                            >
                                 <Box>
-                                    <img loading="lazy" height="140" src={director.image} alt={director.name} />
-                                    <Box sx={{ textAlign: "center" }}>
-                                        <Typography variant="h6" component="div">{director.name} </Typography>
-                                        <Typography variant="body2" color="text.secondary"> {director.designation}</Typography>
-                                        <Typography variant="body2" color="text.secondary">  {director.heading} </Typography>
-                                    </Box>
+                                    <img
+                                        loading="lazy"
+                                        src={director.image}
+                                        alt={director.name}
+                                        height={180}
+                                        style={{
+                                            width: '100%',
+                                            objectFit: "cover", // maintain aspect ratio and crop if needed
+
+                                        }}
+                                    />
+                                    <Typography variant="body1" component="div" sx={{ marginTop: 1 }}>
+                                        {director.name}
+                                    </Typography>
+                                    <Typography variant="body2" color="text.secondary">
+                                        {director.designation}
+                                    </Typography>
+                                    <Typography variant="body2" color="text.secondary">
+                                        {director.heading}
+                                    </Typography>
+                                </Box>
+                            </Grid>
+                        ))}
+                    </Grid>
+                </Box>
+                <Box sx={{ marginTop: "30px" }}>
+                    <Box sx={{ mb: 3 }}>
+                        <Typography variant="h4" fontWeight="bold" sx={{ position: 'relative', display: 'inline-block' }}>
+                            Human Resources Team
+                            <Box sx={{ height: '4px', width: '40%', bgcolor: '#f59e0b', position: 'absolute', bottom: -8, left: 0, }} />
+                        </Typography>
+                    </Box>
+
+                    <Grid container spacing={isSmallScreen ? 3 : 4} justifyContent="start">
+                        {HumanresourcesTeam.map((director, index) => (
+                            <Grid item key={index}
+                                sx={{ width: isSmallScreen ? 130 : 160, padding: "10px", boxSizing: "border-box", textAlign: "center", }} >
+                                <Box>
+                                    <img loading="lazy" src={director.image}
+                                        alt={director.name} height={180}
+                                        style={{ width: '100%', objectFit: "cover", }}
+                                    />
+                                    <Typography variant="body1" component="div" sx={{ marginTop: 1 }}>
+                                        {director.name}
+                                    </Typography>
+                                    <Typography variant="body2" color="text.secondary">
+                                        {director.designation}
+                                    </Typography>
+                                    <Typography variant="body2" color="text.secondary">
+                                        {director.heading}
+                                    </Typography>
                                 </Box>
                             </Grid>
                         ))}
