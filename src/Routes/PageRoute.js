@@ -5,7 +5,9 @@ import React, { lazy, Suspense } from 'react';
 import { Box, CircularProgress } from '@mui/material';
 import { Routes, Route } from 'react-router-dom';
 
+
 const Home = lazy(() => import('../Pages/Home/Home'));
+const Blog = lazy(() => import('../Pages/Blogs/Blog'));
 const Service = lazy(() => import('../Pages/Services/Service'));
 const AboutUs = lazy(() => import('../Pages/AboutUs/AboutUs'));
 const BoardofExecutives = lazy(() => import('../Pages/BoardofExecutives/BoardofExecutives'));
@@ -43,6 +45,7 @@ const PageRoute = () => {
                     <Route path="/staff-augmentation" element={<Service />} />
                     <Route path="/it-staff-augmentation-services" element={<Service />} />
                     <Route path="/about-us" element={<AboutUs />} />
+                    <Route path='/blog' element={<Blog/>}/>
                     <Route path="/board-of-executives" element={<BoardofExecutives />} />
                     <Route path="/domain-expertise" element={<DomainExpertise />} />
                     <Route path="/our-events" element={<Events />} />

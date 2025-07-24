@@ -53,7 +53,7 @@ const Navbar = () => {
         { label: 'SERVICES', subItems: ['ML & AI Services'] },
         { label: 'CLIENTS', link: '/our-clients' },
         { label: 'PORTFOLIO', link: '/portfolio' },
-        // { label: 'BLOG', link: '/blog' },
+        { label: 'BLOG', link: '/blog' },
         { label: 'CONTACT US', link: '/contact-us' },
     ];
 
@@ -251,9 +251,9 @@ const Navbar = () => {
                                             setSelectedMenu('');
                                         }, 200);
                                     }}
-                                    sx={{  position: 'absolute', top: '30px', left: '-76%', mt: 1, p: 2,
+                                    sx={{  position: 'absolute', top: '30px', left: '-59%', mt: 1, p: 2,
                                         // zIndex: 999, // maxWidth: '90%', 
-                                        width: '175%', display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)',
+                                        width: '160%', display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)',
                                         gap: 3, overflow: 'auto', maxHeight: '80vh',
                                     }}
                                 >
