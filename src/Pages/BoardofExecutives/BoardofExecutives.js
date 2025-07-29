@@ -248,8 +248,8 @@ const BoardofExecutives = () => {
             </Box>
 
             <Helmet>
-                <title>Board Of Executives</title>
-                <meta name="description" content="Our Board of Executives comprises a group of seasoned leaders with diverse expertise, guiding the strategic direction and vision of the company." />
+                <title>Abilio's Executive Leadership Team | Abilio</title>
+                <meta name="description" content="Meet Abilio's executive leadership team driving innovation, excellence, and growth through expert web app development and digital marketing in Hyderabad." />
 
                 {/* Google Tag Manager */}
                 <script>{`
@@ -276,8 +276,8 @@ const BoardofExecutives = () => {
             <Container>
                 <Box sx={{ marginTop: "30px" }}>
                     <Box sx={{ mb: 3 }}>
-                        <Typography variant="h4" fontWeight="bold" sx={{ position: 'relative', display: 'inline-block' }}> Our CEO
-                            <Box sx={{ height: '4px', width: '40%', bgcolor: '#f59e0b', position: 'absolute', bottom: -8, left: 0, }} />
+                        <Typography variant="h4" fontWeight="bold" sx={{ position: 'relative', display: 'inline-block' }} component="h1"> Abilio's Executive Leadership Team
+                            <Box sx={{ height: '4px', width: '20%', bgcolor: '#f59e0b', position: 'absolute', bottom: -8, left: 0, }} />
                         </Typography>
                     </Box>
                     <Grid container spacing={isSmallScreen ? 3 : 4} justifyContent="start">

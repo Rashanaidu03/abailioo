@@ -7,8 +7,8 @@ const seo = [
   // },
   {
     slugName: "/app-development-company-in-hyderabad",
-    title: "Top iOS & Android App Development Company in Hyderabad | Abilio",
-    description: "Abilio is the leading app development company in Hyderabad, specializing in custom, scalable mobile app development for iOS and Android platforms.",
+    title: "Best Mobile App Development Services in Hyderabad | Abilio",
+    description: "Abilio offers end-to-end mobile app development Services in Hyderabad, turning your ideas into powerful, user-centric apps with scalable code and fast delivery.",
     productSchema: {
       "@context": "https://schema.org",
       "@type": "Product",
@@ -144,8 +144,8 @@ const seo = [
   // },
   {
     "slugName": "/website-development-company-in-hyderabad",
-    "title": "Top Website Development Company in Hyderabad | Abilio",
-    "description": "Abilio is a top website development company in Hyderabad offering dynamic, SEO-friendly, and cost-effective websites tailored to your business needs.",
+    "title": "Best Website Development Company in Hyderabad | Abilio",
+    "description": "Abilio is the best website development company in Hyderabad, delivering fast, responsive, and SEO-friendly websites tailored to your business goals.",
     "organizationSchema": {
       "@context": "https://schema.org",
       "@type": "Organization",
@@ -267,8 +267,8 @@ const seo = [
   // },
   {
     "slugName": "/digital-marketing-agency-in-hyderabad",
-    "title": "Digital Marketing Agency in Hyderabad | Abilio - SEO, PPC & Social Media Experts",
-    "description": "Abilio is a top digital marketing agency in Hyderabad, India, offering expert SEO, SMM, Google Ads (PPC), content marketing, and more. We help businesses grow online, boost visibility, generate leads, and maximize ROI. Contact us today!",
+    "title": "Top Digital Marketing Agency in Hyderabad | Abilio",
+    "description": "Abilio delivers full-service digital marketing in Hyderabad—SEO, PPC, and social media that drive growth, brand visibility, and measurable results.",
     "productSchema": {
       "@context": "https://schema.org",
       "@type": "Product",
@@ -392,23 +392,23 @@ const seo = [
 
   {
     "slugName": "/ui-ux-design-company-in-hyderabad",
-    "title": "UI UX design company in hyderabad | Abilio",
-    "description": "Abilio is a leading UI/UX design company in Hyderabad, offering creative and functional design solutions for website and mobile apps.",
+    "title": "Top UI/UX Design Company in Hyderabad | Abilio",
+    "description": "Abilio is a top UI/UX design company in Hyderabad, creating intuitive, user-focused web and app interfaces that enhance engagement, usability and conversions.",
   },
   {
     "slugName": "/staff-augmentation",
-    "title": "Top Workforce Enhancement & IT Staff Augmentation Services | Abilio",
-    "description": " Abilio IT Solutions,we offer tailored IT staff augmentation and SAP consulting services, providing top-tier talent for your organization's growth, efficiency, and success. ",
+    "title": "Flexible IT Team Augmentation Solutions | Abilio",
+    "description": "Abilio offers flexible IT team augmentation solutions, helping businesses quickly scale tech teams with skilled professionals for any project size or scope.",
   },
   {
     "slugName": "/ai-ml-development-services",
-    "title": "AI/ML Development Services in Hyderabad",
-    "description": " Unlock the power of innovation with Abilio’s AI ML Development Services — delivering customized, scalable AI and machine learning solutions to transform your business.",
+    "title": "Best AI/ML Development Services in Hyderabad | Abilio",
+    "description": "Abilio offers the best AI/ML app development services, delivering intelligent, data-driven solutions that enhance business efficiency and drive innovation.",
   },
   {
     "slugName": "/Sap-consulting-company",
-    "title": "Sap Consulting Company in Hyderabad",
-    "description": "In a world where every detail counts, and efficiency is the new currency, aligning with an industry leading SAP consulting company is a strategic imperative.",
+    "title": "SAP Consulting & Implementation Experts | Abilio",
+    "description": "Abilio offers expert SAP consulting and implementation services, helping businesses streamline operations, boost efficiency, and achieve digital growth.",
   },
 ]
 

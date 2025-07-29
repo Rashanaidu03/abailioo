@@ -1,241 +1,194 @@
-import React from 'react'
-import { Box, Typography, List, ListItem, ListItemText, Container } from '@mui/material'
-import NavbarInfo from '../../Components/NavbarInfo'
-import Navbar from '../../Components/Navbar'
-import Footer from '../../Components/Footer'
-import useResponsive from '../../Hooks/useResponsive'
+import React, { useState } from 'react';
+import { Box, Typography, Chip, Container, Grid, Card, CardMedia, CardContent, Stack, Link } from '@mui/material';
+import { Helmet } from 'react-helmet';
+import NavbarInfo from '../../Components/NavbarInfo';
+import Navbar from '../../Components/Navbar';
+import Footer from '../../Components/Footer';
+import useResponsive from '../../Hooks/useResponsive';
+import Blogsdata from '../../Json/Blogsdata';
+import Header from '../../Common/Header';
+import abilioheader from '../../Assets/Images/abilioheader.png';
+import { useNavigate } from 'react-router-dom';
+// MUI Icons
+import ComputerIcon from '@mui/icons-material/Computer';
+import BusinessCenterIcon from '@mui/icons-material/BusinessCenter';
+import NewspaperIcon from '@mui/icons-material/Newspaper';
+import LocalHospitalIcon from '@mui/icons-material/LocalHospital';
+import SportsSoccerIcon from '@mui/icons-material/SportsSoccer';
+import TravelExploreIcon from '@mui/icons-material/TravelExplore';
+import HomeWorkIcon from '@mui/icons-material/HomeWork';
+import WhatshotIcon from '@mui/icons-material/Whatshot';
+import StorefrontIcon from '@mui/icons-material/Storefront';
+import blogheaderimg from '../../Assets/Images/blogheaderimg.webp';
+import BlogHeader from '../../Common/BlogHeader';
+
+const trendingTopics = [
+    { label: 'Technology', color: 'primary', icon: <ComputerIcon fontSize="small" /> },
+    { label: 'Business', color: 'default', icon: <BusinessCenterIcon fontSize="small" /> },
+    { label: 'News', color: 'secondary', icon: <NewspaperIcon fontSize="small" /> },
+    { label: 'Health Care', color: 'success', icon: <LocalHospitalIcon fontSize="small" /> },
+    { label: 'Sports', color: 'info', icon: <SportsSoccerIcon fontSize="small" /> },
+    { label: 'Travel', color: 'warning', icon: <TravelExploreIcon fontSize="small" /> },
+    { label: 'Real-estate', color: 'default', icon: <HomeWorkIcon fontSize="small" /> },
+    { label: 'Trending', color: 'error', icon: <WhatshotIcon fontSize="small" /> },
+    { label: 'SME', color: 'primary', icon: <StorefrontIcon fontSize="small" /> },
+];
 
 const Blog = () => {
     const { isSmallScreen } = useResponsive();
+    const navigate = useNavigate();
+    const [selectedTopic, setSelectedTopic] = useState('All');
+
+    const filteredBlogs = selectedTopic === 'All' ? Blogsdata : Blogsdata.filter(blog => blog.category === selectedTopic);
+
+    const blogHeaderData = {
+        name: 'Blogs',
+        description: 'Digital Creation made easy',
+        backgroundColor: '90deg, rgba(43, 88, 214, 0.9) 0%, rgba(0, 16,20, 0.9) 100%',
+        InnerbgImg: abilioheader,
+        innerlaptopimg: blogheaderimg,
+    };
+
     return (
         <>
-            <Box
-                sx={{
-                    position: "sticky",
-                    top: 0, zIndex: 9999,
-                    backgroundColor: "#FFFFFF",
-                }}
-            >
+            <Helmet>
+                <title>Blog | Abilio IT Solutions | Latest Tech Insights & Trends</title>
+                <meta name="description" content="Stay updated with the latest technology trends, insights, and industry news from Abilio IT Solutions. Expert analysis on web development, digital marketing, and IT solutions." />
+            </Helmet>
+            <Box sx={{ position: 'sticky', top: 0, zIndex: 9999, backgroundColor: '#FFFFFF', }}  >
                 <NavbarInfo />
                 <Navbar />
             </Box>
-            <Container>
-                <Box sx={{ margin: "30px" }}>
-                    <Typography variant="h4" 
-                    // sx={{ fontWeight: 'bold', mb: 1, textAlign: '', fontSize: isSmallScreen ? '29px' : '40px' }}
-                    >
-                        Why Abilio is the Right Tech Partner for Growing Startups
-                    </Typography>
-
-                    <Typography paragraph>
-                        In today’s fast-moving digital economy, startups can no longer afford to treat technology as an afterthought.
-                        From building MVPs to driving user acquisition, the right tech partner can make or break a startup’s growth
-                        trajectory. That’s where <a href='https://abilioit.com/'  target="_blank">Abilio IT Solutions</a> comes in—a trusted technology partner helping startups scale smarter,
-                        faster, and more efficiently.
-                    </Typography>
-
-                    <Typography paragraph>
-                        Whether you're launching a product, enhancing user experience, or running digital marketing campaigns, Abilio
-                        offers end-to-end support tailored to the unique challenges of startups.
-                    </Typography>
-
-                    <Typography variant="h5" component="h2" gutterBottom>
-                        1. Startup-Centric Mindset: We Think Like Founders
-                    </Typography>
-
-                    <Typography paragraph>
-                        At Abilio, we understand the startup journey—limited budgets, tight timelines, and high stakes. That’s why our
-                        approach is deeply rooted in startup realities <a href='https://abilioit.com/portfolio'  target="_blank"> mvp</a>
-                    </Typography>
-
-                    <List>
-                        <ListItem>
-                            <ListItemText primary="MVP-first development for fast market validation" />
-                        </ListItem>
-                        <ListItem>
-                            <ListItemText primary="Agile & lean execution to iterate rapidly" />
-                        </ListItem>
-                        <ListItem>
-                            <ListItemText primary="Scalable tech architecture that grows with you" />
-                        </ListItem>
-                    </List>
-
-                    <Typography variant="h5" component="h2" gutterBottom>
-                        2. Full-Stack Development Under One Roof
-                    </Typography>
-
-                    <Typography paragraph>
-                        Our in-house team delivers powerful digital products with seamless front-end and robust back-end capabilities.
-                        From ideation to deployment:
-                    </Typography>
-
-                    <List>
-                        <ListItem>
-                            <ListItemText
-                                primary="Custom Web Development"
-                                secondary={
-                                    <>
-                                        We build fast, SEO-friendly websites and scalable{' '}
-                                        <a
-                                            href="https://abilioit.com/website-development-company-in-hyderabad"
-                                            target="_blank"
-                                            rel="noopener noreferrer"
-                                        >
-                                            Web App development
-                                        </a>{' '}
-                                        that are mobile-optimized and designed for high performance and conversion.
-                                    </>
-                                }
-                            />
-                        </ListItem>
-
-                        <ListItem>
-                            <ListItemText
-                                primary="Mobile App Development"
-                                secondary={<>
-                                    We specialize in native, hybrid, and cross-platform {' '}
-                                    <a
-                                        href="https://abilioit.com/app-development-company-in-hyderabad"
-                                        target="_blank"
-                                        rel="noopener noreferrer"
-                                    >
-                                        Mobile App Development
-                                    </a>{' '}  with high-performance architecture and exceptional UI/UX.
-
-                                </>}
-                            />
-                        </ListItem>
-                        <ListItem>
-                            <ListItemText
-                                primary="API & System Integrations"
-                                secondary="We enable seamless data flow between platforms, tools, and CRMs—empowering automation and scale."
-                            />
-                        </ListItem>
-                    </List>
-
-                    <Typography variant="h5" component="h2" gutterBottom>
-                        3. Digital Marketing that Fuels Growth
-                    </Typography>
-
-                    <Typography paragraph>
-                        What’s a great product without the right audience? We bring a complete <a href='https://abilioit.com/digital-marketing-agency-in-hyderabad'  target="_blank">
-                            Digital Marketing </a>  growth engine for
-                        startups:
-                    </Typography>
-
-                    <List>
-                        <ListItem>
-                            <ListItemText primary="SEO that increases organic visibility and traffic" />
-                        </ListItem>
-                        <ListItem>
-                            <ListItemText primary="Google & Meta Ads tailored to generate qualified leads" />
-                        </ListItem>
-                        <ListItem>
-                            <ListItemText primary="Social Media Marketing for building brand recall" />
-                        </ListItem>
-                        <ListItem>
-                            <ListItemText primary="Email Marketing & Automation to nurture users" />
-                        </ListItem>
-                    </List>
-
-                    <Typography variant="h5" component="h2" gutterBottom>
-                        4. Continuous Support, Even After Launch
-                    </Typography>
-
-                    <Typography paragraph>
-                        We offer full support and maintenance after deployment to keep your app running smoothly and efficiently.
-                    </Typography>
-
-                    <List>
-                        <ListItem>
-                            <ListItemText primary="24/7 Monitoring" />
-                        </ListItem>
-                        <ListItem>
-                            <ListItemText primary="Regular Bug Fixes & Enhancements" />
-                        </ListItem>
-                        <ListItem>
-                            <ListItemText primary="Ongoing Security Patches" />
-                        </ListItem>
-                        <ListItem>
-                            <ListItemText primary="Dedicated Support Teams" />
-                        </ListItem>
-                    </List>
-
-                    <Typography variant="h5" component="h2" gutterBottom>
-                        5. Analytics and Insights to Drive Smart Decisions
-                    </Typography>
-
-                    <Typography paragraph>
-                        We equip startups with actionable data dashboards that drive conversion and retention:
-                    </Typography>
-
-                    <List>
-                        <ListItem>
-                            <ListItemText primary="User Behavior & Funnel Tracking" />
-                        </ListItem>
-                        <ListItem>
-                            <ListItemText primary="A/B Testing Tools" />
-                        </ListItem>
-                        <ListItem>
-                            <ListItemText primary="Custom Dashboards (e.g., Google Analytics, Mixpanel, Meta Pixel)" />
-                        </ListItem>
-                    </List>
-
-                    <Typography variant="h5" component="h2" gutterBottom>
-                        6. Proven Startup Success Stories
-                    </Typography>
-
-                    <Typography paragraph>
-                        We’ve helped startups across SaaS, E-Commerce, Fintech, and HealthTech bring ideas to life, achieve product-market
-                        fit, and scale sustainably. Our <a href='https://startup.google.com/'  target="_blank">startup</a> includes:
-                    </Typography>
-
-                    <List>
-                        <ListItem>
-                            <ListItemText primary="A health-tech startup that launched in 3 months and raised Seed funding" />
-                        </ListItem>
-                        <ListItem>
-                            <ListItemText primary="An e-commerce brand that 5x’d their ROAS with our growth strategy" />
-                        </ListItem>
-                        <ListItem>
-                            <ListItemText primary="A fintech firm that integrated 4 APIs and went live in 45 days" />
-                        </ListItem>
-                    </List>
-
-                    <Typography variant="h5" component="h2" gutterBottom>
-                        7. We're a Partner, Not Just a Vendor
-                    </Typography>
-
-                    <Typography paragraph>
-                        With Abilio, you don’t just get developers—you gain strategic tech partners who:
-                    </Typography>
-
-                    <List>
-                        <ListItem>
-                            <ListItemText primary="Align with your product vision" />
-                        </ListItem>
-                        <ListItem>
-                            <ListItemText primary="Work at your pace" />
-                        </ListItem>
-                        <ListItem>
-                            <ListItemText primary="Share your growth goals" />
-                        </ListItem>
-                    </List>
-
-                    <Typography variant="h5" component="h2" gutterBottom>
-                        Final Thoughts
-                    </Typography>
-
-                    <Typography paragraph>
-                        Choosing the right tech partner is a crucial decision for any startup. At Abilio IT Solutions, we bring speed,
-                        innovation, reliability, and commitment. From idea to IPO, we’re your co-creators—not just coders.
-                    </Typography>
+            <Box sx={{ py: 5, position: 'relative' }}>
+                <Header
+                    backgroundColor='linear-gradient(90deg, rgba(43, 88, 214, 0.9) 0%, rgba(0, 16,20, 0.9) 100%)'
+                    backgroundImage={abilioheader}
+                    title="Blogs" description="Digital Creation made easy"
+                />
+                {/* <Box
+                    sx={{
+                        position: 'absolute', top: '50%',
+                        right: { xs: 16, md: 48 },
+                        transform: 'translateY(-50%)',
+                        zIndex: 2,
+                        display: { xs: 'none', sm: 'block' },
+                    }}
+                >
+                    <img
+                        src={blogheaderimg} alt="Blog Header Illustration"
+                        style={{ width: 260, height: 240, borderRadius: 12, boxShadow: '0 4px 24px rgba(0,0,0,0.08)', objectFit: 'cover' }}
+                    />
+                </Box> */}
+            </Box>
+            <Container maxWidth="lg" sx={{ mt: 4, mb: 6 }}>
+                <Typography variant="h4" sx={{ fontWeight: 700, mb: 2 }}>
+                    Explore Trending Topics in Tech
+                </Typography>
+                <Box
+                    sx={{
+                        display: 'flex', flexWrap: 'wrap', gap: 2, mb: 4,
+                        justifyContent: { xs: 'center', sm: 'flex-start' },
+                    }}
+                >
+                    <Box
+                        key="All"
+                        onClick={() => setSelectedTopic('All')}
+                        sx={{
+                            display: 'inline-block',
+                            px: 2.5,
+                            py: 1, mb: 1,
+                            fontWeight: selectedTopic === 'All' ? 700 : 500,
+                            fontSize: 15,
+                            borderRadius: 3,
+                            border: '1.5px solid #e0e0e0',
+                            background: selectedTopic === 'All' ? '#e3f2fd' : '#fff',
+                            color: '#222',
+                            boxShadow: selectedTopic === 'All' ? '0 2px 8px 0 rgba(43,88,214,0.08)' : 'none',
+                            cursor: 'pointer', transition: 'background 0.2s', mr: 1,
+                        }}
+                    >All</Box>
+                    {trendingTopics.map((topic, idx) => (
+                        <Box
+                            key={topic.label}
+                            onClick={() => setSelectedTopic(topic.label)}
+                            sx={{
+                                display: 'inline-block',
+                                px: 2.5,
+                                py: 1, mb: 1,
+                                fontWeight: selectedTopic === topic.label ? 700 : 500,
+                                fontSize: 15,
+                                borderRadius: 3,
+                                border: '1.5px solid #e0e0e0',
+                                background: selectedTopic === topic.label ? '#e3f2fd' : '#fff',
+                                color: '#222',
+                                boxShadow: selectedTopic === topic.label ? '0 2px 8px 0 rgba(43,88,214,0.08)' : 'none',
+                                cursor: 'pointer', transition: 'background 0.2s', mr: 1,
+                            }}  > {topic.label}
+                        </Box>
+                    ))}
                 </Box>
+                <Grid container spacing={3}>
+                    {filteredBlogs.map((blog) => (
+                        <Grid size={{ xs: 12, sm: 6, md: 4 }} key={blog.id}>
+                            <Box
+                                onClick={() => navigate(`/blogs/${blog.slug}`)}
+                                sx={{
+                                    borderRadius: 3,
+                                    //   border: '1.5px solid #e0e0e0',
+                                    p: 2,
+                                    mb: 2,
+                                    bgcolor: '#fff',
+                                    cursor: 'pointer',
+                                    transition: 'box-shadow 0.2s',
+                                    '&:hover': { boxShadow: '0 4px 24px 0 rgba(43,88,214,0.12)' },
+                                    display: 'flex',
+                                    flexDirection: 'column',
+                                    height: '100%',
+                                }}
+                            >
+                                <Box sx={{ position: 'relative', mb: 2 }}>
+                                    <img
+                                        src={blog.image}
+                                        alt={blog.title}
+                                        style={{ width: '100%', height: 170, objectFit: 'cover', borderRadius: 12 }}
+                                    />
+                                    <Box sx={{ position: 'absolute', top: 10, left: 10, display: 'flex', gap: 1 }}>
+                                        {blog.tags.map((tag, i) => (
+                                            <Box
+                                                key={tag}
+                                                sx={{
+                                                    fontWeight: 700,
+                                                    bgcolor: '#fff',
+                                                    color: '#1976d2',
+                                                    border: '1.5px solid #1976d2',
+                                                    borderRadius: 1.5,
+                                                    px: 1,
+                                                    fontSize: 13,
+                                                    mr: 1,
+                                                }}
+                                            >
+                                                {tag}
+                                            </Box>
+                                        ))}
+                                    </Box>
+                                </Box>
+                                <Typography variant="caption" color="text.secondary" sx={{ fontWeight: 500, mb: 0.5 }}>
+                                    {blog.date}
+                                </Typography>
+                                <Typography variant="h6" sx={{ fontWeight: 600, mb: 1, mt: 0.5 }}>
+                                    {blog.title}
+                                </Typography>
+                                <Typography variant="body2" color="text.secondary" sx={{ fontSize: 15, mb: 0.5 }}>
+                                    {blog.excerpt} <span style={{ fontWeight: 600, color: '#1976d2', cursor: 'pointer' }}>Read More</span>
+                                </Typography>
+                            </Box>
+                        </Grid>
+                    ))}
+                </Grid>
             </Container>
             <Footer />
-
         </>
-    )
-}
+    );
+};
 
-export default Blog
+export default Blog;

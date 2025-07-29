@@ -163,12 +163,11 @@ const Home = () => {
     <>
       <Helmet>
         <title>
-          Expert in IT Services – From Web & App Development to Digital
-          Marketing | Abilio
+          Web App Development & Digital Marketing Service in Hyderabad
         </title>
         <meta
           name="description"
-          content="Abilio IT Solutions empowers businesses with expert IT services, web development, mobile app development, digital marketing, AI & ML solutions. Drive growth with Abilio today"
+          content="Abilio offers top-notch web app development and digital marketing services in Hyderabad to boost your online presence and drive business growth."
         />
         <link rel="canonical" href="https://abilioit.com/" />
         <script type="application/ld+json" defer>{JSON.stringify(orgSchema)}</script>

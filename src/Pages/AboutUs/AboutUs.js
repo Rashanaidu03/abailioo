@@ -120,8 +120,8 @@ const AboutUs = () => {
             </Box>
 
             <Helmet>
-                <title>What is the Vision Behind Abilio | About Us</title>
-                <meta name="description" content="Abilio vision is to create smart,user-friendly solutions that everyday challenges.We believe in innovation with purpose at the centre of everything we build" />
+                <title>The Vision That Drives Abilio | About Us</title>
+                <meta name="description" content="Discover the vision that drives Abilio empowering businesses through innovative web app development and digital marketing solutions in Hyderabad." />
 
                 {/* Google Tag Manager */}
                 <script>{`

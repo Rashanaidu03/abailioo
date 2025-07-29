@@ -52,7 +52,7 @@ const logos = [
     { name: 'Intelliswift', file: logo5 },
     { name: 'Procorp Systems', file: logo6 },
     { name: 'Stellargs', file: logo22 },
-    { name: 'Sevaki', file: logo7 },
+    // { name: 'Sevaki', file: logo7 },
     { name: 'Techniverse Software', file: logo8 },
     { name: 'CVR News', file: logo9 },
     { name: 'LTIMindtree', file: logo10 },
@@ -90,9 +90,7 @@ const OurClients = () => {
 
             <Helmet>
                 <title>Our Valued Clients | Abilio IT Solutions | Empowering Leading Businesses</title>
-                <meta name="description" content=" 
- 	
-At Abilio IT Solutions,our clients range from startups and small businesses to large enterprises across various industries.Join our list of satisfied clients today" />
+                <meta name="description" content="At Abilio IT Solutions, our clients range from startups and small businesses to large enterprises across various industries. Join our list of satisfied clients today" />
 
                 {/* Google Tag Manager */}
                 <script>{`
@@ -115,9 +113,7 @@ At Abilio IT Solutions,our clients range from startups and small businesses to l
             <Box>
                 <Header
                     backgroundColor='linear-gradient(90deg, rgba(43, 88, 214, 0.9) 0%, rgba(0, 16,20, 0.9) 100%)'
-
-                    backgroundImage={clientbg}
-                    title="Our Clients"
+                    backgroundImage={clientbg}  title="Our Clients"
                     description="Discover the diverse range of companies and organizations that trust us to deliver exceptional 
                     solutions tailored to their needs."
                 />

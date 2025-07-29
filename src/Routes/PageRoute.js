@@ -8,6 +8,7 @@ import { Routes, Route } from 'react-router-dom';
 
 const Home = lazy(() => import('../Pages/Home/Home'));
 const Blog = lazy(() => import('../Pages/Blogs/Blog'));
+const BlogDetail = lazy(() => import('../Pages/Blogs/BlogDetail'));
 const Service = lazy(() => import('../Pages/Services/Service'));
 const AboutUs = lazy(() => import('../Pages/AboutUs/AboutUs'));
 const BoardofExecutives = lazy(() => import('../Pages/BoardofExecutives/BoardofExecutives'));
@@ -46,6 +47,7 @@ const PageRoute = () => {
                     <Route path="/it-staff-augmentation-services" element={<Service />} />
                     <Route path="/about-us" element={<AboutUs />} />
                     <Route path='/blog' element={<Blog/>}/>
+                    <Route path='/blogs/:slug' element={<BlogDetail/>}/>
                     <Route path="/board-of-executives" element={<BoardofExecutives />} />
                     <Route path="/domain-expertise" element={<DomainExpertise />} />
                     <Route path="/our-events" element={<Events />} />
