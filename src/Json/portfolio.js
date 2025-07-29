@@ -52,35 +52,35 @@ import mangalyambglg from "../Assets/Images/maangalyaambglg.png";
 import mangalyambg from "../Assets/Images/mangalyambg.png";
 
 const portfolio = [
-  {
-    name: "Sevaki",
-    InnerbgImg: yuzihubbg,
-    backgroundImage: sevakibg,
-    backgroundColor: "#7E62CC",
-    appPreview: sevakibgnew,
-    bgwebsites: sevakilgbg,
-    innerlaptopimg: sevakilaptopweb,
-    description: "Book Verified Maids Easily with Sevaki’s Dual-App System",
-    overview: [
-      "<p>Sevaki is a smart, tech-powered platform that simplifies finding and hiring reliable domestic help. Built for modern households, Sevaki connects users with background-verified maids for everyday chores, deep cleaning, and more. With a website interface designed for both users and professionals, the platform ensures a smooth, transparent, and efficient booking process.</p>",
+  // {
+  //   name: "Sevaki",
+  //   InnerbgImg: yuzihubbg,
+  //   backgroundImage: sevakibg,
+  //   backgroundColor: "#7E62CC",
+  //   appPreview: sevakibgnew,
+  //   bgwebsites: sevakilgbg,
+  //   innerlaptopimg: sevakilaptopweb,
+  //   description: "Book Verified Maids Easily with Sevaki’s Dual-App System",
+  //   overview: [
+  //     "<p>Sevaki is a smart, tech-powered platform that simplifies finding and hiring reliable domestic help. Built for modern households, Sevaki connects users with background-verified maids for everyday chores, deep cleaning, and more. With a website interface designed for both users and professionals, the platform ensures a smooth, transparent, and efficient booking process.</p>",
 
-      "<p>Sevaki focuses on trust, ease of use, and accessibility. Whether you need daily assistance or a one-time service, Sevaki allows fast, secure, and reliable maid bookings through its website.</p>",
+  //     "<p>Sevaki focuses on trust, ease of use, and accessibility. Whether you need daily assistance or a one-time service, Sevaki allows fast, secure, and reliable maid bookings through its website.</p>",
 
-      "<b>User Features:</b><ul><li>Quick Sign-Up and Profile Setup</li><li>Find and Book Maids by Location, Ratings, and Availability</li><li>View Complete Maid Profiles with Experience and Services</li><li>Real-Time Bookings and Notifications</li><li>Secure Online Payments and Booking History</li><li>Ratings and Reviews to Maintain Quality</li></ul>",
+  //     "<b>User Features:</b><ul><li>Quick Sign-Up and Profile Setup</li><li>Find and Book Maids by Location, Ratings, and Availability</li><li>View Complete Maid Profiles with Experience and Services</li><li>Real-Time Bookings and Notifications</li><li>Secure Online Payments and Booking History</li><li>Ratings and Reviews to Maintain Quality</li></ul>",
 
-      "<b>Professional Features:</b><ul><li>Easy Registration with Background Verification</li><li>Set Availability and Preferred Work Areas</li><li>Receive and Respond to Service Requests</li><li>Instant Booking Accept/Decline Options</li><li>Track Job History, Ratings, and Earnings</li><li>Built-In Navigation to Customer Locations</li></ul>",
+  //     "<b>Professional Features:</b><ul><li>Easy Registration with Background Verification</li><li>Set Availability and Preferred Work Areas</li><li>Receive and Respond to Service Requests</li><li>Instant Booking Accept/Decline Options</li><li>Track Job History, Ratings, and Earnings</li><li>Built-In Navigation to Customer Locations</li></ul>",
 
-      "<p>Sevaki ensures safety and satisfaction by verifying all professionals and offering clear pricing and service policies. With a dedicated website, both users and professionals benefit from a hassle-free and reliable experience.</p>",
+  //     "<p>Sevaki ensures safety and satisfaction by verifying all professionals and offering clear pricing and service policies. With a dedicated website, both users and professionals benefit from a hassle-free and reliable experience.</p>",
 
-      "<b>Services Provided:</b><p>Website Design & Development | Backend Integration | Payment Gateway Setup | Marketing Strategy</p>",
+  //     "<b>Services Provided:</b><p>Website Design & Development | Backend Integration | Payment Gateway Setup | Marketing Strategy</p>",
 
-      "<b>Overview:</b><p>Sevaki partnered with us to build a dual-sided platform for user bookings and professional service management. They were dealing with manual operations and needed a scalable, automated solution.</p>",
+  //     "<b>Overview:</b><p>Sevaki partnered with us to build a dual-sided platform for user bookings and professional service management. They were dealing with manual operations and needed a scalable, automated solution.</p>",
 
-      "<b>Our Contribution:</b><p>We created a responsive, user-friendly website system designed for Sevaki’s dual-user base. From intuitive design to backend development, we delivered a solution with real-time bookings, secure payments, and verified user profiles.</p><p>We also developed a digital marketing strategy, including SEO and targeted campaigns to grow their user base.</p>",
+  //     "<b>Our Contribution:</b><p>We created a responsive, user-friendly website system designed for Sevaki’s dual-user base. From intuitive design to backend development, we delivered a solution with real-time bookings, secure payments, and verified user profiles.</p><p>We also developed a digital marketing strategy, including SEO and targeted campaigns to grow their user base.</p>",
 
-      "<b>Results Delivered:</b><ul><li>Launched a web platform for Users & Professionals with smooth interactions</li><li>Enabled real-time bookings with a verified maid database</li><li>Automated scheduling and notifications to reduce no-shows</li><li>Secure, traceable payments to build user trust</li><li>Boosted platform visits and user engagement after launch</li></ul>",
-    ],
-  },
+  //     "<b>Results Delivered:</b><ul><li>Launched a web platform for Users & Professionals with smooth interactions</li><li>Enabled real-time bookings with a verified maid database</li><li>Automated scheduling and notifications to reduce no-shows</li><li>Secure, traceable payments to build user trust</li><li>Boosted platform visits and user engagement after launch</li></ul>",
+  //   ],
+  // },
 
   {
     name: "TechU",
@@ -103,35 +103,35 @@ const portfolio = [
     ],
   },
 
-  {
-    name: "SevakiMobile",
-    InnerbgImg: yuzihubbg,
-    backgroundImage: sevakibg,
-    backgroundColor: "#7E62CC",
-    appPreview: sevakidual,
-    bgwebsites: sevakimobilelgbg,
-    innerlaptopimg: sevakimobile,
-    description: "Book Verified Maids Easily with Sevaki’s Dual-App System",
-    overview: [
-      "<p>Sevaki is a smart, tech-powered platform that simplifies finding and hiring reliable domestic help. Built for modern households, Sevaki connects users with background-verified maids for everyday chores, deep cleaning, and more. With a website interface designed for both users and professionals, the platform ensures a smooth, transparent, and efficient booking process.</p>",
+  // {
+  //   name: "SevakiMobile",
+  //   InnerbgImg: yuzihubbg,
+  //   backgroundImage: sevakibg,
+  //   backgroundColor: "#7E62CC",
+  //   appPreview: sevakidual,
+  //   bgwebsites: sevakimobilelgbg,
+  //   innerlaptopimg: sevakimobile,
+  //   description: "Book Verified Maids Easily with Sevaki’s Dual-App System",
+  //   overview: [
+  //     "<p>Sevaki is a smart, tech-powered platform that simplifies finding and hiring reliable domestic help. Built for modern households, Sevaki connects users with background-verified maids for everyday chores, deep cleaning, and more. With a website interface designed for both users and professionals, the platform ensures a smooth, transparent, and efficient booking process.</p>",
 
-      "<p>Sevaki focuses on trust, ease of use, and accessibility. Whether you need daily assistance or a one-time service, Sevaki allows fast, secure, and reliable maid bookings through its website.</p>",
+  //     "<p>Sevaki focuses on trust, ease of use, and accessibility. Whether you need daily assistance or a one-time service, Sevaki allows fast, secure, and reliable maid bookings through its website.</p>",
 
-      "<b>User Features:</b><ul><li>Quick Sign-Up and Profile Setup</li><li>Find and Book Maids by Location, Ratings, and Availability</li><li>View Complete Maid Profiles with Experience and Services</li><li>Real-Time Bookings and Notifications</li><li>Secure Online Payments and Booking History</li><li>Ratings and Reviews to Maintain Quality</li></ul>",
+  //     "<b>User Features:</b><ul><li>Quick Sign-Up and Profile Setup</li><li>Find and Book Maids by Location, Ratings, and Availability</li><li>View Complete Maid Profiles with Experience and Services</li><li>Real-Time Bookings and Notifications</li><li>Secure Online Payments and Booking History</li><li>Ratings and Reviews to Maintain Quality</li></ul>",
 
-      "<b>Professional Features:</b><ul><li>Easy Registration with Background Verification</li><li>Set Availability and Preferred Work Areas</li><li>Receive and Respond to Service Requests</li><li>Instant Booking Accept/Decline Options</li><li>Track Job History, Ratings, and Earnings</li><li>Built-In Navigation to Customer Locations</li></ul>",
+  //     "<b>Professional Features:</b><ul><li>Easy Registration with Background Verification</li><li>Set Availability and Preferred Work Areas</li><li>Receive and Respond to Service Requests</li><li>Instant Booking Accept/Decline Options</li><li>Track Job History, Ratings, and Earnings</li><li>Built-In Navigation to Customer Locations</li></ul>",
 
-      "<p>Sevaki ensures safety and satisfaction by verifying all professionals and offering clear pricing and service policies. With a dedicated website, both users and professionals benefit from a hassle-free and reliable experience.</p>",
+  //     "<p>Sevaki ensures safety and satisfaction by verifying all professionals and offering clear pricing and service policies. With a dedicated website, both users and professionals benefit from a hassle-free and reliable experience.</p>",
 
-      "<b>Services Provided:</b><p>Website Design & Development | Backend Integration | Payment Gateway Setup | Marketing Strategy</p>",
+  //     "<b>Services Provided:</b><p>Website Design & Development | Backend Integration | Payment Gateway Setup | Marketing Strategy</p>",
 
-      "<b>Overview:</b><p>Sevaki partnered with us to build a dual-sided platform for user bookings and professional service management. They were dealing with manual operations and needed a scalable, automated solution.</p>",
+  //     "<b>Overview:</b><p>Sevaki partnered with us to build a dual-sided platform for user bookings and professional service management. They were dealing with manual operations and needed a scalable, automated solution.</p>",
 
-      "<b>Our Contribution:</b><p>We created a responsive, user-friendly website system designed for Sevaki’s dual-user base. From intuitive design to backend development, we delivered a solution with real-time bookings, secure payments, and verified user profiles.</p><p>We also developed a digital marketing strategy, including SEO and targeted campaigns to grow their user base.</p>",
+  //     "<b>Our Contribution:</b><p>We created a responsive, user-friendly website system designed for Sevaki’s dual-user base. From intuitive design to backend development, we delivered a solution with real-time bookings, secure payments, and verified user profiles.</p><p>We also developed a digital marketing strategy, including SEO and targeted campaigns to grow their user base.</p>",
 
-      "<b>Results Delivered:</b><ul><li>Launched a web platform for Users & Professionals with smooth interactions</li><li>Enabled real-time bookings with a verified maid database</li><li>Automated scheduling and notifications to reduce no-shows</li><li>Secure, traceable payments to build user trust</li><li>Boosted platform visits and user engagement after launch</li></ul>",
-    ],
-  },
+  //     "<b>Results Delivered:</b><ul><li>Launched a web platform for Users & Professionals with smooth interactions</li><li>Enabled real-time bookings with a verified maid database</li><li>Automated scheduling and notifications to reduce no-shows</li><li>Secure, traceable payments to build user trust</li><li>Boosted platform visits and user engagement after launch</li></ul>",
+  //   ],
+  // },
   {
     name: "Maangalyaam",
     InnerbgImg: yuzihubbg,
@@ -235,7 +235,7 @@ const portfolio = [
   },
 
   {
-    name: "vedicArchitects",
+    name: "VedicArchitects",
     InnerbgImg: yuzihubbg,
     backgroundImage: vedicbgportfilio,
     backgroundColor: "#E4177C",

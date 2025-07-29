@@ -20,8 +20,7 @@ const HeroSection = () => {
   return (
     <Box>
       <Box sx={{
-        display: 'flex', alignItems: 'center',
-        py: { xs: 4, md: 6 }, backgroundColor: "#FFFFFF",
+        display: 'flex', alignItems: 'center', py: { xs: 4, md: 6 }, backgroundColor: "#FFFFFF",
         //  borderRadius: "0px 0px 50px 50px", boxShadow: "0px 4px 4px 0px #00000040"
       }}>
         <Container maxWidth="lg">
@@ -30,11 +29,14 @@ const HeroSection = () => {
             <Box flex={1} >
               {/* Headings and Description */}
               <Box textAlign={{ xs: 'center', md: 'left' }} sx={{ position: "relative" }} >
-                <Typography variant={isSmallScreen ? 'h4' : 'h3'} fontWeight="bold"
-                  sx={{ position: 'relative', zIndex: 0 }} gutterBottom > Unlock Your Potential Discover
-                </Typography>
-                <Typography variant={isSmallScreen ? 'h5' : 'h3'} fontWeight="bold" color="primary" gutterBottom  >
-                  Success Strategies!
+                <Typography variant={isSmallScreen ? 'h4' : 'h3'} fontWeight="bold" sx={{ position: 'relative', zIndex: 0 }} gutterBottom
+                >
+                  Unlock Your Potential   Discover&nbsp;
+                  <Box
+                    component="span"  color="primary.main"
+                    sx={{ fontWeight: 'bold', fontSize: isSmallScreen ? '1.5rem' : '2.5rem', lineHeight: 1, display: 'inline', }} >
+                    Success Strategies!
+                  </Box>
                 </Typography>
                 <Typography variant="body1" sx={{ maxWidth: 680, mb: 4, mx: { xs: 'auto', md: 0 } }}>
                   Our approach combines personal growth, effective planning, and focused action. Our strategies can help you harness your capabilities and provide you with a roadmap for success.
@@ -52,8 +54,7 @@ const HeroSection = () => {
                 <img loading='lazy' src={peoples} alt="people" height={isSmallScreen ? 40 : 60}
                   style={{ marginBottom: isSmallScreen ? 8 : 0 }}
                 />
-                <Typography variant="body1" textAlign={{ xs: 'center', sm: 'left' }}>
-                  Trusted by 50+ companies around the world
+                <Typography variant="body1" textAlign={{ xs: 'center', sm: 'left' }}> Trusted by 50+ companies around the world
                 </Typography>
               </Stack>
 

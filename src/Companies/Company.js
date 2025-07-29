@@ -59,14 +59,7 @@ const Company = () => {
             </Box>
 
             <Container style={{ padding: '20px' }}>
-                <Typography variant="h4"
-                    sx={{
-                        fontWeight: 'bold',
-                        mb: 6,
-                        fontSize: isSmallScreen ? '24px' : '36px',
-                        mt: 3
-                    }}
-                >
+                <Typography variant="h4" sx={{ fontWeight: 'bold', mb: 6, fontSize: isSmallScreen ? '24px' : '36px', mt: 3 }} >
                     <span
                         style={{
                             textDecoration: 'underline',
@@ -77,7 +70,7 @@ const Company = () => {
                     >
                         About
                     </span>
-                    <span style={{ marginLeft: '8px' }}>{name}</span> 
+                    <span style={{ marginLeft: '8px' }}>{name}</span>
                 </Typography>
 
                 <div>{renderHTMLContent(overview)}</div>
