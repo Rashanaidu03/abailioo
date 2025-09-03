@@ -168,7 +168,7 @@ var scriptDataMap = {
       "image": "https://abilioit.com/static/media/brand-logo.24d25d2db4a8ea86bb915fffdb866e13.svg",
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "Jain Sadguru Images Capital Park, 102A, Capital Pk Rd, VIP Hills, Jaihind Enclave",
+        "streetAddress": "Jain Sadguru Images Capital Park, 101A, Capital Pk Rd, VIP Hills, Jaihind Enclave",
         "addressLocality": "Madhapur",
         "addressRegion": "Telangana",
         "postalCode": "500081",

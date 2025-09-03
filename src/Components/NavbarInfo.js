@@ -10,7 +10,7 @@ const NavbarInfo = () => {
 
     return (
 
-        <Box sx={{ backgroundColor: '#FFA200' }}>
+        <Box sx={{ backgroundColor: '#ff9d00' }}>
             <Container>
                 <Box sx={{
                     display: 'flex', justifyContent: isSmallScreen ? 'space-between' : 'flex-end',

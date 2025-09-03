@@ -24,7 +24,8 @@ const Clients = () => {
     const navigate = useNavigate();
 
     const logoArray = [
-        logo1, logo2, logo3, logo4, logo5, logo6, logo7, logo8, logo9, logo10, logo11,
+        logo1, logo2, logo3, logo4, logo5, logo6, logo8, logo9, logo10, logo11,
+        // logo7,
         logo22, logo23a, logo24, logo25, logo26,
     ];
 

@@ -3,6 +3,7 @@ import React from 'react'
 import Header from '../../Common/Header'
 import boardOfexecutiveHeading from "../../Assets/Images/boadofExecutive.png"
 import srdesigner from '../../Assets/Images/employedesigner.webp'
+import srdesigner1 from '../../Assets/Images/employedesigner01.webp'
 import boardMember from "../../Assets/Images/boardmenber.png"
 import developer01 from "../../Assets/Images/developer01.png"
 import developer02 from "../../Assets/Images/developer02.png"
@@ -11,6 +12,7 @@ import developer05 from "../../Assets/Images/developer04.png"
 import developer04 from "../../Assets/Images/datascientist.png"
 import developer06 from "../../Assets/Images/employe6.png"
 import developer07 from "../../Assets/Images/employe5.png"
+import developer08 from "../../Assets/Images/developer08.webp"
 import ceo from "../../Assets/Images/ceo.png"
 import bdm from "../../Assets/Images/bdm.png"
 import bdm1 from "../../Assets/Images/bdm1.png"
@@ -21,15 +23,19 @@ import employe8 from "../../Assets/Images/employe08.png"
 import digitalmarket01 from "../../Assets/Images/digmarket01.png"
 import opmanager from "../../Assets/Images/oparationalmanager.png"
 import employe4 from "../../Assets/Images/employe4.png"
-import employe001 from "../../Assets/Images/employeetrainee.webp"
+// import employe001 from "../../Assets/Images/employeetrainee.webp"
+import employe001 from "../../Assets/Images/scrumMaster01.webp"
+import developer09 from "../../Assets/Images/developer09.webp"
+import developer10 from "../../Assets/Images/developerr10.webp"
+import developer11 from "../../Assets/Images/developer11.webp"
+import developer12 from "../../Assets/Images/developer12.webp"
+import developer13 from "../../Assets/Images/developer13.png"
 
 import bda from '../../Assets/Images/bda.webp'
 import flutterdeveloper from '../../Assets/Images/flutterdeveloper.webp'
 import flutterdeveloper01 from '../../Assets/Images/flutterdeveloper01.webp'
-import itrecruiter from '../../Assets/Images/itrecruiter.webp'
 import jritrecruiter from '../../Assets/Images/jritrecruiter.webp'
 import digitalmarketingemploye from '../../Assets/Images/digitalmarketingemploye.webp'
-import graphicdesigner from '../../Assets/Images/grahicesDesign.webp'
 import tester from '../../Assets/Images/tester.webp'
 import phpdeveloper from '../../Assets/Images/phpdeveloper.webp'
 import tester1 from '../../Assets/Images/tester1.webp'
@@ -50,6 +56,14 @@ const BoardofExecutives = () => {
         }
     ];
 
+    const manager = [
+        {
+            image: employe001,
+            name: "Harsha Vardhan",
+            designation: "Project Manager",
+        }
+    ];
+
     const OurExpertsTeam = [
         {
             image: developer02,
@@ -63,6 +77,11 @@ const BoardofExecutives = () => {
             designation: "Sr. PHP Developer",
         },
         {
+            image: developer08,
+            name: "Suresh Kumar",
+            designation: "Sr. PHP Developer",
+        },
+        {
             image: flutterdeveloper01,
             name: "Anil kumar",
             designation: "Sr. Flutter Developer",
@@ -71,6 +90,11 @@ const BoardofExecutives = () => {
             image: flutterdeveloper,
             name: "Susil Kumar",
             designation: "Flutter Developer",
+        },
+        {
+            image: developer11,
+            name: "K Lohit Satya Sai",
+            designation: "Sr. Flutter Developer",
         },
         {
             image: developer05,
@@ -92,24 +116,36 @@ const BoardofExecutives = () => {
             name: "Manjunath ",
             designation: "Jr. Data Scientist",
         },
-        // {
-        //     image: employe001,
-        //     name: "Rasha Naidu ",
-        //     designation: "",
-        // },
+        {
+            image: developer09,
+            name: "Rasha Naidu",
+            designation: "Frontend Developer",
+        },
+        {
+            image: developer10,
+            name: "Tirupathi Rao",
+            designation: "Frontend Developer",
+        },
+
 
     ];
     const softwareTest = [
+        // {
+        //     image: tester,
+        //     name: "SivaPrasad",
+        //     designation: "Sr. Tester",
+        // },
         {
-            image: tester,
-            name: "SivaPrasad",
-            designation: "Sr. Tester",
+            image: developer13,
+            name: "Santosh G",
+            designation: "Jr. Tester",
         },
         {
             image: tester1,
             name: "Khajabee",
             designation: "Jr. Tester",
         },
+
         // {
         //     image: bdm,
         //     name: "Shantosh",
@@ -119,9 +155,14 @@ const BoardofExecutives = () => {
     ]
 
     const DesignTeam = [
-         {
+        {
             image: srdesigner,
             name: "Mahesh",
+            designation: "Sr. UI/UX Designer",
+        },
+        {
+            image: developer12,
+            name: "Sekhar",
             designation: "Sr. UI/UX Designer",
         },
         {
@@ -129,20 +170,25 @@ const BoardofExecutives = () => {
             name: "Yugendar",
             designation: "UI/UX Designer",
         },
-       
+
         {
             image: developer07,
             name: "D.S Bhanu Prakash",
             designation: "Jr. UI/UX Designer",
         },
-        {
-            image: graphicdesigner,
-            name: "AliPriya Das ",
-            designation: "Graphic Designing",
-        },
+        // {
+        //     image: graphicdesigner,
+        //     name: "AliPriya Das ",
+        //     designation: "Graphic Designing",
+        // },
     ]
 
     const digitalmarketing = [
+        {
+            image: srdesigner1,
+            name: "Hema Parvathi",
+            designation: "Sr. Digital Marketing",
+        },
         {
             image: digitalmarket01,
             name: " Rama krishna",
@@ -226,11 +272,11 @@ const BoardofExecutives = () => {
     ];
     const HumanresourcesTeam = [
 
-        {
-            image: itrecruiter,
-            name: "Mamta.M",
-            designation: "Sr. IT Recruiter"
-        },
+        // {
+        //     image: itrecruiter,
+        //     name: "Mamta.M",
+        //     designation: "Sr. IT Recruiter"
+        // },
         {
             image: jritrecruiter,
             name: "Vaishnavi mishra",
@@ -301,7 +347,53 @@ const BoardofExecutives = () => {
                                         height={180}
                                         style={{
                                             width: '100%',
-                                            objectFit: "cover", 
+                                            objectFit: "cover",
+
+                                        }}
+                                    />
+                                    <Typography variant="body1" component="div" sx={{ marginTop: 1 }}>
+                                        {director.name}
+                                    </Typography>
+                                    <Typography variant="body2" color="text.secondary">
+                                        {director.designation}
+                                    </Typography>
+                                    <Typography variant="body2" color="text.secondary">
+                                        {director.heading}
+                                    </Typography>
+                                </Box>
+                            </Grid>
+                        ))}
+                    </Grid>
+                </Box>
+
+                <Box sx={{ marginTop: "30px" }}>
+                    <Box sx={{ mb: 3 }}>
+                        <Typography variant="h4" fontWeight="bold" sx={{ position: 'relative', display: 'inline-block' }} component="h1"> Project Manager
+                            <Box sx={{ height: '4px', width: '20%', bgcolor: '#f59e0b', position: 'absolute', bottom: -8, left: 0, }} />
+                        </Typography>
+                    </Box>
+                    <Grid container spacing={isSmallScreen ? 3 : 4} justifyContent="start">
+                        {manager.map((director, index) => (
+                            <Grid
+                                item
+                                key={index}
+                                sx={{
+                                    width: isSmallScreen ? 130 : 160,
+                                    padding: "10px",
+
+                                    boxSizing: "border-box",
+                                    textAlign: "center",
+                                }}
+                            >
+                                <Box>
+                                    <img
+                                        loading="lazy"
+                                        src={director.image}
+                                        alt={director.name}
+                                        height={180}
+                                        style={{
+                                            width: '100%',
+                                            objectFit: "cover",
 
                                         }}
                                     />
@@ -393,7 +485,7 @@ const BoardofExecutives = () => {
                                         src={director.image}
                                         alt={director.name}
                                         height={180}
-                                        style={{  width: '100%', objectFit: "cover",  }}
+                                        style={{ width: '100%', objectFit: "cover", }}
                                     />
                                     <Typography variant="body1" component="div" sx={{ marginTop: 1 }}>
                                         {director.name}

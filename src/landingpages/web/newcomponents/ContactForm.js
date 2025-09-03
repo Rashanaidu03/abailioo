@@ -77,14 +77,14 @@ const ContactForm = () => {
             templateParams,
             "VW3s37X5rV6mh-cqz"
         )
-            .then(
-                (response) => {
-                    console.log("Email sent successfully:");
-                },
-                (error) => {
-                    console.log("Error sending email:", error);
-                }
-            );
+            // .then(
+            //     (response) => {
+            //         console.log("Email sent successfully:");
+            //     },
+            //     (error) => {
+            //         console.log("Error sending email:", error);
+            //     }
+            // );
 
         try {
             const response = await axios.post("https://api.abilioit.com/contact", formData);
@@ -154,7 +154,7 @@ const ContactForm = () => {
                         </Box>
                         <Typography variant="body2" sx={{ color: 'text.primary', marginTop: 2, fontSize: '14px' }}>Visit office?</Typography>
                         <Typography variant="body1" sx={{ fontSize: '16px', fontWeight: 500, marginTop: 0.5 }}>
-                            102A, Capital Park, Madhapur, Hyderabad 500081
+                            101A, Capital Park, Madhapur, Hyderabad 500081
                         </Typography>
                     </Grid>
                     {/* Right Section */}

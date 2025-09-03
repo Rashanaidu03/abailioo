@@ -129,7 +129,7 @@ const Footer = () => {
                                     <Box display="flex" alignItems="flex-start" mt={1}>
                                         <Box component="img" src={location} alt="location" sx={{ width: 20, height: 20, mt: '3px' }} />
                                         <Typography ml={1} variant="body2" sx={{ color: '#f5f5f5' }}>
-                                            #102A Images Capital Park, Silicon Valley, Madhapur Hyderabad – 500081
+                                            #101A Images Capital Park, Silicon Valley, Madhapur Hyderabad – 500081
                                         </Typography>
                                     </Box>
                                     <Box display="flex" alignItems="center" flexWrap="wrap" mt={1}>

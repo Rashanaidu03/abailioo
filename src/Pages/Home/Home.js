@@ -55,7 +55,7 @@ const Home = () => {
     address: {
       "@type": "PostalAddress",
       streetAddress:
-        "Jain Sadguru Images Capital Park, 102A, Capital Pk Rd, VIP Hills, Jaihind Enclave",
+        "Jain Sadguru Images Capital Park, 101A, Capital Pk Rd, VIP Hills, Jaihind Enclave",
       addressLocality: "Madhapur",
       addressRegion: "Telangana",
       postalCode: "500081",
@@ -108,7 +108,7 @@ const Home = () => {
     address: {
       "@type": "PostalAddress",
       streetAddress:
-        "Jain Sadguru Images Capital Park, 102A, Capital Pk Rd, VIP Hills, Jaihind Enclave",
+        "Jain Sadguru Images Capital Park, 101A, Capital Pk Rd, VIP Hills, Jaihind Enclave",
       addressLocality: "Madhapur",
       addressRegion: "Telangana",
       postalCode: "500081",
@@ -158,7 +158,6 @@ const Home = () => {
     ],
   };
 
-  console.log(showImagePopup, "showImagePopup");
   return (
     <>
       <Helmet>

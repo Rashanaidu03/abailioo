@@ -51,6 +51,26 @@ import mangalyammobilebg from "../Assets/Images/mangalyammobile.png";
 import mangalyambglg from "../Assets/Images/maangalyaambglg.png";
 import mangalyambg from "../Assets/Images/mangalyambg.png";
 
+// Mech 99
+import mechmobilbg from "../Assets/Images/mechbgmobile.webp";
+import mechmobilelgimg from "../Assets/Images/mechLGimg.webp";
+import mechmobile from "../Assets/Images/MechMobile.webp";
+
+// Vibrant
+import vibrantbg from "../Assets/Images/Vibrantlapbg.webp";
+import vibrantlgimg from "../Assets/Images/Vibrantlgimg.webp";
+import vibrantlap from "../Assets/Images/Vibrantlap.webp";
+
+// The indian book
+import bookbg from "../Assets/Images/bookbg.webp";
+import bookbgimg from "../Assets/Images/booklgimg.webp";
+import booklap from "../Assets/Images/booklap.webp";
+
+// Ernivo cuts
+import ernivobg from "../Assets/Images/ernivobg.webp";
+import ernivobgimg from "../Assets/Images/ernivolgimg.webp";
+import ernovoimg from "../Assets/Images/ernivoimg.webp";
+
 const portfolio = [
   // {
   //   name: "Sevaki",
@@ -297,6 +317,110 @@ const portfolio = [
       "<p>With a focus on accessibility and innovation, CineVault empowers users to explore cinema like never before. Our mission is to build a digital home for film lovers—where creativity thrives, diverse voices are celebrated, and entertainment knows no borders.</p>",
     ],
   },
+  {
+    name: "MECH 99",
+    InnerbgImg: yuzihubbg,
+    backgroundImage: mechmobilbg,
+    backgroundColor: "#007BFF",
+    bgwebsites: mechmobilelgimg,
+    appPreview: mechmobile,
+    innerlaptopimg: mechmobile,
+
+    description: "MECH 99 – A modern digital platform for sourcing, managing, and delivering vehicle spare parts.",
+    overview: [
+      "<p>MECH 99 is a next-generation digital marketplace that revolutionizes how mechanics, garages, auto enthusiasts, and vehicle owners source spare parts. Whether it’s high-performance upgrades or essential replacements, MECH 99 provides access to a trusted catalog of mechanical parts directly at your fingertips.</p>",
+
+      "<p>Our platform bridges the gap between suppliers, garages, and end-users by offering verified listings, transparent pricing, and advanced search filters. This ensures customers can quickly find the exact parts they need for cars, bikes, and commercial vehicles—saving both time and cost.</p>",
+
+      "<p>MECH 99 empowers mechanics and garages by providing a reliable supply chain and digital tools to manage sourcing efficiently. For vehicle owners, we make it simple to discover high-quality, compatible parts with full confidence in authenticity and performance.</p>",
+
+      "<b>Services Provided:</b><p>Website Design & Development | E-Commerce Integration | Digital Marketing | Supplier Onboarding</p>",
+
+      "<b>Overview:</b><p>MECH 99 approached Abilio with a vision to disrupt the traditional spare parts market by creating a seamless online platform. They needed a scalable, secure, and user-friendly solution that could connect suppliers, garages, and customers all in one place.</p>",
+
+      "<b>Our Contribution:</b><p>We built a robust e-commerce platform with advanced filters, product verification, and transparent pricing. To support user adoption, we implemented digital marketing strategies that increased visibility among target audiences—mechanics, garages, and auto enthusiasts. We also onboarded trusted suppliers to expand MECH 99’s catalog of products.</p>",
+
+      "<b>Results Delivered:</b><ul><li>Fully functional, scalable e-commerce platform tailored for the auto industry</li><li>Streamlined spare parts sourcing for garages and customers</li><li>Increased customer trust through verified product listings</li><li>Stronger digital presence with improved engagement and conversions</li></ul>"
+    ],
+  },
+
+  {
+    name: "Vibrant PropMart",
+    InnerbgImg: yuzihubbg,
+    backgroundImage: vibrantbg,
+    backgroundColor: "#BB081B",
+    bgwebsites: vibrantlgimg,
+    appPreview: vibrantlap,
+    innerlaptopimg: vibrantlap,
+    description:
+      "Vibrant PropMart – A trusted real estate platform connecting buyers, sellers, and investors with seamless property solutions.",
+    overview: [
+      "<p>Vibrant PropMart is a modern real estate platform designed to simplify property discovery, buying, and selling. With a focus on transparency and innovation, we provide end-to-end solutions for homebuyers, investors, and property sellers. From residential apartments to commercial spaces, Vibrant PropMart offers a wide portfolio of verified listings backed by expert guidance.</p>",
+
+      "<p>Our mission is to transform the traditional real estate experience by combining professional consultancy with cutting-edge digital tools. Buyers get access to detailed property insights, pricing transparency, and legal support, while sellers benefit from improved visibility and faster closures. Investors can explore lucrative opportunities with real-time market insights and tailored recommendations.</p>",
+
+      "<b>Services Provided:</b><p>Website Design & Development | Real Estate Portal | Digital Marketing | Lead Generation</p>",
+
+      "<b>Overview:</b><p>When Vibrant PropMart approached Abilio, they aimed to build a digital-first presence in the real estate market. They needed a robust platform that could showcase verified property listings, generate quality leads, and strengthen their brand identity in a competitive market.</p>",
+
+      "<b>Our Contribution:</b><p>We developed a user-friendly, responsive real estate portal with advanced search filters, location-based suggestions, and interactive property details. To ensure maximum engagement, we implemented a strong digital marketing strategy, focusing on lead generation and brand awareness. Our efforts positioned Vibrant PropMart as a reliable choice for property buyers and investors.</p>",
+
+      "<b>Results Delivered:</b><ul><li>Intuitive and scalable property listing platform</li><li>Significant increase in high-quality leads</li><li>Enhanced brand credibility and online visibility</li><li>Faster property closures and improved client satisfaction</li></ul>"
+    ],
+  },
+
+  {
+    name: "INDIAN BOOK HOUSE",
+    InnerbgImg: yuzihubbg,
+    backgroundImage: bookbg,
+    backgroundColor: "#CB4422",
+    bgwebsites: bookbgimg,
+    appPreview: booklap,
+    innerlaptopimg: booklap,
+
+    description:
+      "Indian Book House – A legacy publishing and distribution brand bringing books and knowledge to generations of readers.",
+    overview: [
+      "<p>Indian Book House is one of India’s most trusted names in the publishing and distribution industry, with a legacy of making books accessible to students, professionals, and book lovers nationwide. From academic textbooks and reference materials to novels and children’s literature, Indian Book House has built a reputation for quality, reliability, and cultural impact.</p>",
+
+      "<p>With a strong distribution network and a wide collection of titles, Indian Book House bridges the gap between publishers and readers. Our mission is to make knowledge accessible, affordable, and engaging—whether through printed books, digital editions, or e-learning resources.</p>",
+
+      "<b>Services Provided:</b><p>Website Design & Development | E-Commerce Bookstore | Digital Marketing | Branding</p>",
+
+      "<b>Overview:</b><p>Indian Book House approached Abilio with the vision of modernizing their presence and reaching a new generation of digital-first readers. They needed a powerful e-commerce platform that could showcase their vast catalog of books, support bulk orders, and provide a seamless shopping experience for both individuals and institutions.</p>",
+
+      "<b>Our Contribution:</b><p>We designed and developed a responsive, scalable online bookstore with advanced search filters, category-based browsing, and secure payment options. To enhance visibility, we implemented targeted digital marketing campaigns that connected Indian Book House with students, educators, and book enthusiasts nationwide.</p>",
+
+      "<b>Results Delivered:</b><ul><li>Modern, user-friendly e-commerce bookstore platform</li><li>Expanded digital reach with higher online sales</li><li>Improved brand visibility among students and educators</li><li>Stronger engagement through digital marketing campaigns</li></ul>"
+    ],
+  },
+
+  {
+    name: "ENRNIVO CUTS",
+    InnerbgImg: yuzihubbg,
+    backgroundImage: ernivobg,
+    backgroundColor: "#800000",
+    bgwebsites: ernivobgimg,
+    appPreview: ernovoimg,
+    innerlaptopimg: ernovoimg,
+
+    description:
+      "Enrnivo Cuts – A modern salon and grooming brand delivering premium haircare, styling, and beauty services with a contemporary touch.",
+    overview: [
+      "<p>Enrnivo Cuts is a professional salon brand that blends style, precision, and comfort to deliver exceptional grooming experiences. With expert stylists, premium products, and a customer-first approach, Enrnivo Cuts has positioned itself as a trusted name in modern beauty and personal care services.</p>",
+
+      "<p>From trend-setting haircuts and treatments to skincare and grooming solutions, Enrnivo Cuts caters to a diverse clientele seeking both everyday care and premium styling. Our mission is to redefine the salon experience by combining creativity, hygiene, and hospitality in a relaxing and professional environment.</p>",
+
+      "<b>Services Provided:</b><p>Website Design & Development | Branding | Digital Marketing | Customer Engagement Solutions</p>",
+
+      "<b>Overview:</b><p>When Enrnivo Cuts partnered with Abilio, they wanted to strengthen their brand presence and establish a digital identity that matched their premium salon experience. They needed a sleek website to showcase their services, drive bookings, and connect with customers both online and offline.</p>",
+
+      "<b>Our Contribution:</b><p>We created a modern, visually appealing salon website with service listings, gallery highlights, and an integrated booking system. To expand customer reach, we implemented digital marketing campaigns that improved local visibility, increased walk-ins, and boosted online engagement. Our branding efforts gave Enrnivo Cuts a stylish, professional edge in a competitive market.</p>",
+
+      "<b>Results Delivered:</b><ul><li>Responsive, user-friendly salon website with online booking</li><li>Enhanced digital presence through targeted marketing</li><li>Increased customer engagement and brand recognition</li><li>Growth in both online and in-salon appointments</li></ul>"
+    ],
+  },
+
 ];
 
 export default portfolio;

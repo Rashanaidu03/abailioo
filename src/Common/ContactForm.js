@@ -86,6 +86,7 @@ const ContactForm = ({ open, onClose, mt }) => {
     };
 
     try {
+      // Send email via EmailJS
       emailjs
         .send(
           "service_lom1qgm",
@@ -93,20 +94,52 @@ const ContactForm = ({ open, onClose, mt }) => {
           templateParams,
           "VW3s37X5rV6mh-cqz"
         )
-        .then(
-          (response) => {
-            console.log("Email sent successfully:");
-          },
-          (error) => {
-            console.log("Error sending email:", error);
-          }
-        );
+        // .then(
+        //   (response) => {
+        //     console.log("Email sent successfully:");
+        //   },
+        //   (error) => {
+        //     console.log("Error sending email:", error);
+        //   }
+        // );
 
-      const response = await axios.post(
+      // Send to Abilio API
+      const abilioResponse = await axios.post(
         "https://api.abilioit.com/contact",
         formData
       );
-      if (response.data.status === true) {
+
+      // Send to TeleCRM API
+      const telecrmData = {
+        fields: {
+           name: formData.name,
+          phone: formData.phone,
+          email: formData.email,
+          businessName: formData.businessName,
+          service: formData.service,
+          city: formData.city,
+          message: formData.message
+        },
+        actions: [
+          {
+            type: "SYSTEM_NOTE",
+            text: `Lead Source: Contact Form Modal - Service: ${formData.service}, City: ${formData.city}, Business: ${formData.businessName}, Message: ${formData.message}`
+          }
+        ]
+      };
+
+
+
+      const telecrmResponse = await axios.post(
+        "https://api.telecrm.in/enterprise/673319e10beb9b085c848129/autoupdatelead",
+        telecrmData
+      );
+
+      // console.log("TeleCRM response:", telecrmResponse.data);
+      // console.log("TeleCRM response fields:", telecrmResponse.data?.fields);
+      // console.log("Abilio response:", abilioResponse.data);
+
+      if (abilioResponse.data.status === true) {
         setFormData({
           name: "",
           email: "",

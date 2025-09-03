@@ -30,7 +30,7 @@ const locationsData = [
     id: 1,
     name: "Head Office",
     address:
-      "#102A Images Capital Park, Silicon Valley, Madhapur Hyderabad – 500081",
+      "#101A Images Capital Park, Silicon Valley, Madhapur Hyderabad – 500081",
     email: "info@abilioit.com",
     phone: "040-40261333",
     backgroundColor: "#e0fff5",
@@ -132,6 +132,7 @@ const ContactUs = () => {
     };
 
     try {
+      // Send email via EmailJS
       emailjs
         .send(
           "service_lom1qgm",
@@ -139,20 +140,53 @@ const ContactUs = () => {
           templateParams,
           "VW3s37X5rV6mh-cqz"
         )
-        .then(
-          (response) => {
-            console.log("Email sent successfully:");
-          },
-          (error) => {
-            console.log("Error sending email:", error);
-          }
-        );
+      // .then(
+      //   (response) => {
+      //     console.log("Email sent successfully:");
+      //   },
+      //   (error) => {
+      //     console.log("Error sending email:", error);
+      //   }
+      // );
 
-      const response = await axios.post(
+      // Send to Abilio API
+      const abilioResponse = await axios.post(
         "https://api.abilioit.com/contact",
         formData
       );
-      if (response.data.status === true) {
+
+      // Send to TeleCRM API
+      const telecrmData = {
+        fields: {
+          name: formData.name,
+          phone: formData.phone,
+          email: formData.email,
+          businessName: formData.businessName,
+          service: formData.service,
+          city: formData.city,
+          message: formData.message
+        },
+        actions: [
+          {
+            type: "SYSTEM_NOTE",
+            text: `Lead Source: Contact Form - Service: ${formData.service}, City: ${formData.city}, Business: ${formData.businessName}, Message: ${formData.message}`
+          }
+        ]
+      };
+
+      // console.log("TeleCRM Data being sent:", telecrmData);
+      // console.log("TeleCRM Fields:", telecrmData.fields);
+      // console.log("TeleCRM Actions:", telecrmData.actions);
+
+      const telecrmResponse = await axios.post(
+        "https://api.telecrm.in/enterprise/673319e10beb9b085c848129/autoupdatelead",
+        telecrmData
+      );
+
+      // console.log("TeleCRM response:", telecrmResponse.data);
+      // console.log("TeleCRM response fields:", telecrmResponse.data?.fields);
+
+      if (abilioResponse.data.status === true) {
         setFormData({
           name: "",
           email: "",
@@ -192,9 +226,7 @@ const ContactUs = () => {
       <noscript>
         <iframe
           src="https://www.googletagmanager.com/ns.html?id=GTM-MCHFP96W"
-          height="0"
-          width="0"
-          style={{ display: "none", visibility: "hidden" }}
+          height="0" width="0" style={{ display: "none", visibility: "hidden" }}
           title="gtm"
         ></iframe>
       </noscript>
@@ -215,8 +247,7 @@ const ContactUs = () => {
         <Box sx={{ py: 5 }}>
           <Header
             backgroundColor="linear-gradient(90deg, rgba(20, 108, 69, 0.9) 0%, rgba(38, 210, 135, 0.9) 100%)"
-            backgroundImage={contactImg}
-            title="Contact"
+            backgroundImage={contactImg} title="Contact"
             description="While we're good with our services, there are simpler ways for us to get in touch and answer your questions."
           />
 
@@ -235,38 +266,27 @@ const ContactUs = () => {
 
             <Box
               sx={{
-                display: "flex",
-                flexDirection: { xs: "column", md: "row" },
-                gap: 4,
+                display: "flex", flexDirection: { xs: "column", md: "row" }, gap: 4,
               }}
             >
               <Box sx={{ flex: 2, minHeight: "450px" }}>
                 <iframe
-                  src={selectedMapUrl}
-                  width="100%"
-                  height={isSmallScreen ? "450px" : "100%"}
-                  style={{ border: "none" }}
-                  allowFullScreen=""
-                  loading="lazy"
-                  referrerPolicy="no-referrer-when-downgrade"
+                  src={selectedMapUrl} width="100%" height={isSmallScreen ? "450px" : "100%"}
+                  style={{ border: "none" }} allowFullScreen=""
+                  loading="lazy" referrerPolicy="no-referrer-when-downgrade"
                 ></iframe>
               </Box>
 
               <Box sx={{ flex: 1 }}>
                 {locationsData.map((location) => (
-                  <Box
-                    key={location.id}
+                  <Box key={location.id}
                     onClick={() => {
                       setSelectedMapUrl(location.mapUrl);
                       setSelectedId(location.id);
                     }}
                     sx={{
-                      backgroundColor:
-                        location.id === selectedId ? "#e0fff5" : "#fff",
-                      borderRadius: 2,
-                      p: 2,
-                      mb: 1,
-                      cursor: "pointer",
+                      backgroundColor:  location.id === selectedId ? "#e0fff5" : "#fff",
+                      borderRadius: 2, p: 2, mb: 1, cursor: "pointer",
                       border: "1px solid lightgrey",
                       transition: "background-color 0.3s",
                     }}
@@ -292,21 +312,12 @@ const ContactUs = () => {
             </Box>
             <Paper
               elevation={3}
-              sx={{
-                padding: 4,
-                maxWidth: "820px",
-                margin: "auto",
-                mt: 4,
-                mb: 4,
-                borderRadius: 2,
+              sx={{  padding: 4, maxWidth: "820px",  margin: "auto", mt: 4, mb: 4,  borderRadius: 2,
               }}
             >
               <Grid
                 // ref={formRef}
-                container
-                spacing={2}
-                component="form"
-                onSubmit={handleSubmit}
+                container spacing={2} component="form" onSubmit={handleSubmit}
               >
                 {[
                   {
@@ -351,9 +362,9 @@ const ContactUs = () => {
                 ].map((field, index) => (
                   <Grid
                     item
-                   size={{xs:12,md:6}}
+                    size={{ xs: 12, md: 6 }}
                     key={index}
-                    // width={isSmallScreen ? "100%" : "50%"}
+                  // width={isSmallScreen ? "100%" : "50%"}
                   >
                     <Typography variant="body2" fontWeight="bold" mb={0.5}>
                       {field.label}{" "}
@@ -374,10 +385,8 @@ const ContactUs = () => {
                           startAdornment: (
                             <InputAdornment position="start">
                               <img
-                                loading="lazy"
-                                src="https://flagcdn.com/w40/in.png"
-                                alt="India Flag"
-                                width={20}
+                                loading="lazy" src="https://flagcdn.com/w40/in.png"
+                                alt="India Flag" width={20}
                                 style={{ borderRadius: "2px" }}
                               />
                             </InputAdornment>
@@ -418,12 +427,11 @@ const ContactUs = () => {
                   />
                 </Grid>
                 <Grid item size={12}>
-                  <Box
-                    sx={{
-                      display: "flex",
-                      justifyContent: "center",
-                      alignItems: "center",
-                    }}
+                  <Box sx={{
+                    display: "flex",
+                    justifyContent: "center",
+                    alignItems: "center",
+                  }}
                   >
                     <Button
                       disableRipple
