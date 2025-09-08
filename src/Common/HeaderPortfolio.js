@@ -7,14 +7,15 @@ const HeaderPortfolio = ({ data }) => {
 
     useEffect(() => {
         AOS.init({
-            duration: 1000, 
+            duration: 1000,
             once: true
         });
     }, []);
 
     return (
         <Box
-            sx={{  background: data.InnerbgImg
+            sx={{
+                background: data.InnerbgImg
                     ? `linear-gradient(${data.backgroundColor}, ${data.backgroundColor}), url(${data.InnerbgImg})`
                     : '#8F87F1',
                 backgroundSize: 'cover', backgroundPosition: 'center',
@@ -30,15 +31,27 @@ const HeaderPortfolio = ({ data }) => {
                 >
                     {/* Left Section: Text */}
                     <Box sx={{ flex: 1, color: '#fff' }}>
-                        <Typography variant='h3' fontWeight={700} mb={2}mt={1}>
+                        <Typography variant='h3' fontWeight={700} mb={2} mt={1}>
                             {data.name}
                         </Typography>
                         <Typography variant='subtitle1' fontWeight={400}>{data.description}  </Typography>
                     </Box>
 
                     {/* Right Section: Image */}
-                    <Box sx={{ flex: 1, textAlign: 'center', p: 4, mt: { xs: 4, md: 0 } }}>
-                        <img alt='laptopImg' loading='lazy' src={data.innerlaptopimg} style={{ width: 'auto', maxWidth: 400 }} />
+                    <Box
+                        sx={{
+                            flex: 1,
+                            textAlign: 'center',
+                            p: { xs: 0, md: 4 },
+                            mt: { xs: 4, md: 0 },
+                        }}
+                    >
+                        <img
+                            alt="laptopImg"
+                            loading="lazy"
+                            src={data.innerlaptopimg}
+                            style={{ width: 'auto', maxWidth: 400 }}
+                        />
                     </Box>
                 </Box>
             </Container>

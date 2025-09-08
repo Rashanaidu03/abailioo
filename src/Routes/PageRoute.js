@@ -26,6 +26,10 @@ const PrivacyPolicy = lazy(() => import('../Pages/Policies/PrivacyPolicy'));
 const TermsandConditons = lazy(() => import('../Pages/Policies/TermsandConditons'));
 const Portfolio = lazy(() => import('../Pages/Portfolio/Portfolio'));
 const Company = lazy(() => import('../Companies/Company'));
+const PrivacyPolicys = lazy(() => import('../Pages/Policies/PrivacyPolicys.js'));
+const RefundPolicy = lazy(() => import('../Pages/Policies/RefundPolicy .js'));
+const CancellationPolicy = lazy(() => import('../Pages/Policies/CancellationPolicy.js'));
+
 
 const PageRoute = () => {
     return (
@@ -48,7 +52,8 @@ const PageRoute = () => {
                     <Route path="/about-us" element={<AboutUs />} />
                     <Route path='/blog' element={<Blog />} />
                     <Route path="/blogs/:slug" element={<BlogDetail />} />
-                    <Route path="/blogs/detail" element={<Blog />} />                    <Route path="/board-of-executives" element={<BoardofExecutives />} />
+                    <Route path="/blogs/detail" element={<Blog />} />
+                    <Route path="/board-of-executives" element={<BoardofExecutives />} />
                     <Route path="/domain-expertise" element={<DomainExpertise />} />
                     <Route path="/our-events" element={<Events />} />
                     <Route path="/our-clients" element={<OurClients />} />
@@ -62,6 +67,11 @@ const PageRoute = () => {
                     <Route path="/thankyou" element={<Thankyou />} />
                     <Route path="/admin" element={<Abilioadmin />} />
                     <Route path="/portfolios/:company" element={<Company />} />
+
+                    {/* polycies */}
+                    <Route path="/privacy&policy" element={<PrivacyPolicys />} />
+                    <Route path="/RefundPolicy" element={<RefundPolicy />} />
+                    <Route path="/CancellationPolicy" element={<CancellationPolicy />} />
                 </Routes>
             </Suspense>
         </Box>

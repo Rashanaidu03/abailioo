@@ -37,6 +37,8 @@ import logo29 from '../../Assets/Images/clilogo23.png';
 import logo30 from '../../Assets/Images/clilogo24.png';
 import logo31 from '../../Assets/Images/IndianBookHouse.png';
 import logo32 from '../../Assets/Images/logo32.webp';
+import logo33 from '../../Assets/Images/logo33.webp';
+import logo34 from '../../Assets/Images/logo34.webp';
 import NavbarInfo from '../../Components/NavbarInfo';
 import Navbar from '../../Components/Navbar';
 import Footer from '../../Components/Footer';
@@ -77,6 +79,9 @@ const logos = [
     { name: 'CNC Technics', file: logo30 },
     { name: 'Indian Book House', file: logo31 },
     { name: 'Vibrant PropMart', file: logo32 },
+    { name: 'Earnivo Cuts', file: logo33 },
+    { name: 'Mech 99', file: logo34 },
+
 ];
 
 const OurClients = () => {
@@ -105,15 +110,15 @@ const OurClients = () => {
             <noscript>
                 <iframe
                     src="https://www.googletagmanager.com/ns.html?id=GTM-MCHFP96W"
-                    height="0"  width="0"  title="gtm"
+                    height="0" width="0" title="gtm"
                     style={{ display: 'none', visibility: 'hidden' }}
-                   
+
                 ></iframe>
             </noscript>
             <Box>
                 <Header
                     backgroundColor='linear-gradient(90deg, rgba(43, 88, 214, 0.9) 0%, rgba(0, 16,20, 0.9) 100%)'
-                    backgroundImage={clientbg}  title="Our Clients"
+                    backgroundImage={clientbg} title="Our Clients"
                     description="Discover the diverse range of companies and organizations that trust us to deliver exceptional 
                     solutions tailored to their needs."
                 />
@@ -141,8 +146,8 @@ const OurClients = () => {
                                 >
                                     <Box elevation={0}
                                         sx={{
-                                            height: 130,  width: isSmallScreen ? 150 : 200,
-                                            display: 'flex',alignItems: 'center',
+                                            height: 130, width: isSmallScreen ? 150 : 200,
+                                            display: 'flex', alignItems: 'center',
                                             justifyContent: 'center', p: 2,
                                         }}
                                     >
@@ -156,7 +161,7 @@ const OurClients = () => {
                                         sx={{
                                             position: 'absolute', bottom: 0, right: 0, width: '50%', textAlign: 'center',
                                             backgroundColor: '#0059d5', color: 'white', py: 1, fontWeight: 'bold', opacity: 0,
-                                            transition: 'all 0.3s ease', transform: 'translateX(100%)',borderRadius:'3px'
+                                            transition: 'all 0.3s ease', transform: 'translateX(100%)', borderRadius: '3px'
                                         }} > {logo.name}
                                     </Box>
 

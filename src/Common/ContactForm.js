@@ -16,6 +16,7 @@ import CloseIcon from "@mui/icons-material/Close";
 import axios from "axios";
 import { useLocation, useNavigate } from "react-router-dom";
 
+
 const ContactForm = ({ open, onClose, mt }) => {
   const { isSmallScreen } = useResponsive();
   const location = useLocation();
@@ -94,14 +95,14 @@ const ContactForm = ({ open, onClose, mt }) => {
           templateParams,
           "VW3s37X5rV6mh-cqz"
         )
-        // .then(
-        //   (response) => {
-        //     console.log("Email sent successfully:");
-        //   },
-        //   (error) => {
-        //     console.log("Error sending email:", error);
-        //   }
-        // );
+      // .then(
+      //   (response) => {
+      //     console.log("Email sent successfully:");
+      //   },
+      //   (error) => {
+      //     console.log("Error sending email:", error);
+      //   }
+      // );
 
       // Send to Abilio API
       const abilioResponse = await axios.post(
@@ -112,7 +113,7 @@ const ContactForm = ({ open, onClose, mt }) => {
       // Send to TeleCRM API
       const telecrmData = {
         fields: {
-           name: formData.name,
+          name: formData.name,
           phone: formData.phone,
           email: formData.email,
           businessName: formData.businessName,
@@ -167,12 +168,12 @@ const ContactForm = ({ open, onClose, mt }) => {
     borderRadius: 2,
     height: { xs: "500px", md: "auto" },
     overflow: isSmallScreen ? "scroll" : "",
-     outline: "none",
+    outline: "none",
     // boxShadow: 24,
     p: isSmallScreen ? 0 : 0.5,
     zIndex: 9999,
-     "&::-webkit-scrollbar": {
-      display: "none", 
+    "&::-webkit-scrollbar": {
+      display: "none",
     },
   };
 
@@ -247,7 +248,7 @@ const ContactForm = ({ open, onClose, mt }) => {
                 item
                 size={{ xs: 11.9, md: 6 }}
                 key={index}
-                // width={isSmallScreen ? "100%" : "48%"}
+              // width={isSmallScreen ? "100%" : "48%"}
               >
                 <Typography variant="body2" fontWeight="bold" mb={0.5}>
                   {field.label}{" "}
@@ -292,7 +293,7 @@ const ContactForm = ({ open, onClose, mt }) => {
               </Grid>
             ))}
 
-            <Grid item size={{xs:11.9,md:12}} >
+            <Grid item size={{ xs: 11.9, md: 12 }} >
               <Typography variant="body2" fontWeight="bold" mb={0.5}>
                 {" "}
                 Your Message

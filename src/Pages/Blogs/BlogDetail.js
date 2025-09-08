@@ -14,8 +14,8 @@ function renderContent(content) {
   if (content.includes('<') && content.includes('>')) {
     // If content contains HTML, render it directly
     return (
-      <Box 
-        sx={{ 
+      <Box
+        sx={{
           mt: 3,
           '& h2': {
             fontSize: '1.75rem',
@@ -50,7 +50,7 @@ function renderContent(content) {
             color: '#000'
           }
         }}
-        dangerouslySetInnerHTML={{ __html: content  }}
+        dangerouslySetInnerHTML={{ __html: content }}
       />
     );
   }

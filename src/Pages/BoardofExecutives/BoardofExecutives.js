@@ -13,7 +13,22 @@ import developer04 from "../../Assets/Images/datascientist.png"
 import developer06 from "../../Assets/Images/employe6.png"
 import developer07 from "../../Assets/Images/employe5.png"
 import developer08 from "../../Assets/Images/developer08.webp"
+import developer09 from "../../Assets/Images/developer09.webp"
+import developer10 from "../../Assets/Images/developerr10.webp"
+import developer11 from "../../Assets/Images/developer11.webp"
+import developer12 from "../../Assets/Images/developer12.webp"
+
+
+// Managers
 import ceo from "../../Assets/Images/ceo.png"
+import scrumMaster from "../../Assets/Images/scrumMaster01.webp"
+
+
+// Testers
+import tester01 from "../../Assets/Images/developer13.png"
+import tester02 from '../../Assets/Images/tester1.webp'
+
+
 import bdm from "../../Assets/Images/bdm.png"
 import bdm1 from "../../Assets/Images/bdm1.png"
 import employe1 from "../../Assets/Images/employe1.png"
@@ -23,13 +38,7 @@ import employe8 from "../../Assets/Images/employe08.png"
 import digitalmarket01 from "../../Assets/Images/digmarket01.png"
 import opmanager from "../../Assets/Images/oparationalmanager.png"
 import employe4 from "../../Assets/Images/employe4.png"
-// import employe001 from "../../Assets/Images/employeetrainee.webp"
-import employe001 from "../../Assets/Images/scrumMaster01.webp"
-import developer09 from "../../Assets/Images/developer09.webp"
-import developer10 from "../../Assets/Images/developerr10.webp"
-import developer11 from "../../Assets/Images/developer11.webp"
-import developer12 from "../../Assets/Images/developer12.webp"
-import developer13 from "../../Assets/Images/developer13.png"
+
 
 import bda from '../../Assets/Images/bda.webp'
 import flutterdeveloper from '../../Assets/Images/flutterdeveloper.webp'
@@ -38,7 +47,6 @@ import jritrecruiter from '../../Assets/Images/jritrecruiter.webp'
 import digitalmarketingemploye from '../../Assets/Images/digitalmarketingemploye.webp'
 import tester from '../../Assets/Images/tester.webp'
 import phpdeveloper from '../../Assets/Images/phpdeveloper.webp'
-import tester1 from '../../Assets/Images/tester1.webp'
 import bda1 from '../../Assets/Images/bda1.jpg'
 
 import NavbarInfo from '../../Components/NavbarInfo'
@@ -58,7 +66,7 @@ const BoardofExecutives = () => {
 
     const manager = [
         {
-            image: employe001,
+            image: scrumMaster,
             name: "Harsha Vardhan",
             designation: "Project Manager",
         }
@@ -99,7 +107,7 @@ const BoardofExecutives = () => {
         {
             image: developer05,
             name: "Venkatraju k",
-            designation: "Frontend Developer",
+            designation: "MERN STACK",
         },
         {
             image: developer01,
@@ -126,32 +134,20 @@ const BoardofExecutives = () => {
             name: "Tirupathi Rao",
             designation: "Frontend Developer",
         },
-
-
     ];
+
+
     const softwareTest = [
-        // {
-        //     image: tester,
-        //     name: "SivaPrasad",
-        //     designation: "Sr. Tester",
-        // },
         {
-            image: developer13,
+            image: tester01,
             name: "Santosh G",
             designation: "Jr. Tester",
         },
         {
-            image: tester1,
+            image: tester02,
             name: "Khajabee",
             designation: "Jr. Tester",
         },
-
-        // {
-        //     image: bdm,
-        //     name: "Shantosh",
-        //     designation: "Jr. Tester",
-        // },
-
     ]
 
     const DesignTeam = [
@@ -170,7 +166,6 @@ const BoardofExecutives = () => {
             name: "Yugendar",
             designation: "UI/UX Designer",
         },
-
         {
             image: developer07,
             name: "D.S Bhanu Prakash",

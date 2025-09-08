@@ -19,12 +19,12 @@ const Portfolio = () => {
     const [selectedCompany, setSelectedCompany] = useState(null);
     const { isSmallScreen } = useResponsive();
     const navigate = useNavigate()
-  useEffect(() => {
-    AOS.init({ duration: 1000, once: true });
-    setTimeout(() => {
-        AOS.refresh();
-    }, 500);
-}, []);
+    useEffect(() => {
+        AOS.init({ duration: 1000, once: true });
+        setTimeout(() => {
+            AOS.refresh();
+        }, 500);
+    }, []);
 
 
     const handleViewMore = (item) => {
@@ -91,13 +91,14 @@ const Portfolio = () => {
                                     },
                                 }}
                             >
-                                <Typography variant="h5" sx={{ mb: 2 ,}}>{item.name}</Typography>
+                                <Typography variant="h5" sx={{ mb: 2, }}>{item.name}</Typography>
                                 <Box component="img" src={item.appPreview} alt="Preview" className="zoom-in-img"
-                                    sx={{  height: { xs: '200px', md: '250px' },// width: '50%',
-                                         boxShadow: 4, borderRadius: 2, mb: 1,  transition: 'transform 0.5s ease',
+                                    sx={{
+                                        height: { xs: '200px', md: '250px' },// width: '50%',
+                                        borderRadius: 2, mb: 1, transition: 'transform 0.5s ease',
                                     }}
                                 />
-                                <Button variant="outlined"  onClick={() => handleViewMore(item)}
+                                <Button variant="outlined" onClick={() => handleViewMore(item)}
                                     sx={{
                                         mt: 4, backgroundColor: 'transparent', color: '#fff',
                                         border: '1px solid #fff', px: 4, borderRadius: 3, textTransform: 'none',
