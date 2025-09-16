@@ -136,9 +136,9 @@ const ContactForm = ({ open, onClose, mt }) => {
         telecrmData
       );
 
-      // console.log("TeleCRM response:", telecrmResponse.data);
-      // console.log("TeleCRM response fields:", telecrmResponse.data?.fields);
-      // console.log("Abilio response:", abilioResponse.data);
+      console.log("TeleCRM response:", telecrmResponse.data);
+      console.log("TeleCRM response fields:", telecrmResponse.data?.fields);
+      console.log("Abilio response:", abilioResponse.data);
 
       if (abilioResponse.data.status === true) {
         setFormData({

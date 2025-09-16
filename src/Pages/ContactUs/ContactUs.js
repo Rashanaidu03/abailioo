@@ -285,7 +285,7 @@ const ContactUs = () => {
                       setSelectedId(location.id);
                     }}
                     sx={{
-                      backgroundColor:  location.id === selectedId ? "#e0fff5" : "#fff",
+                      backgroundColor: location.id === selectedId ? "#e0fff5" : "#fff",
                       borderRadius: 2, p: 2, mb: 1, cursor: "pointer",
                       border: "1px solid lightgrey",
                       transition: "background-color 0.3s",
@@ -312,7 +312,8 @@ const ContactUs = () => {
             </Box>
             <Paper
               elevation={3}
-              sx={{  padding: 4, maxWidth: "820px",  margin: "auto", mt: 4, mb: 4,  borderRadius: 2,
+              sx={{
+                padding: 4, maxWidth: "820px", margin: "auto", mt: 4, mb: 4, borderRadius: 2,
               }}
             >
               <Grid
