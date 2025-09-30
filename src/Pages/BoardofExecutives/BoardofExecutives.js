@@ -21,7 +21,7 @@ import developer12 from "../../Assets/Images/developer12.webp"
 
 // Managers
 import ceo from "../../Assets/Images/ceo.png"
-import scrumMaster from "../../Assets/Images/scrumMaster01.webp"
+import scrumMaster from "../../Assets/Images/scrumMaster.webp"
 
 
 // Testers
